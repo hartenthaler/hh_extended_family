@@ -299,7 +299,16 @@ class Partner_chains extends ExtendedFamilyPart
     private function partnerChainPerson(PartnerChainNode $node, int $step): PartnerChainPerson
     {
         if ($node->getFilterComment() !== '') {
-            return new PartnerChainPerson(strval($step), false, I18N::translate($node->getFilterComment()), '', $node->getIndividualXref());
+            $comment = match ($node->getFilterComment()) {
+                self::FILTER_DEAD => I18N::translate('a dead person'),
+                self::FILTER_LIVING => I18N::translate('a living person'),
+                self::FILTER_MALE => I18N::translate('not a male person'),
+                self::FILTER_FEMALE => I18N::translate('not a female person'),
+                self::FILTER_UNKNOWN => I18N::translate('not a person of diverse or unknown gender'),
+                default => $node->getFilterComment(),
+            };
+
+            return new PartnerChainPerson(strval($step), false, $comment, '', $node->getIndividualXref());
         }
 
         $individual = $node->getIndividual();

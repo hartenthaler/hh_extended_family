@@ -1,0 +1,4085 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-24 22:43+0200\n"
+"PO-Revision-Date: \n"
+"Last-Translator: Hermann Hartenthaler <hermann@hartenthaler.de>\n"
+"Language-Team: \n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.9\n"
+"X-Poedit-Basepath: ../..\n"
+"X-Poedit-KeywordsList: translate;noop;plural:1,2;translateContext:1c,2\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: src/ExtendedFamilyTabModule.php:304
+#, php-format
+msgid "The preferences for the module “%s” have been updated."
+msgstr ""
+
+#: src/ExtendedFamilyTabModule.php:649
+msgid ""
+"The custom module “huhwt-cce” is not available. The button “copy to "
+"clippings cart” will use the internal Extended Family action."
+msgstr ""
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/ExtendedFamilyTabModule.php:669
+msgid "A tab showing the extended family of an individual."
+msgstr "En flik som visar en persons släktband."
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/ExtendedFamilyTabModule.php:828
+msgid "Extended family"
+msgstr "Släktband"
+
+#: src/ExtendedFamilyTabModule.php:850
+msgid "The selected tree could not be found."
+msgstr ""
+
+#: src/ExtendedFamilyTabModule.php:857
+msgid "The selected individual could not be found."
+msgstr ""
+
+#: src/ExtendedFamilyTabModule.php:882
+#, php-format
+msgid ""
+"The extended family has been copied to the clippings cart. New entries: %s"
+msgstr ""
+
+#: src/Factory/ExtendedFamilyParts/Partners.php:182
+msgid "Levirate"
+msgstr ""
+
+#: src/Factory/ExtendedFamilyParts/Partners.php:183
+msgid "Sororate"
+msgstr ""
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:86
+msgid "Brother"
+msgstr ""
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:87
+#, fuzzy
+msgid "Child"
+msgstr "Barn"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:88
+#, fuzzy
+msgid "Daughter"
+msgstr "Styvdotter"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:89
+#, fuzzy
+msgid "Sibling"
+msgstr "Syskon"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:90
+msgid "Sister"
+msgstr ""
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:91
+#, fuzzy
+msgid "Son"
+msgstr "Styvson"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:446
+msgid "Linkage challenged"
+msgstr "osäkert släktskap"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:449
+msgid "Linkage disproven"
+msgstr "släktskap ej påvisat"
+
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:452
+msgid "Linkage proven"
+msgstr "påvisat släktskap"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:498
+msgid "Twin"
+msgstr "tvilling"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:499
+msgid "Triplet"
+msgstr "trilling"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:500
+msgid "Quadruplet"
+msgstr "fyrling"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:501
+msgid "Quintuplet"
+msgstr "femling"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:502
+msgid "Sextuplet"
+msgstr "sexling"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:503
+msgid "Septuplet"
+msgstr "sjuling"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:504
+msgid "Octuplet"
+msgstr "åttling"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:505
+msgid "Nonuplet"
+msgstr "niling"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:506
+msgid "Decuplet"
+msgstr "tiling"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:524
+msgid "Stillborn"
+msgstr "dödfödd"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:527
+msgid "Died as infant"
+msgstr "dog som spädbarn"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:564
+msgid "divorced"
+msgstr "divorced"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:565
+msgid "married"
+msgstr "married"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:566
+msgid "engaged"
+msgstr "engaged"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:567
+msgid "partners"
+msgstr "partners"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:581
+msgid "Ex-marriage"
+msgstr "Tidigare äktenskap"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:582
+msgid "Marriage"
+msgstr "Äktenskap"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:583
+msgid "Fiancée"
+msgstr "Trolovad"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:584
+msgid "Partnership"
+msgstr "Partnerskap"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:598
+msgid "divorced partner"
+msgstr "divorced partner"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:599
+msgid "married partner"
+msgstr "married partner"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:600
+msgid "engaged partner"
+msgstr "engaged partner"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:601
+msgid "partner"
+msgstr "partner"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:669
+msgid "Half-brother"
+msgstr ""
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:670
+msgid "Half-sister"
+msgstr ""
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:671
+#, fuzzy
+#| msgid "Half siblings"
+msgid "Half-sibling"
+msgstr "Halvsyskon"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:736
+msgid "Great-grandparents"
+msgstr "Gammelfar- och gammelmorföräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:737
+msgid "Grandparents"
+msgstr "Far- och morföräldrar"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:738
+msgid "Uncles and Aunts"
+msgstr "Farbröder/fastrar och morbröder/mostrar"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:739
+msgid "Uncles and Aunts by marriage"
+msgstr "Ingifta syskon till föräldrar"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:740
+msgid "Parents"
+msgstr "Föräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:741
+msgid "Parents-in-law"
+msgstr "Svärföräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:742
+msgid "Co-parents-in-law"
+msgstr "Barns svärföräldrar"
+
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:743
+msgid "Partners"
+msgstr "Partners"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:744
+msgid "Partner chains"
+msgstr "Partnerföljd"
+
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:745
+msgid "Siblings"
+msgstr "Syskon"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:746
+msgid "Siblings-in-law"
+msgstr "Svärsyskon"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:747
+msgid "Co-siblings-in-law"
+msgstr "Syskon till svärsyskon"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:748
+msgid "Cousins"
+msgstr "Kusiner"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:749
+msgid "Nephews and Nieces"
+msgstr "Syskonbarn"
+
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:750
+msgid "Children"
+msgstr "Barn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:751
+msgid "Children-in-law"
+msgstr "Svärbarn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:752
+msgid "Grandchildren"
+msgstr "Barnbarn"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:753
+msgid "Great-grandchildren"
+msgstr "Great-grandchildren"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:754
+msgid "Grandchildren-in-law"
+msgstr "Svärbarnbarn"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:755
+msgid "Great-grandchildren-in-law"
+msgstr "Great-grandchildren-in-law"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:772
+#, fuzzy
+#| msgid "Great-grandparents"
+msgctxt "Family part name in sentence"
+msgid "great-grandparents"
+msgstr "Gammelfar- och gammelmorföräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:773
+#, fuzzy
+#| msgid "Grandparents"
+msgctxt "Family part name in sentence"
+msgid "grandparents"
+msgstr "Far- och morföräldrar"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:774
+#, fuzzy
+#| msgid "Uncles and Aunts"
+msgctxt "Family part name in sentence"
+msgid "uncles and aunts"
+msgstr "Farbröder/fastrar och morbröder/mostrar"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:775
+#, fuzzy
+#| msgid "Uncles and Aunts by marriage"
+msgctxt "Family part name in sentence"
+msgid "uncles and aunts by marriage"
+msgstr "Ingifta syskon till föräldrar"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:776
+#, fuzzy
+#| msgid "Parents"
+msgctxt "Family part name in sentence"
+msgid "parents"
+msgstr "Föräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:777
+#, fuzzy
+#| msgid "Parents-in-law"
+msgctxt "Family part name in sentence"
+msgid "parents-in-law"
+msgstr "Svärföräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:778
+#, fuzzy
+#| msgid "Co-parents-in-law"
+msgctxt "Family part name in sentence"
+msgid "co-parents-in-law"
+msgstr "Barns svärföräldrar"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:779
+#, fuzzy
+#| msgid "partners"
+msgctxt "Family part name in sentence"
+msgid "partners"
+msgstr "partners"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:780
+#, fuzzy
+#| msgid "Partner chains"
+msgctxt "Family part name in sentence"
+msgid "partner chains"
+msgstr "Partnerföljd"
+
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:781
+#, fuzzy
+#| msgid "Siblings"
+msgctxt "Family part name in sentence"
+msgid "siblings"
+msgstr "Syskon"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:782
+#, fuzzy
+#| msgid "Siblings-in-law"
+msgctxt "Family part name in sentence"
+msgid "siblings-in-law"
+msgstr "Svärsyskon"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:783
+#, fuzzy
+#| msgid "Co-siblings-in-law"
+msgctxt "Family part name in sentence"
+msgid "co-siblings-in-law"
+msgstr "Syskon till svärsyskon"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:784
+#, fuzzy
+#| msgid "Cousins"
+msgctxt "Family part name in sentence"
+msgid "cousins"
+msgstr "Kusiner"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:785
+#, fuzzy
+#| msgid "Nephews and Nieces"
+msgctxt "Family part name in sentence"
+msgid "nephews and nieces"
+msgstr "Syskonbarn"
+
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:786
+#, fuzzy
+#| msgid "Children"
+msgctxt "Family part name in sentence"
+msgid "children"
+msgstr "Barn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:787
+#, fuzzy
+#| msgid "Children-in-law"
+msgctxt "Family part name in sentence"
+msgid "children-in-law"
+msgstr "Svärbarn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:788
+#, fuzzy
+#| msgid "Grandchildren"
+msgctxt "Family part name in sentence"
+msgid "grandchildren"
+msgstr "Barnbarn"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:789
+#, fuzzy
+#| msgid "Great-grandchildren"
+msgctxt "Family part name in sentence"
+msgid "great-grandchildren"
+msgstr "Great-grandchildren"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:790
+#, fuzzy
+#| msgid "Grandchildren-in-law"
+msgctxt "Family part name in sentence"
+msgid "grandchildren-in-law"
+msgstr "Svärbarnbarn"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:791
+#, fuzzy
+#| msgid "Great-grandchildren-in-law"
+msgctxt "Family part name in sentence"
+msgid "great-grandchildren-in-law"
+msgstr "Great-grandchildren-in-law"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:805
+msgid "Biological great-grandparents"
+msgstr "Biologiska gammelfar- och gammelmorföräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:806
+msgid "Biological grandparents"
+msgstr "Biologiska far- och morföräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:807
+msgid "Full siblings of biological parents"
+msgstr "Biologisk förälders helsyskon"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:808
+msgid "Biological parents"
+msgstr "Biologiska föräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:809
+msgid "Full siblings"
+msgstr "Helsyskon"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:810
+msgid "Children of full siblings of biological parents"
+msgstr "Biologiska föräldrars helsyskons barn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:811
+msgid "Children of full siblings"
+msgstr "Barn av helsyskon"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:812
+msgid "Biological children"
+msgstr "Biologiska barn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:813
+msgid "Biological grandchildren"
+msgstr "Biologiska barnbarn"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:814
+#: src/Factory/Objects/ExtendedFamilySupport.php:913
+msgid "Biological great-grandchildren"
+msgstr "Biological great-grandchildren"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:828
+msgid "Biological grandparents of father"
+msgstr "Faderns biologiska far- och morföräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:829
+msgid "Biological grandparents of mother"
+msgstr "Moderns biologiska far- och morföräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:830
+msgid "Biological grandparents of parent"
+msgstr "Förälders biologiska far- och morföräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:831
+msgid "Stepparents of biological parent of father"
+msgstr "Styvföräldrar till faderns biologiska föräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:832
+msgid "Stepparents of biological parent of mother"
+msgstr "Styvföräldrar till moderns biologiska föräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:833
+msgid "Stepparents of biological grandparent"
+msgstr "Styvföräldrar till biologiska far- och morföräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:834
+#, fuzzy
+#| msgid "Stepparents of biological parent of father"
+msgid "Social parents of biological parent of father"
+msgstr "Styvföräldrar till faderns biologiska föräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:835
+#, fuzzy
+#| msgid "Stepparents of biological parent of mother"
+msgid "Social parents of biological parent of mother"
+msgstr "Styvföräldrar till moderns biologiska föräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:836
+#, fuzzy
+#| msgid "Stepparents of biological grandparent"
+msgid "Social parents of biological grandparent"
+msgstr "Styvföräldrar till biologiska far- och morföräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:837
+msgid "Parents of stepparent of father"
+msgstr "Föräldrar till faders styvförälder"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:838
+msgid "Parents of stepparent of mother"
+msgstr "Föräldrar till moders styvförälder"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:839
+msgid "Parents of stepparent of parent"
+msgstr "Föräldrar till förälders styvförälder"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:840
+#, fuzzy
+#| msgid "Parents of stepparent of father"
+msgid "Stepparents of stepparent of father"
+msgstr "Föräldrar till faders styvförälder"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:841
+#, fuzzy
+#| msgid "Parents of stepparent of mother"
+msgid "Stepparents of stepparent of mother"
+msgstr "Föräldrar till moders styvförälder"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:842
+#, fuzzy
+#| msgid "Parents of stepparent of parent"
+msgid "Stepparents of stepparent of parent"
+msgstr "Föräldrar till förälders styvförälder"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:843
+#, fuzzy
+#| msgid "Parents of stepparent of father"
+msgid "Parents of social parent of father"
+msgstr "Föräldrar till faders styvförälder"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:844
+#, fuzzy
+#| msgid "Parents of stepparent of mother"
+msgid "Parents of social parent of mother"
+msgstr "Föräldrar till moders styvförälder"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:845
+#, fuzzy
+#| msgid "Parents of stepparent of parent"
+msgid "Parents of social parent of parent"
+msgstr "Föräldrar till förälders styvförälder"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:846
+#, fuzzy
+#| msgid "Stepparents of biological parent of father"
+msgid "Stepparents of social parent of father"
+msgstr "Styvföräldrar till faderns biologiska föräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:847
+#, fuzzy
+#| msgid "Stepparents of biological parent of mother"
+msgid "Stepparents of social parent of mother"
+msgstr "Styvföräldrar till moderns biologiska föräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:848
+#, fuzzy
+#| msgid "Stepparents of biological parent of father"
+msgid "Stepparents of social parent of parent"
+msgstr "Styvföräldrar till faderns biologiska föräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:849
+msgid "Grandparents of stepparent"
+msgstr "Styvförälders far- och morföräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:850
+#, fuzzy
+#| msgid "Grandparents of stepparent"
+msgid "Grandparents of social parent"
+msgstr "Styvförälders far- och morföräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:851
+msgid "Biological parents of father"
+msgstr "Faders biologiska föräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:852
+msgid "Biological parents of mother"
+msgstr "Moders biologiska föräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:853
+msgid "Biological parents of parent"
+msgstr "Förälders biologiska föräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:854
+msgid "Stepparents of father"
+msgstr "Faders styvföräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:855
+msgid "Stepparents of mother"
+msgstr "Moders styvföräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:856
+msgid "Stepparents of parent"
+msgstr "Förälders styvföräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:857
+msgid "Parents of stepparent"
+msgstr "Styvförälders föräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:858
+#, fuzzy
+#| msgid "Biological parents of father"
+msgid "Social parents of father"
+msgstr "Faders biologiska föräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:859
+#, fuzzy
+#| msgid "Biological parents of mother"
+msgid "Social parents of mother"
+msgstr "Moders biologiska föräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:860
+#, fuzzy
+#| msgid "Biological parents of parent"
+msgid "Social parents of parent"
+msgstr "Förälders biologiska föräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:861
+#, fuzzy
+#| msgid "Parents of stepparent of father"
+msgid "Parents of social father"
+msgstr "Föräldrar till faders styvförälder"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:862
+#, fuzzy
+#| msgid "Parents of stepparent of mother"
+msgid "Parents of social mother"
+msgstr "Föräldrar till moders styvförälder"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:863
+#, fuzzy
+#| msgid "Parents of stepparent"
+msgid "Parents of social parent"
+msgstr "Styvförälders föräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:864
+#, fuzzy
+#| msgid "Stepparents of father"
+msgid "Stepparents of social father"
+msgstr "Faders styvföräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:865
+#, fuzzy
+#| msgid "Stepparents of mother"
+msgid "Stepparents of social mother"
+msgstr "Moders styvföräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:866
+#, fuzzy
+#| msgid "Stepparents of parent"
+msgid "Stepparents of social parent"
+msgstr "Förälders styvföräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:867
+#, fuzzy
+#| msgid "Stepparents of parent"
+msgid "Stepparents of stepparent"
+msgstr "Förälders styvföräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:868
+#, fuzzy
+#| msgid "Biological parents"
+msgid "Social parents"
+msgstr "Biologiska föräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:869
+msgid "Stepparents"
+msgstr "Styvföräldrar"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:870
+#, fuzzy
+#| msgid "Full siblings of biological parents"
+msgid "Siblings and half siblings of biological parents"
+msgstr "Biologisk förälders helsyskon"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:871
+#, fuzzy
+#| msgid "Children of half siblings of parent"
+msgid "Siblings and half siblings of social parents"
+msgstr "Förälders halvsyskons barn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:872
+#, fuzzy
+#| msgid "Children of half siblings of parent"
+msgid "Siblings and half siblings of stepparents"
+msgstr "Förälders halvsyskons barn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:873
+#, fuzzy
+#| msgid "Children of full siblings of biological parents"
+msgid "Partners of siblings and half siblings of biological parents"
+msgstr "Biologiska föräldrars helsyskons barn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:874
+#, fuzzy
+#| msgid "Children of full siblings of biological parents"
+msgid "Partners of siblings and half siblings of social parents"
+msgstr "Biologiska föräldrars helsyskons barn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:875
+#, fuzzy
+#| msgid "Children of half siblings of parent"
+msgid "Partners of siblings and half siblings of stepparents"
+msgstr "Förälders halvsyskons barn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:876
+msgid "Children of full siblings of father"
+msgstr "Faders helsyskons barn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:877
+msgid "Children of full siblings of mother"
+msgstr "Moders helsyskons barn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:878
+msgid "Children of full siblings of parent"
+msgstr "Förälders helsyskons barn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:879
+msgid "Children of half siblings of father"
+msgstr "Faders halvsyskons barn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:880
+msgid "Children of half siblings of mother"
+msgstr "Moders halvsyskons barn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:881
+msgid "Children of half siblings of parent"
+msgstr "Förälders halvsyskons barn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:882
+#, fuzzy
+#| msgid "Children of full siblings of biological parents"
+msgid "Children of full siblings of social parents"
+msgstr "Biologiska föräldrars helsyskons barn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:883
+#, fuzzy
+#| msgid "Children of half siblings of parent"
+msgid "Children of half siblings of social parents"
+msgstr "Förälders halvsyskons barn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:884
+#, fuzzy
+#| msgid "Children of full siblings of parent"
+msgid "Children of full siblings of stepparents"
+msgstr "Förälders helsyskons barn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:885
+#, fuzzy
+#| msgid "Children of half siblings of parent"
+msgid "Children of half siblings of stepparents"
+msgstr "Förälders halvsyskons barn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:886
+msgid "Half siblings"
+msgstr "Halvsyskon"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:887
+#, fuzzy
+#| msgid "Half siblings"
+msgid "Social siblings"
+msgstr "Halvsyskon"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:888
+msgid "Stepsiblings"
+msgstr "Styvsyskon"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:889
+msgid "Siblings of partners"
+msgstr "Partners syskon"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:890
+msgid "Partners of siblings"
+msgstr "Syskons partners"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:891
+msgid "Siblings of siblings-in-law"
+msgstr "Syskon till svärsyskon"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:892
+msgid "Partners of siblings-in-law"
+msgstr "Partners till svärsyskon"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:893
+#, fuzzy
+#| msgid "Biological children"
+msgid "Social children"
+msgstr "Biologiska barn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:894
+msgid "Stepchildren"
+msgstr "Styvbarn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:895
+msgid "Partners of biological children"
+msgstr "Biologiska barns partners"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:896
+#, fuzzy
+#| msgid "Partners of biological children"
+msgid "Partners of social children"
+msgstr "Biologiska barns partners"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:897
+msgid "Partners of stepchildren"
+msgstr "Styvbarns partner"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:898
+msgid "Parents-in-law of biological children"
+msgstr "Svärföräldrar till biologiska barn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:899
+msgid "Parents-in-law of stepchildren"
+msgstr "Svärföräldrar till styvbarn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:900
+msgid "Children of siblings"
+msgstr "Syskonbarn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:901
+msgid "Siblings' stepchildren"
+msgstr "Syskons styvbarn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:902
+msgid "Children of siblings of partners"
+msgstr "Partners syskons barn"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:903
+#, fuzzy
+#| msgid "Children of social grandchildren"
+msgid "Children of social children"
+msgstr "Children of social grandchildren"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:904
+#, fuzzy
+#| msgid "Stepchildren of children"
+msgid "Social children of children"
+msgstr "Barns styvbarn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:905
+msgid "Stepchildren of children"
+msgstr "Barns styvbarn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:906
+msgid "Children of stepchildren"
+msgstr "Styvbarns barn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:907
+msgid "Stepchildren of stepchildren"
+msgstr "styvbarns styvbarn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:908
+msgid "Partners of biological grandchildren"
+msgstr "Biologiska barnbarns partners"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:909
+msgid "Partners of social children of children"
+msgstr "Partners of social children of children"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:910
+msgid "Partners of stepchildren of children"
+msgstr "Barns styvbarns partners"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:911
+msgid "Partners of children of stepchildren"
+msgstr "Styvbarns barns partners"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:912
+msgid "Partners of stepchildren of stepchildren"
+msgstr "Styvbarns styvbarns partners"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:914
+msgid "Children of biological grandchildren"
+msgstr "Children of biological grandchildren"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:915
+#, fuzzy
+#| msgid "Stepchildren of children"
+msgid "Social children of grandchildren"
+msgstr "Barns styvbarn"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:916
+msgid "Children of social grandchildren"
+msgstr "Children of social grandchildren"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:917
+msgid "Children of stepgrandchildren"
+msgstr "Children of stepgrandchildren"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:918
+#, fuzzy
+#| msgid "Stepchildren of children"
+msgid "Stepchildren of grandchildren"
+msgstr "Barns styvbarn"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:919
+#, fuzzy
+#| msgid "Children of social grandchildren"
+msgid "Stepchildren of social grandchildren"
+msgstr "Children of social grandchildren"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:920
+#, fuzzy
+#| msgid "Stepchildren of stepchildren"
+msgid "Stepchildren of stepgrandchildren"
+msgstr "styvbarns styvbarn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:921
+#, fuzzy
+#| msgid "Partners of biological grandchildren"
+msgid "Partners of biological great-grandchildren"
+msgstr "Biologiska barnbarns partners"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:922
+#, fuzzy
+#| msgid "Partners of social children of children"
+msgid "Partners of social children of grandchildren"
+msgstr "Partners of social children of children"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:923
+#, fuzzy
+#| msgid "Partners of children of stepchildren"
+msgid "Partners of children of social grandchildren"
+msgstr "Styvbarns barns partners"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:924
+#, fuzzy
+#| msgid "Partners of children of stepchildren"
+msgid "Partners of children of stepgrandchildren"
+msgstr "Styvbarns barns partners"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:925
+#, fuzzy
+#| msgid "Partners of stepchildren of children"
+msgid "Partners of stepchildren of grandchildren"
+msgstr "Barns styvbarns partners"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:926
+#, fuzzy
+#| msgid "Partners of stepchildren of children"
+msgid "Partners of stepchildren of social grandchildren"
+msgstr "Barns styvbarns partners"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:927
+#, fuzzy
+#| msgid "Partners of stepchildren of stepchildren"
+msgid "Partners of stepchildren of stepgrandchildren"
+msgstr "Styvbarns styvbarns partners"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:945
+#, php-format
+msgctxt "Date range: year to today"
+msgid "The known dates range from %1$s to today."
+msgstr ""
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:946
+#, php-format
+msgctxt "Date range: date to today"
+msgid "The known dates range from %1$s to today."
+msgstr ""
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:947
+#, php-format
+msgctxt "Date range: year to year"
+msgid "The known dates range from %1$s to %2$s."
+msgstr ""
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:948
+#, php-format
+msgctxt "Date range: year to date"
+msgid "The known dates range from %1$s to %2$s."
+msgstr ""
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:949
+#, php-format
+msgctxt "Date range: date to year"
+msgid "The known dates range from %1$s to %2$s."
+msgstr ""
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:950
+#: src/Factory/Objects/ExtendedFamilySupport.php:951
+#, php-format
+msgctxt "Date range: date to date"
+msgid "The known dates range from %1$s to %2$s."
+msgstr ""
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:951
+msgid "today"
+msgstr ""
+
+#: src/Factory/Objects/PlaceAbbreviation.php:283
+msgid "Full place name"
+msgstr ""
+
+#: src/Factory/Objects/PlaceAbbreviation.php:284
+msgid "City only"
+msgstr ""
+
+#: src/Factory/Objects/PlaceAbbreviation.php:285
+msgid "City and country"
+msgstr ""
+
+#: src/Factory/Objects/PlaceAbbreviation.php:286
+msgid "City and 2 letter ISO country code"
+msgstr ""
+
+#: src/Factory/Objects/PlaceAbbreviation.php:287
+msgid "City and 3 letter ISO country code"
+msgstr ""
+
+#: src/Factory/Objects/ProbandName.php:84
+msgid "Him"
+msgstr ""
+
+#: src/Factory/Objects/ProbandName.php:86
+#, fuzzy
+#| msgid "He"
+msgid "Her"
+msgstr "Han"
+
+#: src/Factory/Objects/ProbandName.php:88
+msgid "Him/her"
+msgstr ""
+
+#: src/Factory/Objects/ProbandName.php:176
+msgid "He"
+msgstr "Han"
+
+#: src/Factory/Objects/ProbandName.php:178
+msgid "She"
+msgstr "Hon"
+
+#: src/Factory/Objects/ProbandName.php:180
+msgid "He/she"
+msgstr "Han/hon"
+
+#: src/Factory/Objects/ProbandName.php:197
+msgid "Mr."
+msgstr "Herr"
+
+#: src/Factory/Objects/ProbandName.php:198
+msgid "Mrs."
+msgstr "Fru"
+
+#: resources/views/partials/clippings-cart-button.phtml:47
+msgid "copy all members of the extended family to the clippings cart"
+msgstr "Kopiera alla personer i släktband till urklippskorgen"
+
+#: resources/views/partials/clippings-cart-button.phtml:49
+msgid "copy to clippings cart"
+msgstr "kopiera till urklippskorgen"
+
+#: resources/views/partials/empty-family-part.phtml:10
+#, php-format
+msgid "%s has no uncles or aunts recorded."
+msgstr "%s inget syskon till förälder har lagts in."
+
+#: resources/views/partials/empty-family-part.phtml:12
+#, php-format
+msgid "%s has no uncles or aunts by marriage recorded."
+msgstr "%s har inga ingifta syskon till föräldrar."
+
+#: resources/views/partials/empty-family-part.phtml:14
+#, php-format
+msgid "%s has no members of a partner chain recorded."
+msgstr "%s är ej inlagd i någon partnerföljd."
+
+#: resources/views/partials/empty-family-part.phtml:16
+#, php-format
+msgid "%s has no first cousins recorded."
+msgstr "%s har ingen kusin inlagd."
+
+#: resources/views/partials/empty-family-part.phtml:18
+#, php-format
+msgid "%s has no nephews or nieces recorded."
+msgstr "%s har inga syskonbarn inlagda."
+
+#: resources/views/partials/empty-family-part.phtml:20
+#, php-format
+msgid "%1$s has no %2$s recorded."
+msgstr "%1$s has no %2$s recorded."
+
+#: resources/views/partials/family-part-header.phtml:17
+#, php-format
+msgid "generation +%s"
+msgstr "generation +%s"
+
+#: resources/views/partials/family-part-header.phtml:19
+msgid "same generation"
+msgstr "samma generation"
+
+#: resources/views/partials/family-part-header.phtml:21
+#, php-format
+msgid "generation %s"
+msgstr "generation %s"
+
+#: resources/views/partials/family-part-header.phtml:26
+#, php-format
+msgid "relationship coefficient: %.1f"
+msgstr "släktskapskoefficient: %.1f"
+
+#: resources/views/partials/family-part-header.phtml:31
+msgid "no blood relationship"
+msgstr "saknar blodsband"
+
+#: resources/views/partials/family-part-renderers/grouped-headings/child-family.phtml:30
+#: resources/views/partials/family-part-renderers/grouped-headings/child-family.phtml:36
+#, php-format
+msgid "connected with %s"
+msgstr ""
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:32
+#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:46
+#, fuzzy
+#| msgid "Biological children"
+msgid "Social child"
+msgstr "Biologiska barn"
+
+#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:35
+msgid "Stepson"
+msgstr "Styvson"
+
+#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:37
+msgid "Stepdaughter"
+msgstr "Styvdotter"
+
+#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:39
+#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:48
+msgid "Stepchild"
+msgstr "Styvbarn"
+
+#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:26
+#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:33
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:31
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:33
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:55
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:92
+#, fuzzy, php-format
+#| msgid "Parents %1$s (%2$s) of stepparent %3$s"
+msgid "%1$s %2$s connected with %3$s"
+msgstr "Föräldrar %1$s (%2$s) till styvförälder %3$s"
+
+#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:28
+#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:35
+#, php-format
+msgid "Partners of %s"
+msgstr "Partner till %s"
+
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:39
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:41
+#, fuzzy, php-format
+#| msgid "Parents %1$s (%2$s) of stepparent %3$s"
+msgid "%1$s %2$s connected with %3$s as social parents"
+msgstr "Föräldrar %1$s (%2$s) till styvförälder %3$s"
+
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:47
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:49
+#, fuzzy, php-format
+#| msgid "Parents %1$s (%2$s) of stepparent %3$s"
+msgid "%1$s %2$s connected with %3$s as stepparents"
+msgstr "Föräldrar %1$s (%2$s) till styvförälder %3$s"
+
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:57
+#, fuzzy, php-format
+#| msgid "Parents %1$s (%2$s) of stepparent %3$s"
+msgid "%1$s %2$s, parents of stepfather %3$s"
+msgstr "Föräldrar %1$s (%2$s) till styvförälder %3$s"
+
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:59
+#, fuzzy, php-format
+#| msgid "Parents %1$s (%2$s) of stepparent %3$s"
+msgid "%1$s %2$s, parents of stepmother %3$s"
+msgstr "Föräldrar %1$s (%2$s) till styvförälder %3$s"
+
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:61
+#, fuzzy, php-format
+#| msgid "Parents %1$s (%2$s) of stepparent %3$s"
+msgid "%1$s %2$s, parents of stepparent %3$s"
+msgstr "Föräldrar %1$s (%2$s) till styvförälder %3$s"
+
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:67
+#, fuzzy, php-format
+#| msgid "Parents %1$s (%2$s) of stepparent %3$s"
+msgid "%1$s %2$s connected with %3$s as grandparents"
+msgstr "Föräldrar %1$s (%2$s) till styvförälder %3$s"
+
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:69
+#, fuzzy, php-format
+#| msgid "Parents %1$s (%2$s) of stepparent %3$s"
+msgid "%1$s %2$s, grandparents of stepfather %3$s"
+msgstr "Föräldrar %1$s (%2$s) till styvförälder %3$s"
+
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:71
+#, fuzzy, php-format
+#| msgid "Parents %1$s (%2$s) of stepparent %3$s"
+msgid "%1$s %2$s, grandparents of stepmother %3$s"
+msgstr "Föräldrar %1$s (%2$s) till styvförälder %3$s"
+
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:73
+#, fuzzy, php-format
+#| msgid "Parents %1$s (%2$s) of stepparent %3$s"
+msgid "%1$s %2$s, grandparents of stepparent %3$s"
+msgstr "Föräldrar %1$s (%2$s) till styvförälder %3$s"
+
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:80
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:98
+msgid "Father"
+msgstr ""
+
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:81
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:99
+msgid "Mother"
+msgstr ""
+
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:82
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:84
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:100
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:102
+#, fuzzy
+#| msgid "Parents"
+msgid "Parent"
+msgstr "Föräldrar"
+
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:86
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:103
+#, fuzzy, php-format
+#| msgid "Parents %1$s (%2$s) of stepparent %3$s"
+msgid "%1$s of %2$s %3$s, %4$s %5$s"
+msgstr "Föräldrar %1$s (%2$s) till styvförälder %3$s"
+
+#: resources/views/partials/family-part-renderers/grouped-headings/nephews-and-nieces.phtml:29
+#, php-format
+msgid "%1$s %2$s, %3$s with %4$s"
+msgstr ""
+
+#: resources/views/partials/family-part-renderers/grouped-headings/nephews-and-nieces.phtml:37
+#, php-format
+msgid "%1$s %2$s of partner %3$s, %4$s with %5$s"
+msgstr ""
+
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:41
+#, php-format
+msgid "Brother %1$s of partner %2$s"
+msgstr "Bror %1$s till partner %2$s"
+
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:43
+#, php-format
+msgid "Sister %1$s of partner %2$s"
+msgstr "Syster %1$s till partner %2$s"
+
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:45
+#, php-format
+msgid "Sibling %1$s of partner %2$s"
+msgstr "Syskon %1$s till partner %2$s"
+
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:50
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:63
+#, fuzzy, php-format
+#| msgid "Sibling %1$s of partner %2$s"
+msgid "Sibling of %1$s %2$s"
+msgstr "Syskon %1$s till partner %2$s"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:54
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:66
+#, fuzzy, php-format
+#| msgid "Partners of siblings-in-law"
+msgid "Partner of %1$s sibling-in-law %2$s"
+msgstr "Partners till svärsyskon"
+
+#: resources/views/partials/family-part-renderers/parents-in-law.phtml:23
+#: resources/views/partials/family-part-renderers/parents-in-law.phtml:25
+#, fuzzy
+#| msgid " with"
+msgid "with"
+msgstr " med"
+
+#: resources/views/partials/family-part-renderers/partners.phtml:20
+msgid "Partner of"
+msgstr "Partner till"
+
+#: resources/views/partials/family-part-renderers/partners.phtml:38
+#, fuzzy, php-format
+#| msgid "Parents %1$s of %2$s"
+msgid "%1$s of %2$s"
+msgstr "Föräldrar %1$s till %2$s"
+
+#: resources/views/partials/family-part-summary.phtml:19
+#, php-format
+msgid "%s has one great-grandmother recorded."
+msgstr "%s har en gammelfar- eller gammelmorförälder inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:21
+#, php-format
+msgid "%s has one great-grandfather recorded."
+msgstr "%s har en gammelfar- eller gammelmorförälder inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:23
+#, php-format
+msgid "%s has one great-grandparent of diverse or unknown sex recorded."
+msgstr "%s har en gammelfar- eller gammelmorförälder. Kön okänt."
+
+#: resources/views/partials/family-part-summary.phtml:27
+#, php-format
+msgid "%2$s has %1$d great-grandmother recorded."
+msgid_plural "%2$s has %1$d great-grandmothers recorded."
+msgstr[0] "%2$s har %1$d gammelfar- eller gammelmorförälder inlagd."
+msgstr[1] "%2$s har %1$d gammelfar- eller gammelmorföräldrar inlagda."
+
+# Migrated from ExtendedFamilyTranslations.php.old
+#: resources/views/partials/family-part-summary.phtml:29
+#, php-format
+msgid "%2$s has %1$d great-grandfather recorded."
+msgid_plural "%2$s has %1$d great-grandfathers recorded."
+msgstr[0] "%2$s har %1$d gammelfar- eller gammelmorförälder inlagd."
+msgstr[1] "%2$s har %1$d gammelfar- eller gammelmorföräldrar inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:31
+#, php-format
+msgid "%2$s has %1$d great-grandparent of diverse or unknown sex recorded."
+msgid_plural ""
+"%2$s has %1$d great-grandparents of diverse or unknown sex recorded."
+msgstr[0] "%2$s har %1$d gammelfar- eller gammelmorförälder inlagd. Kön okänt."
+msgstr[1] ""
+"%2$s har %1$d gammelfar- eller gammelmorföräldrar inlagda. Kön okänt."
+
+#: resources/views/partials/family-part-summary.phtml:33
+#: resources/views/partials/family-part-summary.phtml:36
+#, php-format
+msgid "%2$s has %1$d great-grandfather and"
+msgid_plural "%2$s has %1$d great-grandfathers and"
+msgstr[0] "%2$s har %1$d gammelfar- eller gammelmorförälder inlagd och"
+msgstr[1] "%2$s har %1$d gammelfar- eller gammelmorföräldrar inlagda och"
+
+#: resources/views/partials/family-part-summary.phtml:34
+#, php-format
+msgid "%d great-grandmother recorded (%d in total)."
+msgid_plural "%d great-grandmothers recorded (%d in total)."
+msgstr[0] "%d gammelfar- eller gammelmorförälder inlagd (totalt %d)."
+msgstr[1] "%d gammelfar- eller gammelmorföräldrar inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:37
+#: resources/views/partials/family-part-summary.phtml:40
+#: resources/views/partials/family-part-summary.phtml:44
+#, php-format
+msgid "%d great-grandparent of diverse or unknown sex recorded (%d in total)."
+msgid_plural ""
+"%d great-grandparents of diverse or unknown sex recorded (%d in total)."
+msgstr[0] ""
+"%d gammelfar- eller gammelmorförälder inlagd. Kön okänt. (totalt %d)."
+msgstr[1] ""
+"%d gammelfar- eller gammelmorföräldrar inlagda. Kön okänt. (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:39
+#, php-format
+msgid "%2$s has %1$d great-grandmother and"
+msgid_plural "%2$s has %1$d great-grandmothers and"
+msgstr[0] "%2$s har %1$d gammelfar- eller gammelmorförälder inlagd och"
+msgstr[1] "%2$s har %1$d gammelfar- eller gammelmorföräldrar inlagda och"
+
+#: resources/views/partials/family-part-summary.phtml:42
+#, php-format
+msgid "%2$s has %1$d great-grandfather,"
+msgid_plural "%2$s has %1$d great-grandfathers,"
+msgstr[0] "%2$s har %1$d gammelfar- eller gammelmorförälder,"
+msgstr[1] "%2$s har %1$d gammelfar- eller gammelmorföräldrar,"
+
+#: resources/views/partials/family-part-summary.phtml:43
+#, php-format
+msgid "%d great-grandmother, and"
+msgid_plural "%d great-grandmothers, and"
+msgstr[0] "%d gammelfar- eller gammelmorförälder, och"
+msgstr[1] "%d gammelfar- eller gammelmorföräldrar, och"
+
+#: resources/views/partials/family-part-summary.phtml:50
+#, php-format
+msgid "%s has one grandmother recorded."
+msgstr "%s har en farmor eller mormor inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:52
+#, php-format
+msgid "%s has one grandfather recorded."
+msgstr "%s har en farfar eller morfar inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:54
+#, php-format
+msgid "%s has one grandparent of diverse or unknown sex recorded."
+msgstr "%s har en far- eller morföräldrer av okänt kön inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:58
+#, php-format
+msgid "%2$s has %1$d grandmother recorded."
+msgid_plural "%2$s has %1$d grandmothers recorded."
+msgstr[0] "%2$s har %1$d farmor eller mormor inlagd."
+msgstr[1] "%2$s har %1$d farmor eller mormor inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:60
+#, php-format
+msgid "%2$s has %1$d grandfather recorded."
+msgid_plural "%2$s has %1$d grandfathers recorded."
+msgstr[0] "%2$s har %1$d farfar eller morfar inlagd."
+msgstr[1] "%2$s har %1$d farfar eller morfar inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:62
+#, php-format
+msgid "%2$s has %1$d grandparent of diverse or unknown sex recorded."
+msgid_plural "%2$s has %1$d grandparents of diverse or unknown sex recorded."
+msgstr[0] "%2$s har %1$d far- eller morförälder inlagd. Kön okänt."
+msgstr[1] "%2$s har %1$d far- eller morföräldrar inlagda. Kön okänt."
+
+#: resources/views/partials/family-part-summary.phtml:64
+#: resources/views/partials/family-part-summary.phtml:67
+#, php-format
+msgid "%2$s has %1$d grandfather and"
+msgid_plural "%2$s has %1$d grandfathers and"
+msgstr[0] "%2$s har %1$d farfar eller morfar och"
+msgstr[1] "%2$s har %1$d farfädrar eller morfädrar och"
+
+#: resources/views/partials/family-part-summary.phtml:65
+#, php-format
+msgid "%d grandmother recorded (%d in total)."
+msgid_plural "%d grandmothers recorded (%d in total)."
+msgstr[0] "%d farmor eller mormor inlagd (totalt %d)."
+msgstr[1] "%d farmödrar eller mormödrar inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:68
+#: resources/views/partials/family-part-summary.phtml:71
+#: resources/views/partials/family-part-summary.phtml:75
+#, php-format
+msgid "%d grandparent of diverse or unknown sex recorded (%d in total)."
+msgid_plural ""
+"%d grandparents of diverse or unknown sex recorded (%d in total)."
+msgstr[0] "%d far- eller morförälder. Kön okänt. (totalt %d)."
+msgstr[1] "%d far- eller morföräldrar. Kön okänt. (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:70
+#, php-format
+msgid "%2$s has %1$d grandmother and"
+msgid_plural "%2$s has %1$d grandmothers and"
+msgstr[0] "%2$s har %1$d farmor eller mormor och"
+msgstr[1] "%2$s har %1$d farmödrar eller mormödrar och"
+
+#: resources/views/partials/family-part-summary.phtml:73
+#, php-format
+msgid "%2$s has %1$d grandfather,"
+msgid_plural "%2$s has %1$d grandfathers,"
+msgstr[0] "%2$s har %1$d farfar eller morfar,"
+msgstr[1] "%2$s har %1$d farfädrar eller morfädrar,"
+
+#: resources/views/partials/family-part-summary.phtml:74
+#, php-format
+msgid "%d grandmother, and"
+msgid_plural "%d grandmothers, and"
+msgstr[0] "%d farmor eller mormor och"
+msgstr[1] "%d farmödrar eller mormödrar och"
+
+#: resources/views/partials/family-part-summary.phtml:81
+#, php-format
+msgid "%s has one aunt recorded."
+msgstr "%s har en faster/moster inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:83
+#, php-format
+msgid "%s has one uncle recorded."
+msgstr "%s har en farbror/morbror inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:85
+#, php-format
+msgid "%s has one uncle or aunt of diverse or unknown sex recorded."
+msgstr "%s har ett syskon till förälder inlagd. Kön okänt."
+
+#: resources/views/partials/family-part-summary.phtml:89
+#, php-format
+msgid "%2$s has %1$d aunt recorded."
+msgid_plural "%2$s has %1$d aunts recorded."
+msgstr[0] "%2$s har %1$d inlagd faster/moster."
+msgstr[1] "%2$s har %1$d inlagda fastrar/mostrar."
+
+#: resources/views/partials/family-part-summary.phtml:91
+#, php-format
+msgid "%2$s has %1$d uncle recorded."
+msgid_plural "%2$s has %1$d uncles recorded."
+msgstr[0] "%2$s har %1$d inlagd farbror/morbror."
+msgstr[1] "%2$s har %1$d inlagda farbröder/morbröder."
+
+#: resources/views/partials/family-part-summary.phtml:93
+#, php-format
+msgid "%2$s has %1$d uncle or aunt of diverse or unknown sex recorded."
+msgid_plural ""
+"%2$s has %1$d uncles or aunts of diverse or unknown sex recorded."
+msgstr[0] "%2$s har %1$d inlagt syskon till förälder. Kön okänt."
+msgstr[1] "%2$s har %1$d inlagda syskon till förälder. Kön okänt."
+
+#: resources/views/partials/family-part-summary.phtml:95
+#: resources/views/partials/family-part-summary.phtml:98
+#, php-format
+msgid "%2$s has %1$d uncle and"
+msgid_plural "%2$s has %1$d uncles and"
+msgstr[0] "%2$s har %1$d farbror/morbror och"
+msgstr[1] "%2$s har %1$d farbröder/morbröder och"
+
+#: resources/views/partials/family-part-summary.phtml:96
+#, php-format
+msgid "%d aunt recorded (%d in total)."
+msgid_plural "%d aunts recorded (%d in total)."
+msgstr[0] "%d faster/moster inlagd (totalt %d)."
+msgstr[1] "%d fastrar/mostrar inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:99
+#: resources/views/partials/family-part-summary.phtml:102
+#: resources/views/partials/family-part-summary.phtml:106
+#, php-format
+msgid "%d uncle or aunt of diverse or unknown sex recorded (%d in total)."
+msgid_plural ""
+"%d uncles or aunts of diverse or unknown sex recorded (%d in total)."
+msgstr[0] "%d syskon till förälder. Kön okänt. (totalt %d)."
+msgstr[1] "%d syskon till förälder (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:101
+#, php-format
+msgid "%2$s has %1$d aunt and"
+msgid_plural "%2$s has %1$d aunts and"
+msgstr[0] "%2$s har %1$d faster/moster och"
+msgstr[1] "%2$s har %1$d fastrar/mostrar och"
+
+#: resources/views/partials/family-part-summary.phtml:104
+#, php-format
+msgid "%2$s has %1$d uncle,"
+msgid_plural "%2$s has %1$d uncles,"
+msgstr[0] "%2$s har %1$d farbror/morbror,"
+msgstr[1] "%2$s har %1$d farbrödrar/morbrödrar,"
+
+#: resources/views/partials/family-part-summary.phtml:105
+#, php-format
+msgid "%d aunt, and"
+msgid_plural "%d aunts, and"
+msgstr[0] "%d faster/moster, och"
+msgstr[1] "%d fastrar/mostrar, och"
+
+#: resources/views/partials/family-part-summary.phtml:112
+#, php-format
+msgid "%s has one aunt by marriage recorded."
+msgstr "%s har en ingift faster/moster inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:114
+#, php-format
+msgid "%s has one uncle by marriage recorded."
+msgstr "%s har en ingift farbror/morbror inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:116
+#, php-format
+msgid ""
+"%s has one uncle or aunt by marriage of diverse or unknown sex recorded."
+msgstr "%s har ett ingift syskon till förälder inlagt. Kön okänt."
+
+#: resources/views/partials/family-part-summary.phtml:120
+#, php-format
+msgid "%2$s has %1$d aunt by marriage recorded."
+msgid_plural "%2$s has %1$d aunts by marriage recorded."
+msgstr[0] "%2$s har %1$d ingift faster/moster inlagd."
+msgstr[1] "%2$s har %1$d ingifta fastrar/mostrar inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:122
+#, php-format
+msgid "%2$s has %1$d uncle by marriage recorded."
+msgid_plural "%2$s has %1$d uncles by marriage recorded."
+msgstr[0] "%2$s har %1$d ingift farbror/morbror inlagd."
+msgstr[1] "%2$s har %1$d ingifta farbrödrar/morbrödrar inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:124
+#, php-format
+msgid ""
+"%2$s has %1$d uncle or aunt by marriage of diverse or unknown sex recorded."
+msgid_plural ""
+"%2$s has %1$d uncles or aunts by marriage of diverse or unknown sex recorded."
+msgstr[0] "%2$s har %1$d ingift syskon till förälder inlagt. Kön okänt."
+msgstr[1] "%2$s har %1$d ingifta syskon till föräldrar inlagda. Kön okänt."
+
+#: resources/views/partials/family-part-summary.phtml:126
+#: resources/views/partials/family-part-summary.phtml:129
+#, php-format
+msgid "%2$s has %1$d uncle by marriage and"
+msgid_plural "%2$s has %1$d uncles by marriage and"
+msgstr[0] "%2$s har %1$d ingift farbror/morbror och"
+msgstr[1] "%2$s har %1$d ingifta farbrödrar/morbrödrar och"
+
+#: resources/views/partials/family-part-summary.phtml:127
+#, php-format
+msgid "%d aunt by marriage recorded (%d in total)."
+msgid_plural "%d aunts by marriage recorded (%d in total)."
+msgstr[0] "%d ingift faster/moster inlagd (totalt %d)."
+msgstr[1] "%d ingifta fastrar/mostrar inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:130
+#: resources/views/partials/family-part-summary.phtml:133
+#: resources/views/partials/family-part-summary.phtml:137
+#, php-format
+msgid ""
+"%d uncle or aunt by marriage of diverse or unknown sex recorded (%d in "
+"total)."
+msgid_plural ""
+"%d uncles or aunts by marriage of diverse or unknown sex recorded (%d in "
+"total)."
+msgstr[0] "%d ingift syskon till förälder inlagd. Kön okänt. (totalt %d)."
+msgstr[1] "%d ingifta syskon till föräldrar inlagda. Kön okänt. (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:132
+#, php-format
+msgid "%2$s has %1$d aunt by marriage and"
+msgid_plural "%2$s has %1$d aunts by marriage and"
+msgstr[0] "%2$s har %1$d ingift faster/moster och"
+msgstr[1] "%2$s har %1$d ingifta fastrar/mostrar och"
+
+#: resources/views/partials/family-part-summary.phtml:135
+#, php-format
+msgid "%2$s has %1$d uncle by marriage,"
+msgid_plural "%2$s has %1$d uncles by marriage,"
+msgstr[0] "%2$s har %1$d ingift farbror/morbror,"
+msgstr[1] "%2$s har %1$d ingifta farbröder/morbröder,"
+
+#: resources/views/partials/family-part-summary.phtml:136
+#, php-format
+msgid "%d aunt by marriage, and"
+msgid_plural "%d aunts by marriage, and"
+msgstr[0] "%d ingift faster/moster och"
+msgstr[1] "%d ingifta fastrar/mostrar och"
+
+#: resources/views/partials/family-part-summary.phtml:143
+#, php-format
+msgid "%s has one mother recorded."
+msgstr "%s har en mamma inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:145
+#, php-format
+msgid "%s has one father recorded."
+msgstr "%s har en pappa inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:147
+#, php-format
+msgid "%s has one parent of diverse or unknown sex recorded."
+msgstr "%s har en förälder med okänt kön inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:151
+#, php-format
+msgid "%2$s has %1$d mother recorded."
+msgid_plural "%2$s has %1$d mothers recorded."
+msgstr[0] "%2$s har %1$d mamma inlagd."
+msgstr[1] "%2$s har %1$d mammor inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:153
+#, php-format
+msgid "%2$s has %1$d father recorded."
+msgid_plural "%2$s has %1$d fathers recorded."
+msgstr[0] "%2$s har %1$d pappa inlagd."
+msgstr[1] "%2$s har %1$d pappor inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:155
+#, php-format
+msgid "%2$s has %1$d parent of diverse or unknown sex recorded."
+msgid_plural "%2$s has %1$d parents of diverse or unknown sex recorded."
+msgstr[0] "%2$s har %1$d förälder av okänt kön inlagd."
+msgstr[1] "%2$s har %1$d föräldrar av okänt kön inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:157
+#: resources/views/partials/family-part-summary.phtml:160
+#, php-format
+msgid "%2$s has %1$d father and"
+msgid_plural "%2$s has %1$d fathers and"
+msgstr[0] "%2$s har %1$d pappa och"
+msgstr[1] "%2$s har %1$d pappor och"
+
+#: resources/views/partials/family-part-summary.phtml:158
+#, php-format
+msgid "%d mother recorded (%d in total)."
+msgid_plural "%d mothers recorded (%d in total)."
+msgstr[0] "%d mamma inlagd (totalt %d)."
+msgstr[1] "%d mammor inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:161
+#: resources/views/partials/family-part-summary.phtml:164
+#: resources/views/partials/family-part-summary.phtml:168
+#, php-format
+msgid "%d parent of diverse or unknown sex recorded (%d in total)."
+msgid_plural "%d parents of diverse or unknown sex recorded (%d in total)."
+msgstr[0] "%d förälder av okänt kön inlagd (totalt %d)."
+msgstr[1] "%d föräldrar av okänt kön inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:163
+#, php-format
+msgid "%2$s has %1$d mother and"
+msgid_plural "%2$s has %1$d mothers and"
+msgstr[0] "%2$s har %1$d mamma och"
+msgstr[1] "%2$s har %1$d mammor och"
+
+#: resources/views/partials/family-part-summary.phtml:166
+#, php-format
+msgid "%2$s has %1$d father,"
+msgid_plural "%2$s has %1$d fathers,"
+msgstr[0] "%2$s har %1$d pappa,"
+msgstr[1] "%2$s har %1$d pappor,"
+
+#: resources/views/partials/family-part-summary.phtml:167
+#, php-format
+msgid "%d mother, and"
+msgid_plural "%d mothers, and"
+msgstr[0] "%d mamma och"
+msgstr[1] "%d mammor och"
+
+#: resources/views/partials/family-part-summary.phtml:179
+#, php-format
+msgid "%s has one mother-in-law recorded."
+msgstr "%s har en svärmor inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:181
+#, php-format
+msgid "%s has one father-in-law recorded."
+msgstr "%s har en svärfar inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:183
+#, php-format
+msgid "%s has one parent-in-law of diverse or unknown sex recorded."
+msgstr "%s har en svärförälder av okänt kön inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:187
+#, php-format
+msgid "%2$s has %1$d mother-in-law recorded."
+msgid_plural "%2$s has %1$d mothers-in-law recorded."
+msgstr[0] "%2$s har %1$d svärmor inlagd."
+msgstr[1] "%2$s har %1$d svärmödrar inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:189
+#, php-format
+msgid "%2$s has %1$d father-in-law recorded."
+msgid_plural "%2$s has %1$d fathers-in-law recorded."
+msgstr[0] "%2$s har %1$d svärfar inlagd."
+msgstr[1] "%2$s har %1$d svärfäder inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:191
+#, php-format
+msgid "%2$s has %1$d parent-in-law of diverse or unknown sex recorded."
+msgid_plural "%2$s has %1$d parents-in-law of diverse or unknown sex recorded."
+msgstr[0] "%2$s har %1$d svärförälder av okänt kön inlagd."
+msgstr[1] "%2$s har %1$d svärföräldrar av okänt kön inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:193
+#: resources/views/partials/family-part-summary.phtml:196
+#, php-format
+msgid "%2$s has %1$d father-in-law and"
+msgid_plural "%2$s has %1$d fathers-in-law and"
+msgstr[0] "%2$s har %1$d svärfar och"
+msgstr[1] "%2$s har %1$d svärfäder och"
+
+#: resources/views/partials/family-part-summary.phtml:194
+#, php-format
+msgid "%d mother-in-law recorded (%d in total)."
+msgid_plural "%d mothers-in-law recorded (%d in total)."
+msgstr[0] "%d svärmor inlagd (totalt %d)."
+msgstr[1] "%d svärmödrar inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:197
+#: resources/views/partials/family-part-summary.phtml:200
+#: resources/views/partials/family-part-summary.phtml:204
+#, php-format
+msgid "%d parent-in-law of diverse or unknown sex recorded (%d in total)."
+msgid_plural ""
+"%d parents-in-law of diverse or unknown sex recorded (%d in total)."
+msgstr[0] "%d svärförälder av okänt kön inlagd (totalt %d)."
+msgstr[1] "%d svärföräldrar av okänt kön inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:199
+#, php-format
+msgid "%2$s has %1$d mother-in-law and"
+msgid_plural "%2$s has %1$d mothers-in-law and"
+msgstr[0] "%2$s har %1$d svärmor och"
+msgstr[1] "%2$s har %1$d svärmödrar och"
+
+#: resources/views/partials/family-part-summary.phtml:202
+#, php-format
+msgid "%2$s has %1$d father-in-law,"
+msgid_plural "%2$s has %1$d fathers-in-law,"
+msgstr[0] "%2$s har %1$d svärfar,"
+msgstr[1] "%2$s har %1$d svärfäder,"
+
+#: resources/views/partials/family-part-summary.phtml:203
+#, php-format
+msgid "%d mother-in-law, and"
+msgid_plural "%d mothers-in-law, and"
+msgstr[0] "%d svärmor och"
+msgstr[1] "%d svärmödrar och"
+
+#: resources/views/partials/family-part-summary.phtml:210
+#, php-format
+msgid "%s has one co-mother-in-law recorded."
+msgstr "%s har en svärmor till barn inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:212
+#, php-format
+msgid "%s has one co-father-in-law recorded."
+msgstr "%s har en svärfar till barn inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:214
+#, php-format
+msgid "%s has one co-parent-in-law of diverse or unknown sex recorded."
+msgstr "%s har en svärförälder till barn inlagd. Kön okänt."
+
+#: resources/views/partials/family-part-summary.phtml:218
+#, php-format
+msgid "%2$s has %1$d co-mother-in-law recorded."
+msgid_plural "%2$s has %1$d co-mothers-in-law recorded."
+msgstr[0] "%2$s har %1$d svärmor till barn inlagd."
+msgstr[1] "%2$s har %1$d svärmödrar till barn inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:220
+#, php-format
+msgid "%2$s has %1$d co-father-in-law recorded."
+msgid_plural "%2$s has %1$d co-fathers-in-law recorded."
+msgstr[0] "%2$s har %1$d svärfar till barn inlagd."
+msgstr[1] "%2$s har %1$d svärfäder till barn inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:222
+#, php-format
+msgid "%2$s has %1$d co-parent-in-law of diverse or unknown sex recorded."
+msgid_plural ""
+"%2$s has %1$d co-parents-in-law of diverse or unknown sex recorded."
+msgstr[0] "%2$s har %1$d svärförälder till barn inlagd. Kön okänt."
+msgstr[1] "%2$s har %1$d svärföräldrar till barn inlagda. Kön okänt."
+
+#: resources/views/partials/family-part-summary.phtml:224
+#: resources/views/partials/family-part-summary.phtml:227
+#, php-format
+msgid "%2$s has %1$d co-father-in-law and"
+msgid_plural "%2$s has %1$d co-fathers-in-law and"
+msgstr[0] "%2$s har %1$d svärfar till barn och"
+msgstr[1] "%2$s har  %1$d svärfäder till barn och"
+
+#: resources/views/partials/family-part-summary.phtml:225
+#, php-format
+msgid "%d co-mother-in-law recorded (%d in total)."
+msgid_plural "%d co-mothers-in-law recorded (%d in total)."
+msgstr[0] "%d svärmor till barn (totalt %d)."
+msgstr[1] "%d svärmödrar till barn (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:228
+#: resources/views/partials/family-part-summary.phtml:231
+#: resources/views/partials/family-part-summary.phtml:235
+#, php-format
+msgid "%d co-parent-in-law of diverse or unknown sex recorded (%d in total)."
+msgid_plural ""
+"%d co-parents-in-law of diverse or unknown sex recorded (%d in total)."
+msgstr[0] "%d svärförälder till barn. Kön okänt. (totalt %d)."
+msgstr[1] "%d svärföräldrar till barn. Kön okänt. (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:230
+#, php-format
+msgid "%2$s has %1$d co-mother-in-law and"
+msgid_plural "%2$s has %1$d co-mothers-in-law and"
+msgstr[0] "%2$s har %1$d svärmor till barn och"
+msgstr[1] "%2$s har %1$d svärmödrar till barn och"
+
+#: resources/views/partials/family-part-summary.phtml:233
+#, php-format
+msgid "%2$s has %1$d co-father-in-law,"
+msgid_plural "%2$s has %1$d co-fathers-in-law,"
+msgstr[0] "%2$s har %1$d svärfar till barn,"
+msgstr[1] "%2$s har %1$d svärfäder till barn,"
+
+#: resources/views/partials/family-part-summary.phtml:234
+#, php-format
+msgid "%d co-mother-in-law, and"
+msgid_plural "%d co-mothers-in-law, and"
+msgstr[0] "%d svärmor till barn, och"
+msgstr[1] "%d svärmödrar till barn och"
+
+#: resources/views/partials/family-part-summary.phtml:241
+#, php-format
+msgid "%s has one female partner recorded."
+msgstr "%s har en kvinnlig partner inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:243
+#, php-format
+msgid "%s has one male partner recorded."
+msgstr "%s har en manlig partner inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:245
+#, php-format
+msgid "%s has one partner of diverse or unknown sex recorded."
+msgstr "%s har en partner av okänt kön inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:250
+#, php-format
+msgid "%2$s has %1$d female partner recorded."
+msgid_plural "%2$s has %1$d female partners recorded."
+msgstr[0] "%2$s har %1$d kvinnlig partner inlagd."
+msgstr[1] "%2$s har %1$d kvinnliga partners inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:252
+#, php-format
+msgid "%2$s has %1$d male partner recorded."
+msgid_plural "%2$s has %1$d male partners recorded."
+msgstr[0] "%2$s har %1$d manlig partner inlagd."
+msgstr[1] "%2$s har %1$d manliga partners inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:254
+#, php-format
+msgid "%2$s has %1$d partner of diverse or unknown sex recorded."
+msgid_plural "%2$s has %1$d partners of diverse or unknown sex recorded."
+msgstr[0] "%2$s har %1$d partner av okänt kön inlagd."
+msgstr[1] "%2$s har %1$d partners av okänt kön inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:256
+#: resources/views/partials/family-part-summary.phtml:259
+#: resources/views/partials/family-part-summary.phtml:275
+#: resources/views/partials/family-part-summary.phtml:299
+#: resources/views/partials/family-part-summary.phtml:304
+#: resources/views/partials/family-part-summary.phtml:314
+#, php-format
+msgid "%2$s has %1$d male partner and"
+msgid_plural "%2$s has %1$d male partners and"
+msgstr[0] "%2$s har %1$d manlig partner och"
+msgstr[1] "%2$s har %1$d manliga partners och"
+
+#: resources/views/partials/family-part-summary.phtml:257
+#, php-format
+msgid "%d female partner recorded (%d in total)."
+msgid_plural "%d female partners recorded (%d in total)."
+msgstr[0] "%d kvinnlig partner inlagd (totalt %d)."
+msgstr[1] "%d kvinnliga partners inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:260
+#: resources/views/partials/family-part-summary.phtml:263
+#: resources/views/partials/family-part-summary.phtml:267
+#, fuzzy, php-format
+msgid "%d partner of diverse or unknown sex recorded (%d in total)."
+msgid_plural "%d partners of diverse or unknown sex recorded (%d in total)."
+msgstr[0] "%d förälder av okänt kön inlagd (totalt %d)."
+msgstr[1] "%d föräldrar av okänt kön inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:262
+#: resources/views/partials/family-part-summary.phtml:271
+#: resources/views/partials/family-part-summary.phtml:309
+#, php-format
+msgid "%2$s has %1$d female partner and"
+msgid_plural "%2$s has %1$d female partners and"
+msgstr[0] "%2$s har %1$d kvinnlig partner och"
+msgstr[1] "%2$s har %1$d kvinnliga partners och"
+
+#: resources/views/partials/family-part-summary.phtml:265
+#, php-format
+msgid "%2$s has %1$d male partner,"
+msgid_plural "%2$s has %1$d male partners,"
+msgstr[0] "%2$s har %1$d manlig partner och,"
+msgstr[1] "%2$s har %1$d manliga partners och"
+
+#: resources/views/partials/family-part-summary.phtml:266
+#: resources/views/partials/family-part-summary.phtml:315
+#, php-format
+msgid "%d female partner, and"
+msgid_plural "%d female partners, and"
+msgstr[0] "%d kvinnlig partner och"
+msgstr[1] "%d kvinnliga partners och"
+
+#: resources/views/partials/family-part-summary.phtml:272
+#, php-format
+msgid "%d male partner of female partners recorded (%d in total)."
+msgid_plural "%d male partners of female partners recorded (%d in total)."
+msgstr[0] "%d manlig partner till kvinnliga partners inlagd (totalt %d)."
+msgstr[1] "%d manliga partners till kvinnliga partners inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:276
+#, php-format
+msgid "%d female partner of male partners recorded (%d in total)."
+msgid_plural "%d female partners of male partners recorded (%d in total)."
+msgstr[0] "%d kvinnlig partner till manliga partners inlagd (totalt %d)."
+msgstr[1] "%d kvinnliga partners till manliga partners inlagda (totalt %d)."
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: resources/views/partials/family-part-summary.phtml:279
+#, php-format
+msgid "%2$s has %1$d partner and"
+msgid_plural "%2$s has %1$d partners and"
+msgstr[0] "%2$s har %1$d partner och"
+msgstr[1] "%2$s har %1$d partners och"
+
+#: resources/views/partials/family-part-summary.phtml:280
+#, fuzzy, php-format
+#| msgid "%d male partner of female partners recorded (%d in total)."
+#| msgid_plural "%d male partners of female partners recorded (%d in total)."
+msgid "%1$d partner of partners recorded (%2$d in total)."
+msgid_plural "%1$d partners of partners recorded (%2$d in total)."
+msgstr[0] "%d manlig partner till kvinnliga partners inlagd (totalt %d)."
+msgstr[1] "%d manliga partners till kvinnliga partners inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:287
+#, php-format
+msgid "%d female partner in this partner chain recorded"
+msgid_plural "%d female partners in this partner chain recorded"
+msgstr[0] ""
+msgstr[1] ""
+
+#: resources/views/partials/family-part-summary.phtml:288
+#: resources/views/partials/family-part-summary.phtml:292
+#: resources/views/partials/family-part-summary.phtml:296
+#: resources/views/partials/family-part-summary.phtml:301
+#: resources/views/partials/family-part-summary.phtml:306
+#: resources/views/partials/family-part-summary.phtml:311
+#, php-format
+msgid "including %s"
+msgstr ""
+
+#: resources/views/partials/family-part-summary.phtml:291
+#, php-format
+msgid "%d male partner in this partner chain recorded"
+msgid_plural "%d male partners in this partner chain recorded"
+msgstr[0] ""
+msgstr[1] ""
+
+#: resources/views/partials/family-part-summary.phtml:295
+#, php-format
+msgid "%d partner of diverse or unknown sex in this partner chain recorded"
+msgid_plural ""
+"%d partners of diverse or unknown sex in this partner chain recorded"
+msgstr[0] ""
+msgstr[1] ""
+
+#: resources/views/partials/family-part-summary.phtml:300
+#, php-format
+msgid "%1$d female partner in this partner chain recorded (%2$d in total"
+msgid_plural ""
+"%1$d female partners in this partner chain recorded (%2$d in total"
+msgstr[0] ""
+"%1$d kvinnlig partner finns inlagd i denna partnerföljd (totalt %2$d"
+msgstr[1] ""
+"%1$d kvinnliga partners finns inlagda i denna partnerföljd (totalt %2$d"
+
+#: resources/views/partials/family-part-summary.phtml:305
+#: resources/views/partials/family-part-summary.phtml:310
+#, php-format
+msgid ""
+"%1$d partner of diverse or unknown sex in this partner chain recorded (%2$d "
+"in total"
+msgid_plural ""
+"%1$d partners of diverse or unknown sex in this partner chain recorded (%2$d "
+"in total"
+msgstr[0] ""
+msgstr[1] ""
+
+#: resources/views/partials/family-part-summary.phtml:316
+#, php-format
+msgid ""
+"%1$d partner of diverse or unknown sex in this partner chain recorded (%2$d "
+"in total, including %3$s)."
+msgid_plural ""
+"%1$d partners of diverse or unknown sex in this partner chain recorded (%2$d "
+"in total, including %3$s)."
+msgstr[0] ""
+"%1$d partner av okänt kön finns inlagd i denna partnerföljd (totalt %2$d, "
+"inkl. %3$s)."
+msgstr[1] ""
+"%1$d partners av okänt kön finns inlagda i denna partnerföljd (totalt %2$d, "
+"inkl. %3$s)."
+
+#: resources/views/partials/family-part-summary.phtml:320
+#, php-format
+msgid "There are %d branches in the partner chain."
+msgstr "Det finns %d grenar i partnerföljden."
+
+#: resources/views/partials/family-part-summary.phtml:322
+#, php-format
+msgid ""
+"The longest branch in the partner chain to %2$s consists of %1$d partners "
+"(including %3$s)."
+msgstr ""
+"Den längsta grenen i partnerföljden med %2$s består av %1$d partners (inkl. "
+"%3$s)."
+
+#: resources/views/partials/family-part-summary.phtml:324
+#, php-format
+msgid ""
+"The longest branch in the partner chain consists of %1$d partners (including "
+"%2$s)."
+msgstr ""
+"Den längsta grenen i partnerföljden består av %1$d partners (inkl. %2$s)."
+
+#: resources/views/partials/family-part-summary.phtml:331
+#, php-format
+msgid "%s has one sister recorded."
+msgstr "%s har en syster inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:333
+#, php-format
+msgid "%s has one brother recorded."
+msgstr "%s har en bror inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:335
+#, php-format
+msgid "%s has one sibling of diverse or unknown sex recorded."
+msgstr "%s har ett syskon av okänt kön inlagt."
+
+#: resources/views/partials/family-part-summary.phtml:339
+#, php-format
+msgid "%2$s has %1$d sister recorded."
+msgid_plural "%2$s has %1$d sisters recorded."
+msgstr[0] "%2$s har %1$d syster inlagd."
+msgstr[1] "%2$s har %1$d systrar inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:341
+#, php-format
+msgid "%2$s has %1$d brother recorded."
+msgid_plural "%2$s has %1$d brothers recorded."
+msgstr[0] "%2$s har %1$d bror inlagd."
+msgstr[1] "%2$s har %1$d bröder inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:343
+#, php-format
+msgid "%2$s has %1$d sibling of diverse or unknown sex recorded."
+msgid_plural "%2$s has %1$d siblings of diverse or unknown sex recorded."
+msgstr[0] "%2$s har %1$d syskon av okänt kön inlagd."
+msgstr[1] "%2$s har %1$d syskon av okänt kön inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:345
+#: resources/views/partials/family-part-summary.phtml:348
+#, php-format
+msgid "%2$s has %1$d brother and"
+msgid_plural "%2$s has %1$d brothers and"
+msgstr[0] "%2$s har %1$d bror och"
+msgstr[1] "%2$s har %1$d bröder och"
+
+#: resources/views/partials/family-part-summary.phtml:346
+#, php-format
+msgid "%d sister recorded (%d in total)."
+msgid_plural "%d sisters recorded (%d in total)."
+msgstr[0] "%d syster inlagd (totalt %d)."
+msgstr[1] "%d systrar inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:349
+#: resources/views/partials/family-part-summary.phtml:352
+#: resources/views/partials/family-part-summary.phtml:356
+#, php-format
+msgid "%d sibling of diverse or unknown sex recorded (%d in total)."
+msgid_plural "%d siblings of diverse or unknown sex recorded (%d in total)."
+msgstr[0] "%d syskon av okänt kön inlagd (totalt %d)."
+msgstr[1] "%d syskon av okänt kön inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:351
+#, php-format
+msgid "%2$s has %1$d sister and"
+msgid_plural "%2$s has %1$d sisters and"
+msgstr[0] "%2$s har %1$d syster och"
+msgstr[1] "%2$s har %1$d systrar och"
+
+#: resources/views/partials/family-part-summary.phtml:354
+#, php-format
+msgid "%2$s has %1$d brother,"
+msgid_plural "%2$s has %1$d brothers,"
+msgstr[0] "%2$s har %1$d bror,"
+msgstr[1] "%2$s har %1$d bröder,"
+
+#: resources/views/partials/family-part-summary.phtml:355
+#, php-format
+msgid "%d sister, and"
+msgid_plural "%d sisters, and"
+msgstr[0] "%d syster, och"
+msgstr[1] "%d systrar, och"
+
+#: resources/views/partials/family-part-summary.phtml:367
+#, php-format
+msgid "%s has one sister-in-law recorded."
+msgstr "%s har en svägerska inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:369
+#, php-format
+msgid "%s has one brother-in-law recorded."
+msgstr "%s har en svåger inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:371
+#, php-format
+msgid "%s has one sibling-in-law of diverse or unknown sex recorded."
+msgstr "%s har ett svärsyskon av okänt kön inlagt."
+
+#: resources/views/partials/family-part-summary.phtml:375
+#, php-format
+msgid "%2$s has %1$d sister-in-law recorded."
+msgid_plural "%2$s has %1$d sisters-in-law recorded."
+msgstr[0] "%2$s har %1$d svägerska inlagd."
+msgstr[1] "%2$s har %1$d svägerskor inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:377
+#, php-format
+msgid "%2$s has %1$d brother-in-law recorded."
+msgid_plural "%2$s has %1$d brothers-in-law recorded."
+msgstr[0] "%2$s har %1$d svåger inlagd."
+msgstr[1] "%2$s har %1$d svågrar inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:379
+#, php-format
+msgid "%2$s has %1$d sibling-in-law of diverse or unknown sex recorded."
+msgid_plural ""
+"%2$s has %1$d siblings-in-law of diverse or unknown sex recorded."
+msgstr[0] "%2$s har %1$d svärsyskon av okänt kön inlagt."
+msgstr[1] "%2$s har %1$d svärsyskon av okänt kön inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:381
+#: resources/views/partials/family-part-summary.phtml:384
+#, php-format
+msgid "%2$s has %1$d brother-in-law and"
+msgid_plural "%2$s has %1$d brothers-in-law and"
+msgstr[0] "%2$s har %1$d svåger och"
+msgstr[1] "%2$s har %1$d svågrar och"
+
+#: resources/views/partials/family-part-summary.phtml:382
+#, php-format
+msgid "%d sister-in-law recorded (%d in total)."
+msgid_plural "%d sisters-in-law recorded (%d in total)."
+msgstr[0] "%d svägerska inlagd (totalt %d)."
+msgstr[1] "%d svägerskor inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:385
+#: resources/views/partials/family-part-summary.phtml:388
+#: resources/views/partials/family-part-summary.phtml:392
+#, php-format
+msgid "%d sibling-in-law of diverse or unknown sex recorded (%d in total)."
+msgid_plural ""
+"%d siblings-in-law of diverse or unknown sex recorded (%d in total)."
+msgstr[0] "%d svärsyskon av okänt kön inlagd (totalt %d)."
+msgstr[1] "%d svärsyskon av okänt kön inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:387
+#, php-format
+msgid "%2$s has %1$d sister-in-law and"
+msgid_plural "%2$s has %1$d sisters-in-law and"
+msgstr[0] "%2$s har %1$d svägerska och"
+msgstr[1] "%2$s har %1$d svägerskor och"
+
+#: resources/views/partials/family-part-summary.phtml:390
+#, php-format
+msgid "%2$s has %1$d brother-in-law,"
+msgid_plural "%2$s has %1$d brothers-in-law,"
+msgstr[0] "%2$s har %1$d svåger,"
+msgstr[1] "%2$s har %1$d svågrar,"
+
+#: resources/views/partials/family-part-summary.phtml:391
+#, php-format
+msgid "%d sister-in-law, and"
+msgid_plural "%d sisters-in-law, and"
+msgstr[0] "%d svägerska, och"
+msgstr[1] "%d svägerskor, och"
+
+#: resources/views/partials/family-part-summary.phtml:403
+#, php-format
+msgid "%s has one co-sister-in-law recorded."
+msgstr "%s har en syster till svärsyskon inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:405
+#, php-format
+msgid "%s has one co-brother-in-law recorded."
+msgstr "%s har en bror till svärsyskon inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:407
+#, php-format
+msgid "%s has one co-sibling-in-law of diverse or unknown sex recorded."
+msgstr "%s har ett syskon till svärsyskon inlagt. Kön okänt."
+
+#: resources/views/partials/family-part-summary.phtml:411
+#, php-format
+msgid "%2$s has %1$d co-sister-in-law recorded."
+msgid_plural "%2$s has %1$d co-sisters-in-law recorded."
+msgstr[0] "%2$s har %1$d syster till svärsyskon inlagd."
+msgstr[1] "%2$s har %1$d systrar till svärsyskon inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:413
+#, php-format
+msgid "%2$s has %1$d co-brother-in-law recorded."
+msgid_plural "%2$s has %1$d co-brothers-in-law recorded."
+msgstr[0] "%2$s har %1$d bror till svärsyskon inlagd."
+msgstr[1] "%2$s har %1$d bröder till svärsyskon inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:415
+#, php-format
+msgid "%2$s has %1$d co-sibling-in-law of diverse or unknown sex recorded."
+msgid_plural ""
+"%2$s has %1$d co-siblings-in-law of diverse or unknown sex recorded."
+msgstr[0] "%2$s har %1$d syskon till svärsyskon inlagd. Kön okänt."
+msgstr[1] "%2$s har %1$d syskon till svärsyskon inlagda. Kön okänt."
+
+#: resources/views/partials/family-part-summary.phtml:417
+#: resources/views/partials/family-part-summary.phtml:420
+#, php-format
+msgid "%2$s has %1$d co-brother-in-law and"
+msgid_plural "%2$s has %1$d co-brothers-in-law and"
+msgstr[0] "%2$s har %1$d bror till svärsyskon och"
+msgstr[1] "%2$s har %1$d bröder till svärsyskon och"
+
+#: resources/views/partials/family-part-summary.phtml:418
+#, php-format
+msgid "%d co-sister-in-law recorded (%d in total)."
+msgid_plural "%d co-sisters-in-law recorded (%d in total)."
+msgstr[0] "%d syster till svärsyskon inlagd (totalt %d)."
+msgstr[1] "%d systrar till svärsyskon inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:421
+#: resources/views/partials/family-part-summary.phtml:424
+#: resources/views/partials/family-part-summary.phtml:428
+#, php-format
+msgid "%d co-sibling-in-law of diverse or unknown sex recorded (%d in total)."
+msgid_plural ""
+"%d co-siblings-in-law of diverse or unknown sex recorded (%d in total)."
+msgstr[0] "%d syskon till svärsyskon inlagd. Kön okänt. (totalt %d)."
+msgstr[1] "%d syskon till svärsyskon inlagda. Kön okänt. (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:423
+#, php-format
+msgid "%2$s has %1$d co-sister-in-law and"
+msgid_plural "%2$s has %1$d co-sisters-in-law and"
+msgstr[0] "%2$s har %1$d syster till svärsyskon och"
+msgstr[1] "%2$s har %1$d systrar till svärsyskon och"
+
+#: resources/views/partials/family-part-summary.phtml:426
+#, php-format
+msgid "%2$s has %1$d co-brother-in-law,"
+msgid_plural "%2$s has %1$d co-brothers-in-law,"
+msgstr[0] "%2$s har %1$d bror till svärsyskon,"
+msgstr[1] "%2$s har %1$d bröder till svärsyskon,"
+
+#: resources/views/partials/family-part-summary.phtml:427
+#, php-format
+msgid "%d co-sister-in-law, and"
+msgid_plural "%d co-sisters-in-law, and"
+msgstr[0] "%d syster till svärsyskon, och"
+msgstr[1] "%d systrar till svärsyskon, och"
+
+#: resources/views/partials/family-part-summary.phtml:439
+#, php-format
+msgid "%s has one female first cousin recorded."
+msgstr "%s har en kvinnlig kusin inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:441
+#, php-format
+msgid "%s has one male first cousin recorded."
+msgstr "%s har en manlig kusin inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:443
+#, php-format
+msgid "%s has one first cousin of diverse or unknown sex recorded."
+msgstr "%s har en kusin av okänt kön inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:447
+#, php-format
+msgid "%2$s has %1$d female first cousin recorded."
+msgid_plural "%2$s has %1$d female first cousins recorded."
+msgstr[0] "%2$s har %1$d kvinnlig kusin inlagd."
+msgstr[1] "%2$s har %1$d kvinnliga kusiner inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:449
+#, php-format
+msgid "%2$s has %1$d male first cousin recorded."
+msgid_plural "%2$s has %1$d male first cousins recorded."
+msgstr[0] "%2$s har %1$d manlig kusin inlagd."
+msgstr[1] "%2$s har %1$d manliga kusiner inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:451
+#, php-format
+msgid "%2$s has %1$d first cousin of diverse or unknown sex recorded."
+msgid_plural "%2$s has %1$d first cousins of diverse or unknown sex recorded."
+msgstr[0] "%2$s har %1$d kusin av okänt kön inlagd."
+msgstr[1] "%2$s har %1$d kusiner av okönt kön inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:453
+#: resources/views/partials/family-part-summary.phtml:456
+#, php-format
+msgid "%2$s has %1$d male first cousin and"
+msgid_plural "%2$s has %1$d male first cousins and"
+msgstr[0] "%2$s har %1$d manlig kusin och"
+msgstr[1] "%2$s har %1$d manliga kusiner och"
+
+#: resources/views/partials/family-part-summary.phtml:454
+#, php-format
+msgid "%d female first cousin recorded (%d in total)."
+msgid_plural "%d female first cousins recorded (%d in total)."
+msgstr[0] "%d kvinnlig kusin inlagd (totalt %d)."
+msgstr[1] "%d kvinnliga kusiner inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:457
+#: resources/views/partials/family-part-summary.phtml:460
+#: resources/views/partials/family-part-summary.phtml:464
+#, php-format
+msgid "%d first cousin of diverse or unknown sex recorded (%d in total)."
+msgid_plural ""
+"%d first cousins of diverse or unknown sex recorded (%d in total)."
+msgstr[0] "%d kusin av okänt kön inlagd (totalt %d)."
+msgstr[1] "%d kusiner av okänt kön inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:459
+#, php-format
+msgid "%2$s has %1$d female first cousin and"
+msgid_plural "%2$s has %1$d female first cousins and"
+msgstr[0] "%2$s har %1$d kvinnlig kusin och"
+msgstr[1] "%2$s har %1$d kvinnliga kusiner och"
+
+#: resources/views/partials/family-part-summary.phtml:462
+#, php-format
+msgid "%2$s has %1$d male first cousin,"
+msgid_plural "%2$s has %1$d male first cousins,"
+msgstr[0] "%2$s har %1$d manlig kusin,"
+msgstr[1] "%2$s har %1$d manliga kusiner,"
+
+#: resources/views/partials/family-part-summary.phtml:463
+#, php-format
+msgid "%d female first cousin, and"
+msgid_plural "%d female first cousins, and"
+msgstr[0] "%d kvinnlig kusin, och"
+msgstr[1] "%d kvinnliga kusiner, och"
+
+#: resources/views/partials/family-part-summary.phtml:470
+#, php-format
+msgid "%s has one niece recorded."
+msgstr "%s har en brors- eller systerdotter inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:472
+#, php-format
+msgid "%s has one nephew recorded."
+msgstr "%s har en bror- eller systerson inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:474
+#, php-format
+msgid "%s has one nephew or niece of diverse or unknown sex recorded."
+msgstr "%s har en brors- eller systerdotter av okänt kön inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:478
+#, php-format
+msgid "%2$s has %1$d niece recorded."
+msgid_plural "%2$s has %1$d nieces recorded."
+msgstr[0] "%2$s har %1$d brors-/systerdotter inlagd."
+msgstr[1] "%2$s har %1$d brors-/systerdöttrar inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:480
+#, php-format
+msgid "%2$s has %1$d nephew recorded."
+msgid_plural "%2$s has %1$d nephews recorded."
+msgstr[0] "%2$s har %1$d brors-/systerson inlagd."
+msgstr[1] "%2$s har %1$d bror-/systersöner inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:482
+#, php-format
+msgid "%2$s has %1$d nephew or niece of diverse or unknown sex recorded."
+msgid_plural ""
+"%2$s has %1$d nephews or nieces of diverse or unknown sex recorded."
+msgstr[0] ""
+"%2$s har %1$d bror-/systerson eller brors-/systerdotter inlagd. Kön okänt."
+msgstr[1] ""
+"%2$s har %1$d brors-/systersöner eller brors-/systerdöttrar inlagda. Kön "
+"okänt."
+
+#: resources/views/partials/family-part-summary.phtml:484
+#: resources/views/partials/family-part-summary.phtml:487
+#, php-format
+msgid "%2$s has %1$d nephew and"
+msgid_plural "%2$s has %1$d nephews and"
+msgstr[0] "%2$s har %1$d bror-/systerson och"
+msgstr[1] "%2$s har %1$d bror-/systersöner och"
+
+#: resources/views/partials/family-part-summary.phtml:485
+#, php-format
+msgid "%d niece recorded (%d in total)."
+msgid_plural "%d nieces recorded (%d in total)."
+msgstr[0] "%d brors-/systerdotter inlagd (totalt %d)."
+msgstr[1] "%d brors-/systerdöttrar inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:488
+#: resources/views/partials/family-part-summary.phtml:491
+#: resources/views/partials/family-part-summary.phtml:495
+#, php-format
+msgid "%d nephew or niece of diverse or unknown sex recorded (%d in total)."
+msgid_plural ""
+"%d nephews or nieces of diverse or unknown sex recorded (%d in total)."
+msgstr[0] "%d barn till syskon inlagd. Kön okänt. (totalt %d)."
+msgstr[1] "%d barn till syskon inlagda. Kön okänt. (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:490
+#, php-format
+msgid "%2$s has %1$d niece and"
+msgid_plural "%2$s has %1$d nieces and"
+msgstr[0] "%2$s har %1$d brors-/systerdotter och"
+msgstr[1] "%2$s har %1$d brors-/systerdöttrar och"
+
+#: resources/views/partials/family-part-summary.phtml:493
+#, php-format
+msgid "%2$s has %1$d nephew,"
+msgid_plural "%2$s has %1$d nephews,"
+msgstr[0] "%2$s har %1$d bror-/systerson,"
+msgstr[1] "%2$s har %1$d bror-/systersöner,"
+
+#: resources/views/partials/family-part-summary.phtml:494
+#, php-format
+msgid "%d niece, and"
+msgid_plural "%d nieces, and"
+msgstr[0] "%d brors-/systerdotter, och"
+msgstr[1] "%d brors-/systerdöttrar, och"
+
+#: resources/views/partials/family-part-summary.phtml:501
+#, php-format
+msgid "%s has one daughter recorded."
+msgstr "%s har en dotter inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:503
+#, php-format
+msgid "%s has one son recorded."
+msgstr "%s har en son inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:505
+#, php-format
+msgid "%s has one child of diverse or unknown sex recorded."
+msgstr "%s har ett barn av okänt kön inlagt."
+
+#: resources/views/partials/family-part-summary.phtml:509
+#, php-format
+msgid "%2$s has %1$d daughter recorded."
+msgid_plural "%2$s has %1$d daughters recorded."
+msgstr[0] "%2$s har %1$d dotter inlagd."
+msgstr[1] "%2$s har %1$d döttrar inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:511
+#, php-format
+msgid "%2$s has %1$d son recorded."
+msgid_plural "%2$s has %1$d sons recorded."
+msgstr[0] "%2$s har %1$d son inlagd."
+msgstr[1] "%2$s har %1$d söner inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:513
+#, php-format
+msgid "%2$s has %1$d child of diverse or unknown sex recorded."
+msgid_plural "%2$s has %1$d children of diverse or unknown sex recorded."
+msgstr[0] "%2$s har %1$d barn av okänt kön inlagt."
+msgstr[1] "%2$s har %1$d barn av okänt kön inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:515
+#: resources/views/partials/family-part-summary.phtml:518
+#, php-format
+msgid "%2$s has %1$d son and"
+msgid_plural "%2$s has %1$d sons and"
+msgstr[0] "%2$s har %1$d son och"
+msgstr[1] "%2$s har %1$d söner och"
+
+#: resources/views/partials/family-part-summary.phtml:516
+#, php-format
+msgid "%d daughter recorded (%d in total)."
+msgid_plural "%d daughters recorded (%d in total)."
+msgstr[0] "%d dotter inlagd (totalt %d)."
+msgstr[1] "%d döttrar inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:519
+#: resources/views/partials/family-part-summary.phtml:522
+#: resources/views/partials/family-part-summary.phtml:526
+#, php-format
+msgid "%d child of diverse or unknown sex recorded (%d in total)."
+msgid_plural "%d children of diverse or unknown sex recorded (%d in total)."
+msgstr[0] "%d barn av okänt kön inlagt (totalt %d)."
+msgstr[1] "%d barn av okänt kön inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:521
+#, php-format
+msgid "%2$s has %1$d daughter and"
+msgid_plural "%2$s has %1$d daughters and"
+msgstr[0] "%2$s har %1$d dotter och"
+msgstr[1] "%2$s har %1$d döttrar och"
+
+#: resources/views/partials/family-part-summary.phtml:524
+#, php-format
+msgid "%2$s has %1$d son,"
+msgid_plural "%2$s has %1$d sons,"
+msgstr[0] "%2$s har %1$d son,"
+msgstr[1] "%2$s har %1$d söner,"
+
+#: resources/views/partials/family-part-summary.phtml:525
+#, php-format
+msgid "%d daughter, and"
+msgid_plural "%d daughters, and"
+msgstr[0] "%d dotter, och"
+msgstr[1] "%d döttrar, och"
+
+#: resources/views/partials/family-part-summary.phtml:532
+#, php-format
+msgid "%s has one daughter-in-law recorded."
+msgstr "%s har en svärdotter inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:534
+#, php-format
+msgid "%s has one son-in-law recorded."
+msgstr "%s har en svärson inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:536
+#, php-format
+msgid "%s has one child-in-law of diverse or unknown sex recorded."
+msgstr "%s har ett svärbarn av okänt kön inlagt."
+
+#: resources/views/partials/family-part-summary.phtml:540
+#, php-format
+msgid "%2$s has %1$d daughter-in-law recorded."
+msgid_plural "%2$s has %1$d daughters-in-law recorded."
+msgstr[0] "%2$s har %1$d svärdotter inlagd."
+msgstr[1] "%2$s har %1$d svärdöttrar inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:542
+#, php-format
+msgid "%2$s has %1$d son-in-law recorded."
+msgid_plural "%2$s has %1$d sons-in-law recorded."
+msgstr[0] "%2$s har %1$d svärson inlagd."
+msgstr[1] "%2$s har %1$d svärsöner inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:544
+#, fuzzy, php-format
+msgid "%2$s has %1$d child-in-law of diverse or unknown sex recorded."
+msgid_plural ""
+"%2$s has %1$d children-in-law of diverse or unknown sex recorded."
+msgstr[0] "%2$s har %1$d svärbarnbarn av okänt kön inlagt."
+msgstr[1] "%2$s har %1$d svärbarnbarn av okänt kön inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:546
+#: resources/views/partials/family-part-summary.phtml:549
+#, php-format
+msgid "%2$s has %1$d son-in-law and"
+msgid_plural "%2$s has %1$d sons-in-law and"
+msgstr[0] "%2$s har %1$d svärson och"
+msgstr[1] "%2$s har %1$d svärsöner och"
+
+#: resources/views/partials/family-part-summary.phtml:547
+#, php-format
+msgid "%d daughter-in-law recorded (%d in total)."
+msgid_plural "%d daughters-in-law recorded (%d in total)."
+msgstr[0] "%d svärdotter inlagd (totalt %d)."
+msgstr[1] "%d svärdöttrar inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:550
+#: resources/views/partials/family-part-summary.phtml:553
+#: resources/views/partials/family-part-summary.phtml:557
+#, php-format
+msgid "%d child-in-law of diverse or unknown sex recorded (%d in total)."
+msgid_plural ""
+"%d children-in-law of diverse or unknown sex recorded (%d in total)."
+msgstr[0] "%d svärbarn av okänt kön inlagt (totalt %d)."
+msgstr[1] "%d svärbarn av okänt kön inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:552
+#, php-format
+msgid "%2$s has %1$d daughter-in-law and"
+msgid_plural "%2$s has %1$d daughters-in-law and"
+msgstr[0] "%2$s har %1$d svärdotter och"
+msgstr[1] "%2$s har %1$d svärdöttrar och"
+
+#: resources/views/partials/family-part-summary.phtml:555
+#, php-format
+msgid "%2$s has %1$d son-in-law,"
+msgid_plural "%2$s has %1$d sons-in-law,"
+msgstr[0] "%2$s har %1$d svärson,"
+msgstr[1] "%2$s har %1$d svärsöner,"
+
+#: resources/views/partials/family-part-summary.phtml:556
+#, php-format
+msgid "%d daughter-in-law, and"
+msgid_plural "%d daughters-in-law, and"
+msgstr[0] "%d svärdotter, och"
+msgstr[1] "%d svärdöttrar, och"
+
+#: resources/views/partials/family-part-summary.phtml:563
+#, php-format
+msgid "%s has one granddaughter recorded."
+msgstr "%s har ett flick-barnbarn inlagt."
+
+#: resources/views/partials/family-part-summary.phtml:565
+#, php-format
+msgid "%s has one grandson recorded."
+msgstr "%s har ett pojk-barnbarn inlagt."
+
+#: resources/views/partials/family-part-summary.phtml:567
+#, php-format
+msgid "%s has one grandchild of diverse or unknown sex recorded."
+msgstr "%s har ett barnbarn av okänt kön inlagt."
+
+#: resources/views/partials/family-part-summary.phtml:571
+#, php-format
+msgid "%2$s has %1$d granddaughter recorded."
+msgid_plural "%2$s has %1$d granddaughters recorded."
+msgstr[0] "%2$s har %1$d flick-barnbarn inlagt."
+msgstr[1] "%2$s har %1$d flick-barnbarn inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:573
+#, php-format
+msgid "%2$s has %1$d grandson recorded."
+msgid_plural "%2$s has %1$d grandsons recorded."
+msgstr[0] "%2$s har %1$d pojk-barnbarn inlagt."
+msgstr[1] "%2$s har %1$d pojk-barnbarn inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:575
+#, php-format
+msgid "%2$s has %1$d grandchild of diverse or unknown sex recorded."
+msgid_plural "%2$s has %1$d grandchildren of diverse or unknown sex recorded."
+msgstr[0] "%2$s har %1$d barnbarn av okänt kön inlagt."
+msgstr[1] "%2$s har %1$d barnbarn av okänt kön inlagt."
+
+#: resources/views/partials/family-part-summary.phtml:577
+#: resources/views/partials/family-part-summary.phtml:580
+#, php-format
+msgid "%2$s has %1$d grandson and"
+msgid_plural "%2$s has %1$d grandsons and"
+msgstr[0] "%2$s har %1$d pojk-barnbarn och"
+msgstr[1] "%2$s har %1$d pojk-barnbarn och"
+
+#: resources/views/partials/family-part-summary.phtml:578
+#, php-format
+msgid "%d granddaughter recorded (%d in total)."
+msgid_plural "%d granddaughters recorded (%d in total)."
+msgstr[0] "%d flick-barnbarn inlagt (totalt %d)."
+msgstr[1] "%d flick-barnbarn inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:581
+#: resources/views/partials/family-part-summary.phtml:584
+#: resources/views/partials/family-part-summary.phtml:588
+#, php-format
+msgid "%d grandchild of diverse or unknown sex recorded (%d in total)."
+msgid_plural ""
+"%d grandchildren of diverse or unknown sex recorded (%d in total)."
+msgstr[0] "%d barnbarn av okänt kön inlagt (totalt %d)."
+msgstr[1] "%d barnbarn av okänt kön inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:583
+#, php-format
+msgid "%2$s has %1$d granddaughter and"
+msgid_plural "%2$s has %1$d granddaughters and"
+msgstr[0] "%2$s har %1$d flick-barnbarn och"
+msgstr[1] "%2$s har %1$d flick-barnbarn och"
+
+#: resources/views/partials/family-part-summary.phtml:586
+#, php-format
+msgid "%2$s has %1$d grandson,"
+msgid_plural "%2$s has %1$d grandsons,"
+msgstr[0] "%2$s har %1$d pojk-barnbarn,"
+msgstr[1] "%2$s har %1$d pojk-barnbarn,"
+
+#: resources/views/partials/family-part-summary.phtml:587
+#, php-format
+msgid "%d granddaughter, and"
+msgid_plural "%d granddaughters, and"
+msgstr[0] "%d flick-barnbarn, och"
+msgstr[1] "%d flick-barnbarn, och"
+
+#: resources/views/partials/family-part-summary.phtml:594
+#, fuzzy, php-format
+#| msgid "%s has one great-grandfather recorded."
+msgid "%s has one great-granddaughter recorded."
+msgstr "%s har en gammelfar- eller gammelmorförälder inlagd."
+
+#: resources/views/partials/family-part-summary.phtml:596
+#, fuzzy, php-format
+#| msgid "%s has one grandson recorded."
+msgid "%s has one great-grandson recorded."
+msgstr "%s har ett pojk-barnbarn inlagt."
+
+#: resources/views/partials/family-part-summary.phtml:598
+#, fuzzy, php-format
+#| msgid "%s has one grandchild of diverse or unknown sex recorded."
+msgid "%s has one great-grandchild of diverse or unknown sex recorded."
+msgstr "%s har ett barnbarn av okänt kön inlagt."
+
+# Migrated from ExtendedFamilyTranslations.php.old
+#: resources/views/partials/family-part-summary.phtml:602
+#, fuzzy, php-format
+#| msgid "%2$s has %1$d great-grandfather recorded."
+#| msgid_plural "%2$s has %1$d great-grandfathers recorded."
+msgid "%2$s has %1$d great-granddaughter recorded."
+msgid_plural "%2$s has %1$d great-granddaughters recorded."
+msgstr[0] "%2$s har %1$d gammelfar- eller gammelmorförälder inlagd."
+msgstr[1] "%2$s har %1$d gammelfar- eller gammelmorföräldrar inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:604
+#, fuzzy, php-format
+#| msgid "%2$s has %1$d grandson recorded."
+#| msgid_plural "%2$s has %1$d grandsons recorded."
+msgid "%2$s has %1$d great-grandson recorded."
+msgid_plural "%2$s has %1$d great-grandsons recorded."
+msgstr[0] "%2$s har %1$d pojk-barnbarn inlagt."
+msgstr[1] "%2$s har %1$d pojk-barnbarn inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:606
+#, fuzzy, php-format
+#| msgid "%2$s has %1$d grandchild of diverse or unknown sex recorded."
+#| msgid_plural ""
+#| "%2$s has %1$d grandchildren of diverse or unknown sex recorded."
+msgid "%2$s has %1$d great-grandchild of diverse or unknown sex recorded."
+msgid_plural ""
+"%2$s has %1$d great-grandchildren of diverse or unknown sex recorded."
+msgstr[0] "%2$s har %1$d barnbarn av okänt kön inlagt."
+msgstr[1] "%2$s har %1$d barnbarn av okänt kön inlagt."
+
+#: resources/views/partials/family-part-summary.phtml:608
+#: resources/views/partials/family-part-summary.phtml:611
+#, fuzzy, php-format
+#| msgid "%2$s has %1$d grandson and"
+#| msgid_plural "%2$s has %1$d grandsons and"
+msgid "%2$s has %1$d great-grandson and"
+msgid_plural "%2$s has %1$d great-grandsons and"
+msgstr[0] "%2$s har %1$d pojk-barnbarn och"
+msgstr[1] "%2$s har %1$d pojk-barnbarn och"
+
+#: resources/views/partials/family-part-summary.phtml:609
+#, fuzzy, php-format
+#| msgid "%d granddaughter recorded (%d in total)."
+#| msgid_plural "%d granddaughters recorded (%d in total)."
+msgid "%d great-granddaughter recorded (%d in total)."
+msgid_plural "%d great-granddaughters recorded (%d in total)."
+msgstr[0] "%d flick-barnbarn inlagt (totalt %d)."
+msgstr[1] "%d flick-barnbarn inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:612
+#: resources/views/partials/family-part-summary.phtml:615
+#: resources/views/partials/family-part-summary.phtml:619
+#, fuzzy, php-format
+#| msgid "%d grandchild of diverse or unknown sex recorded (%d in total)."
+#| msgid_plural ""
+#| "%d grandchildren of diverse or unknown sex recorded (%d in total)."
+msgid "%d great-grandchild of diverse or unknown sex recorded (%d in total)."
+msgid_plural ""
+"%d great-grandchildren of diverse or unknown sex recorded (%d in total)."
+msgstr[0] "%d barnbarn av okänt kön inlagt (totalt %d)."
+msgstr[1] "%d barnbarn av okänt kön inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:614
+#, fuzzy, php-format
+#| msgid "%2$s has %1$d great-grandfather and"
+#| msgid_plural "%2$s has %1$d great-grandfathers and"
+msgid "%2$s has %1$d great-granddaughter and"
+msgid_plural "%2$s has %1$d great-granddaughters and"
+msgstr[0] "%2$s har %1$d gammelfar- eller gammelmorförälder inlagd och"
+msgstr[1] "%2$s har %1$d gammelfar- eller gammelmorföräldrar inlagda och"
+
+#: resources/views/partials/family-part-summary.phtml:617
+#, fuzzy, php-format
+#| msgid "%2$s has %1$d grandson,"
+#| msgid_plural "%2$s has %1$d grandsons,"
+msgid "%2$s has %1$d great-grandson,"
+msgid_plural "%2$s has %1$d great-grandsons,"
+msgstr[0] "%2$s har %1$d pojk-barnbarn,"
+msgstr[1] "%2$s har %1$d pojk-barnbarn,"
+
+#: resources/views/partials/family-part-summary.phtml:618
+#, fuzzy, php-format
+#| msgid "%d granddaughter, and"
+#| msgid_plural "%d granddaughters, and"
+msgid "%d great-granddaughter, and"
+msgid_plural "%d great-granddaughters, and"
+msgstr[0] "%d flick-barnbarn, och"
+msgstr[1] "%d flick-barnbarn, och"
+
+#: resources/views/partials/family-part-summary.phtml:625
+#, php-format
+msgid "%s has one granddaughter-in-law recorded."
+msgstr "%s har ett flick-svärbarnbarn inlagt."
+
+#: resources/views/partials/family-part-summary.phtml:627
+#, php-format
+msgid "%s has one grandson-in-law recorded."
+msgstr "%s har ett pojk-svärbarnbarn inlagt."
+
+#: resources/views/partials/family-part-summary.phtml:629
+#, php-format
+msgid "%s has one grandchild-in-law of diverse or unknown sex recorded."
+msgstr "%s har ett svärbarnbarn av okänt kön inlagt."
+
+#: resources/views/partials/family-part-summary.phtml:633
+#, php-format
+msgid "%2$s has %1$d granddaughter-in-law recorded."
+msgid_plural "%2$s has %1$d granddaughters-in-law recorded."
+msgstr[0] "%2$s har %1$d flick-svärbarnbarn inlagt."
+msgstr[1] "%2$s har %1$d flick-svärbarnbarn inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:635
+#, php-format
+msgid "%2$s has %1$d grandson-in-law recorded."
+msgid_plural "%2$s has %1$d grandsons-in-law recorded."
+msgstr[0] "%2$s har %1$d pojk-svärbarnbarn inlagt."
+msgstr[1] "%2$s har %1$d pojk-svärbarnbarn inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:637
+#, php-format
+msgid "%2$s has %1$d grandchild-in-law of diverse or unknown sex recorded."
+msgid_plural ""
+"%2$s has %1$d grandchildren-in-law of diverse or unknown sex recorded."
+msgstr[0] "%2$s har %1$d svärbarnbarn av okänt kön inlagt."
+msgstr[1] "%2$s har %1$d svärbarnbarn av okänt kön inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:639
+#: resources/views/partials/family-part-summary.phtml:642
+#, php-format
+msgid "%2$s has %1$d grandson-in-law and"
+msgid_plural "%2$s has %1$d grandsons-in-law and"
+msgstr[0] "%2$s har %1$d pojk-svärbarnbarn och"
+msgstr[1] "%2$s har %1$d pojk-svärbarnbarn och"
+
+#: resources/views/partials/family-part-summary.phtml:640
+#, php-format
+msgid "%d granddaughter-in-law recorded (%d in total)."
+msgid_plural "%d granddaughters-in-law recorded (%d in total)."
+msgstr[0] "%d flick-svärbarnbarn inlagt (totalt %d)."
+msgstr[1] "%d flick-svärbarnbarn inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:643
+#: resources/views/partials/family-part-summary.phtml:646
+#: resources/views/partials/family-part-summary.phtml:650
+#, php-format
+msgid "%d grandchild-in-law of diverse or unknown sex recorded (%d in total)."
+msgid_plural ""
+"%d grandchildren-in-law of diverse or unknown sex recorded (%d in total)."
+msgstr[0] "%d svärbarnbarn av okänt kön inlagt (totalt %d)."
+msgstr[1] "%d svärbarnbarn av okänt kön inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:645
+#, php-format
+msgid "%2$s has %1$d granddaughter-in-law and"
+msgid_plural "%2$s has %1$d granddaughters-in-law and"
+msgstr[0] "%2$s har %1$d flick-svärbarnbarn och"
+msgstr[1] "%2$s har %1$d flick-svärbarnbarn och"
+
+#: resources/views/partials/family-part-summary.phtml:648
+#, php-format
+msgid "%2$s has %1$d grandson-in-law,"
+msgid_plural "%2$s has %1$d grandsons-in-law,"
+msgstr[0] "%2$s har %1$d pojk-svärbarnbarn,"
+msgstr[1] "%2$s har %1$d pojk-svärbarnbarn,"
+
+#: resources/views/partials/family-part-summary.phtml:649
+#, php-format
+msgid "%d granddaughter-in-law, and"
+msgid_plural "%d granddaughters-in-law, and"
+msgstr[0] "%d flick-svärbarnbarn, och"
+msgstr[1] "%d flick-svärbarnbarn, och"
+
+#: resources/views/partials/family-part-summary.phtml:656
+#, fuzzy, php-format
+#| msgid "%s has one granddaughter-in-law recorded."
+msgid "%s has one great-granddaughter-in-law recorded."
+msgstr "%s har ett flick-svärbarnbarn inlagt."
+
+#: resources/views/partials/family-part-summary.phtml:658
+#, fuzzy, php-format
+#| msgid "%s has one grandson-in-law recorded."
+msgid "%s has one great-grandson-in-law recorded."
+msgstr "%s har ett pojk-svärbarnbarn inlagt."
+
+#: resources/views/partials/family-part-summary.phtml:660
+#, fuzzy, php-format
+#| msgid "%s has one grandchild-in-law of diverse or unknown sex recorded."
+msgid "%s has one great-grandchild-in-law of diverse or unknown sex recorded."
+msgstr "%s har ett svärbarnbarn av okänt kön inlagt."
+
+#: resources/views/partials/family-part-summary.phtml:664
+#, fuzzy, php-format
+#| msgid "%2$s has %1$d granddaughter-in-law recorded."
+#| msgid_plural "%2$s has %1$d granddaughters-in-law recorded."
+msgid "%2$s has %1$d great-granddaughter-in-law recorded."
+msgid_plural "%2$s has %1$d great-granddaughters-in-law recorded."
+msgstr[0] "%2$s har %1$d flick-svärbarnbarn inlagt."
+msgstr[1] "%2$s har %1$d flick-svärbarnbarn inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:666
+#, fuzzy, php-format
+#| msgid "%2$s has %1$d grandson-in-law recorded."
+#| msgid_plural "%2$s has %1$d grandsons-in-law recorded."
+msgid "%2$s has %1$d great-grandson-in-law recorded."
+msgid_plural "%2$s has %1$d great-grandsons-in-law recorded."
+msgstr[0] "%2$s har %1$d pojk-svärbarnbarn inlagt."
+msgstr[1] "%2$s har %1$d pojk-svärbarnbarn inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:668
+#, fuzzy, php-format
+#| msgid "%2$s has %1$d grandchild-in-law of diverse or unknown sex recorded."
+#| msgid_plural ""
+#| "%2$s has %1$d grandchildren-in-law of diverse or unknown sex recorded."
+msgid ""
+"%2$s has %1$d great-grandchild-in-law of diverse or unknown sex recorded."
+msgid_plural ""
+"%2$s has %1$d great-grandchildren-in-law of diverse or unknown sex recorded."
+msgstr[0] "%2$s har %1$d svärbarnbarn av okänt kön inlagt."
+msgstr[1] "%2$s har %1$d svärbarnbarn av okänt kön inlagda."
+
+#: resources/views/partials/family-part-summary.phtml:670
+#: resources/views/partials/family-part-summary.phtml:673
+#, fuzzy, php-format
+#| msgid "%2$s has %1$d grandson-in-law and"
+#| msgid_plural "%2$s has %1$d grandsons-in-law and"
+msgid "%2$s has %1$d great-grandson-in-law and"
+msgid_plural "%2$s has %1$d great-grandsons-in-law and"
+msgstr[0] "%2$s har %1$d pojk-svärbarnbarn och"
+msgstr[1] "%2$s har %1$d pojk-svärbarnbarn och"
+
+#: resources/views/partials/family-part-summary.phtml:671
+#, fuzzy, php-format
+#| msgid "%d granddaughter-in-law recorded (%d in total)."
+#| msgid_plural "%d granddaughters-in-law recorded (%d in total)."
+msgid "%d great-granddaughter-in-law recorded (%d in total)."
+msgid_plural "%d great-granddaughters-in-law recorded (%d in total)."
+msgstr[0] "%d flick-svärbarnbarn inlagt (totalt %d)."
+msgstr[1] "%d flick-svärbarnbarn inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:674
+#: resources/views/partials/family-part-summary.phtml:677
+#: resources/views/partials/family-part-summary.phtml:681
+#, fuzzy, php-format
+#| msgid ""
+#| "%d grandchild-in-law of diverse or unknown sex recorded (%d in total)."
+#| msgid_plural ""
+#| "%d grandchildren-in-law of diverse or unknown sex recorded (%d in total)."
+msgid ""
+"%d great-grandchild-in-law of diverse or unknown sex recorded (%d in total)."
+msgid_plural ""
+"%d great-grandchildren-in-law of diverse or unknown sex recorded (%d in "
+"total)."
+msgstr[0] "%d svärbarnbarn av okänt kön inlagt (totalt %d)."
+msgstr[1] "%d svärbarnbarn av okänt kön inlagda (totalt %d)."
+
+#: resources/views/partials/family-part-summary.phtml:676
+#, fuzzy, php-format
+#| msgid "%2$s has %1$d granddaughter-in-law and"
+#| msgid_plural "%2$s has %1$d granddaughters-in-law and"
+msgid "%2$s has %1$d great-granddaughter-in-law and"
+msgid_plural "%2$s has %1$d great-granddaughters-in-law and"
+msgstr[0] "%2$s har %1$d flick-svärbarnbarn och"
+msgstr[1] "%2$s har %1$d flick-svärbarnbarn och"
+
+#: resources/views/partials/family-part-summary.phtml:679
+#, fuzzy, php-format
+#| msgid "%2$s has %1$d grandson-in-law,"
+#| msgid_plural "%2$s has %1$d grandsons-in-law,"
+msgid "%2$s has %1$d great-grandson-in-law,"
+msgid_plural "%2$s has %1$d great-grandsons-in-law,"
+msgstr[0] "%2$s har %1$d pojk-svärbarnbarn,"
+msgstr[1] "%2$s har %1$d pojk-svärbarnbarn,"
+
+#: resources/views/partials/family-part-summary.phtml:680
+#, fuzzy, php-format
+#| msgid "%d granddaughter-in-law, and"
+#| msgid_plural "%d granddaughters-in-law, and"
+msgid "%d great-granddaughter-in-law, and"
+msgid_plural "%d great-granddaughters-in-law, and"
+msgstr[0] "%d flick-svärbarnbarn, och"
+msgstr[1] "%d flick-svärbarnbarn, och"
+
+#: resources/views/partials/filter-controls.phtml:14
+msgid "show only male persons"
+msgstr "visa endast män"
+
+#: resources/views/partials/filter-controls.phtml:18
+msgid "show only female persons"
+msgstr "visa endast kvinnor"
+
+#: resources/views/partials/filter-controls.phtml:22
+msgid "show only persons of diverse or unknown gender"
+msgstr "visa endast okänt kön"
+
+#: resources/views/partials/filter-controls.phtml:28
+msgid "show only alive persons"
+msgstr "visa endast levande personer"
+
+#: resources/views/partials/filter-controls.phtml:30
+msgid "alive"
+msgstr "levande"
+
+#: resources/views/partials/filter-controls.phtml:32
+msgid "show only dead persons"
+msgstr "visa endast döda personer"
+
+#: resources/views/partials/filter-controls.phtml:34
+msgid "dead"
+msgstr "döda"
+
+#: resources/views/partials/summary.phtml:31
+msgid "Self"
+msgstr ""
+
+#: resources/views/partials/summary.phtml:47
+#, php-format
+msgid "%1$s, %2$s years old"
+msgstr ""
+
+#: resources/views/partials/summary.phtml:69
+#, php-format
+msgid "%1$s (%2$s positions)"
+msgstr ""
+
+#: resources/views/partials/summary.phtml:76
+#, php-format
+msgid "%s more"
+msgstr ""
+
+#: resources/views/partials/summary.phtml:124
+#, php-format
+msgid "The extended family has only %1$s as a member."
+msgid_plural "The extended family of %1$s has %2$d members (including %3$s)."
+msgstr[0] "Släktband har bara %1$s."
+msgstr[1] "Släktbanden för %1$s har %2$d personer (inkl. %3$s)."
+
+#: resources/views/partials/summary.phtml:132
+msgid "(additional members of the partner chains are not counted)"
+msgstr "(övriga i partnerföljden ej inräknade)"
+
+#: resources/views/partials/summary.phtml:137
+msgid "Some of them are member in more than one part of the extended family."
+msgstr "Inkludera personer i partnerföljd i släktband."
+
+#: resources/views/partials/summary.phtml:143
+#, fuzzy, php-format
+#| msgid "same generation"
+msgid "%s generation"
+msgid_plural "%s generations"
+msgstr[0] "samma generation"
+msgstr[1] "samma generation"
+
+#: resources/views/partials/summary.phtml:142
+#, php-format
+msgid "The selected direct line covers %s."
+msgstr ""
+
+#: resources/views/partials/summary.phtml:154
+#, php-format
+msgid "Living members: %1$s (%2$s); deceased members: %3$s (%4$s)."
+msgstr ""
+
+#: resources/views/partials/summary.phtml:165
+#, php-format
+msgid ""
+"Gender distribution: %1$s male (%2$s), %3$s female (%4$s), %5$s other or "
+"unknown (%6$s)."
+msgstr ""
+
+#: resources/views/partials/summary.phtml:174
+#, php-format
+msgid "Gender distribution: %1$s male (%2$s), %3$s female (%4$s)."
+msgstr ""
+
+#: resources/views/partials/summary.phtml:184
+#, php-format
+msgid "Average generation length: %s years."
+msgstr ""
+
+#: resources/views/partials/summary.phtml:185
+#, php-format
+msgid "Average lifespan: %s years."
+msgstr ""
+
+#: resources/views/partials/summary.phtml:187
+#, php-format
+msgid "Oldest person: %s."
+msgstr ""
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: resources/views/partials/summary.phtml:189
+#, fuzzy, php-format
+#| msgid "not a male person"
+msgid "Oldest male person: %s."
+msgstr "ej man"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: resources/views/partials/summary.phtml:190
+#, fuzzy, php-format
+#| msgid "not a female person"
+msgid "Oldest female person: %s."
+msgstr "ej kvinna"
+
+#: resources/views/partials/summary.phtml:195
+#, php-format
+msgid "Ancestor implex: %s."
+msgstr ""
+
+#: resources/views/partials/summary.phtml:198
+#, php-format
+msgid "Descendant implex: %s."
+msgstr ""
+
+#: resources/views/partials/summary.phtml:201
+msgid ""
+"No ancestor or descendant implex was detected in the selected direct-line "
+"generations."
+msgstr ""
+
+#: resources/views/partials/summary.phtml:207
+#, php-format
+msgid "%s has no %s recorded."
+msgstr "%s har ingen registrerad %s."
+
+#: resources/views/partials/summary.phtml:211
+#, php-format
+msgid "%s has no %s, and no %s recorded."
+msgstr "%s har ingen %s, och ingen %s registrerad."
+
+#: resources/views/partials/summary.phtml:217
+#, fuzzy, php-format
+#| msgid "Summary for the shown extended family"
+msgid "Summary for the extended family of %s"
+msgstr "Summering av visade släktband"
+
+#: resources/views/partials/summary.phtml:223
+#, fuzzy
+#| msgid "generation %s"
+msgid "Generation"
+msgstr "generation"
+
+#: resources/views/partials/summary.phtml:224
+msgid "Relation"
+msgstr ""
+
+#: resources/views/partials/summary.phtml:225
+msgid "Total profiles"
+msgstr ""
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: resources/views/partials/summary.phtml:226
+#, fuzzy
+#| msgid "Biological parents"
+msgid "Biological"
+msgstr "Biologiska föräldrar"
+
+#: resources/views/partials/summary.phtml:227
+msgid "Earliest birth year"
+msgstr ""
+
+#: resources/views/partials/summary.phtml:228
+msgid "Latest birth year"
+msgstr ""
+
+#: resources/views/partials/summary.phtml:229
+msgid "Average birth year"
+msgstr ""
+
+#: resources/views/partials/summary.phtml:230
+msgid "Average marriage age"
+msgstr ""
+
+#: resources/views/partials/summary.phtml:231
+#, fuzzy
+#| msgid "generation %s"
+msgid "Generation length"
+msgstr "generationslängd"
+
+#: resources/views/partials/summary.phtml:232
+msgid "Average lifespan"
+msgstr ""
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: resources/views/partials/summary.phtml:233
+#, fuzzy
+#| msgid "Grandchildren"
+msgid "Average children"
+msgstr "Barnbarn"
+
+#: resources/views/print.phtml:28 resources/views/tab.phtml:35
+msgid "Print/PDF"
+msgstr ""
+
+#: resources/views/print.phtml:31
+msgid "Individual"
+msgstr ""
+
+#: resources/views/print.phtml:79 resources/views/tab.phtml:95
+msgid "No family available"
+msgstr "Familj saknas"
+
+#: resources/views/settings.phtml:37
+msgid "Control panel"
+msgstr ""
+
+#: resources/views/settings.phtml:38
+msgid "Enabled"
+msgstr ""
+
+#: resources/views/settings.phtml:39
+msgid "Move down"
+msgstr ""
+
+#: resources/views/settings.phtml:40
+msgid "Move up"
+msgstr ""
+
+#: resources/views/settings.phtml:41
+msgid "no"
+msgstr ""
+
+#: resources/views/settings.phtml:42
+msgid "save"
+msgstr ""
+
+#: resources/views/settings.phtml:43
+msgid "yes"
+msgstr ""
+
+#: resources/views/settings.phtml:57
+msgid "In which sequence should the parts of the extended family be shown?"
+msgstr "I vilken ordning ska släktbanden visas?"
+
+#: resources/views/settings.phtml:59 resources/views/settings.phtml:60
+msgid "Quick selection for family parts"
+msgstr ""
+
+#: resources/views/settings.phtml:63
+msgid "Enable all"
+msgstr ""
+
+#: resources/views/settings.phtml:66
+msgid "Disable all"
+msgstr ""
+
+#: resources/views/settings.phtml:71
+msgid "Enable all in-law family parts"
+msgstr ""
+
+#: resources/views/settings.phtml:74
+msgid "Disable all in-law family parts"
+msgstr ""
+
+#: resources/views/settings.phtml:78 resources/views/settings.phtml:79
+msgid "Degree"
+msgstr ""
+
+#: resources/views/settings.phtml:79
+msgid "unlimited"
+msgstr ""
+
+#: resources/views/settings.phtml:81
+msgid "Enable up to this degree"
+msgstr ""
+
+#: resources/views/settings.phtml:86
+msgid ""
+"The quick selection changes only the checkboxes below. The configuration is "
+"saved when you click \"save\"."
+msgstr ""
+
+#: resources/views/settings.phtml:92
+msgid "Family part (generation relative to proband)"
+msgstr "Familjedel (generation i förhållande till proband)"
+
+#: resources/views/settings.phtml:147
+msgid "Show options to filter the results?"
+msgstr "Visa alternativet filtrera resultat?"
+
+#: resources/views/settings.phtml:148
+msgid ""
+"This allows a user to filter the members of the extended family by gender "
+"and if they are alive or dead."
+msgstr "Möjliggör filtrering utifrån kön och om levande eller död."
+
+#: resources/views/settings.phtml:153
+msgid "Show filter options"
+msgstr "Visa filteralternativ"
+
+#: resources/views/settings.phtml:161
+msgid "Should a summary block be shown?"
+msgstr "Ska sammanfattning visas?"
+
+#: resources/views/settings.phtml:162
+msgid "The summary contains information about the extended family in total."
+msgstr "Sammanfattningen visar en sumering av alla släktband."
+
+#: resources/views/settings.phtml:167
+msgid "Show summary"
+msgstr "Visa sammanfattning"
+
+#: resources/views/settings.phtml:175
+#, fuzzy
+#| msgid "Should a summary block be shown?"
+msgid "Should summary statistics be shown?"
+msgstr "Ska sammanfattning visas?"
+
+#: resources/views/settings.phtml:176
+msgid ""
+"The summary statistics contain additional information about living and "
+"deceased members, gender distribution, and the known date range."
+msgstr ""
+
+#: resources/views/settings.phtml:178
+msgid "This option only has an effect if the summary block is shown."
+msgstr ""
+
+#: resources/views/settings.phtml:181
+msgid "Summary statistics cannot be shown while the summary block is disabled."
+msgstr ""
+
+#: resources/views/settings.phtml:187
+#, fuzzy
+#| msgid "Show summary"
+msgid "Show summary statistics"
+msgstr "Visa sammanfattning"
+
+#: resources/views/settings.phtml:195
+msgid "How should empty parts of extended family be presented?"
+msgstr "Hur ska rutor som saknar innehåll visas?"
+
+#: resources/views/settings.phtml:197
+#, fuzzy
+#| msgid "no, but collect messages about empty blocks at the summary block"
+msgid ""
+"The option to collect messages about empty family parts at the summary block "
+"only has an effect if the summary block is shown."
+msgstr "nej, men summera information om tomma rutor i slutet"
+
+#: resources/views/settings.phtml:200
+msgid ""
+"Empty family parts cannot be collected at the summary block while the "
+"summary block is disabled."
+msgstr ""
+
+#: resources/views/settings.phtml:206
+msgid "Show empty block"
+msgstr "Visa tomma rutor"
+
+#: resources/views/settings.phtml:209
+msgid "yes, always at standard location"
+msgstr "ja, alltid på standardplats"
+
+#: resources/views/settings.phtml:209
+msgid "no, but collect messages about empty blocks at the summary block"
+msgstr "nej, men summera information om tomma rutor i slutet"
+
+#: resources/views/settings.phtml:209
+msgid "never"
+msgstr "aldrig"
+
+#: resources/views/settings.phtml:214
+msgid ""
+"Count the members of the partner chains as members of the extended family?"
+msgstr "Inkludera personer i partnerföljd i släktband ?"
+
+#: resources/views/settings.phtml:216
+msgid ""
+"If you select \"no\", then the additional members in the partner chains will "
+"not be counted to the total number of individuals in the extended family."
+msgstr ""
+"Om du väljer \"Nej\", så inkluderas inte personer i partnerföljd i "
+"släktbandet."
+
+#: resources/views/settings.phtml:217
+msgid ""
+"And these persons and families will be not selected when a user decides to "
+"copy the extended family to the clippings cart."
+msgstr ""
+"Dessa personer och familjer kommer inte heller inkluderas när en användare "
+"kopierar släktbandet till urklippskorgen."
+
+#: resources/views/settings.phtml:218
+msgid ""
+"But even in this case, you can copy these persons and families to the "
+"clippings cart by using a special menu topic of the custom module \"enhanced "
+"clippings cart\": \"add partner chains for an individual\"."
+msgstr ""
+"Men det finns ett tillägg, \"Enhanced Clippings cart\", som möjliggör att ta "
+"med även dessa personer och familjer till urklippskorgen."
+
+#: resources/views/settings.phtml:219
+msgid ""
+"This is only relevant if you have chosen in the above table, that the "
+"partner chains should be shown as a part of the extended family."
+msgstr ""
+"Det här blir bara relevant om man valt att inkludera partnerföljder i "
+"släktbanden, i inställningen här nedan."
+
+#: resources/views/settings.phtml:225
+msgid "Include them"
+msgstr "Inkludera dem"
+
+#: resources/views/settings.phtml:233
+msgid "Show parameters of extended family part?"
+msgstr "Visa parametrar för släktband?"
+
+#: resources/views/settings.phtml:234
+msgid ""
+"Display of additional information for each part of the extended family, such "
+"as the generation shift and the coefficient of relationship, which is a "
+"measure of the degree of consanguinity."
+msgstr ""
+"Visning av ytterligare information för varje släktband, t.ex. "
+"generationsavstånd och släktskapskoefficient i procent."
+
+#: resources/views/settings.phtml:239
+msgid "Show parameters"
+msgstr "Vis parametrar"
+
+#: resources/views/settings.phtml:247
+msgid "Use the compact design?"
+msgstr "Använd kompakt design?"
+
+#: resources/views/settings.phtml:248
+msgid ""
+"The compact design only shows the name and life span for each person. The "
+"enriched design also shows a photo (if this is activated for this tree) as "
+"well as birth and death information."
+msgstr ""
+"Kompakt design visar bara namn och livslängd för varje person. Utökad design "
+"visar också ett foto tillsammans med födelse och död."
+
+#: resources/views/settings.phtml:253
+msgid "Use the compact design"
+msgstr "Använd kompakt design"
+
+#: resources/views/settings.phtml:261
+msgid "Show name of proband as short name or as full name?"
+msgstr "Visa kort eller fullständigt namn på proband?"
+
+#: resources/views/settings.phtml:262
+msgid ""
+"The short name is based on the probands Rufname or nickname. If these are "
+"not available, the first of the given names is used, if one is given. "
+"Otherwise the last name is used."
+msgstr ""
+"Kort namn baseras på probandets tilltalsnamn eller smeknamn. Om dessa "
+"saknas, används första förnamnet om det finns. Annars används efternamnet."
+
+#: resources/views/settings.phtml:267
+msgid "Show short name"
+msgstr "Vis kort namn"
+
+#: resources/views/settings.phtml:275
+msgid "How should place names be shown in event boxes?"
+msgstr ""
+
+#: resources/views/settings.phtml:276
+msgid ""
+"This setting controls whether event places are shown as full place names or "
+"as abbreviated place names."
+msgstr ""
+
+#: resources/views/settings.phtml:281
+msgid "Place name format"
+msgstr ""
+
+#: resources/views/settings.phtml:289
+msgid "Show labels in special situations?"
+msgstr "Visa etiketter i speciella situationer?"
+
+#: resources/views/settings.phtml:290
+msgid ""
+"Labels (or stickers) are used for example for adopted persons or foster "
+"children."
+msgstr "Etiketter används t.ex. för adoptiv- eller fosterbarn."
+
+#: resources/views/settings.phtml:295
+msgid "Show labels"
+msgstr "Visa etiketter"
+
+#: resources/views/settings.phtml:303
+msgid "Show relationship to the proband as mouse-over text?"
+msgstr ""
+
+#: resources/views/settings.phtml:304
+msgid ""
+"This shows the relationship of a person to the proband when the mouse "
+"pointer is over the name."
+msgstr ""
+
+#: resources/views/settings.phtml:309
+#, fuzzy
+#| msgid "no blood relationship"
+msgid "Show relationship"
+msgstr "saknar blodsband"
+
+#: resources/views/settings.phtml:317
+#, fuzzy
+#| msgid "Show a button \"copy to clippings cart\"?"
+msgid "Show a button \"Print/PDF\"?"
+msgstr "Visa knappen \"Kopiera till urklippskorgen\"?"
+
+#: resources/views/settings.phtml:318
+msgid ""
+"This allows a user to open a print-optimized view and save it as a PDF file "
+"from the browser print dialog."
+msgstr ""
+
+#: resources/views/settings.phtml:323 resources/views/settings.phtml:342
+msgid "Show button"
+msgstr "Visa knapp"
+
+#: resources/views/settings.phtml:331
+msgid "Show a button \"copy to clippings cart\"?"
+msgstr "Visa knappen \"Kopiera till urklippskorgen\"?"
+
+#: resources/views/settings.phtml:332
+msgid ""
+"This allows a user to copy all members of the extended family to the "
+"clippings cart."
+msgstr "Den tillåter användaren att kopiera släktbanden till urklippskorgen."
+
+#: resources/views/settings.phtml:354
+msgid "Clippings cart action"
+msgstr ""
+
+#: resources/views/settings.phtml:357
+msgid "huhwt-cce (recommended)"
+msgstr ""
+
+#, php-format
+#~ msgid "Parents %1$s (%2$s) of %3$s"
+#~ msgstr "Föräldrar %1$s (%2$s) till %3$s"
+
+#, fuzzy, php-format
+#~| msgid "Stepparents %1$s (%2$s) of %3$s"
+#~ msgid "Social parents %1$s (%2$s) of %3$s"
+#~ msgstr "Styvförälder %1$s (%2$s) till %3$s"
+
+#, php-format
+#~ msgid "Stepparents %1$s (%2$s) of %3$s"
+#~ msgstr "Styvförälder %1$s (%2$s) till %3$s"
+
+#, php-format
+#~ msgid "Parents %1$s (%2$s) of stepfather %3$s"
+#~ msgstr "Föräldrar %1$s (%2$s) till styvfar %3$s"
+
+#, php-format
+#~ msgid "Parents %1$s (%2$s) of stepmother %3$s"
+#~ msgstr "Föräldrar %1$s (%2$s) till styvmor %3$s"
+
+#, php-format
+#~ msgid "Parents %1$s (%2$s) of stepparent %3$s"
+#~ msgstr "Föräldrar %1$s (%2$s) till styvförälder %3$s"
+
+#, php-format
+#~ msgid "Grandparents %1$s (%2$s) of stepfather %3$s"
+#~ msgstr "far-och morföräldrar %1$s (%2$s) till styvfar %3$s"
+
+#, php-format
+#~ msgid "Grandparents %1$s (%2$s) of stepmother %3$s"
+#~ msgstr "far-och morföräldrar %1$s (%2$s) till styvmor %3$s"
+
+#, php-format
+#~ msgid "Grandparents %1$s (%2$s) of stepparent %3$s"
+#~ msgstr "far-och morföräldrar %1$s (%2$s) till styvförälder %3$s"
+
+#, fuzzy
+#~ msgid "Partner"
+#~ msgstr "Partners"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#~ msgid "don't use this filter"
+#~ msgstr "använd inte detta filter"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#~ msgid "a dead person"
+#~ msgstr "en död person"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#~ msgid "a living person"
+#~ msgstr "en levande person"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#~ msgid "not a person of diverse or unknown gender"
+#~ msgstr "ej okänt kön"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#~ msgid "Siblings of father"
+#~ msgstr "Faders syskon"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#~ msgid "Siblings of mother"
+#~ msgstr "Moders syskon"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#~ msgid "Siblings-in-law of father"
+#~ msgstr "Faders svärsyskon"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#~ msgid "Siblings-in-law of mother"
+#~ msgstr "Moders svärsyskon"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#~ msgid "Father's family (%d)"
+#~ msgstr "Fars familj (%d)"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#~ msgid "Mother's family (%d)"
+#~ msgstr "Mors familj (%d)"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#~ msgid "Father's and Mother's family (%d)"
+#~ msgstr "Fars och mors familj (%d)"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#~ msgid "%s has no great-grandparents recorded."
+#~ msgstr "%s har inga gammelfar- eller gammelmorföräldrar inlagda."
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#~ msgid "%s has no grandparents recorded."
+#~ msgstr "%s har inga far- eller morföräldrar inlagda."
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#~ msgid "%s has no parents recorded."
+#~ msgstr "%s har inga föräldrar inlagda."
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#~ msgid "%s has no parents-in-law recorded."
+#~ msgstr "%s har inga svärföräldrar inlagda."
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#~ msgid "%s has no co-parents-in-law recorded."
+#~ msgstr "%s har inga svärföräldrar till barn inlagda."
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#~ msgid "%s has no partners recorded."
+#~ msgstr "%s har inga partners inlagda."
+
+# Migrated from ExtendedFamilyTranslations.php.old
+#~ msgid ""
+#~ "%1$d female partner in this partner chain recorded (%2$d in total, "
+#~ "including %3$s)."
+#~ msgid_plural ""
+#~ "%1$d female partners in this partner chain recorded (%2$d in total, "
+#~ "including %3$s)."
+#~ msgstr[0] ""
+#~ "%1$d kvinnlig partner finns inlagd i denna partnerföljd (totalt %2$d, "
+#~ "inkl. %3$s)."
+#~ msgstr[1] ""
+#~ "%1$d kvinnliga partners finns inlagda i denna partnerföljd (totalt %2$d, "
+#~ "inkl. %3$s)."
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#~ msgid "%1$d female partner and"
+#~ msgid_plural "%d female partners and"
+#~ msgstr[0] "%1$d kvinnlig partner och"
+#~ msgstr[1] "%1$d kvinnliga partners och"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#~ msgid "%s has no siblings recorded."
+#~ msgstr "%s har inga syskon inlagda."
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#~ msgid "%s has no siblings-in-law recorded."
+#~ msgstr "%s har inga svärsyskon inlagda."
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#~ msgid "%s has no co-siblings-in-law recorded."
+#~ msgstr "%s har inga syskon till svärsyskon inlagda."
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#~ msgid "%s has no children recorded."
+#~ msgstr "%s har inget barn inlagt."
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#~ msgid "%s has no children-in-law recorded."
+#~ msgstr "%s har inget svärbarn inlagt."
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#~ msgid "%2$s has %1$d child-in-law recorded."
+#~ msgid_plural "%2$s has %1$d children-in-law recorded."
+#~ msgstr[0] "%2$s har %1$d svärbarn inlagt."
+#~ msgstr[1] "%2$s har %1$d svärbarn inlagda."
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#~ msgid "%s has no grandchildren recorded."
+#~ msgstr "%s har inga barnbarn inlagda."
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#~ msgid "%s has no grandchildren-in-law recorded."
+#~ msgstr "%s har inga svärbarnbarn inlagda."

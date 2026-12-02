@@ -66,7 +66,7 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\MoreI18N;
                                     <h5><?= I18N::translate('Ex-partner of %s', $linkReferencePerson) ?></h5>
                                 <?php elseif (str_starts_with($group->groupName, 'Siblings and half siblings of')): ?>
                                     <?php $isHalfSibling = $referencePerson instanceof Individual && ExtendedFamilySupport::areHalfSiblings($indi, $referencePerson) ?>
-                                    <?php $siblingLabel = I18N::translate($isHalfSibling ? 'Half siblings' : 'Full siblings') ?>
+                                    <?php $siblingLabel = ($isHalfSibling ? I18N::translate('Half siblings') : I18N::translate('Full siblings')) ?>
                                     <?php $referenceParentLabel = $propName == 'grandaunts_uncles'
                                         ? match ($referencePerson?->sex()) {
                                             'M'     => I18N::translate('Grandfather'),
@@ -92,7 +92,7 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\MoreI18N;
                                     <h5><?= I18N::translate('%1$s %2$s connected with %3$s', $familyStatus, $family->fullName(), $referencePerson instanceof Individual ? $referencePerson->fullName() : '') ?></h5>
                                 <?php elseif (str_starts_with($group->groupName, 'Siblings and half siblings of')): ?>
                                     <?php $isHalfSibling = $referencePerson instanceof Individual && ExtendedFamilySupport::areHalfSiblings($indi, $referencePerson) ?>
-                                    <?php $siblingLabel = I18N::translate($isHalfSibling ? 'Half siblings' : 'Full siblings') ?>
+                                    <?php $siblingLabel = ($isHalfSibling ? I18N::translate('Half siblings') : I18N::translate('Full siblings')) ?>
                                     <?php $referenceParentLabel = $propName == 'grandaunts_uncles'
                                         ? match ($referencePerson?->sex()) {
                                             'M'     => I18N::translate('Grandfather'),

@@ -330,9 +330,9 @@ class Godparents_witnesses extends ExtendedFamilyPart
             return $roleValues[$normalizedRole];
         }
 
-        // Custom roles can be translated by webtrees or another loaded module,
-        // without adding a second role catalogue to this module.
-        return I18N::translate(ucwords(str_replace('_', ' ', $normalizedRole)));
+        // Known roles use the core element labels above. Unknown custom roles
+        // are user data, not extractable module translation keys.
+        return ucwords(str_replace('_', ' ', $normalizedRole));
     }
 
     private function filterAssociatedEntries(array $filterOptions): void

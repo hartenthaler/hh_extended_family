@@ -4,10 +4,12 @@
 ![Downloads](https://img.shields.io/github/downloads/hartenthaler/hh_extended_family/total?label=downloads)
 [![License: GPL v3](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](http://www.gnu.org/licenses/gpl-3.0)
 
-![webtrees major version](https://img.shields.io/badge/webtrees-v2.1.x-green)
+![webtrees major version](https://img.shields.io/badge/webtrees-v2.3.x-green)
 ![webtrees major version](https://img.shields.io/badge/webtrees-v2.2.x-green)
 
 [![Maintainability](https://api.codeclimate.com/v1/badges/0f3951ce4532e3837215/maintainability)](https://codeclimate.com/github/hartenthaler/hh_extended_family/maintainability)
+
+Current module version: **2.2.6.16**.
 
 This [webtrees](https://www.webtrees.net) custom module adds an **Extended family** tab to the individual page.
 It shows the core and extended family of a selected person and lets site administrators decide which relationship groups are visible, in which order they are shown, and how much detail is displayed.
@@ -255,10 +257,19 @@ To update the module, replace the `hh_extended_family` files with the files from
 ## 🌍 Translation
 
 You can help translate this module.
-The translation strings are stored as gettext files in `resources/lang/*.po`.
+The current translation template is `resources/lang/default.pot`. Language-specific
+translations are editable UTF-8 plain-text files in `resources/lang/*.po`.
+You can use Poedit or a text editor such as Notepad. Translate the current
+`msgid` into `msgstr`; `#| msgid` is only a comment showing an earlier text.
+Entries marked `fuzzy` are unconfirmed suggestions: review them and remove the
+`fuzzy` flag only when the translation is correct. Keep placeholders such as
+`%s`, `%d`, and `%1$s` intact.
 
-The German translation in `resources/lang/de.po` is usually the most complete version and can be used as the reference for new translations.
-But there is an prepared default.pot file if you like to start translating from scratch.
+The module loads compiled `*.mo` files only. Maintainers generate these binary
+files with GNU gettext, excluding fuzzy and empty translations so webtrees can
+use its normal fallback. Contributors only need to send the edited PO file.
+See [the translation workflow](docs/translations.md) for synchronization,
+compilation, testing, and the translator handoff.
 
 Updated translations can be contributed by pull request or by e-mail.
 They will be included in a future release of the module.
@@ -269,14 +280,14 @@ There are currently translations for
 * Chinese Simplified and Chinese Traditional by [@olor](https://github.com/olor) (=iyoua)
 * Czech by [@jpretired](https://github.com/jpretired)
 * Dutch by [@TheDutchJewel](https://github.com/TheDutchJewel)
-* French by [@PalmyreSG1](https://github.com/PalmyreSG1), [@fa10175](https://github.com/fa10175), and [@geugeu1](https://github.com/geugeu1)
+* French by [@PalmyreSG1](https://github.com/PalmyreSG1), [Fa10175](https://github.com/fa10175), and [@geugeu1](https://github.com/geugeu1)
 * German by [@Hartenthaler](https://github.com/Hartenthaler)
 * Hindi by [@mrqd9](https://github.com/mrqd9)
 * Norwegian Bokmål by [@eyolf](https://github.com/eyolf)
 * Russian by [@aurbo](https://github.com/aurbo)
 * Slovak by [@ro-la](https://github.com/ro-la)
-* Spanish by [@yako1984](https://github.com/yako1984) and [@bernatbanyuls](https://github.com/bernatbanyuls)
-* Swedish by Simon W
+* Spanish by [@yako1984](https://github.com/yako1984), [@bernatbanyuls](https://github.com/bernatbanyuls), and [Pedro Flores](https://github.com/PedroFlores199)
+* Swedish by Simon Wahlstedt
 * Ukrainian by [@z-yurets](https://github.com/z-yurets)
 * Vietnamese by [@ngohuuthuan](https://github.com/ngohuuthuan)
 

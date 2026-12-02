@@ -807,7 +807,7 @@ class ExtendedFamilySupport
             'octuplet'  => I18N::translate('Octuplet'),
             'nonuplet'  => I18N::translate('Nonuplet'),
             'decuplet'  => I18N::translate('Decuplet'),
-            default     => I18N::translate($rela),
+            default     => $rela,
         };
     }
 
@@ -885,7 +885,7 @@ class ExtendedFamilySupport
             self::FAM_STATUS_MARRIAGE    => I18N::translate('Marriage'),
             self::FAM_STATUS_FIANCEE     => I18N::translate('Fiancée'),
             self::FAM_STATUS_PARTNERSHIP => I18N::translate('Partnership'),
-            default                      => I18N::translate($familyStatus),
+            default                      => $familyStatus,
         };
     }
 
@@ -902,7 +902,7 @@ class ExtendedFamilySupport
             self::FAM_STATUS_MARRIAGE    => I18N::translate('married partner'),
             self::FAM_STATUS_FIANCEE     => I18N::translate('engaged partner'),
             self::FAM_STATUS_PARTNERSHIP => I18N::translate('partner'),
-            default                      => I18N::translate($familyStatus),
+            default                      => $familyStatus,
         };
     }
 
@@ -986,9 +986,9 @@ class ExtendedFamilySupport
         $isHalfSibling = $referenceSibling instanceof Individual && self::areHalfSiblings($sibling, $referenceSibling);
 
         return match ($sibling->sex()) {
-            'M'     => I18N::translate($isHalfSibling ? 'Half-brother' : 'Brother'),
-            'F'     => I18N::translate($isHalfSibling ? 'Half-sister' : 'Sister'),
-            default => I18N::translate($isHalfSibling ? 'Half-sibling' : 'Sibling'),
+            'M'     => ($isHalfSibling ? I18N::translate('Half-brother') : I18N::translate('Brother')),
+            'F'     => ($isHalfSibling ? I18N::translate('Half-sister') : I18N::translate('Sister')),
+            default => ($isHalfSibling ? I18N::translate('Half-sibling') : I18N::translate('Sibling')),
         };
     }
 
@@ -1077,7 +1077,7 @@ class ExtendedFamilySupport
             'great_grandchildren'     => I18N::translate('Great-grandchildren'),
             'grandchildren_in_law'    => I18N::translate('Grandchildren-in-law'),
             'great_grandchild_in_law' => I18N::translate('Great-grandchildren-in-law'),
-            default                   => I18N::translate($type),
+            default                   => $type,
         };
     }
 
@@ -1117,7 +1117,7 @@ class ExtendedFamilySupport
             'great_grandchildren'     => I18N::translateContext('Family part name in sentence', 'great-grandchildren'),
             'grandchildren_in_law'    => I18N::translateContext('Family part name in sentence', 'grandchildren-in-law'),
             'great_grandchild_in_law' => I18N::translateContext('Family part name in sentence', 'great-grandchildren-in-law'),
-            default                   => I18N::translate($type),
+            default                   => $type,
         };
     }
 
@@ -1142,7 +1142,7 @@ class ExtendedFamilySupport
             Children::GROUP_CHILDREN_BIO                                      => I18N::translate('Biological children'),
             Grandchildren::GROUP_GRANDCHILDREN_BIO                            => I18N::translate('Biological grandchildren'),
             Great_grandchildren::GROUP_GREATGRANDCHILDREN_BIOLOGICAL          => I18N::translate('Biological great-grandchildren'),
-            default                                                           => I18N::translate($comment),
+            default                                                           => $comment,
         };
     }
 
@@ -1272,7 +1272,7 @@ class ExtendedFamilySupport
             Great_grandchild_in_law::GROUP_GREATGRANDCHILDRENINLAW_STEP => I18N::translate('Partners of stepchildren of grandchildren'),
             Great_grandchild_in_law::GROUP_GREATGRANDCHILDRENINLAW_STEP_SOCIAL => I18N::translate('Partners of stepchildren of social grandchildren'),
             Great_grandchild_in_law::GROUP_GREATGRANDCHILDRENINLAW_STEP_STEP => I18N::translate('Partners of stepchildren of stepgrandchildren'),
-            default                                             => I18N::translate($groupName),
+            default                                             => $groupName,
         };
     }
 

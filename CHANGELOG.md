@@ -5,6 +5,22 @@ The section **After the latest release / Nach dem letzten Release** is a working
 It should be reviewed and converted into meaningful GitHub release notes before publishing a new release.
 User-visible translation updates must be mentioned in both the changelog and the release notes; purely internal catalog maintenance may be summarized briefly.
 
+## After the latest release / Nach dem letzten Release
+
+No unreleased changes.
+
+## 2.2.6.16 - 2026-12-02
+
+- Made module translation messages directly discoverable by Poedit/xgettext, including summary plural pairs and dynamically selected labels. Added a coding rule and automated extraction check to prevent regressions.
+- Load compiled MO catalogs exclusively under webtrees 2.2 and 2.3 so unconfirmed fuzzy suggestions cannot appear as incorrect translations. Missing translations use the normal fallback.
+- Regenerated the translation template from current sources, including directly extractable summary calls, synchronized all 15 language catalogs without new fuzzy matching, and rebuilt their MO files (#329). Previous catalog contents remain available in the translation archive.
+- Added contributor instructions for editing PO files and a repeatable synchronization and translation-loader test workflow.
+
+- Updated French translations; thanks to Fa10175.
+- Included updated Dutch translations by TheDutchJewel (#334) and Spanish translations by Pedro Flores (#336); the French update by Fa10175 is included via #338.
+- Confirmed successful manual testing of all 15 translation languages on the maintainer’s test server. Automated loader checks passed with the original webtrees 2.2 and 2.3 parsers.
+- Thanked all translators and invited further contributions to complete missing translations and review unconfirmed suggestions.
+
 ## 2.2.6.15 - 2026-09-28
 
 - Added an administrator-controlled birth-date fallback in person boxes: when no dated `BIRT` event exists, a dated `CHR` or `BAPM` event can be shown, with configurable priority and a distinct visual marker.
@@ -19,10 +35,6 @@ User-visible translation updates must be mentioned in both the changelog and the
 - Updated Dutch translations; thanks to TheDutchJewel.
 - Added an optional family part for former partners of biological, step, and social/adoptive parents. Biological/social partnerships must end before the proband's birth; step-parent partnerships are compared with the beginning of the parent role. Relaxed/symmetrical step-parent mode also includes one additional partner level.
 - Clarified the ex-partner summary wording and kept Degree labels anchored in the upper-right corner of enriched person boxes.
-
-## After the latest release / Nach dem letzten Release
-
-- Updated French translations; thanks to Fa10175.
 
 ## 2.2.6.14 - 2026-07-13
 

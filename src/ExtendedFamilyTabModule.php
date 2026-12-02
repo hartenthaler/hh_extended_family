@@ -113,7 +113,7 @@ class ExtendedFamilyTabModule extends AbstractModule
     public const CUSTOM_WEBSITE     = 'https://github.com/' . self::GITHUB_REPO . '/';
 
     // Custom module version
-    public const CUSTOM_VERSION     = '2.2.6.15';
+    public const CUSTOM_VERSION     = '2.2.6.16';
 
     // URL to the latest version of the custom module
     public const CUSTOM_LAST        = 'https://github.com/' . self::CUSTOM_GITHUB_USER . '/' .
@@ -1479,21 +1479,18 @@ class ExtendedFamilyTabModule extends AbstractModule
         }
 
         $languageFolder = dirname(__DIR__) . DIRECTORY_SEPARATOR . 'resources' . DIRECTORY_SEPARATOR . 'lang' . DIRECTORY_SEPARATOR;
-        $poFile = $languageFolder . $languageFile . '.po';
         $moFile = $languageFolder . $languageFile . '.mo';
 
         $translationClass = 'Fisharebest\\Webtrees\\I18N\\Translation';
 
         if (class_exists($translationClass)) {
-            $filename = is_file($poFile) ? $poFile : (is_file($moFile) ? $moFile : null);
+            $filename = is_file($moFile) ? $moFile : null;
 
             if ($filename !== null) {
                 $stream = fopen($filename, 'rb');
 
                 if ($stream !== false) {
-                    $translation = str_ends_with($filename, '.po')
-                        ? $translationClass::fromPoStream($stream)
-                        : $translationClass::fromMoStream($stream);
+                    $translation = $translationClass::fromMoStream($stream);
                     fclose($stream);
 
                     return $translation->toArray();
@@ -1504,10 +1501,6 @@ class ExtendedFamilyTabModule extends AbstractModule
         $legacyTranslationClass = 'Fisharebest\\Localization\\Translation';
 
         if (class_exists($legacyTranslationClass)) {
-            if (is_file($poFile)) {
-                return (new $legacyTranslationClass($poFile))->asArray();
-            }
-
             if (is_file($moFile)) {
                 return (new $legacyTranslationClass($moFile))->asArray();
             }
