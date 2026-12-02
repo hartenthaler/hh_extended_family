@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 "X-Poedit-Basepath: ../..\n"
 "X-Poedit-KeywordsList: translate;noop;plural:1,2;translateContext:1c,2\n"
 "X-Poedit-SearchPath-0: .\n"
@@ -290,7 +290,7 @@ msgstr "(extra leden van de partnerketens worden niet meegeteld)"
 
 #: resources/views/partials/family-part-renderers/partner-chains.phtml:26
 msgid "partner chains"
-msgstr ""
+msgstr "partnerketens"
 
 #: resources/views/partials/family-part-renderers/partners.phtml:16
 msgid "Partner of"
@@ -1055,23 +1055,23 @@ msgstr "Gerelateerde persoon"
 
 #: src/Factory/ExtendedFamilyParts/Partner_chains.php:303
 msgid "a dead person"
-msgstr ""
+msgstr "een overleden persoon"
 
 #: src/Factory/ExtendedFamilyParts/Partner_chains.php:304
 msgid "a living person"
-msgstr ""
+msgstr "een levend persoon"
 
 #: src/Factory/ExtendedFamilyParts/Partner_chains.php:305
 msgid "not a male person"
-msgstr ""
+msgstr "geen man"
 
 #: src/Factory/ExtendedFamilyParts/Partner_chains.php:306
 msgid "not a female person"
-msgstr ""
+msgstr "geen vrouw"
 
 #: src/Factory/ExtendedFamilyParts/Partner_chains.php:307
 msgid "not a person of diverse or unknown gender"
-msgstr ""
+msgstr "geen persoon van divers of onbekend geslacht"
 
 #: src/Factory/ExtendedFamilyParts/Partners.php:176
 msgid "Levirate"
@@ -1101,7 +1101,7 @@ msgstr "Doopdatum getoond als geboortedatum"
 #: src/Factory/Objects/ExtendedFamilySupport.php:588
 #: src/Factory/Objects/ExtendedFamilySupport.php:591
 msgid "…"
-msgstr ""
+msgstr "…"
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:598
 #, php-format
