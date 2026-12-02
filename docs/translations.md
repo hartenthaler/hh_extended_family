@@ -74,11 +74,3 @@ plurals, missing-MO behavior, aliases, and all real catalogs. Catalog hashes
 printed by both runs should match. These are loader checks, not browser tests.
 
 Run the standard module validation and `git diff --check` as well.
-
-## Swedish handoff
-
-Supply the synchronized `resources/lang/sv.po` to Simon Wahlstedt together with
-the translator instructions above. For a simpler text-editor copy, remove
-previous-source comments with `msgattrib --clear-previous` while preserving
-fuzzy flags and suggestions. Never remove fuzzy flags automatically. The
-maintainer compiles and validates Simon's returned PO before distribution.
