@@ -428,7 +428,8 @@
     margin: 0px 0px 0px 0px;
 }
 
-/* Keep Degree labels in the upper-right corner of the enriched person box. */
+/* Anchor Degree labels only at the inline end (right in LTR, left in RTL).
+ * Combining a physical right offset with this logical offset stretches RTL labels. */
 #hh_extended_family_content .wt-chart-box-m,
 #hh_extended_family_content .wt-chart-box-f,
 #hh_extended_family_content .wt-chart-box-u {
@@ -442,7 +443,6 @@
     inset-inline-end: 5px;
     margin: 0;
     position: absolute;
-    right: 5px;
     top: 5px;
 }
 
