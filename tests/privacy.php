@@ -30,6 +30,7 @@ require __DIR__ . '/../src/ExtendedFamilyTabModule.php';
 Registry::container(new Container());
 Registry::cache(new Fisharebest\Webtrees\Factories\CacheFactory());
 Registry::elementFactory(new Fisharebest\Webtrees\Factories\ElementFactory());
+Registry::calendarDateFactory(new Fisharebest\Webtrees\Factories\CalendarDateFactory());
 Registry::container()->set(UserService::class, (new ReflectionClass(UserService::class))->newInstanceWithoutConstructor());
 $moduleCollection = (new ReflectionMethod(Fisharebest\Webtrees\Services\ModuleService::class, 'all'))->getReturnType()->getName();
 Registry::cache()->array()->remember('all-modules', static fn () => new $moduleCollection([new Fisharebest\Webtrees\Module\LanguageEnglishUnitedStates()]));
@@ -269,4 +270,39 @@ $entry = (object) ['family' => $family, 'familyStatus' => 'Partnership', 'refere
 $html = $render('partials/family-part-renderers/grouped-headings/family-reference.phtml', ['entry' => $entry, 'group' => (object) ['groupName' => 'Parents of stepparents'], 'propName' => 'grandparents', 'indi' => $public, 'prev_id' => '', 'prev_id1' => '', 'i' => 1]);
 $check(!str_contains($html, 'Restricted') && !str_contains($html, 'name-bearing-slug'), 'Actual family-heading template redacts names and URLs');
 $check(str_contains($html, 'Visible') && str_contains($html, 'Private'), 'Actual family heading retains public spouse and redaction');
-echo $checks . " privacy checks passed\n";
+// Children-in-law headings belong to each family connection, never to the
+// visibility-dependent person box. Both tab and print use these same partials.
+$marriage = $records['F343M'] = new PrivacyFamily('F343M', "0 @F343M@ FAM\n1 HUSB @IPUBLIC@\n1 MARR", null, $tree);
+$divorce = $records['F343D'] = new PrivacyFamily('F343D', "0 @F343D@ FAM\n1 HUSB @IPUBLIC@\n1 DIV", null, $tree);
+$unknown = $records['F343U'] = new PrivacyFamily('F343U', "0 @F343U@ FAM\n1 HUSB @IPUBLIC@", null, $tree);
+$restrictedType = $records['F343R'] = new PrivacyFamily('F343R', "0 @F343R@ FAM\n1 HUSB @IPUBLIC@\n1 MARR\n2 RESN confidential", null, $tree);
+$renderHeadings = static function (array $families, Individual $child) use ($public): string {
+    $coreLabels = Privacy::coreRelationshipLabels();
+    $group = (object) ['groupName' => 'Partners of biological children'];
+    $prev_id = -1;
+    ob_start();
+    foreach ($families as $family) {
+        $entry = (object) ['family' => $family, 'familyStatus' => 'Partnership', 'referencePersons' => [1 => $child], 'individual' => $public];
+        require __DIR__ . '/../resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml';
+    }
+    return ob_get_clean();
+};
+$headings = $renderHeadings([$marriage, $marriage, $divorce], $public);
+$check(substr_count($headings, '<h5>') === 2, 'Multiple partnerships get distinct headings; same family not repeated');
+$check(str_contains($headings, 'Marriage') && str_contains($headings, 'Ex-marriage'), 'Family types appear in the associated headings');
+$unknownHeading = $renderHeadings([$unknown], $public);
+$check(!str_contains($unknownHeading, 'Partnership') && !str_contains($unknownHeading, ' — '), 'Missing type is not interpreted as an unmarried partnership');
+$check(!str_contains($renderHeadings([$restrictedType], $public), 'Marriage'), 'Confidential family type omitted from heading');
+$marriage->visible = false;
+$check(!str_contains($renderHeadings([$marriage], $public), 'Marriage'), 'Private family supplies no type');
+$tree->role = 'admin';
+$check(str_contains($renderHeadings([$restrictedType], $public), 'Marriage'), 'Manager can see authorized family type');
+$tree->role = 'none';
+$marriage->visible = true;
+$check(!str_contains($renderHeadings([$marriage], $hiddenName), 'Restricted'), 'Heading continues to redact restricted child name');
+$boxVariables = ['indi' => $hidden, 'i' => 1, 'entry' => (object) ['familyStatus' => 'Marriage'], 'extfam_obj' => (object) ['config' => (object) ['showLabels' => true]]];
+$privateBox = $render('partials/person-box.phtml', $boxVariables + ['propName' => 'children_in_law']);
+$otherBox = $render('partials/person-box.phtml', $boxVariables + ['propName' => 'siblings']);
+$check($privateBox === $otherBox, 'Private children-in-law use the standard person box');
+$check(!str_contains($privateBox, 'hh_extended_family_label_box'), 'Private children-in-law have no relationship-type badge');
+echo $checks . " privacy and family-heading checks passed\n";

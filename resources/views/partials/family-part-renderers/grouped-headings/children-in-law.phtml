@@ -4,49 +4,44 @@ use Fisharebest\Webtrees\Family;
 use Fisharebest\Webtrees\I18N;
 use Fisharebest\Webtrees\Individual;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\Grandchildren;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\Nephews_and_nieces;
 
 /**
  * @var object $coreLabels
+ * @var object $entry
  * @var object $group
- * @var int    $i
- * @var int    $key
- * @var string $prev_id
+ * @var string|int $prev_id
  */
 
-?>
+$referencePerson = $entry->referencePersons[1] ?? null;
+$family = $entry->family ?? null;
+if (!$referencePerson instanceof Individual) {
+    return;
+}
 
-                        <?php $referencePerson = $entry->referencePersons[1] ?? null ?>
-                        <?php if ($referencePerson instanceof Individual && $referencePerson->xref() != $prev_id): ?>
-                            <?php $prev_id = $referencePerson->xref(); $i = 1; ?>
-                            <?php if ($referencePerson->canShow()): ?>
-                                <?php if ($group->groupName == 'Partners of biological children'): ?>
-                                    <?php if ($referencePerson->sex() == 'M'): ?>
-                                        <h5><?= $coreLabels->son ?><?= '&nbsp;' . ExtendedFamilySupport::recordLink($referencePerson) ?></h5>
-                                    <?php elseif ($referencePerson->sex() == 'F'): ?>
-                                        <h5><?= $coreLabels->daughter ?><?= '&nbsp;' . ExtendedFamilySupport::recordLink($referencePerson) ?></h5>
-                                    <?php else: ?>
-                                        <h5><?= $coreLabels->child ?><?= '&nbsp;' . ExtendedFamilySupport::recordLink($referencePerson) ?></h5>
-                                    <?php endif ?>
-                                <?php elseif ($group->groupName == 'Partners of social children'): ?>
-                                    <h5><?= I18N::translate('Social child') ?><?= '&nbsp;' . ExtendedFamilySupport::recordLink($referencePerson) ?></h5>
-                                <?php elseif ($group->groupName == 'Partners of stepchildren'): ?>
-                                    <?php if ($referencePerson->sex() == 'M'): ?>
-                                        <h5><?= I18N::translate('Stepson') ?><?= '&nbsp;' . ExtendedFamilySupport::recordLink($referencePerson) ?></h5>
-                                    <?php elseif ($referencePerson->sex() == 'F'): ?>
-                                        <h5><?= I18N::translate('Stepdaughter') ?><?= '&nbsp;' . ExtendedFamilySupport::recordLink($referencePerson) ?></h5>
-                                    <?php else: ?>
-                                        <h5><?= I18N::translate('Stepchild') ?><?= '&nbsp;' . ExtendedFamilySupport::recordLink($referencePerson) ?></h5>
-                                    <?php endif ?>
-                                <?php endif ?>
-                            <?php else: ?>
-                                <?php if ($group->groupName == 'Partners of biological children'): ?>
-                                    <h5><?= $coreLabels->child ?>&nbsp;<?= ExtendedFamilySupport::recordName($referencePerson) ?></h5>
-                                <?php elseif ($group->groupName == 'Partners of social children'): ?>
-                                    <h5><?= I18N::translate('Social child')?>&nbsp;<?= ExtendedFamilySupport::recordName($referencePerson) ?></h5>
-                                <?php elseif ($group->groupName == 'Partners of stepchildren'): ?>
-                                    <h5><?= I18N::translate('Stepchild')?>&nbsp;<?= ExtendedFamilySupport::recordName($referencePerson) ?></h5>
-                                <?php endif ?>
-                            <?php endif ?>
-                        <?php endif ?>
+// Keep each partnership attached to its own heading, even when one child has
+// several partners. Entry-level status fallbacks do not establish a family type.
+$headingId = $referencePerson->xref() . ':' . ($family instanceof Family ? $family->xref() : '');
+if ($headingId === $prev_id) {
+    return;
+}
+$prev_id = $headingId;
+$i = 1;
+$sex = $referencePerson->canShow() ? $referencePerson->sex() : '';
+$sex = $sex instanceof \BackedEnum ? $sex->value : $sex;
+$childLabel = match ($group->groupName) {
+    'Partners of biological children' => match ($sex) {
+        'M' => $coreLabels->son,
+        'F' => $coreLabels->daughter,
+        default => $coreLabels->child,
+    },
+    'Partners of social children' => I18N::translate('Social child'),
+    'Partners of stepchildren' => match ($sex) {
+        'M' => I18N::translate('Stepson'),
+        'F' => I18N::translate('Stepdaughter'),
+        default => I18N::translate('Stepchild'),
+    },
+    default => $coreLabels->child,
+};
+$familyStatus = $family instanceof Family ? ExtendedFamilySupport::findFamilyStatus($family, '') : '';
+?>
+<h5><?= $childLabel ?>&nbsp;<?= ExtendedFamilySupport::recordLink($referencePerson) ?><?php if ($familyStatus !== ''): ?> — <?= ExtendedFamilySupport::translateFamilyStatus($familyStatus) ?><?php endif ?></h5>

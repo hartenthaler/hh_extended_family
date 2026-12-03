@@ -16,8 +16,10 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
  * @var string $propName
  */
 
+$sex = $indi->sex();
+$sex = $sex instanceof \BackedEnum ? $sex->value : $sex;
 ?>
-<div class="wt-chart-box-<?= strtolower($indi->sex()) ?>">
+<div class="wt-chart-box-<?= strtolower($sex) ?>">
     <?php if ($indi->canShow()): ?>
         <?php if ($extfam_obj->config->showThumbnail): ?>
             <div class="wt-chart-box-thumbnail float-start mr-1" style="--hh-thumbnail-width: <?= $extfam_obj->config->sizeThumbnailW ?>px; --hh-thumbnail-height: <?= $extfam_obj->config->sizeThumbnailH ?>px;"><?= $indi->displayImage($extfam_obj->config->sizeThumbnailW, $extfam_obj->config->sizeThumbnailH, 'crop', ['class' => 'wt-chart-box-thumbnail']) ?></div>
@@ -28,9 +30,6 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
         <?php include __DIR__ . '/person-box-details.phtml'; ?>
     <?php else: ?>
         <span class="hh_extended_family_counter"><?= $i ?></span>
-        <?php if ($propName === 'children_in_law'): ?>
-            <span class="hh_extended_family_label_box"><?= ExtendedFamilySupport::translateFamilyStatusAsPartner($entry->familyStatus) ?></span>&nbsp;
-        <?php endif ?>
         <span class="hh_extended_family_name"><?= ExtendedFamilySupport::individualName($indi) ?></span>
     <?php endif ?>
 </div>

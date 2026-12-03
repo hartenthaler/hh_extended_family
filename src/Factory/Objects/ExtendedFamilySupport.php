@@ -917,7 +917,7 @@ class ExtendedFamilySupport
     * @param Family $family
     * @return string
     */
-    public static function findFamilyStatus(Family $family): string
+    public static function findFamilyStatus(Family $family, string $defaultStatus = self::FAM_STATUS_PARTNERSHIP): string
     {
         $event = $family->facts(['ANUL', 'DIV', 'ENGA', 'MARR'], true)->last();
         if ($event instanceof Fact) {
@@ -931,7 +931,7 @@ class ExtendedFamilySupport
                     return self::FAM_STATUS_FIANCEE;
             }
         }
-        return self::FAM_STATUS_PARTNERSHIP;                       // default if there is no family status tag
+        return $defaultStatus;
     }
 
     /**
