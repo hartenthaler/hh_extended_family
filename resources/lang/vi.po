@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-03 01:20+0100\n"
+"POT-Creation-Date: 2026-12-03 07:42+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Hermann Hartenthaler <hermann@hartenthaler.de>\n"
 "Language-Team: \n"
@@ -107,23 +107,21 @@ msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:33
-#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:47
+#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:37
 #, fuzzy
 #| msgid "Biological children"
 msgid "Social child"
 msgstr "Con"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:36
+#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:39
 msgid "Stepson"
 msgstr "Con trai riêng"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:38
+#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:40
 msgid "Stepdaughter"
 msgstr "Con gái riêng"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:40
-#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:49
+#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:41
 msgid "Stepchild"
 msgstr "Con riêng"
 
@@ -197,7 +195,7 @@ msgstr ""
 # Migrated from ExtendedFamilyTranslations.php.old
 #: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:69
 #: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:95
-#: src/Factory/Objects/ExtendedFamilySupport.php:1301
+#: src/Factory/Objects/ExtendedFamilySupport.php:1302
 msgid "Full siblings"
 msgstr "Anh chị em ruột"
 
@@ -205,7 +203,7 @@ msgstr "Anh chị em ruột"
 # Migrated from ExtendedFamilyTranslations.php.old
 #: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:69
 #: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:95
-#: src/Factory/Objects/ExtendedFamilySupport.php:1302
+#: src/Factory/Objects/ExtendedFamilySupport.php:1303
 msgid "Half siblings"
 msgstr "Anh chị em cùng cha khác mẹ/cùng mẹ khác cha"
 
@@ -1583,8 +1581,9 @@ msgstr ""
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
 #: src/Factory/Objects/ExtendedFamilySupport.php:1216
+#: src/Factory/Objects/ExtendedFamilySupport.php:1280
 msgid "Biological parents"
-msgstr "Bố mẹ"
+msgstr "Cha mẹ ruột"
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1217
 msgid "Biological full siblings"
@@ -1605,8 +1604,9 @@ msgstr ""
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
 #: src/Factory/Objects/ExtendedFamilySupport.php:1221
+#: src/Factory/Objects/ExtendedFamilySupport.php:1310
 msgid "Biological children"
-msgstr "Con"
+msgstr "Con ruột"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
@@ -1615,7 +1615,7 @@ msgid "Biological grandchildren"
 msgstr "Cháu"
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1223
-#: src/Factory/Objects/ExtendedFamilySupport.php:1339
+#: src/Factory/Objects/ExtendedFamilySupport.php:1341
 msgid "Biological great-grandchildren"
 msgstr "Biological great-grandchildren"
 
@@ -1929,7 +1929,7 @@ msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1280
+#: src/Factory/Objects/ExtendedFamilySupport.php:1281
 #, fuzzy
 #| msgid "Biological parents"
 msgid "Social parents"
@@ -1937,23 +1937,23 @@ msgstr "Bố mẹ"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1281
+#: src/Factory/Objects/ExtendedFamilySupport.php:1282
 msgid "Stepparents"
 msgstr "Bố/Mẹ kế"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1282
+#: src/Factory/Objects/ExtendedFamilySupport.php:1283
 msgid "Ex-partners of biological parents"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1283
+#: src/Factory/Objects/ExtendedFamilySupport.php:1284
 msgid "Ex-partners of stepparents"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1284
+#: src/Factory/Objects/ExtendedFamilySupport.php:1285
 msgid "Ex-partners of social parents"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1285
+#: src/Factory/Objects/ExtendedFamilySupport.php:1286
 #, fuzzy
 #| msgid "Full siblings of biological parents"
 msgid "Siblings and half siblings of biological parents"
@@ -1961,7 +1961,7 @@ msgstr "Full siblings of biological parents"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1286
+#: src/Factory/Objects/ExtendedFamilySupport.php:1287
 #, fuzzy
 #| msgid "Children of half siblings of parent"
 msgid "Siblings and half siblings of social parents"
@@ -1969,19 +1969,19 @@ msgstr "Anh chị em cùng cha mẹ"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1287
+#: src/Factory/Objects/ExtendedFamilySupport.php:1288
 #, fuzzy
 #| msgid "Children of half siblings of parent"
 msgid "Siblings and half siblings of stepparents"
 msgstr "Anh chị em cùng cha mẹ"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1288
+#: src/Factory/Objects/ExtendedFamilySupport.php:1289
 #, fuzzy
 #| msgid "Children of full siblings of biological parents"
 msgid "Partners of siblings and half siblings of biological parents"
 msgstr "Children of full siblings of biological parents"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1289
+#: src/Factory/Objects/ExtendedFamilySupport.php:1290
 #, fuzzy
 #| msgid "Children of full siblings of biological parents"
 msgid "Partners of siblings and half siblings of social parents"
@@ -1989,7 +1989,7 @@ msgstr "Children of full siblings of biological parents"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1290
+#: src/Factory/Objects/ExtendedFamilySupport.php:1291
 #, fuzzy
 #| msgid "Children of half siblings of parent"
 msgid "Partners of siblings and half siblings of stepparents"
@@ -1997,41 +1997,41 @@ msgstr "Anh chị em cùng cha mẹ"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1291
+#: src/Factory/Objects/ExtendedFamilySupport.php:1292
 msgid "Children of full siblings of father"
 msgstr "Anh chị em cùng cha"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1292
+#: src/Factory/Objects/ExtendedFamilySupport.php:1293
 msgid "Children of full siblings of mother"
 msgstr "Anh chị em cụng mẹ"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1293
+#: src/Factory/Objects/ExtendedFamilySupport.php:1294
 msgid "Children of full siblings of parent"
 msgstr "Anh chị em cùng cha mẹ"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1294
+#: src/Factory/Objects/ExtendedFamilySupport.php:1295
 msgid "Children of half siblings of father"
 msgstr "Anh chị em cùng cha khác mẹ"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1295
+#: src/Factory/Objects/ExtendedFamilySupport.php:1296
 msgid "Children of half siblings of mother"
 msgstr "Anh chị em cùng mẹ khác cha"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1296
+#: src/Factory/Objects/ExtendedFamilySupport.php:1297
 msgid "Children of half siblings of parent"
 msgstr "Anh chị em cùng cha mẹ"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1297
+#: src/Factory/Objects/ExtendedFamilySupport.php:1298
 #, fuzzy
 #| msgid "Children of full siblings of biological parents"
 msgid "Children of full siblings of social parents"
@@ -2039,7 +2039,7 @@ msgstr "Children of full siblings of biological parents"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1298
+#: src/Factory/Objects/ExtendedFamilySupport.php:1299
 #, fuzzy
 #| msgid "Children of half siblings of parent"
 msgid "Children of half siblings of social parents"
@@ -2047,7 +2047,7 @@ msgstr "Anh chị em cùng cha mẹ"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1299
+#: src/Factory/Objects/ExtendedFamilySupport.php:1300
 #, fuzzy
 #| msgid "Children of full siblings of parent"
 msgid "Children of full siblings of stepparents"
@@ -2055,7 +2055,7 @@ msgstr "Anh chị em cùng cha mẹ"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1300
+#: src/Factory/Objects/ExtendedFamilySupport.php:1301
 #, fuzzy
 #| msgid "Children of half siblings of parent"
 msgid "Children of half siblings of stepparents"
@@ -2063,7 +2063,7 @@ msgstr "Anh chị em cùng cha mẹ"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1303
+#: src/Factory/Objects/ExtendedFamilySupport.php:1304
 #, fuzzy
 #| msgid "Half siblings"
 msgid "Social siblings"
@@ -2071,24 +2071,24 @@ msgstr "Anh chị em cùng cha khác mẹ/cùng mẹ khác cha"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1304
+#: src/Factory/Objects/ExtendedFamilySupport.php:1305
 msgid "Stepsiblings"
 msgstr "Anh chị em kế"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1305
+#: src/Factory/Objects/ExtendedFamilySupport.php:1306
 msgid "Siblings of partners"
 msgstr "Anh, chị, em ruột của chồng (vợ)"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1306
+#: src/Factory/Objects/ExtendedFamilySupport.php:1307
 msgid "Partners of siblings"
 msgstr "Vợ/chồng của anh chị em"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1307
+#: src/Factory/Objects/ExtendedFamilySupport.php:1308
 #, fuzzy
 #| msgid "Siblings-in-law"
 msgid "Siblings of siblings-in-law"
@@ -2096,7 +2096,7 @@ msgstr "Anh em rể và chị em dâu"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1308
+#: src/Factory/Objects/ExtendedFamilySupport.php:1309
 #, fuzzy
 #| msgid "Partners of siblings"
 msgid "Partners of siblings-in-law"
@@ -2104,7 +2104,7 @@ msgstr "Vợ/chồng của anh chị em"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1309
+#: src/Factory/Objects/ExtendedFamilySupport.php:1311
 #, fuzzy
 #| msgid "Biological children"
 msgid "Social children"
@@ -2112,19 +2112,19 @@ msgstr "Con"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1310
+#: src/Factory/Objects/ExtendedFamilySupport.php:1312
 msgid "Stepchildren"
 msgstr "Con ghẻ"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1311
+#: src/Factory/Objects/ExtendedFamilySupport.php:1313
 msgid "Partners of biological children"
 msgstr "Bạn đời của con ruột"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1312
+#: src/Factory/Objects/ExtendedFamilySupport.php:1314
 #, fuzzy
 #| msgid "Partners of biological children"
 msgid "Partners of social children"
@@ -2132,81 +2132,81 @@ msgstr "Bạn đời của con ruột"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1313
+#: src/Factory/Objects/ExtendedFamilySupport.php:1315
 msgid "Partners of stepchildren"
 msgstr "Bạn đời của con riêng"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1314
+#: src/Factory/Objects/ExtendedFamilySupport.php:1316
 msgid "Parents-in-law of biological children"
 msgstr "Bố mẹ chồng của con đẻ"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1315
+#: src/Factory/Objects/ExtendedFamilySupport.php:1317
 msgid "Parents-in-law of stepchildren"
 msgstr "Bố mẹ chồng của con ghẻ"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1316
+#: src/Factory/Objects/ExtendedFamilySupport.php:1318
 msgid "Children of siblings"
 msgstr "Con của anh chị em ruột"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1317
+#: src/Factory/Objects/ExtendedFamilySupport.php:1319
 msgid "Siblings' stepchildren"
 msgstr "Anh chị em là con riêng"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1318
+#: src/Factory/Objects/ExtendedFamilySupport.php:1320
 msgid "Children of siblings of partners"
 msgstr "Con của anh, chị, em ruột của chồng/vợ"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1319
+#: src/Factory/Objects/ExtendedFamilySupport.php:1321
 msgid "Children of nephews and nieces"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1320
+#: src/Factory/Objects/ExtendedFamilySupport.php:1322
 msgid "Social children of nephews and nieces"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1321
+#: src/Factory/Objects/ExtendedFamilySupport.php:1323
 msgid "Stepchildren of nephews and nieces"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1322
+#: src/Factory/Objects/ExtendedFamilySupport.php:1324
 msgid "Children of nephews and nieces from the sibling line"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1323
+#: src/Factory/Objects/ExtendedFamilySupport.php:1325
 msgid "Social children of nephews and nieces from the sibling line"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1324
+#: src/Factory/Objects/ExtendedFamilySupport.php:1326
 msgid "Children of nephews and nieces from the step-sibling line"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1325
+#: src/Factory/Objects/ExtendedFamilySupport.php:1327
 msgid "Social children of nephews and nieces from the step-sibling line"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1326
+#: src/Factory/Objects/ExtendedFamilySupport.php:1328
 msgid "Children of nephews and nieces from the partners' sibling line"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1327
+#: src/Factory/Objects/ExtendedFamilySupport.php:1329
 msgid "Social children of nephews and nieces from the partners' sibling line"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1328
+#: src/Factory/Objects/ExtendedFamilySupport.php:1330
 msgid "Godparents, witnesses, and other linked persons"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1329
+#: src/Factory/Objects/ExtendedFamilySupport.php:1331
 #, fuzzy
 #| msgid "Children of social grandchildren"
 msgid "Children of social children"
@@ -2214,7 +2214,7 @@ msgstr "Children of social grandchildren"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1330
+#: src/Factory/Objects/ExtendedFamilySupport.php:1332
 #, fuzzy
 #| msgid "Stepchildren of children"
 msgid "Social children of children"
@@ -2222,81 +2222,81 @@ msgstr "Con ghẻ của con"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1331
+#: src/Factory/Objects/ExtendedFamilySupport.php:1333
 msgid "Stepchildren of children"
 msgstr "Con ghẻ của con"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1332
+#: src/Factory/Objects/ExtendedFamilySupport.php:1334
 msgid "Children of stepchildren"
 msgstr "Con của con riêng"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1333
+#: src/Factory/Objects/ExtendedFamilySupport.php:1335
 msgid "Stepchildren of stepchildren"
 msgstr "Con riêng của con riêng"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1334
+#: src/Factory/Objects/ExtendedFamilySupport.php:1336
 #, fuzzy
 #| msgid "Partners of biological children"
 msgid "Partners of biological grandchildren"
 msgstr "Bạn đời của con ruột"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1335
-msgid "Partners of social children of children"
-msgstr "Partners of social children of children"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1336
-#, fuzzy
-#| msgid "Partners of social children of children"
-msgid "Partners of stepchildren of children"
-msgstr "Partners of social children of children"
-
 #: src/Factory/Objects/ExtendedFamilySupport.php:1337
-#, fuzzy
-#| msgid "Partners of social children of children"
-msgid "Partners of children of stepchildren"
+msgid "Partners of social children of children"
 msgstr "Partners of social children of children"
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1338
 #, fuzzy
 #| msgid "Partners of social children of children"
-msgid "Partners of stepchildren of stepchildren"
+msgid "Partners of stepchildren of children"
+msgstr "Partners of social children of children"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:1339
+#, fuzzy
+#| msgid "Partners of social children of children"
+msgid "Partners of children of stepchildren"
 msgstr "Partners of social children of children"
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1340
+#, fuzzy
+#| msgid "Partners of social children of children"
+msgid "Partners of stepchildren of stepchildren"
+msgstr "Partners of social children of children"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:1342
 msgid "Children of biological grandchildren"
 msgstr "Children of biological grandchildren"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1341
+#: src/Factory/Objects/ExtendedFamilySupport.php:1343
 #, fuzzy
 #| msgid "Stepchildren of children"
 msgid "Social children of grandchildren"
 msgstr "Con ghẻ của con"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1342
+#: src/Factory/Objects/ExtendedFamilySupport.php:1344
 msgid "Children of social grandchildren"
 msgstr "Children of social grandchildren"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1343
+#: src/Factory/Objects/ExtendedFamilySupport.php:1345
 msgid "Children of stepgrandchildren"
 msgstr "Children of stepgrandchildren"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1344
+#: src/Factory/Objects/ExtendedFamilySupport.php:1346
 #, fuzzy
 #| msgid "Stepchildren of children"
 msgid "Stepchildren of grandchildren"
 msgstr "Con ghẻ của con"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1345
+#: src/Factory/Objects/ExtendedFamilySupport.php:1347
 #, fuzzy
 #| msgid "Children of social grandchildren"
 msgid "Stepchildren of social grandchildren"
@@ -2304,7 +2304,7 @@ msgstr "Children of social grandchildren"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1346
+#: src/Factory/Objects/ExtendedFamilySupport.php:1348
 #, fuzzy
 #| msgid "Stepchildren of stepchildren"
 msgid "Stepchildren of stepgrandchildren"
@@ -2312,80 +2312,80 @@ msgstr "Con riêng của con riêng"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1347
+#: src/Factory/Objects/ExtendedFamilySupport.php:1349
 #, fuzzy
 #| msgid "Partners of biological children"
 msgid "Partners of biological great-grandchildren"
 msgstr "Bạn đời của con ruột"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1348
+#: src/Factory/Objects/ExtendedFamilySupport.php:1350
 #, fuzzy
 #| msgid "Partners of social children of children"
 msgid "Partners of social children of grandchildren"
 msgstr "Partners of social children of children"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1349
+#: src/Factory/Objects/ExtendedFamilySupport.php:1351
 #, fuzzy
 #| msgid "Partners of social children of children"
 msgid "Partners of children of social grandchildren"
 msgstr "Partners of social children of children"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1350
+#: src/Factory/Objects/ExtendedFamilySupport.php:1352
 #, fuzzy
 #| msgid "Partners of social children of children"
 msgid "Partners of children of stepgrandchildren"
 msgstr "Partners of social children of children"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1351
+#: src/Factory/Objects/ExtendedFamilySupport.php:1353
 #, fuzzy
 #| msgid "Partners of social children of children"
 msgid "Partners of stepchildren of grandchildren"
 msgstr "Partners of social children of children"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1352
+#: src/Factory/Objects/ExtendedFamilySupport.php:1354
 #, fuzzy
 #| msgid "Partners of social children of children"
 msgid "Partners of stepchildren of social grandchildren"
 msgstr "Partners of social children of children"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1353
+#: src/Factory/Objects/ExtendedFamilySupport.php:1355
 #, fuzzy
 #| msgid "Partners of social children of children"
 msgid "Partners of stepchildren of stepgrandchildren"
 msgstr "Partners of social children of children"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1371
+#: src/Factory/Objects/ExtendedFamilySupport.php:1373
 #, php-format
 msgctxt "Date range: year to today"
 msgid "The known dates range from %1$s to today."
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1372
+#: src/Factory/Objects/ExtendedFamilySupport.php:1374
 #, php-format
 msgctxt "Date range: date to today"
 msgid "The known dates range from %1$s to today."
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1373
+#: src/Factory/Objects/ExtendedFamilySupport.php:1375
 #, php-format
 msgctxt "Date range: year to year"
 msgid "The known dates range from %1$s to %2$s."
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1374
+#: src/Factory/Objects/ExtendedFamilySupport.php:1376
 #, php-format
 msgctxt "Date range: year to date"
 msgid "The known dates range from %1$s to %2$s."
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1375
+#: src/Factory/Objects/ExtendedFamilySupport.php:1377
 #, php-format
 msgctxt "Date range: date to year"
 msgid "The known dates range from %1$s to %2$s."
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1376
-#: src/Factory/Objects/ExtendedFamilySupport.php:1377
+#: src/Factory/Objects/ExtendedFamilySupport.php:1378
+#: src/Factory/Objects/ExtendedFamilySupport.php:1379
 #, php-format
 msgctxt "Date range: date to date"
 msgid "The known dates range from %1$s to %2$s."
@@ -2469,9 +2469,9 @@ msgstr "%s có một người chồng."
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:117
 #: src/Presentation/FamilyPartSummaryPresenter.php:348
-#, fuzzy, php-format
+#, php-format
 msgid "%s has one partner of diverse or unknown sex recorded."
-msgstr "%s có một vợ/chồng."
+msgstr "%s có một bạn đời có giới tính khác hoặc chưa rõ được ghi nhận."
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:126
 #: src/Presentation/FamilyPartSummaryPresenter.php:180
@@ -2512,18 +2512,16 @@ msgid_plural "%2$s has %1$d partners and"
 msgstr[0] "%2$s có %1$d một người vợ/chồng và"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:143
-#, fuzzy, php-format
-#| msgid "%d male partner of female partners recorded (%d in total)."
-#| msgid_plural "%d male partners of female partners recorded (%d in total)."
+#, php-format
 msgid "%1$d partner of partners recorded (%2$d in total)."
 msgid_plural "%1$d partners of partners recorded (%2$d in total)."
-msgstr[0] "%d chồng của những người vợ (có tất cả là %d người)."
+msgstr[0] "%1$d bạn đời của các bạn đời được ghi nhận (tổng cộng %2$d)."
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:156
-#, fuzzy, php-format
+#, php-format
 msgid "%d female partner in this partner chain recorded"
 msgid_plural "%d female partners in this partner chain recorded"
-msgstr[0] "%1$d đối tác nữ trong chuỗi đối tác này (có tất cả là %2$d người, including %3$s)."
+msgstr[0] "%d bạn đời nữ được ghi nhận trong chuỗi bạn đời này"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:157
 #: src/Presentation/FamilyPartSummaryPresenter.php:161
@@ -2533,45 +2531,45 @@ msgstr[0] "%1$d đối tác nữ trong chuỗi đối tác này (có tất cả 
 #: src/Presentation/FamilyPartSummaryPresenter.php:183
 #, php-format
 msgid "including %s"
-msgstr ""
+msgstr "bao gồm %s"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:160
-#, fuzzy, php-format
+#, php-format
 msgid "%d male partner in this partner chain recorded"
 msgid_plural "%d male partners in this partner chain recorded"
-msgstr[0] "%1$d đối tác nữ trong chuỗi đối tác này (có tất cả là %2$d người, including %3$s)."
+msgstr[0] "%d bạn đời nam được ghi nhận trong chuỗi bạn đời này"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:164
-#, fuzzy, php-format
+#, php-format
 msgid "%d partner of diverse or unknown sex in this partner chain recorded"
 msgid_plural "%d partners of diverse or unknown sex in this partner chain recorded"
-msgstr[0] "%s không có thành viên nào của chuỗi đối tác."
+msgstr[0] "%d bạn đời có giới tính khác hoặc chưa rõ được ghi nhận trong chuỗi bạn đời này"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:170
-#, fuzzy, php-format
+#, php-format
 msgid "%1$d female partner in this partner chain recorded (%2$d in total"
 msgid_plural "%1$d female partners in this partner chain recorded (%2$d in total"
-msgstr[0] "%1$d đối tác nữ trong chuỗi đối tác này (có tất cả là %2$d người, including %3$s)."
+msgstr[0] "%1$d bạn đời nữ được ghi nhận trong chuỗi bạn đời này (tổng cộng %2$d"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:176
 #: src/Presentation/FamilyPartSummaryPresenter.php:182
-#, fuzzy, php-format
+#, php-format
 msgid "%1$d partner of diverse or unknown sex in this partner chain recorded (%2$d in total"
 msgid_plural "%1$d partners of diverse or unknown sex in this partner chain recorded (%2$d in total"
-msgstr[0] "%1$d đối tác nữ trong chuỗi đối tác này (có tất cả là %2$d người, including %3$s)."
+msgstr[0] "%1$d bạn đời có giới tính khác hoặc chưa rõ được ghi nhận trong chuỗi bạn đời này (tổng cộng %2$d"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:188
 #: src/Presentation/FamilyPartSummaryPresenter.php:355
-#, fuzzy, php-format
+#, php-format
 msgid "%d female partner, and"
 msgid_plural "%d female partners, and"
-msgstr[0] "%2$s có %1$d một người vợ và"
+msgstr[0] "%d bạn đời nữ, và"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:190
-#, fuzzy, php-format
+#, php-format
 msgid "%1$d partner of diverse or unknown sex in this partner chain recorded (%2$d in total, including %3$s)."
 msgid_plural "%1$d partners of diverse or unknown sex in this partner chain recorded (%2$d in total, including %3$s)."
-msgstr[0] "%1$d đối tác nữ trong chuỗi đối tác này (có tất cả là %2$d người, including %3$s)."
+msgstr[0] "%1$d bạn đời có giới tính khác hoặc chưa rõ được ghi nhận trong chuỗi bạn đời này (tổng cộng %2$d, bao gồm %3$s)."
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:194
 #, php-format
@@ -2584,9 +2582,9 @@ msgid "The longest branch in the partner chain to %2$s consists of %1$d partners
 msgstr "Nhánh dài nhất trong chuỗi đối tác đến %2$s bao gồm %1$d đối tác (kể cả %3$s)."
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:197
-#, fuzzy, php-format
+#, php-format
 msgid "The longest branch in the partner chain consists of %1$d partners (including %2$s)."
-msgstr "Nhánh dài nhất trong chuỗi đối tác đến %2$s bao gồm %1$d đối tác (kể cả %3$s)."
+msgstr "Nhánh dài nhất trong chuỗi bạn đời này gồm %1$d bạn đời (bao gồm %2$s)."
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:210
 #, php-format
@@ -3164,16 +3162,16 @@ msgid_plural "%2$s has %1$d male partners recorded."
 msgstr[0] "%2$s có %1$d một người chồng."
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:351
-#, fuzzy, php-format
+#, php-format
 msgid "%2$s has %1$d partner of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d partners of diverse or unknown sex recorded."
-msgstr[0] "%2$s có %1$d một người chồng."
+msgstr[0] "%2$s có %1$d bạn đời có giới tính khác hoặc chưa rõ được ghi nhận."
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:354
-#, fuzzy, php-format
+#, php-format
 msgid "%2$s has %1$d male partner,"
 msgid_plural "%2$s has %1$d male partners,"
-msgstr[0] "%2$s có %1$d một người chồng và"
+msgstr[0] "%2$s có %1$d bạn đời nam,"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:356
 #, php-format
@@ -3182,10 +3180,10 @@ msgid_plural "%d female partners recorded (%d in total)."
 msgstr[0] "%d một người vợ (%d người)."
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:357
-#, fuzzy, php-format
+#, php-format
 msgid "%d partner of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d partners of diverse or unknown sex recorded (%d in total)."
-msgstr[0] "%d một người vợ (%d người)."
+msgstr[0] "%d bạn đời có giới tính khác hoặc chưa rõ được ghi nhận (tổng cộng %d)."
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:360
 #, php-format

@@ -73,4 +73,16 @@ into a temporary fixture and checks confirmed/fuzzy/empty entries, contexts,
 plurals, missing-MO behavior, aliases, and all real catalogs. Catalog hashes
 printed by both runs should match. These are loader checks, not browser tests.
 
+For partner and partner-chain summaries, also run:
+
+```text
+php tests/partner-summaries.php /path/to/webtrees-with-vendor
+```
+
+This renders singular, plural and mixed-gender combinations, branched chains,
+and filter variants in every supported translation language. It checks composed
+sentences for English fallback fragments and unexpanded placeholders, including
+the reported German example. These automated checks do not replace a linguistic
+review by the corresponding translators.
+
 Run the standard module validation and `git diff --check` as well.

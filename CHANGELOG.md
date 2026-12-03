@@ -7,6 +7,10 @@ User-visible translation updates must be mentioned in both the changelog and the
 
 ## After the latest release / Nach dem letzten Release
 
+- Fixed translation dispatch for the biological-parent and biological-child group headings and clarified their Russian and Vietnamese translations.
+
+- Completed and corrected partner and partner-chain summary translations in 11 language catalogs, including reviewed plural forms, placeholders, and remaining English fragments. Added regression checks for composed summaries in all 15 languages (#344).
+
 - Unified privacy handling across module displays and output actions, following webtrees access rules and settings (#252). Added regression coverage for different permission levels.
 
 - Fixed Degree labels stretching across enriched person boxes and covering names in right-to-left languages such as Hebrew (#340).

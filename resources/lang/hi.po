@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hh_extended_family\n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-03 01:20+0100\n"
+"POT-Creation-Date: 2026-12-03 07:42+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Hermann Hartenthaler <hermann@hartenthaler.de>\n"
 "Language-Team: \n"
@@ -106,23 +106,21 @@ msgstr ""
 msgid "connected with %s"
 msgstr ""
 
-#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:33
-#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:47
+#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:37
 #, fuzzy
 #| msgid "Partners of social children of children"
 msgid "Social child"
 msgstr "Partners of social children of children"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:36
+#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:39
 msgid "Stepson"
 msgstr ""
 
-#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:38
+#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:40
 msgid "Stepdaughter"
 msgstr ""
 
-#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:40
-#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:49
+#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:41
 msgid "Stepchild"
 msgstr ""
 
@@ -196,13 +194,13 @@ msgstr ""
 
 #: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:69
 #: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:95
-#: src/Factory/Objects/ExtendedFamilySupport.php:1301
+#: src/Factory/Objects/ExtendedFamilySupport.php:1302
 msgid "Full siblings"
 msgstr ""
 
 #: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:69
 #: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:95
-#: src/Factory/Objects/ExtendedFamilySupport.php:1302
+#: src/Factory/Objects/ExtendedFamilySupport.php:1303
 msgid "Half siblings"
 msgstr ""
 
@@ -1506,6 +1504,7 @@ msgid "Biological full siblings of biological parents"
 msgstr ""
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1216
+#: src/Factory/Objects/ExtendedFamilySupport.php:1280
 msgid "Biological parents"
 msgstr ""
 
@@ -1526,6 +1525,7 @@ msgid "Biological grandchildren of biological full siblings"
 msgstr ""
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1221
+#: src/Factory/Objects/ExtendedFamilySupport.php:1310
 msgid "Biological children"
 msgstr ""
 
@@ -1534,7 +1534,7 @@ msgid "Biological grandchildren"
 msgstr ""
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1223
-#: src/Factory/Objects/ExtendedFamilySupport.php:1339
+#: src/Factory/Objects/ExtendedFamilySupport.php:1341
 msgid "Biological great-grandchildren"
 msgstr ""
 
@@ -1740,388 +1740,388 @@ msgstr ""
 msgid "Siblings and half siblings of stepgrandparents"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1280
+#: src/Factory/Objects/ExtendedFamilySupport.php:1281
 #, fuzzy
 #| msgid "Show parameters"
 msgid "Social parents"
 msgstr "पैरामीटर दिखाएं"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1281
+#: src/Factory/Objects/ExtendedFamilySupport.php:1282
 msgid "Stepparents"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1282
+#: src/Factory/Objects/ExtendedFamilySupport.php:1283
 msgid "Ex-partners of biological parents"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1283
+#: src/Factory/Objects/ExtendedFamilySupport.php:1284
 msgid "Ex-partners of stepparents"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1284
+#: src/Factory/Objects/ExtendedFamilySupport.php:1285
 msgid "Ex-partners of social parents"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1285
+#: src/Factory/Objects/ExtendedFamilySupport.php:1286
 msgid "Siblings and half siblings of biological parents"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1286
+#: src/Factory/Objects/ExtendedFamilySupport.php:1287
 msgid "Siblings and half siblings of social parents"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1287
+#: src/Factory/Objects/ExtendedFamilySupport.php:1288
 msgid "Siblings and half siblings of stepparents"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1288
+#: src/Factory/Objects/ExtendedFamilySupport.php:1289
 msgid "Partners of siblings and half siblings of biological parents"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1289
+#: src/Factory/Objects/ExtendedFamilySupport.php:1290
 #, fuzzy
 #| msgid "Partners of social children of children"
 msgid "Partners of siblings and half siblings of social parents"
 msgstr "Partners of social children of children"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1290
+#: src/Factory/Objects/ExtendedFamilySupport.php:1291
 msgid "Partners of siblings and half siblings of stepparents"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1291
+#: src/Factory/Objects/ExtendedFamilySupport.php:1292
 msgid "Children of full siblings of father"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1292
+#: src/Factory/Objects/ExtendedFamilySupport.php:1293
 msgid "Children of full siblings of mother"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1293
+#: src/Factory/Objects/ExtendedFamilySupport.php:1294
 msgid "Children of full siblings of parent"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1294
+#: src/Factory/Objects/ExtendedFamilySupport.php:1295
 msgid "Children of half siblings of father"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1295
+#: src/Factory/Objects/ExtendedFamilySupport.php:1296
 msgid "Children of half siblings of mother"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1296
+#: src/Factory/Objects/ExtendedFamilySupport.php:1297
 msgid "Children of half siblings of parent"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1297
+#: src/Factory/Objects/ExtendedFamilySupport.php:1298
 #, fuzzy
 #| msgid "Partners of social children of children"
 msgid "Children of full siblings of social parents"
 msgstr "Partners of social children of children"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1298
+#: src/Factory/Objects/ExtendedFamilySupport.php:1299
 #, fuzzy
 #| msgid "Partners of social children of children"
 msgid "Children of half siblings of social parents"
 msgstr "Partners of social children of children"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1299
+#: src/Factory/Objects/ExtendedFamilySupport.php:1300
 #, fuzzy
 #| msgid "Children of social grandchildren"
 msgid "Children of full siblings of stepparents"
 msgstr "Children of social grandchildren"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1300
+#: src/Factory/Objects/ExtendedFamilySupport.php:1301
 #, fuzzy
 #| msgid "Children of social grandchildren"
 msgid "Children of half siblings of stepparents"
 msgstr "Children of social grandchildren"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1303
+#: src/Factory/Objects/ExtendedFamilySupport.php:1304
 msgid "Social siblings"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1304
+#: src/Factory/Objects/ExtendedFamilySupport.php:1305
 msgid "Stepsiblings"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1305
+#: src/Factory/Objects/ExtendedFamilySupport.php:1306
 msgid "Siblings of partners"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1306
+#: src/Factory/Objects/ExtendedFamilySupport.php:1307
 msgid "Partners of siblings"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1307
+#: src/Factory/Objects/ExtendedFamilySupport.php:1308
 msgid "Siblings of siblings-in-law"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1308
+#: src/Factory/Objects/ExtendedFamilySupport.php:1309
 msgid "Partners of siblings-in-law"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1309
+#: src/Factory/Objects/ExtendedFamilySupport.php:1311
 msgid "Social children"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1310
+#: src/Factory/Objects/ExtendedFamilySupport.php:1312
 msgid "Stepchildren"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1311
+#: src/Factory/Objects/ExtendedFamilySupport.php:1313
 #, fuzzy
 #| msgid "Children of biological grandchildren"
 msgid "Partners of biological children"
 msgstr "Children of biological grandchildren"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1312
+#: src/Factory/Objects/ExtendedFamilySupport.php:1314
 #, fuzzy
 #| msgid "Children of biological grandchildren"
 msgid "Partners of social children"
 msgstr "Children of biological grandchildren"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1313
+#: src/Factory/Objects/ExtendedFamilySupport.php:1315
 #, fuzzy
 #| msgid "Partners of social children of children"
 msgid "Partners of stepchildren"
 msgstr "Partners of social children of children"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1314
+#: src/Factory/Objects/ExtendedFamilySupport.php:1316
 #, fuzzy
 #| msgid "Children of biological grandchildren"
 msgid "Parents-in-law of biological children"
 msgstr "Children of biological grandchildren"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1315
+#: src/Factory/Objects/ExtendedFamilySupport.php:1317
 #, fuzzy
 #| msgid "Children of stepgrandchildren"
 msgid "Parents-in-law of stepchildren"
 msgstr "Children of stepgrandchildren"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1316
+#: src/Factory/Objects/ExtendedFamilySupport.php:1318
 #, fuzzy
 #| msgid "Children of social grandchildren"
 msgid "Children of siblings"
 msgstr "Children of social grandchildren"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1317
+#: src/Factory/Objects/ExtendedFamilySupport.php:1319
 #, fuzzy
 #| msgid "Children of stepgrandchildren"
 msgid "Siblings' stepchildren"
 msgstr "Children of stepgrandchildren"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1318
+#: src/Factory/Objects/ExtendedFamilySupport.php:1320
 msgid "Children of siblings of partners"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1319
+#: src/Factory/Objects/ExtendedFamilySupport.php:1321
 msgid "Children of nephews and nieces"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1320
+#: src/Factory/Objects/ExtendedFamilySupport.php:1322
 msgid "Social children of nephews and nieces"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1321
+#: src/Factory/Objects/ExtendedFamilySupport.php:1323
 msgid "Stepchildren of nephews and nieces"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1322
+#: src/Factory/Objects/ExtendedFamilySupport.php:1324
 msgid "Children of nephews and nieces from the sibling line"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1323
+#: src/Factory/Objects/ExtendedFamilySupport.php:1325
 msgid "Social children of nephews and nieces from the sibling line"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1324
+#: src/Factory/Objects/ExtendedFamilySupport.php:1326
 msgid "Children of nephews and nieces from the step-sibling line"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1325
+#: src/Factory/Objects/ExtendedFamilySupport.php:1327
 msgid "Social children of nephews and nieces from the step-sibling line"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1326
+#: src/Factory/Objects/ExtendedFamilySupport.php:1328
 msgid "Children of nephews and nieces from the partners' sibling line"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1327
+#: src/Factory/Objects/ExtendedFamilySupport.php:1329
 msgid "Social children of nephews and nieces from the partners' sibling line"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1328
+#: src/Factory/Objects/ExtendedFamilySupport.php:1330
 msgid "Godparents, witnesses, and other linked persons"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1329
+#: src/Factory/Objects/ExtendedFamilySupport.php:1331
 #, fuzzy
 #| msgid "Children of social grandchildren"
 msgid "Children of social children"
 msgstr "Children of social grandchildren"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1330
+#: src/Factory/Objects/ExtendedFamilySupport.php:1332
 #, fuzzy
 #| msgid "Partners of social children of children"
 msgid "Social children of children"
 msgstr "Partners of social children of children"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1331
+#: src/Factory/Objects/ExtendedFamilySupport.php:1333
 #, fuzzy
 #| msgid "Children of stepgrandchildren"
 msgid "Stepchildren of children"
 msgstr "Children of stepgrandchildren"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1332
+#: src/Factory/Objects/ExtendedFamilySupport.php:1334
 #, fuzzy
 #| msgid "Children of stepgrandchildren"
 msgid "Children of stepchildren"
 msgstr "Children of stepgrandchildren"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1333
+#: src/Factory/Objects/ExtendedFamilySupport.php:1335
 #, fuzzy
 #| msgid "Children of stepgrandchildren"
 msgid "Stepchildren of stepchildren"
 msgstr "Children of stepgrandchildren"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1334
+#: src/Factory/Objects/ExtendedFamilySupport.php:1336
 #, fuzzy
 #| msgid "Children of biological grandchildren"
 msgid "Partners of biological grandchildren"
 msgstr "Children of biological grandchildren"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1335
-msgid "Partners of social children of children"
-msgstr "Partners of social children of children"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1336
-#, fuzzy
-#| msgid "Partners of social children of children"
-msgid "Partners of stepchildren of children"
-msgstr "Partners of social children of children"
-
 #: src/Factory/Objects/ExtendedFamilySupport.php:1337
-#, fuzzy
-#| msgid "Partners of social children of children"
-msgid "Partners of children of stepchildren"
+msgid "Partners of social children of children"
 msgstr "Partners of social children of children"
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1338
 #, fuzzy
 #| msgid "Partners of social children of children"
-msgid "Partners of stepchildren of stepchildren"
+msgid "Partners of stepchildren of children"
+msgstr "Partners of social children of children"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:1339
+#, fuzzy
+#| msgid "Partners of social children of children"
+msgid "Partners of children of stepchildren"
 msgstr "Partners of social children of children"
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1340
+#, fuzzy
+#| msgid "Partners of social children of children"
+msgid "Partners of stepchildren of stepchildren"
+msgstr "Partners of social children of children"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:1342
 msgid "Children of biological grandchildren"
 msgstr "Children of biological grandchildren"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1341
+#: src/Factory/Objects/ExtendedFamilySupport.php:1343
 #, fuzzy
 #| msgid "Partners of social children of children"
 msgid "Social children of grandchildren"
 msgstr "Partners of social children of children"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1342
+#: src/Factory/Objects/ExtendedFamilySupport.php:1344
 msgid "Children of social grandchildren"
 msgstr "Children of social grandchildren"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1343
+#: src/Factory/Objects/ExtendedFamilySupport.php:1345
 msgid "Children of stepgrandchildren"
 msgstr "Children of stepgrandchildren"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1344
+#: src/Factory/Objects/ExtendedFamilySupport.php:1346
 #, fuzzy
 #| msgid "Children of stepgrandchildren"
 msgid "Stepchildren of grandchildren"
 msgstr "Children of stepgrandchildren"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1345
+#: src/Factory/Objects/ExtendedFamilySupport.php:1347
 #, fuzzy
 #| msgid "Children of social grandchildren"
 msgid "Stepchildren of social grandchildren"
 msgstr "Children of social grandchildren"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1346
+#: src/Factory/Objects/ExtendedFamilySupport.php:1348
 #, fuzzy
 #| msgid "Children of stepgrandchildren"
 msgid "Stepchildren of stepgrandchildren"
 msgstr "Children of stepgrandchildren"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1347
+#: src/Factory/Objects/ExtendedFamilySupport.php:1349
 #, fuzzy
 #| msgid "Children of biological grandchildren"
 msgid "Partners of biological great-grandchildren"
 msgstr "Children of biological grandchildren"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1348
+#: src/Factory/Objects/ExtendedFamilySupport.php:1350
 #, fuzzy
 #| msgid "Partners of social children of children"
 msgid "Partners of social children of grandchildren"
 msgstr "Partners of social children of children"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1349
+#: src/Factory/Objects/ExtendedFamilySupport.php:1351
 #, fuzzy
 #| msgid "Partners of social children of children"
 msgid "Partners of children of social grandchildren"
 msgstr "Partners of social children of children"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1350
+#: src/Factory/Objects/ExtendedFamilySupport.php:1352
 #, fuzzy
 #| msgid "Partners of social children of children"
 msgid "Partners of children of stepgrandchildren"
 msgstr "Partners of social children of children"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1351
+#: src/Factory/Objects/ExtendedFamilySupport.php:1353
 #, fuzzy
 #| msgid "Partners of social children of children"
 msgid "Partners of stepchildren of grandchildren"
 msgstr "Partners of social children of children"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1352
+#: src/Factory/Objects/ExtendedFamilySupport.php:1354
 #, fuzzy
 #| msgid "Partners of social children of children"
 msgid "Partners of stepchildren of social grandchildren"
 msgstr "Partners of social children of children"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1353
+#: src/Factory/Objects/ExtendedFamilySupport.php:1355
 #, fuzzy
 #| msgid "Partners of social children of children"
 msgid "Partners of stepchildren of stepgrandchildren"
 msgstr "Partners of social children of children"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1371
+#: src/Factory/Objects/ExtendedFamilySupport.php:1373
 #, php-format
 msgctxt "Date range: year to today"
 msgid "The known dates range from %1$s to today."
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1372
+#: src/Factory/Objects/ExtendedFamilySupport.php:1374
 #, php-format
 msgctxt "Date range: date to today"
 msgid "The known dates range from %1$s to today."
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1373
+#: src/Factory/Objects/ExtendedFamilySupport.php:1375
 #, php-format
 msgctxt "Date range: year to year"
 msgid "The known dates range from %1$s to %2$s."
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1374
+#: src/Factory/Objects/ExtendedFamilySupport.php:1376
 #, php-format
 msgctxt "Date range: year to date"
 msgid "The known dates range from %1$s to %2$s."
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1375
+#: src/Factory/Objects/ExtendedFamilySupport.php:1377
 #, php-format
 msgctxt "Date range: date to year"
 msgid "The known dates range from %1$s to %2$s."
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1376
-#: src/Factory/Objects/ExtendedFamilySupport.php:1377
+#: src/Factory/Objects/ExtendedFamilySupport.php:1378
+#: src/Factory/Objects/ExtendedFamilySupport.php:1379
 #, php-format
 msgctxt "Date range: date to date"
 msgid "The known dates range from %1$s to %2$s."
@@ -2193,19 +2193,19 @@ msgstr ""
 #: src/Presentation/FamilyPartSummaryPresenter.php:346
 #, php-format
 msgid "%s has one female partner recorded."
-msgstr ""
+msgstr "%s के लिए एक महिला साथी दर्ज है।"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:114
 #: src/Presentation/FamilyPartSummaryPresenter.php:347
 #, php-format
 msgid "%s has one male partner recorded."
-msgstr ""
+msgstr "%s के लिए एक पुरुष साथी दर्ज है।"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:117
 #: src/Presentation/FamilyPartSummaryPresenter.php:348
 #, php-format
 msgid "%s has one partner of diverse or unknown sex recorded."
-msgstr ""
+msgstr "%s के लिए विविध या अज्ञात लिंग वाला एक साथी दर्ज है।"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:126
 #: src/Presentation/FamilyPartSummaryPresenter.php:180
@@ -2213,15 +2213,15 @@ msgstr ""
 #, php-format
 msgid "%2$s has %1$d female partner and"
 msgid_plural "%2$s has %1$d female partners and"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%2$s के लिए %1$d महिला साथी और"
+msgstr[1] "%2$s के लिए %1$d महिला साथी और"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:128
 #, php-format
 msgid "%d male partner of female partners recorded (%d in total)."
 msgid_plural "%d male partners of female partners recorded (%d in total)."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "महिला साथियों के %d पुरुष साथी दर्ज हैं (कुल %d)।"
+msgstr[1] "महिला साथियों के %d पुरुष साथी दर्ज हैं (कुल %d)।"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:134
 #: src/Presentation/FamilyPartSummaryPresenter.php:168
@@ -2231,36 +2231,36 @@ msgstr[1] ""
 #, php-format
 msgid "%2$s has %1$d male partner and"
 msgid_plural "%2$s has %1$d male partners and"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%2$s के लिए %1$d पुरुष साथी और"
+msgstr[1] "%2$s के लिए %1$d पुरुष साथी और"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:136
 #, php-format
 msgid "%d female partner of male partners recorded (%d in total)."
 msgid_plural "%d female partners of male partners recorded (%d in total)."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "पुरुष साथियों के %d महिला साथी दर्ज हैं (कुल %d)।"
+msgstr[1] "पुरुष साथियों के %d महिला साथी दर्ज हैं (कुल %d)।"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:141
 #, php-format
 msgid "%2$s has %1$d partner and"
 msgid_plural "%2$s has %1$d partners and"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%2$s के लिए %1$d साथी और"
+msgstr[1] "%2$s के लिए %1$d साथी और"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:143
 #, php-format
 msgid "%1$d partner of partners recorded (%2$d in total)."
 msgid_plural "%1$d partners of partners recorded (%2$d in total)."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "साथियों के %1$d साथी दर्ज हैं (कुल %2$d)।"
+msgstr[1] "साथियों के %1$d साथी दर्ज हैं (कुल %2$d)।"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:156
 #, php-format
 msgid "%d female partner in this partner chain recorded"
 msgid_plural "%d female partners in this partner chain recorded"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "इस साथी-श्रृंखला में %d महिला साथी दर्ज है"
+msgstr[1] "इस साथी-श्रृंखला में %d महिला साथी दर्ज हैं"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:157
 #: src/Presentation/FamilyPartSummaryPresenter.php:161
@@ -2270,66 +2270,66 @@ msgstr[1] ""
 #: src/Presentation/FamilyPartSummaryPresenter.php:183
 #, php-format
 msgid "including %s"
-msgstr ""
+msgstr "%s सहित"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:160
 #, php-format
 msgid "%d male partner in this partner chain recorded"
 msgid_plural "%d male partners in this partner chain recorded"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "इस साथी-श्रृंखला में %d पुरुष साथी दर्ज है"
+msgstr[1] "इस साथी-श्रृंखला में %d पुरुष साथी दर्ज हैं"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:164
 #, php-format
 msgid "%d partner of diverse or unknown sex in this partner chain recorded"
 msgid_plural "%d partners of diverse or unknown sex in this partner chain recorded"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "इस साथी-श्रृंखला में विविध या अज्ञात लिंग वाला %d साथी दर्ज है"
+msgstr[1] "इस साथी-श्रृंखला में विविध या अज्ञात लिंग वाले %d साथी दर्ज हैं"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:170
 #, php-format
 msgid "%1$d female partner in this partner chain recorded (%2$d in total"
 msgid_plural "%1$d female partners in this partner chain recorded (%2$d in total"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "इस साथी-श्रृंखला में %1$d महिला साथी दर्ज हैं (कुल %2$d"
+msgstr[1] "इस साथी-श्रृंखला में %1$d महिला साथी दर्ज हैं (कुल %2$d"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:176
 #: src/Presentation/FamilyPartSummaryPresenter.php:182
 #, php-format
 msgid "%1$d partner of diverse or unknown sex in this partner chain recorded (%2$d in total"
 msgid_plural "%1$d partners of diverse or unknown sex in this partner chain recorded (%2$d in total"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "इस साथी-श्रृंखला में विविध या अज्ञात लिंग वाला %1$d साथी दर्ज हैं (कुल %2$d"
+msgstr[1] "इस साथी-श्रृंखला में विविध या अज्ञात लिंग वाले %1$d साथी दर्ज हैं (कुल %2$d"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:188
 #: src/Presentation/FamilyPartSummaryPresenter.php:355
 #, php-format
 msgid "%d female partner, and"
 msgid_plural "%d female partners, and"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d महिला साथी, और"
+msgstr[1] "%d महिला साथी, और"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:190
 #, php-format
 msgid "%1$d partner of diverse or unknown sex in this partner chain recorded (%2$d in total, including %3$s)."
 msgid_plural "%1$d partners of diverse or unknown sex in this partner chain recorded (%2$d in total, including %3$s)."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "इस साथी-श्रृंखला में विविध या अज्ञात लिंग वाला %1$d साथी दर्ज हैं (कुल %2$d, %3$s सहित)।"
+msgstr[1] "इस साथी-श्रृंखला में विविध या अज्ञात लिंग वाले %1$d साथी दर्ज हैं (कुल %2$d, %3$s सहित)।"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:194
 #, php-format
 msgid "There are %d branches in the partner chain."
-msgstr ""
+msgstr "इस साथी-श्रृंखला में %d शाखाएँ हैं।"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:196
 #, php-format
 msgid "The longest branch in the partner chain to %2$s consists of %1$d partners (including %3$s)."
-msgstr ""
+msgstr "%2$s तक इस साथी-श्रृंखला की सबसे लंबी शाखा में %1$d साथी हैं (%3$s सहित)।"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:197
 #, php-format
 msgid "The longest branch in the partner chain consists of %1$d partners (including %2$s)."
-msgstr ""
+msgstr "इस साथी-श्रृंखला की सबसे लंबी शाखा में %1$d साथी हैं (%2$s सहित)।"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:210
 #, php-format
@@ -2971,43 +2971,43 @@ msgstr[1] ""
 #, php-format
 msgid "%2$s has %1$d female partner recorded."
 msgid_plural "%2$s has %1$d female partners recorded."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%2$s के लिए %1$d महिला साथी दर्ज है।"
+msgstr[1] "%2$s के लिए %1$d महिला साथी दर्ज हैं।"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:350
 #, php-format
 msgid "%2$s has %1$d male partner recorded."
 msgid_plural "%2$s has %1$d male partners recorded."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%2$s के लिए %1$d पुरुष साथी दर्ज है।"
+msgstr[1] "%2$s के लिए %1$d पुरुष साथी दर्ज हैं।"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:351
 #, php-format
 msgid "%2$s has %1$d partner of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d partners of diverse or unknown sex recorded."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%2$s के लिए विविध या अज्ञात लिंग वाला %1$d साथी दर्ज है।"
+msgstr[1] "%2$s के लिए विविध या अज्ञात लिंग वाले %1$d साथी दर्ज हैं।"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:354
 #, php-format
 msgid "%2$s has %1$d male partner,"
 msgid_plural "%2$s has %1$d male partners,"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%2$s के लिए %1$d पुरुष साथी,"
+msgstr[1] "%2$s के लिए %1$d पुरुष साथी,"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:356
 #, php-format
 msgid "%d female partner recorded (%d in total)."
 msgid_plural "%d female partners recorded (%d in total)."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d महिला साथी दर्ज हैं (कुल %d)।"
+msgstr[1] "%d महिला साथी दर्ज हैं (कुल %d)।"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:357
 #, php-format
 msgid "%d partner of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d partners of diverse or unknown sex recorded (%d in total)."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "विविध या अज्ञात लिंग वाला %d साथी दर्ज हैं (कुल %d)।"
+msgstr[1] "विविध या अज्ञात लिंग वाले %d साथी दर्ज हैं (कुल %d)।"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:360
 #, php-format
