@@ -26,9 +26,9 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Nephews_and_nieces;
                 <?php if ($group->family->xref() != $prev_fam_id) : ?>
                     <?php $prev_fam_id = $group->family->xref(); $i = 1; ?>
                     <?php if ($group->family->canShow()): ?>
-                        <h5><?= ExtendedFamilySupport::translateFamilyStatus($group->familyStatus) ?>&nbsp;<a href="<?= e($group->family->url()); ?>"><?= $group->family->fullName() ?></a></h5>
+                        <h5><?= ExtendedFamilySupport::translateFamilyStatus($group->familyStatus) ?>&nbsp;<?= ExtendedFamilySupport::recordLink($group->family) ?></h5>
                     <?php else: ?>
-                        <h5><?= I18N::translate('Partnership') ?>&nbsp;<?= $group->family->fullName() ?></h5>
+                        <h5><?= I18N::translate('Partnership') ?>&nbsp;<?= ExtendedFamilySupport::recordName($group->family) ?></h5>
                     <?php endif ?>
                 <?php endif ?>
                 <?php foreach ($group->entries as $key => $entry) : ?>

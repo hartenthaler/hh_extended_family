@@ -45,9 +45,9 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
                                         <?= ExtendedFamilySupport::individualLink($entry->referenceIndividual) ?>
                                     <?php elseif ($entry->referenceFamily instanceof Family): ?>
                                         <?php if ($entry->referenceFamily->canShow()): ?>
-                                            <a href="<?= e($entry->referenceFamily->url()) ?>"><?= $entry->referenceFamily->fullName() ?></a>
+                                            <?= ExtendedFamilySupport::recordLink($entry->referenceFamily) ?>
                                         <?php else: ?>
-                                            <?= $entry->referenceFamily->fullName() ?>
+                                            <?= ExtendedFamilySupport::recordName($entry->referenceFamily) ?>
                                         <?php endif ?>
                                     <?php endif ?>
                                 </td>

@@ -28,6 +28,7 @@ use Fisharebest\Webtrees\I18N;
 use Fisharebest\Webtrees\Individual;
 use Fisharebest\Webtrees\Family;
 use Fisharebest\Webtrees\Fact;
+use Fisharebest\Webtrees\GedcomRecord;
 use Fisharebest\Webtrees\Registry;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\MoreI18N;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Support\WebtreesCompatibility;
@@ -110,7 +111,7 @@ class ExtendedFamilySupport
 
     public static function individualName(Individual $person): string
     {
-        if (!$person->canShow() || !self::hasVisibleNameFacts($person)) {
+        if (!self::canShowIndividualName($person)) {
             return I18N::translate('Private');
         }
 
@@ -135,6 +136,11 @@ class ExtendedFamilySupport
         return $person->canShow() && self::hasVisibleNameFacts($person);
     }
 
+    public static function canShowIndividualName(Individual $person): bool
+    {
+        return $person->canShowName() && self::hasVisibleNameFacts($person);
+    }
+
     private static function hasVisibleNameFacts(Individual $person): bool
     {
         $allNameFacts = $person->facts(['NAME'], false, WebtreesCompatibility::hiddenAccessLevel());
@@ -143,7 +149,78 @@ class ExtendedFamilySupport
             return true;
         }
 
-        return $person->facts(['NAME'])->count() === $allNameFacts->count();
+        foreach ($allNameFacts as $fact) {
+            if (!$fact->canShow()) {
+                return false;
+            }
+        }
+
+        return true;
+    }
+
+    public static function familyName(Family $family): string
+    {
+        $names = [];
+        $allNamesVisible = true;
+        foreach ($family->spouses(WebtreesCompatibility::hiddenAccessLevel()) as $spouse) {
+            $names[] = self::individualName($spouse);
+            $allNamesVisible = $allNamesVisible && self::canShowIndividualName($spouse);
+        }
+
+        if ($allNamesVisible) {
+            return $family->fullName();
+        }
+
+        while (count($names) < 2) {
+            $names[] = MoreI18N::xlateContext('Unknown given name', '…') . ' ' . MoreI18N::xlateContext('Unknown surname', '…');
+        }
+
+        return implode(' + ', $names);
+    }
+
+    public static function recordName(Individual|Family $record): string
+    {
+        return $record instanceof Individual ? self::individualName($record) : self::familyName($record);
+    }
+
+    public static function recordLink(Individual|Family $record): string
+    {
+        if ($record instanceof Individual) {
+            return self::individualLink($record);
+        }
+
+        $name = self::familyName($record);
+        if (!$record->canShow()) {
+            return $name;
+        }
+
+        // A URL slug can contain names too. Do not construct it if a spouse's
+        // name is restricted, even when the family itself is visible.
+        foreach ($record->spouses(WebtreesCompatibility::hiddenAccessLevel()) as $spouse) {
+            if (!self::canShowIndividualName($spouse)) {
+                return $name;
+            }
+        }
+
+        return '<a href="' . e($record->url()) . '">' . $name . '</a>';
+    }
+
+    /**
+     * GEDCOM assembled only from facts visible to the current user. This does
+     * not override webtrees relationship-navigation preferences.
+     */
+    public static function visibleGedcom(GedcomRecord $record): string
+    {
+        if (!$record->canShow()) {
+            return '';
+        }
+
+        $gedcom = explode("\n", $record->gedcom(), 2)[0];
+        foreach ($record->facts() as $fact) {
+            $gedcom .= "\n" . $fact->gedcom();
+        }
+
+        return $gedcom;
     }
 
     public static function partnerInFamilyLink(Family $family, Individual $person): string
@@ -154,7 +231,7 @@ class ExtendedFamilySupport
             }
         }
 
-        return $family->fullName();
+        return self::familyName($family);
     }
 
     /**
@@ -742,22 +819,24 @@ class ExtendedFamilySupport
      */
     private static function generateChildLinkageStatusLabel(Individual $child): string
     {
-        if ($child->childFamilies()->first()) {
-            if (preg_match('/\n1 FAMC @' . $child->childFamilies()->first()->xref() . '@(?:\n[2-9].*)*\n2 STAT (.+)/', $child->gedcom(), $match)) {
-                switch (strtolower($match[1])) {
-                    case 'challenged':
-                        return I18N::translate('Linkage challenged');
-
-                    case 'disproven':
-                        return I18N::translate('Linkage disproven');
-
-                    case 'proven':
-                        return I18N::translate('Linkage proven');
-                }
-            }
+        $family = $child->childFamilies()->first();
+        if (!$family instanceof Family) {
+            return '';
         }
-        return '';
+
+        $fact = $child->facts(['FAMC'])->first(static fn (Fact $fact): bool => $fact->value() === '@' . $family->xref() . '@');
+        if (!$fact instanceof Fact) {
+            return '';
+        }
+
+        return match (strtolower($fact->attribute('STAT'))) {
+            'challenged' => I18N::translate('Linkage challenged'),
+            'disproven' => I18N::translate('Linkage disproven'),
+            'proven' => I18N::translate('Linkage proven'),
+            default => '',
+        };
     }
+
     /**
      * generate a label for twins and triplets etc.
      * GEDCOM record is for example "1 ASSO @I123@\n2 RELA triplet" or "1 BIRT\n2 _ASSO @I123@\n3 RELA triplet"
@@ -778,7 +857,7 @@ class ExtendedFamilySupport
             9 => 'nonuplet',
             10 => 'decuplet',
         ];
-        $childGedcom = $child->gedcom();
+        $childGedcom = self::visibleGedcom($child);
         if (preg_match('/\n1 ASSO @(?:.+)@\n2 RELA (.+)/', $childGedcom, $match) ||
              preg_match('/\n2 _ASSO @(?:.+)@\n3 RELA (.+)/', $childGedcom, $match)) {
             $rela = strtolower($match[1]);
@@ -822,7 +901,7 @@ class ExtendedFamilySupport
      */
     private static function generateAgeLabel(Individual $child): string
     {     
-        $childGedcom = $child->gedcom();
+        $childGedcom = self::visibleGedcom($child);
         if (preg_match('/\n2 AGE STILLBORN/i', $childGedcom, $match)) {
             return I18N::translate('Stillborn');
         }        

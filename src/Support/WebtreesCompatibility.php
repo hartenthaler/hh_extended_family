@@ -16,6 +16,16 @@ use Fisharebest\Webtrees\Registry;
  */
 final class WebtreesCompatibility
 {
+    /** webtrees 2.3 renamed the HTTP 403 exception used by 2.2. */
+    public static function denyAccess(): never
+    {
+        $exception = class_exists('Fisharebest\\Webtrees\\Http\\Exceptions\\HttpForbiddenException')
+            ? 'Fisharebest\\Webtrees\\Http\\Exceptions\\HttpForbiddenException'
+            : 'Fisharebest\\Webtrees\\Http\\Exceptions\\HttpAccessDeniedException';
+
+        throw new $exception();
+    }
+
     /**
      * The access-level value used to include hidden facts in a query.
      *

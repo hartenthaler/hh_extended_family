@@ -1,0 +1,272 @@
+<?php
+
+declare(strict_types=1);
+
+// php tests/privacy.php /path/to/webtrees-with-vendor
+// Synthetic records and users only; no installed database is accessed.
+use Fisharebest\Webtrees\Auth;
+use Fisharebest\Webtrees\Container;
+use Fisharebest\Webtrees\Contracts\UserInterface;
+use Fisharebest\Webtrees\Family;
+use Fisharebest\Webtrees\GuestUser;
+use Fisharebest\Webtrees\I18N;
+use Fisharebest\Webtrees\Individual;
+use Fisharebest\Webtrees\Registry;
+use Fisharebest\Webtrees\Services\TreeService;
+use Fisharebest\Webtrees\Services\UserService;
+use Fisharebest\Webtrees\Session;
+use Fisharebest\Webtrees\Tree;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport as Privacy;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilyTabModule;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Godparents_witnesses;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\ProbandName;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Services\ClippingsCartWriter;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Support\WebtreesCompatibility;
+
+require rtrim($argv[1] ?? '', '/\\') . '/vendor/autoload.php';
+require __DIR__ . '/../autoload.php';
+require __DIR__ . '/../src/ExtendedFamilyTabModule.php';
+
+Registry::container(new Container());
+Registry::cache(new Fisharebest\Webtrees\Factories\CacheFactory());
+Registry::elementFactory(new Fisharebest\Webtrees\Factories\ElementFactory());
+Registry::container()->set(UserService::class, (new ReflectionClass(UserService::class))->newInstanceWithoutConstructor());
+$moduleCollection = (new ReflectionMethod(Fisharebest\Webtrees\Services\ModuleService::class, 'all'))->getReturnType()->getName();
+Registry::cache()->array()->remember('all-modules', static fn () => new $moduleCollection([new Fisharebest\Webtrees\Module\LanguageEnglishUnitedStates()]));
+I18N::init('en-US');
+$checks = 0;
+$check = static function (bool $ok, string $message) use (&$checks): void {
+    if (!$ok) {
+        throw new RuntimeException($message);
+    }
+    ++$checks;
+};
+
+class PrivacyTree extends Tree
+{
+    public string $role = 'none';
+    public array $preferences = ['HIDE_LIVE_PEOPLE' => '1', 'SHOW_PRIVATE_RELATIONSHIPS' => '0', 'SHOW_LIVING_NAMES' => '0'];
+    public array $factPrivacy = [];
+    public array $individualFactPrivacy = [];
+
+    public function __construct()
+    {
+        parent::__construct(777, 'privacy-fixture', 'Privacy fixture', '', '', true, false, null, null);
+    }
+
+    public function getPreference(string $setting_name, ?string $default = null): string
+    {
+        return $this->preferences[$setting_name] ?? ($default ?? '');
+    }
+
+    public function getUserPreference(UserInterface $user, string $setting_name, string $default = ''): string
+    {
+        return $setting_name === UserInterface::PREF_TREE_ROLE ? $this->role : $default;
+    }
+
+    public function getFactPrivacy(): array { return $this->factPrivacy; }
+    public function getIndividualFactPrivacy(): array { return $this->individualFactPrivacy; }
+    public function getIndividualPrivacy(): array { return []; }
+}
+
+trait PrivacyVisibility
+{
+    public bool $visible = true;
+
+    public function canShow(mixed $access_level = null): bool
+    {
+        return $access_level === WebtreesCompatibility::hiddenAccessLevel() || $this->visible || Auth::isManager($this->tree());
+    }
+
+    public function url(): string
+    {
+        return '/record/' . $this->xref() . '/name-bearing-slug';
+    }
+}
+
+class PrivacyIndividual extends Individual { use PrivacyVisibility; }
+class PrivacyFamily extends Family { use PrivacyVisibility; }
+
+// Fact privacy, names, relationships and parsers are the real core methods.
+// Only record lookup and record-level visibility are controlled by fixtures.
+$records = [];
+foreach (['Individual', 'Family', 'Note', 'Media', 'Source', 'Repository', 'Submitter', 'Location'] as $type) {
+    $recordClass = 'Fisharebest\\Webtrees\\' . $type;
+    $factoryClass = 'Fisharebest\\Webtrees\\Factories\\' . $type . 'Factory';
+    $registryMethod = lcfirst($type) . 'Factory';
+    if (!class_exists($recordClass) || !class_exists($factoryClass) || !method_exists(Registry::class, $registryMethod)) {
+        continue;
+    }
+    if (!in_array($type, ['Individual', 'Family'], true)) {
+        eval('class Privacy' . $type . ' extends \\' . $recordClass . ' { use PrivacyVisibility; }');
+    }
+    $fixtureFactory = 'Privacy' . $type . 'Factory';
+    eval('class ' . $fixtureFactory . ' extends \\' . $factoryClass . ' {
+        public function make(string $xref, \\Fisharebest\\Webtrees\\Tree $tree, ?string $gedcom = null): ?\\' . $recordClass . ' {
+            global $records;
+            $record = $records[$xref] ?? null;
+            return $record instanceof \\' . $recordClass . ' ? $record : null;
+        }
+    }');
+    Registry::$registryMethod(new $fixtureFactory());
+}
+$tree = new PrivacyTree();
+$person = static function (string $xref, string $facts) use ($tree, &$records): PrivacyIndividual {
+    return $records[$xref] = new PrivacyIndividual($xref, '0 @' . $xref . "@ INDI\n" . $facts, null, $tree);
+};
+$public = $person('IPUBLIC', "1 NAME Visible /Person/\n1 SEX M");
+$hiddenName = $person('INAME', "1 NAME Restricted /Surname/\n2 RESN confidential\n1 SEX F");
+$check($hiddenName->facts(['NAME'])->isEmpty(), 'Core excludes restricted NAME fact');
+$check(Privacy::individualName($hiddenName) === 'Private', 'Restricted individual name is redacted');
+$check(!str_contains(Privacy::individualLink($hiddenName), '<a'), 'Restricted name does not enter an individual URL');
+$family = $records['F1'] = new PrivacyFamily('F1', "0 @F1@ FAM\n1 HUSB @IPUBLIC@\n1 WIFE @INAME@", null, $tree);
+$check(!str_contains(Privacy::familyName($family), 'Restricted'), 'Family name redacts restricted spouse name');
+$check(str_contains(Privacy::familyName($family), 'Visible'), 'Public spouse name remains available');
+$check(!str_contains(Privacy::recordLink($family), 'name-bearing-slug'), 'Family URL cannot reveal restricted names');
+foreach ([true, false] as $short) {
+    $niceName = ProbandName::findNiceName($hiddenName, $short);
+    $check($niceName->name === 'Private' && $niceName->forFamilyOf === 'Private' && $niceName->plain === 'Private', 'Proband names use same privacy checks');
+}
+$hidden = $person('IPRIVATE', '1 NAME Hidden /Person/');
+$hidden->visible = false;
+$check(Privacy::individualName($hidden) === 'Private', 'Private individual name hidden by default');
+$tree->preferences['SHOW_LIVING_NAMES'] = '2';
+$check(str_contains(Privacy::individualName($hidden), 'Hidden'), 'Core setting allowing names of private people respected');
+$check(!str_contains(Privacy::individualLink($hidden), '<a'), 'Name-only visibility does not grant record link');
+$check(str_contains(ProbandName::findNiceName($hidden, true)->name, 'Hidden'), 'Permitted name-only display retained in short-name mode');
+$tree->preferences['SHOW_LIVING_NAMES'] = '0';
+$tree->role = 'admin';
+$check(str_contains(Privacy::individualName($hiddenName), 'Restricted'), 'Authorized manager can see restricted name');
+$check(str_contains(Privacy::recordLink($family), '<a'), 'Authorized manager can follow family link');
+$tree->role = 'none';
+
+$labels = $person('ILABELS', "1 NAME Label /Person/\n1 BIRT\n2 AGE STILLBORN\n2 _GODP Confidential witness\n2 RESN confidential\n1 DEAT\n2 AGE INFANT\n2 RESN confidential\n1 ASSO @IPUBLIC@\n2 RELA twin\n2 RESN confidential\n1 FAMC @F1@\n2 STAT disproven\n2 RESN confidential");
+$check(Privacy::generateChildLabels($labels) === [], 'Labels do not use confidential facts');
+$associations = new ReflectionMethod(Godparents_witnesses::class, 'associatedEntries');
+$associatedPart = (new ReflectionClass(Godparents_witnesses::class))->newInstanceWithoutConstructor();
+$check($associations->invoke($associatedPart, $labels) === [], 'Associations do not use confidential facts');
+$publicAssociation = $person('IASSO', "1 NAME Association /Person/\n1 BIRT\n2 _GODP Public witness\n2 _ASSO @IPUBLIC@\n3 RELA witness\n1 ASSO @IPUBLIC@\n2 RELA twin\n1 DEAT\n2 AGE INFANT\n1 FAMC @F1@\n2 STAT proven");
+$check(count($associations->invoke($associatedPart, $publicAssociation)) === 2, 'Public free-text and linked witnesses retained');
+$visibleLabels = Privacy::generateChildLabels($publicAssociation);
+$check(in_array('Twin', $visibleLabels, true) && in_array('Died as infant', $visibleLabels, true) && in_array('Linkage proven', $visibleLabels, true), 'Visible labels retained');
+$publicAssociation->visible = false;
+$check($associations->invoke($associatedPart, $publicAssociation) === [], 'Private origin record supplies no association details');
+$check(Privacy::generateChildLabels($publicAssociation) === [], 'Private origin record supplies no labels');
+$publicAssociation->visible = true;
+$tree->role = 'admin';
+$check(count($associations->invoke($associatedPart, $labels)) === 1, 'Authorized manager sees restricted witness');
+$check(in_array('Twin', Privacy::generateChildLabels($labels), true), 'Authorized manager sees restricted labels');
+$tree->role = 'none';
+$tree->factPrivacy = ['BIRT' => WebtreesCompatibility::hiddenAccessLevel()];
+$check($associations->invoke($associatedPart, $publicAssociation) === [], 'Default fact privacy applied to associations');
+$tree->factPrivacy = [];
+$tree->individualFactPrivacy = ['IASSO' => ['DEAT' => WebtreesCompatibility::hiddenAccessLevel()]];
+$check(!in_array('Died as infant', Privacy::generateChildLabels($publicAssociation), true), 'Individual fact privacy applied to labels');
+$tree->individualFactPrivacy = [];
+
+// Link visibility and target-record visibility are independent requirements.
+$visibleLinks = [];
+$hiddenLinks = [];
+foreach (['Note' => 'NOTE', 'Media' => 'OBJE', 'Source' => 'SOUR', 'Submitter' => 'SUBM', 'Location' => '_LOC'] as $type => $tag) {
+    $class = 'Privacy' . $type;
+    if (!class_exists($class)) {
+        continue;
+    }
+    foreach (['PUBLIC', 'SECRET'] as $suffix) {
+        $xref = strtoupper($type) . $suffix;
+        $records[$xref] = new $class($xref, '0 @' . $xref . '@ ' . $tag, null, $tree);
+        ${$suffix === 'PUBLIC' ? 'visibleLinks' : 'hiddenLinks'}[] = '2 ' . $tag . ' @' . $xref . '@';
+    }
+}
+$export = $person('IEXPORT', "1 NAME Export /Person/\n1 OCCU Public event\n" . implode("\n", $visibleLinks) . "\n1 BIRT\n" . implode("\n", $hiddenLinks) . "\n2 RESN confidential");
+$records['REPOPUBLIC'] = new PrivacyRepository('REPOPUBLIC', '0 @REPOPUBLIC@ REPO', null, $tree);
+$records['REPOSECRET'] = new PrivacyRepository('REPOSECRET', '0 @REPOSECRET@ REPO', null, $tree);
+$records['SOURCEPUBLIC'] = new PrivacySource('SOURCEPUBLIC', "0 @SOURCEPUBLIC@ SOUR\n1 REPO @REPOPUBLIC@\n1 REPO @REPOSECRET@\n2 RESN confidential", null, $tree);
+Session::put('cart', []);
+(new ClippingsCartWriter())->addIndividualToCart($export);
+$cart = Session::get('cart')[$tree->name()] ?? [];
+foreach (array_keys($records) as $xref) {
+    if (str_ends_with($xref, 'SECRET')) {
+        $check(!isset($cart[$xref]), 'Hidden link omitted: ' . $xref);
+    }
+}
+foreach ($visibleLinks as $line) {
+    preg_match('/@([^@]+)@/', $line, $match);
+    $check(isset($cart[$match[1]]), 'Visible link retained: ' . $match[1]);
+}
+$check(isset($cart['REPOPUBLIC']), 'Recursive visible repository link retained');
+$records['NOTEPUBLIC']->visible = false;
+Session::put('cart', []);
+(new ClippingsCartWriter())->addIndividualToCart($export);
+$check(!isset(Session::get('cart')[$tree->name()]['NOTEPUBLIC']), 'Hidden target excluded even for visible link');
+$export->visible = false;
+Session::put('cart', []);
+(new ClippingsCartWriter())->addIndividualToCart($export);
+$check(Session::get('cart') === [], 'Private export origin excluded');
+$export->visible = true;
+$tree->role = 'admin';
+Session::put('cart', []);
+(new ClippingsCartWriter())->addIndividualToCart($export);
+$check(isset(Session::get('cart')[$tree->name()]['NOTESECRET']), 'Authorized manager retains restricted links');
+$tree->role = 'none';
+
+// Exercise the real POST handler up to, but never into, family calculation.
+$collectionClass = (new ReflectionMethod(TreeService::class, 'all'))->getReturnType()->getName();
+eval('class PrivacyTreeService extends \\Fisharebest\\Webtrees\\Services\\TreeService {
+    public function all(): \\' . $collectionClass . ' { global $tree; return new \\' . $collectionClass . '([$tree->name() => $tree]); }
+}');
+Registry::container()->set(TreeService::class, (new ReflectionClass(PrivacyTreeService::class))->newInstanceWithoutConstructor());
+class PrivacyModule extends ExtendedFamilyTabModule {
+    public bool $calculated = false;
+    public function getExtendedFamily(Individual $proband, ?array $selectedFamilyParts = null): object { $this->calculated = true; throw new LogicException('Authorized fixture reached calculation'); }
+}
+$module = new PrivacyModule();
+$module->setName('privacy-fixture');
+$accessRow = (object) ['module_name' => $module->name(), 'interface' => Fisharebest\Webtrees\Module\ModuleTabInterface::class, 'access_level' => 0];
+Registry::cache()->array()->remember('module-privacy-' . $tree->id(), static fn () => new $collectionClass([$accessRow]));
+$deniedClass = class_exists('Fisharebest\\Webtrees\\Http\\Exceptions\\HttpForbiddenException') ? 'Fisharebest\\Webtrees\\Http\\Exceptions\\HttpForbiddenException' : 'Fisharebest\\Webtrees\\Http\\Exceptions\\HttpAccessDeniedException';
+$request = (new Nyholm\Psr7\ServerRequest('POST', '/module'))->withAttribute('user', new GuestUser())->withAttribute('tree', $tree)->withParsedBody(['tree' => $tree->name(), 'xref' => 'IPUBLIC', 'return_url' => '/test']);
+Session::put('cart', []);
+try {
+    $module->postClippingsCartAction($request);
+    throw new RuntimeException('Restricted module action was not denied');
+} catch (Throwable $exception) {
+    $check($exception instanceof $deniedClass, 'Core HTTP 403 exception returned');
+    $check(!$module->calculated && Session::get('cart') === [], 'Denied action has no calculation or cart side effects');
+}
+foreach (['getPrintAction', 'postFamilyPartSelectionAction'] as $action) {
+    try {
+        $module->$action($request->withQueryParams(['xref' => 'IPUBLIC']));
+        throw new RuntimeException('Restricted action was not denied: ' . $action);
+    } catch (Throwable $exception) {
+    $check($exception instanceof $deniedClass, 'Core HTTP 403 exception returned');
+        $check(!$module->calculated, 'Shared permission check protects ' . $action);
+    }
+}
+$accessRow->access_level = WebtreesCompatibility::accessLevelValue(Auth::accessLevel($tree));
+$request = $request->withParsedBody(['tree' => $tree->name(), 'xref' => 'IPRIVATE', 'return_url' => '/test']);
+try {
+    $module->postClippingsCartAction($request);
+    throw new RuntimeException('Private proband was not denied');
+} catch (Throwable $exception) {
+    $check($exception instanceof $deniedClass, 'Core HTTP 403 exception returned');
+    $check(!$module->calculated && Session::get('cart') === [], 'Private proband has no calculation or cart side effects');
+}
+$request = $request->withParsedBody(['tree' => $tree->name(), 'xref' => 'IPUBLIC', 'return_url' => '/test']);
+try {
+    $module->postClippingsCartAction($request);
+} catch (LogicException $exception) {
+    $check($module->calculated && $exception->getMessage() === 'Authorized fixture reached calculation', 'Authorized module action still reaches family calculation');
+}
+
+$render = static function (string $file, array $variables): string {
+    extract($variables);
+    ob_start();
+    require __DIR__ . '/../resources/views/' . $file;
+    return ob_get_clean();
+};
+$entry = (object) ['family' => $family, 'familyStatus' => 'Partnership', 'referencePersons' => [1 => $hiddenName]];
+$html = $render('partials/family-part-renderers/grouped-headings/family-reference.phtml', ['entry' => $entry, 'group' => (object) ['groupName' => 'Parents of stepparents'], 'propName' => 'grandparents', 'indi' => $public, 'prev_id' => '', 'prev_id1' => '', 'i' => 1]);
+$check(!str_contains($html, 'Restricted') && !str_contains($html, 'name-bearing-slug'), 'Actual family-heading template redacts names and URLs');
+$check(str_contains($html, 'Visible') && str_contains($html, 'Private'), 'Actual family heading retains public spouse and redaction');
+echo $checks . " privacy checks passed\n";

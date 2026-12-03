@@ -46,7 +46,6 @@ namespace Hartenthaler\Webtrees\Module\ExtendedFamily;
 
 use HuHwt\WebtreesMods\ClippingsCartEnhanced\ClippingsCartEnhancedModule;
 use Fisharebest\Webtrees\Auth;
-use Fisharebest\Webtrees\Http\Exceptions\HttpAccessDeniedException;
 use Fisharebest\Webtrees\I18N;
 use Fisharebest\Webtrees\Registry;
 use Fisharebest\Webtrees\Session;
@@ -1129,7 +1128,7 @@ class ExtendedFamilyTabModule extends AbstractModule
         $tree       = Validator::attributes($request)->tree();
 
         $individual = Registry::individualFactory()->make($xref, $tree);
-        $individual = Auth::checkIndividualAccess($individual);
+        $individual = $this->checkIndividualActionAccess($individual, $request);
 
         if (!$individual instanceof Individual) {
             FlashMessages::addMessage(I18N::translate('The selected individual could not be found.'), 'danger');
@@ -1157,16 +1156,10 @@ class ExtendedFamilyTabModule extends AbstractModule
     public function getPrintAction(ServerRequestInterface $request): ResponseInterface
     {
         $tree = Validator::attributes($request)->tree();
-        $user = Validator::attributes($request)->user();
         $xref = Validator::queryParams($request)->isXref()->string('xref');
 
         $individual = Registry::individualFactory()->make($xref, $tree);
-        $individual = Auth::checkIndividualAccess($individual);
-
-        if (WebtreesCompatibility::accessLevelValue($this->accessLevel($tree, ModuleTabInterface::class))
-            < WebtreesCompatibility::accessLevelValue(Auth::accessLevel($tree, $user))) {
-            throw new HttpAccessDeniedException();
-        }
+        $individual = $this->checkIndividualActionAccess($individual, $request);
 
         $extfam_obj   = $this->getExtendedFamily($individual, $this->requestedFamilyPartsFromRequest($request));
         $filterOption = Validator::queryParams($request)->string('filter', 'all');
@@ -1185,9 +1178,26 @@ class ExtendedFamilyTabModule extends AbstractModule
             'filterOption'        => $filterOption,
             'individual'          => $individual,
             'module'              => $this->name(),
-            'title'               => I18N::translate('Extended family') . ': ' . $individual->fullName(),
+            'title'               => I18N::translate('Extended family') . ': ' . ExtendedFamilySupport::individualName($individual),
             'tree'                => $tree,
         ]);
+    }
+
+    /**
+     * Apply the same record and module permissions to every individual action.
+     */
+    private function checkIndividualActionAccess(?Individual $individual, ServerRequestInterface $request): Individual
+    {
+        $individual = Auth::checkIndividualAccess($individual);
+        $tree = $individual->tree();
+        $user = Validator::attributes($request)->user();
+
+        if (WebtreesCompatibility::accessLevelValue($this->accessLevel($tree, ModuleTabInterface::class))
+            < WebtreesCompatibility::accessLevelValue(Auth::accessLevel($tree, $user))) {
+            WebtreesCompatibility::denyAccess();
+        }
+
+        return $individual;
     }
 
     /**
@@ -1217,6 +1227,8 @@ class ExtendedFamilyTabModule extends AbstractModule
             FlashMessages::addMessage(I18N::translate('The selected individual could not be found.'), 'danger');
             return redirect($return_url === '' ? '/' : $return_url);
         }
+
+        $individual = $this->checkIndividualActionAccess($individual, $request);
 
         if ($return_url === '') {
             $return_url = $individual->url() . '#tab-' . $this->name();

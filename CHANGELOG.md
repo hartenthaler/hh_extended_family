@@ -7,6 +7,8 @@ User-visible translation updates must be mentioned in both the changelog and the
 
 ## After the latest release / Nach dem letzten Release
 
+- Unified privacy handling across module displays and output actions, following webtrees access rules and settings (#252). Added regression coverage for different permission levels.
+
 - Fixed Degree labels stretching across enriched person boxes and covering names in right-to-left languages such as Hebrew (#340).
 - Updated Dutch translations by TheDutchJewel (#342, replacing #341): added seven translations, including partner-chain labels and filter descriptions. The catalog now has 729 translated messages and five untranslated messages, with no fuzzy entries.
 

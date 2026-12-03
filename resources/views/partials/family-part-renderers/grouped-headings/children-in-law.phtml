@@ -23,30 +23,30 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Nephews_and_nieces;
                             <?php if ($referencePerson->canShow()): ?>
                                 <?php if ($group->groupName == 'Partners of biological children'): ?>
                                     <?php if ($referencePerson->sex() == 'M'): ?>
-                                        <h5><?= $coreLabels->son ?><a href="<?= e($referencePerson->url()); ?>">&nbsp;<?= $referencePerson->fullName(); ?></a></h5>
+                                        <h5><?= $coreLabels->son ?><?= '&nbsp;' . ExtendedFamilySupport::recordLink($referencePerson) ?></h5>
                                     <?php elseif ($referencePerson->sex() == 'F'): ?>
-                                        <h5><?= $coreLabels->daughter ?><a href="<?= e($referencePerson->url()); ?>">&nbsp;<?= $referencePerson->fullName(); ?></a></h5>
+                                        <h5><?= $coreLabels->daughter ?><?= '&nbsp;' . ExtendedFamilySupport::recordLink($referencePerson) ?></h5>
                                     <?php else: ?>
-                                        <h5><?= $coreLabels->child ?><a href="<?= e($referencePerson->url()); ?>">&nbsp;<?= $referencePerson->fullName(); ?></a></h5>
+                                        <h5><?= $coreLabels->child ?><?= '&nbsp;' . ExtendedFamilySupport::recordLink($referencePerson) ?></h5>
                                     <?php endif ?>
                                 <?php elseif ($group->groupName == 'Partners of social children'): ?>
-                                    <h5><?= I18N::translate('Social child') ?><a href="<?= e($referencePerson->url()); ?>">&nbsp;<?= $referencePerson->fullName(); ?></a></h5>
+                                    <h5><?= I18N::translate('Social child') ?><?= '&nbsp;' . ExtendedFamilySupport::recordLink($referencePerson) ?></h5>
                                 <?php elseif ($group->groupName == 'Partners of stepchildren'): ?>
                                     <?php if ($referencePerson->sex() == 'M'): ?>
-                                        <h5><?= I18N::translate('Stepson') ?><a href="<?= e($referencePerson->url()); ?>">&nbsp;<?= $referencePerson->fullName(); ?></a></h5>
+                                        <h5><?= I18N::translate('Stepson') ?><?= '&nbsp;' . ExtendedFamilySupport::recordLink($referencePerson) ?></h5>
                                     <?php elseif ($referencePerson->sex() == 'F'): ?>
-                                        <h5><?= I18N::translate('Stepdaughter') ?><a href="<?= e($referencePerson->url()); ?>">&nbsp;<?= $referencePerson->fullName(); ?></a></h5>
+                                        <h5><?= I18N::translate('Stepdaughter') ?><?= '&nbsp;' . ExtendedFamilySupport::recordLink($referencePerson) ?></h5>
                                     <?php else: ?>
-                                        <h5><?= I18N::translate('Stepchild') ?><a href="<?= e($referencePerson->url()); ?>">&nbsp;<?= $referencePerson->fullName(); ?></a></h5>
+                                        <h5><?= I18N::translate('Stepchild') ?><?= '&nbsp;' . ExtendedFamilySupport::recordLink($referencePerson) ?></h5>
                                     <?php endif ?>
                                 <?php endif ?>
                             <?php else: ?>
                                 <?php if ($group->groupName == 'Partners of biological children'): ?>
-                                    <h5><?= $coreLabels->child ?>&nbsp;<?= $referencePerson->fullName() ?></h5>
+                                    <h5><?= $coreLabels->child ?>&nbsp;<?= ExtendedFamilySupport::recordName($referencePerson) ?></h5>
                                 <?php elseif ($group->groupName == 'Partners of social children'): ?>
-                                    <h5><?= I18N::translate('Social child')?>&nbsp;<?= $referencePerson->fullName() ?></h5>
+                                    <h5><?= I18N::translate('Social child')?>&nbsp;<?= ExtendedFamilySupport::recordName($referencePerson) ?></h5>
                                 <?php elseif ($group->groupName == 'Partners of stepchildren'): ?>
-                                    <h5><?= I18N::translate('Stepchild')?>&nbsp;<?= $referencePerson->fullName() ?></h5>
+                                    <h5><?= I18N::translate('Stepchild')?>&nbsp;<?= ExtendedFamilySupport::recordName($referencePerson) ?></h5>
                                 <?php endif ?>
                             <?php endif ?>
                         <?php endif ?>

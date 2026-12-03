@@ -26,20 +26,20 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\MoreI18N;
                             <?php $familyStatus = ExtendedFamilySupport::translateFamilyStatus($entry->familyStatus) ?>
                             <?php if ($family->canShow()): ?>
                                 <?php if (str_starts_with($group->groupName, 'Biological grandparents of ') || $group->groupName == 'Parents of stepparents' || $group->groupName == 'Partners of siblings'): ?>
-                                    <?php $linkParents = ('<a href="'.e($family->url()).'">'.$family->fullName().'</a>') ?>
-                                    <?php $linkReferencePerson = $referencePerson instanceof Individual ? ('<a href="'.e($referencePerson->url()).'">'.$referencePerson->fullName().'</a>') : '' ?>
+                                    <?php $linkParents = (ExtendedFamilySupport::recordLink($family)) ?>
+                                    <?php $linkReferencePerson = $referencePerson instanceof Individual ? (ExtendedFamilySupport::recordLink($referencePerson)) : '' ?>
                                     <h5><?= I18N::translate('%1$s %2$s connected with %3$s', $familyStatus, $linkParents, $linkReferencePerson) ?></h5>
                                 <?php elseif (str_starts_with($group->groupName, 'Social parents of biological')): ?>
-                                    <?php $linkParents = ('<a href="'.e($family->url()).'">'.$family->fullName().'</a>') ?>
-                                    <?php $linkReferencePerson = $referencePerson instanceof Individual ? ('<a href="'.e($referencePerson->url()).'">'.$referencePerson->fullName().'</a>') : '' ?>
+                                    <?php $linkParents = (ExtendedFamilySupport::recordLink($family)) ?>
+                                    <?php $linkReferencePerson = $referencePerson instanceof Individual ? (ExtendedFamilySupport::recordLink($referencePerson)) : '' ?>
                                     <h5><?= I18N::translate('%1$s %2$s connected with %3$s as social parents', $familyStatus, $linkParents, $linkReferencePerson) ?></h5>
                                 <?php elseif (str_starts_with($group->groupName, 'Stepparents of biological') || str_starts_with($group->groupName, 'Stepparents of social parent of') || str_starts_with($group->groupName, 'Stepparents of stepparent of')): ?>
-                                    <?php $linkParents = ('<a href="'.e($family->url()).'">'.$family->fullName().'</a>') ?>
-                                    <?php $linkReferencePerson = $referencePerson instanceof Individual ? ('<a href="'.e($referencePerson->url()).'">'.$referencePerson->fullName().'</a>') : '' ?>
+                                    <?php $linkParents = (ExtendedFamilySupport::recordLink($family)) ?>
+                                    <?php $linkReferencePerson = $referencePerson instanceof Individual ? (ExtendedFamilySupport::recordLink($referencePerson)) : '' ?>
                                     <h5><?= I18N::translate('%1$s %2$s connected with %3$s as stepparents', $familyStatus, $linkParents, $linkReferencePerson) ?></h5>
                                 <?php elseif (str_starts_with($group->groupName, 'Parents of stepparent of') || str_starts_with($group->groupName, 'Parents of social parent of')): ?>
-                                    <?php $linkParents = ('<a href="'.e($family->url()).'">'.$family->fullName().'</a>') ?>
-                                    <?php $linkReferencePerson = $referencePerson instanceof Individual ? ('<a href="'.e($referencePerson->url()).'">'.$referencePerson->fullName().'</a>') : '' ?>
+                                    <?php $linkParents = (ExtendedFamilySupport::recordLink($family)) ?>
+                                    <?php $linkReferencePerson = $referencePerson instanceof Individual ? (ExtendedFamilySupport::recordLink($referencePerson)) : '' ?>
                                     <?php if ($propName == 'great_grandparents'): ?>
                                         <h5><?= I18N::translate('%1$s %2$s connected with %3$s', $familyStatus, $linkParents, $linkReferencePerson) ?></h5>
                                     <?php elseif ($referencePerson instanceof Individual && $referencePerson->sex() == 'M'): ?>
@@ -50,8 +50,8 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\MoreI18N;
                                         <h5><?= I18N::translate('%1$s %2$s, parents of stepparent %3$s', $familyStatus, $linkParents, $linkReferencePerson) ?></h5>
                                     <?php endif ?>
                                 <?php elseif ($group->groupName == 'Grandparents of stepparent' || $group->groupName == 'Grandparents of social parent'): ?>
-                                    <?php $linkParents = ('<a href="'.e($family->url()).'">'.$family->fullName().'</a>') ?>
-                                    <?php $linkReferencePerson = $referencePerson instanceof Individual ? ('<a href="'.e($referencePerson->url()).'">'.$referencePerson->fullName().'</a>') : '' ?>
+                                    <?php $linkParents = (ExtendedFamilySupport::recordLink($family)) ?>
+                                    <?php $linkReferencePerson = $referencePerson instanceof Individual ? (ExtendedFamilySupport::recordLink($referencePerson)) : '' ?>
                                     <?php if ($propName == 'great_grandparents'): ?>
                                         <h5><?= I18N::translate('%1$s %2$s connected with %3$s as grandparents', $familyStatus, $linkParents, $linkReferencePerson) ?></h5>
                                     <?php elseif ($referencePerson instanceof Individual && $referencePerson->sex() == 'M'): ?>
@@ -79,17 +79,17 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\MoreI18N;
                                             default => I18N::translate('Parent'),
                                         } ?>
                                     <?php $linkReferenceParent = $referencePerson instanceof Individual ? ExtendedFamilySupport::individualLink($referencePerson) : ($propName == 'grandaunts_uncles' ? I18N::translate('Grandparent') : I18N::translate('Parent')) ?>
-                                    <?php $linkParents = ('<a href="'.e($family->url()).'">'.$family->fullName().'</a>') ?>
+                                    <?php $linkParents = (ExtendedFamilySupport::recordLink($family)) ?>
                                     <h5><?= I18N::translate('%1$s of %2$s %3$s, %4$s %5$s', $siblingLabel, $referenceParentLabel, $linkReferenceParent, $familyStatus, $linkParents) ?></h5>
                                 <?php else: ?>
-                                    <h5><?= $familyStatus ?>&nbsp;<a href="<?= e($family->url()); ?>">&nbsp;<?= $family->fullName() ?></a></h5>
+                                    <h5><?= $familyStatus ?>&nbsp;<?= '&nbsp;' . ExtendedFamilySupport::recordLink($family) ?></h5>
                                 <?php endif ?>
                             <?php else: ?>
                                 <?php if ($propName == 'ex_partners_of_parents'): ?>
                                     <?php $referenceName = $referencePerson instanceof Individual ? ExtendedFamilySupport::individualName($referencePerson) : I18N::translate('Parent') ?>
                                     <h5><?= I18N::translate('Ex-partner of %s', $referenceName) ?></h5>
                                 <?php elseif ($group->groupName == 'Parents of stepparents' || $group->groupName == 'Partners of siblings'): ?>
-                                    <h5><?= I18N::translate('%1$s %2$s connected with %3$s', $familyStatus, $family->fullName(), $referencePerson instanceof Individual ? $referencePerson->fullName() : '') ?></h5>
+                                    <h5><?= I18N::translate('%1$s %2$s connected with %3$s', $familyStatus, ExtendedFamilySupport::recordName($family), $referencePerson instanceof Individual ? ExtendedFamilySupport::recordName($referencePerson) : '') ?></h5>
                                 <?php elseif (str_starts_with($group->groupName, 'Siblings and half siblings of')): ?>
                                     <?php $isHalfSibling = $referencePerson instanceof Individual && ExtendedFamilySupport::areHalfSiblings($indi, $referencePerson) ?>
                                     <?php $siblingLabel = ($isHalfSibling ? I18N::translate('Half siblings') : I18N::translate('Full siblings')) ?>
@@ -104,10 +104,10 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\MoreI18N;
                                             'F'     => MoreI18N::xlate('Mother'),
                                             default => I18N::translate('Parent'),
                                         } ?>
-                                    <?php $linkReferenceParent = $referencePerson instanceof Individual ? $referencePerson->fullName() : ($propName == 'grandaunts_uncles' ? I18N::translate('Grandparent') : I18N::translate('Parent')) ?>
-                                    <h5><?= I18N::translate('%1$s of %2$s %3$s, %4$s %5$s', $siblingLabel, $referenceParentLabel, $linkReferenceParent, $familyStatus, $family->fullName()) ?></h5>
+                                    <?php $linkReferenceParent = $referencePerson instanceof Individual ? ExtendedFamilySupport::recordName($referencePerson) : ($propName == 'grandaunts_uncles' ? I18N::translate('Grandparent') : I18N::translate('Parent')) ?>
+                                    <h5><?= I18N::translate('%1$s of %2$s %3$s, %4$s %5$s', $siblingLabel, $referenceParentLabel, $linkReferenceParent, $familyStatus, ExtendedFamilySupport::recordName($family)) ?></h5>
                                 <?php else: ?>
-                                    <h5><?= $familyStatus ?>&nbsp;<?= $family->fullName() ?></h5>
+                                    <h5><?= $familyStatus ?>&nbsp;<?= ExtendedFamilySupport::recordName($family) ?></h5>
                                 <?php endif ?>
                             <?php endif ?>
                         <?php endif ?>

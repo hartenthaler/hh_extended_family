@@ -284,7 +284,7 @@ class ExtendedFamily
                 $julianA = $birthA->isOK() ? $birthA->minimumJulianDay() : PHP_INT_MAX;
                 $julianB = $birthB->isOK() ? $birthB->minimumJulianDay() : PHP_INT_MAX;
 
-                return $julianA <=> $julianB ?: strcasecmp(strip_tags($a->fullName()), strip_tags($b->fullName()));
+                return $julianA <=> $julianB ?: strcasecmp(strip_tags(ExtendedFamilySupport::individualName($a)), strip_tags(ExtendedFamilySupport::individualName($b)));
             });
             $extendedFamily->efp->summary->degrees[$degree] = ['count' => count($people), 'individuals' => array_values($people)];
         }
@@ -1343,7 +1343,7 @@ class ExtendedFamily
             }
         }
 
-        uasort($repeated, static fn (RepeatedLineagePerson $a, RepeatedLineagePerson $b): int => $b->pathCount <=> $a->pathCount ?: $a->individual->fullName() <=> $b->individual->fullName());
+        uasort($repeated, static fn (RepeatedLineagePerson $a, RepeatedLineagePerson $b): int => $b->pathCount <=> $a->pathCount ?: ExtendedFamilySupport::individualName($a->individual) <=> ExtendedFamilySupport::individualName($b->individual));
 
         return $repeated;
     }

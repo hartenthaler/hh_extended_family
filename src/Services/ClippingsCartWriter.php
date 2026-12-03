@@ -16,6 +16,7 @@ use Fisharebest\Webtrees\Session;
 use Fisharebest\Webtrees\Source;
 use Fisharebest\Webtrees\Submitter;
 use RuntimeException;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
 
 /**
  * Add records and their linked records to the standard webtrees clippings cart.
@@ -157,7 +158,7 @@ class ClippingsCartWriter
             return;
         }
 
-        preg_match_all('/\n\d _LOC @(' . Gedcom::REGEX_XREF . ')@/', $record->gedcom(), $matches);
+        preg_match_all('/\n\d _LOC @(' . Gedcom::REGEX_XREF . ')@/', ExtendedFamilySupport::visibleGedcom($record), $matches);
 
         foreach ($matches[1] as $xref) {
             $location = Registry::locationFactory()->make($xref, $record->tree());
@@ -190,7 +191,7 @@ class ClippingsCartWriter
      */
     private function addMediaLinksToCart(GedcomRecord $record): void
     {
-        preg_match_all('/\n\d OBJE @(' . Gedcom::REGEX_XREF . ')@/', $record->gedcom(), $matches);
+        preg_match_all('/\n\d OBJE @(' . Gedcom::REGEX_XREF . ')@/', ExtendedFamilySupport::visibleGedcom($record), $matches);
 
         foreach ($matches[1] as $xref) {
             $media = Registry::mediaFactory()->make($xref, $record->tree());
@@ -223,7 +224,7 @@ class ClippingsCartWriter
      */
     private function addNoteLinksToCart(GedcomRecord $record): void
     {
-        preg_match_all('/\n\d NOTE @(' . Gedcom::REGEX_XREF . ')@/', $record->gedcom(), $matches);
+        preg_match_all('/\n\d NOTE @(' . Gedcom::REGEX_XREF . ')@/', ExtendedFamilySupport::visibleGedcom($record), $matches);
 
         foreach ($matches[1] as $xref) {
             $note = Registry::noteFactory()->make($xref, $record->tree());
@@ -257,7 +258,7 @@ class ClippingsCartWriter
      */
     private function addSourceLinksToCart(GedcomRecord $record): void
     {
-        preg_match_all('/\n\d SOUR @(' . Gedcom::REGEX_XREF . ')@/', $record->gedcom(), $matches);
+        preg_match_all('/\n\d SOUR @(' . Gedcom::REGEX_XREF . ')@/', ExtendedFamilySupport::visibleGedcom($record), $matches);
 
         foreach ($matches[1] as $xref) {
             $source = Registry::sourceFactory()->make($xref, $record->tree());
@@ -289,7 +290,7 @@ class ClippingsCartWriter
      */
     private function addRepositoryLinksToCart(GedcomRecord $record): void
     {
-        preg_match_all('/\n\d REPO @(' . Gedcom::REGEX_XREF . ')@/', $record->gedcom(), $matches);
+        preg_match_all('/\n\d REPO @(' . Gedcom::REGEX_XREF . ')@/', ExtendedFamilySupport::visibleGedcom($record), $matches);
 
         foreach ($matches[1] as $xref) {
             $repository = Registry::repositoryFactory()->make($xref, $record->tree());
@@ -321,7 +322,7 @@ class ClippingsCartWriter
      */
     private function addSubmitterLinksToCart(GedcomRecord $record): void
     {
-        preg_match_all('/\n\d SUBM @(' . Gedcom::REGEX_XREF . ')@/', $record->gedcom(), $matches);
+        preg_match_all('/\n\d SUBM @(' . Gedcom::REGEX_XREF . ')@/', ExtendedFamilySupport::visibleGedcom($record), $matches);
 
         foreach ($matches[1] as $xref) {
             $submitter = Registry::submitterFactory()->make($xref, $record->tree());

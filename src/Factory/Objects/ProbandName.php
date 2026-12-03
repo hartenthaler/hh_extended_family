@@ -45,6 +45,12 @@ class ProbandName
      */
     public static function findNiceName(Individual $individual, bool $showShortName): NiceName
     {
+        if (!$individual->canShow() || !ExtendedFamilySupport::canShowIndividualName($individual)) {
+            $name = ExtendedFamilySupport::individualName($individual);
+
+            return new NiceName($name, $name, strip_tags($name));
+        }
+
         $name = ProbandName::findDefaultNiceName($individual, $showShortName);
 
         return new NiceName(
@@ -71,7 +77,7 @@ class ProbandName
         if ($showShortName) {
             return ProbandName::findNiceNameFromRufnameOrNameParts($individual);
         } else {
-            return $individual->fullname();
+            return ExtendedFamilySupport::individualName($individual);
         }
     }
 
@@ -88,7 +94,7 @@ class ProbandName
                 I18N::translate('Him/her')
             );
         } else {
-            return $individual->fullname();
+            return ExtendedFamilySupport::individualName($individual);
         }
     }
 

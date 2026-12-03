@@ -170,7 +170,7 @@ class Godparents_witnesses extends ExtendedFamilyPart
         $recordType = $record instanceof Family ? 'FAM' : 'INDI';
         $referenceIndividual = $record instanceof Individual ? $record : null;
         $referenceFamily = $record instanceof Family ? $record : null;
-        $lines = preg_split('/\R/', $record->gedcom()) ?: [];
+        $lines = preg_split('/\R/', ExtendedFamilySupport::visibleGedcom($record)) ?: [];
         $stack = [];
 
         foreach ($lines as $index => $line) {

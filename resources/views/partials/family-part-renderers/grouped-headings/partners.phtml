@@ -20,9 +20,9 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
                             : I18N::translate('%1$s of %2$s', $partnerStatusHeading, ExtendedFamilySupport::individualLink($group->partner)) ?>
                         <?php if ($family instanceof Family): ?>
                             <?php if ($family->canShow()): ?>
-                                <h5><?= $partnerStatusLabel ?>&nbsp;<a href="<?= e($family->url()) ?>"><?= $family->fullName() ?></a></h5>
+                                <h5><?= $partnerStatusLabel ?>&nbsp;<?= ExtendedFamilySupport::recordLink($family) ?></h5>
                             <?php else: ?>
-                                <h5><?= $partnerStatusLabel ?>&nbsp;<?= $family->fullName() ?></h5>
+                                <h5><?= $partnerStatusLabel ?>&nbsp;<?= ExtendedFamilySupport::recordName($family) ?></h5>
                             <?php endif ?>
                         <?php else: ?>
                             <h5><?= $partnerStatusLabel ?></h5>

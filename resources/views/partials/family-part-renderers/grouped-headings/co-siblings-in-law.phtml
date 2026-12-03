@@ -21,9 +21,9 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Nephews_and_nieces;
                         <?php if ($referencePerson instanceof Individual && $referencePerson->xref() != $prev_id): ?>
                             <?php $prev_id = $referencePerson->xref(); $i = 1; ?>
                             <?php if ($referencePerson->canShow()): ?>
-                                <?php $linkReferencePerson = ('<a href="'.e($referencePerson->url()).'">'.$referencePerson->fullName().'</a>') ?>
+                                <?php $linkReferencePerson = (ExtendedFamilySupport::recordLink($referencePerson)) ?>
                                 <?php if ($group->groupName == 'Siblings of siblings-in-law'): ?>
-                                    <?php $linkFamily = '<a href="'.e($family->url()).'">'.$family->fullName().'</a>' ?>
+                                    <?php $linkFamily = ExtendedFamilySupport::recordLink($family) ?>
                                     <?php $familyStatus = ExtendedFamilySupport::translateFamilyStatus($entry->familyStatus) ?>
                                     <h5><?= I18N::translate('%1$s %2$s connected with %3$s', $familyStatus, $linkFamily, $linkReferencePerson) ?></h5>
                                 <?php else: ?>
@@ -32,9 +32,9 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Nephews_and_nieces;
                             <?php else: ?>
                                 <?php if ($group->groupName == 'Siblings of siblings-in-law'): ?>
                                     <?php $familyStatus = ExtendedFamilySupport::translateFamilyStatus($entry->familyStatus) ?>
-                                    <h5><?= I18N::translate('%1$s %2$s connected with %3$s', $familyStatus, $family->fullName(), $referencePerson->fullName()) ?></h5>
+                                    <h5><?= I18N::translate('%1$s %2$s connected with %3$s', $familyStatus, ExtendedFamilySupport::recordName($family), ExtendedFamilySupport::recordName($referencePerson)) ?></h5>
                                 <?php else: ?>
-                                    <h5><?= I18N::translate('Partners of %s', $referencePerson->fullName()) ?></h5>
+                                    <h5><?= I18N::translate('Partners of %s', ExtendedFamilySupport::recordName($referencePerson)) ?></h5>
                                 <?php endif ?>
                             <?php endif ?>
                         <?php endif ?>

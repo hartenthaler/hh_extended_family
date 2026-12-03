@@ -62,7 +62,7 @@ $formatOldest = static function (?object $oldest): string {
         return '-';
     }
 
-    $names = array_map(static fn ($individual): string => '<a href="' . e($individual->url()) . '">' . $individual->fullName() . '</a>', $oldest->individuals);
+    $names = array_map(static fn ($individual): string => ExtendedFamilySupport::recordLink($individual), $oldest->individuals);
 
     return I18N::translate('%1$s, %2$s years old', implode(', ', $names), I18N::number($oldest->age));
 };
@@ -87,7 +87,7 @@ $formatImplexPeople = static function (array $implexPeople): string {
     foreach (array_slice($implexPeople, 0, 3) as $implexPerson) {
         $items[] = I18N::translate(
             '%1$s (%2$s positions)',
-            '<a href="' . e($implexPerson->individual->url()) . '">' . $implexPerson->individual->fullName() . '</a>',
+            ExtendedFamilySupport::recordLink($implexPerson->individual),
             I18N::number($implexPerson->pathCount)
         );
     }
@@ -337,7 +337,7 @@ if ($extfam_obj->config->showEmptyBlock == 1 && count($emptyFamilyParts) > 0) {
                     <tr>
                         <td><?= I18N::number($degree) ?></td>
                         <td><?= I18N::number($row['count']) ?></td>
-                        <td><?= implode(', ', array_map(static fn ($person): string => '<a href="' . e($person->url()) . '">' . $person->fullName() . '</a>', $row['individuals'])) ?></td>
+                        <td><?= implode(', ', array_map(static fn ($person): string => ExtendedFamilySupport::recordLink($person), $row['individuals'])) ?></td>
                     </tr>
                 <?php endforeach ?>
                 </tbody>
