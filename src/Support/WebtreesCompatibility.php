@@ -16,6 +16,32 @@ use Fisharebest\Webtrees\Registry;
  */
 final class WebtreesCompatibility
 {
+    public static function sexValue(\Fisharebest\Webtrees\Individual $individual): string
+    {
+        $sex = $individual->sex();
+        return $sex instanceof \BackedEnum ? (string) $sex->value : $sex;
+    }
+
+    /** Use the collection implementation provided by the installed core. */
+    public static function collection(iterable $items = []):
+        \Illuminate\Support\Collection|\Fisharebest\Collection\Collection
+    {
+        $class = class_exists('Fisharebest\\Collection\\Collection')
+            ? 'Fisharebest\\Collection\\Collection' : 'Illuminate\\Support\\Collection';
+        return new $class($items);
+    }
+
+    public static function collectionArray(iterable $items): array
+    {
+        return is_array($items) ? $items : iterator_to_array($items);
+    }
+
+    /** Match the non-strict comparison of the historic Collection::search(). */
+    public static function collectionContains(iterable $items, mixed $value): bool
+    {
+        return in_array($value, self::collectionArray($items));
+    }
+
     /** webtrees 2.3 renamed the HTTP 403 exception used by 2.2. */
     public static function denyAccess(): never
     {

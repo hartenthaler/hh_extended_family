@@ -28,7 +28,7 @@ namespace Hartenthaler\Webtrees\Module\ExtendedFamily;
 
 use Fisharebest\Webtrees\I18N;
 use Fisharebest\Webtrees\Individual;
-use Illuminate\Support\Collection;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Support\WebtreesCompatibility;
 
 // string functions
 use function strval;
@@ -79,8 +79,8 @@ class Partner_chains extends ExtendedFamilyPart
     protected function addEfpMembers()
     {
         $this->efpObject->chains->node = new PartnerChainNode($this->getProband());
-        $this->efpObject->collectionIndividuals = collect([$this->getProband()]);
-        $this->efpObject->collectionFamilies = new Collection();
+        $this->efpObject->collectionIndividuals = WebtreesCompatibility::collection([$this->getProband()]);
+        $this->efpObject->collectionFamilies = WebtreesCompatibility::collection();
 
         $this->addPartnerChainsRecursive($this->efpObject->chains->node);
         $this->efpObject->collectionIndividuals = $this->efpObject->collectionIndividuals->unique(function ($item) {
@@ -102,12 +102,12 @@ class Partner_chains extends ExtendedFamilyPart
         $i = 1;
         if ($node->getIndividual() instanceof Individual) {
             foreach ($node->getIndividual()->spouseFamilies() as $family) {
-                if ($this->efpObject->collectionFamilies->search($family) === false) {
+                if (!WebtreesCompatibility::collectionContains($this->efpObject->collectionFamilies, $family)) {
                     foreach ($family->spouses() as $spouse) {
                         if ($spouse->xref() !== $node->getIndividualXref()) {
-                            if ($this->efpObject->collectionIndividuals->search($spouse) === false) {
-                                $this->efpObject->collectionIndividuals->add($spouse);
-                                $this->efpObject->collectionFamilies->add($family);
+                            if (!WebtreesCompatibility::collectionContains($this->efpObject->collectionIndividuals, $spouse)) {
+                                $this->efpObject->collectionIndividuals->push($spouse);
+                                $this->efpObject->collectionFamilies->push($family);
                                 $newNode = new PartnerChainNode($spouse);
                                 $this->addPartnerChainsRecursive($newNode);
                                 $newNodes[$i] = $newNode;
@@ -202,7 +202,7 @@ class Partner_chains extends ExtendedFamilyPart
      */
     private function addCountersPartnerChains()
     {
-        $this->setFamilyPartCounts($this->efpObject, $this->countMaleFemale($this->efpObject->collectionIndividuals->all()));
+        $this->setFamilyPartCounts($this->efpObject, $this->countMaleFemale(WebtreesCompatibility::collectionArray($this->efpObject->collectionIndividuals)));
         if ($this->efpObject->counts->allCount > 0) {
             $this->addCountersToFamilyPartObjectPartnerChains();
         }

@@ -420,8 +420,9 @@ class ExtendedFamilySupport
      * @param string $filterOption [all, only_M, only_F, only_U]
      * @return bool
      */
-    public static function sexMatchesFilter(string $sex, string $filterOption): bool
+    public static function sexMatchesFilter(string|\BackedEnum $sex, string $filterOption): bool
     {
+        $sex = $sex instanceof \BackedEnum ? $sex->value : $sex;
         switch ($filterOption) {
             case 'only_M':
                 return $sex === 'M';

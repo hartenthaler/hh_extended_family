@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Hartenthaler\Webtrees\Module\ExtendedFamily;
 
 use Fisharebest\Webtrees\Individual;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Support\WebtreesCompatibility;
 
 /**
  * Sex and total counters for a calculated family part.
@@ -31,9 +32,9 @@ class FamilyPartCounts
                 continue;
             }
 
-            if ($individual->sex() === 'M') {
+            if (WebtreesCompatibility::sexValue($individual) === 'M') {
                 $counts->maleCount++;
-            } elseif ($individual->sex() === 'F') {
+            } elseif (WebtreesCompatibility::sexValue($individual) === 'F') {
                 $counts->femaleCount++;
             } else {
                 $counts->otherSexCount++;

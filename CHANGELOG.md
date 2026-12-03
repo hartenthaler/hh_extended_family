@@ -7,6 +7,9 @@ User-visible translation updates must be mentioned in both the changelog and the
 
 ## After the latest release / Nach dem letzten Release
 
+- Improve compatibility with webtrees 2.3 collection APIs and sex values in family calculations and partner chains.
+- Restructure relationship-status, Degree, SOSA, and summary calculations into focused services for easier maintenance (#283).
+
 ## 2.2.6.17 - 2026-12-03
 
 - Introduce a consistent relationship-status display per family connection, distinguishing marriage, divorce, annulment, death, engagement, and explicitly non-marital partnerships. Preserve remarriages and separate family records, handle uncertain chronology, and describe documented shared-child assignments without assuming that missing records mean unmarried or childless (#240).

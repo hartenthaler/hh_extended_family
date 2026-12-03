@@ -9,10 +9,6 @@
 
 [![Maintainability](https://api.codeclimate.com/v1/badges/0f3951ce4532e3837215/maintainability)](https://codeclimate.com/github/hartenthaler/hh_extended_family/maintainability)
 
-Current module version: **2.2.6.17**.
-
-The summary statistics can display a generation timeline with gray overall birth/death ranges and blue median ranges. Administrators can turn it off using **Show generation timeline**; the default is **Yes**. Only visible records and events contribute. Where death dates are missing and a birth was within the last 110 years, the gray range extends to the current year.
-
 This [webtrees](https://www.webtrees.net) custom module adds an **Extended family** tab to the individual page.
 It shows the core and extended family of a selected person and lets site administrators decide which relationship groups are visible, in which order they are shown, and how much detail is displayed.
 
@@ -80,6 +76,7 @@ The module supports
 * relationship grouping that distinguishes biological, social, and step relationships where the underlying GEDCOM data provides this information
 * optional summary counts
 * optional summary statistics for selected direct-line generations, including ancestor/descendant rows, biological counts, generation length, lifespan, oldest persons, and detected ancestor/descendant implex
+* a generation timeline in the summary statistics, with gray overall birth/death ranges and blue median ranges; enabled by default and switchable by the administrator
 * optional handling of partner chains
 * optional family part for former partners of biological, step, and social/adoptive parents; the relationship chronology is checked against the proband's birth or the beginning of the parent role
 * optional family part for godparents, witnesses, and other linked persons from `ASSO`, `_ASSO`, and configured proprietary event tags
@@ -199,7 +196,7 @@ Person-level relationship distances use the [WikiTree Degree concept](https://ww
 The module is implemented as a webtrees custom tab module.
 The calculation logic is separated from the presentation layer: `ExtendedFamilyTabModule` integrates with webtrees, `ExtendedFamily` builds the computed family view, and family-part classes under `src/Factory/ExtendedFamilyParts/` derive the individual relationship groups.
 
-More details are documented in [docs/architecture.md](docs/architecture.md).
+More details are documented in [docs/architecture.md](docs/architecture.md). The Degree, SOSA, and summary calculation services are described in [docs/calculations.md](docs/calculations.md).
 
 <a name="Screenshots"></a>
 ## 🖼 Screenshots
