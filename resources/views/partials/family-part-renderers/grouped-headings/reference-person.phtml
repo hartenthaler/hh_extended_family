@@ -19,18 +19,20 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Nephews_and_nieces;
 
                         <?php $referencePerson = $entry->referencePersons[1] ?? null ?>
                         <?php $referencePerson2 = $entry->referencePersons[2] ?? null ?>
-                        <?php if ($referencePerson instanceof Individual && $referencePerson->xref() != $prev_id): ?>
-                            <?php $prev_id = $referencePerson->xref(); $i = 1; ?>
+                        <?php $showPartnerConnection = ($group->groupName === 'Partners of siblings' || str_starts_with($group->groupName, 'Partners of siblings and half siblings of')) && $entry->family instanceof Family ?>
+                        <?php $referenceKey = $referencePerson instanceof Individual ? $referencePerson->xref() . ':' . ($entry->family?->xref() ?? '') : '' ?>
+                        <?php if ($referencePerson instanceof Individual && $referenceKey != $prev_id): ?>
+                            <?php $prev_id = $referenceKey; $i = 1; ?>
                             <?php if ($referencePerson->canShow()): ?>
                                 <?php if ($group->groupName == 'Siblings-in-law of father' || $group->groupName == 'Siblings-in-law of mother' || str_starts_with($group->groupName, 'Partners of siblings and half siblings of')): ?>
-                                    <h5><?= ExtendedFamilySupport::translateSiblingLabel($referencePerson, $referencePerson2) ?><?= '&nbsp;' . ExtendedFamilySupport::recordLink($referencePerson) ?></h5>
+                                    <h5><?= ExtendedFamilySupport::translateSiblingLabel($referencePerson, $referencePerson2) ?><?= '&nbsp;' . ExtendedFamilySupport::recordLink($referencePerson) ?><?php if ($showPartnerConnection): ?> — <?= ExtendedFamilySupport::translateFamilyStatus($entry->familyStatus) ?>:&nbsp;<?= ExtendedFamilySupport::recordLink($entry->family) ?><?php endif ?></h5>
                                 <?php elseif ($group->groupName == 'Partners of siblings' || $group->groupName == 'Siblings of siblings-in-law' || $group->groupName == 'Children of siblings' || $group->groupName == 'Siblings\' stepchildren'): ?>
                                     <?php if ($referencePerson->sex() == 'M'): ?>
-                                        <h5><?= $coreLabels->brother ?><?= '&nbsp;' . ExtendedFamilySupport::recordLink($referencePerson) ?></h5>
+                                        <h5><?= $coreLabels->brother ?><?= '&nbsp;' . ExtendedFamilySupport::recordLink($referencePerson) ?><?php if ($showPartnerConnection): ?> — <?= ExtendedFamilySupport::translateFamilyStatus($entry->familyStatus) ?>:&nbsp;<?= ExtendedFamilySupport::recordLink($entry->family) ?><?php endif ?></h5>
                                     <?php elseif ($referencePerson->sex() == 'F'): ?>
-                                        <h5><?= $coreLabels->sister ?><?= '&nbsp;' . ExtendedFamilySupport::recordLink($referencePerson) ?></h5>
+                                        <h5><?= $coreLabels->sister ?><?= '&nbsp;' . ExtendedFamilySupport::recordLink($referencePerson) ?><?php if ($showPartnerConnection): ?> — <?= ExtendedFamilySupport::translateFamilyStatus($entry->familyStatus) ?>:&nbsp;<?= ExtendedFamilySupport::recordLink($entry->family) ?><?php endif ?></h5>
                                     <?php else: ?>
-                                        <h5><?= $coreLabels->sibling ?><?= '&nbsp;' . ExtendedFamilySupport::recordLink($referencePerson) ?></h5>
+                                        <h5><?= $coreLabels->sibling ?><?= '&nbsp;' . ExtendedFamilySupport::recordLink($referencePerson) ?><?php if ($showPartnerConnection): ?> — <?= ExtendedFamilySupport::translateFamilyStatus($entry->familyStatus) ?>:&nbsp;<?= ExtendedFamilySupport::recordLink($entry->family) ?><?php endif ?></h5>
                                     <?php endif ?>
                                 <?php elseif ($group->groupName == 'Children of siblings of partners' && $referencePerson2 instanceof Individual): ?>
                                     <?php $linkReferencePerson = (ExtendedFamilySupport::recordLink($referencePerson)) ?>
@@ -49,23 +51,23 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Nephews_and_nieces;
                                 <?php elseif ($group->groupName == 'Siblings of partners'): ?>
                                     <?php $partnerStatus = ExtendedFamilySupport::translateFamilyStatusAsPartner($entry->familyStatus) ?>
                                     <?php $linkReferencePerson = ExtendedFamilySupport::recordLink($referencePerson) ?>
-                                    <h5><?= I18N::translate('Sibling of %1$s %2$s', $partnerStatus, $linkReferencePerson) ?></h5>
+                                    <h5><?= I18N::translate('Sibling of partner %s', $linkReferencePerson) ?> — <?= $partnerStatus ?><?php if ($entry->family instanceof Family): ?>:&nbsp;<?= ExtendedFamilySupport::recordLink($entry->family) ?><?php endif ?></h5>
                                 <?php elseif ($group->groupName == 'Partners of siblings-in-law'): ?>
                                     <?php $partnerStatus = ExtendedFamilySupport::translateFamilyStatusAsPartner($entry->familyStatus) ?>
                                     <?php $linkReferencePerson = ExtendedFamilySupport::recordLink($referencePerson) ?>
-                                    <h5><?= I18N::translate('Partner of %1$s sibling-in-law %2$s', $partnerStatus, $linkReferencePerson) ?></h5>
+                                    <h5><?= I18N::translate('Partner of sibling-in-law %s', $linkReferencePerson) ?> — <?= $partnerStatus ?><?php if ($entry->family instanceof Family): ?>:&nbsp;<?= ExtendedFamilySupport::recordLink($entry->family) ?><?php endif ?></h5>
                                 <?php endif ?>
                             <?php else: ?>
                                 <?php if ($group->groupName == 'Siblings-in-law of father' || $group->groupName == 'Siblings-in-law of mother' || str_starts_with($group->groupName, 'Partners of siblings and half siblings of')) : ?>
-                                    <h5><?= ExtendedFamilySupport::translateSiblingLabel($referencePerson, $referencePerson2) ?>&nbsp;<?= ExtendedFamilySupport::recordName($referencePerson) ?></h5>
+                                    <h5><?= ExtendedFamilySupport::translateSiblingLabel($referencePerson, $referencePerson2) ?>&nbsp;<?= ExtendedFamilySupport::recordName($referencePerson) ?><?php if ($showPartnerConnection): ?> — <?= ExtendedFamilySupport::translateFamilyStatus($entry->familyStatus) ?>:&nbsp;<?= ExtendedFamilySupport::recordLink($entry->family) ?><?php endif ?></h5>
                                 <?php elseif ($group->groupName == 'Partners of siblings'  || $group->groupName == 'Siblings of siblings-in-law') : ?>
-                                    <h5><?= $coreLabels->sibling ?>&nbsp;<?= ExtendedFamilySupport::recordName($referencePerson) ?></h5>
+                                    <h5><?= $coreLabels->sibling ?>&nbsp;<?= ExtendedFamilySupport::recordName($referencePerson) ?><?php if ($showPartnerConnection): ?> — <?= ExtendedFamilySupport::translateFamilyStatus($entry->familyStatus) ?>:&nbsp;<?= ExtendedFamilySupport::recordLink($entry->family) ?><?php endif ?></h5>
                                 <?php elseif ($group->groupName == 'Siblings of partners'): ?>
                                     <?php $partnerStatus = ExtendedFamilySupport::translateFamilyStatusAsPartner($entry->familyStatus) ?>
-                                    <h5><?= I18N::translate('Sibling of %1$s %2$s', $partnerStatus, ExtendedFamilySupport::recordName($referencePerson)) ?></h5>
+                                    <h5><?= I18N::translate('Sibling of partner %s', ExtendedFamilySupport::recordName($referencePerson)) ?> — <?= $partnerStatus ?><?php if ($entry->family instanceof Family): ?>:&nbsp;<?= ExtendedFamilySupport::recordLink($entry->family) ?><?php endif ?></h5>
                                 <?php elseif ($group->groupName == 'Partners of siblings-in-law'): ?>
                                     <?php $partnerStatus = ExtendedFamilySupport::translateFamilyStatusAsPartner($entry->familyStatus) ?>
-                                    <h5><?= I18N::translate('Partner of %1$s sibling-in-law %2$s', $partnerStatus, ExtendedFamilySupport::recordName($referencePerson)) ?></h5>
+                                    <h5><?= I18N::translate('Partner of sibling-in-law %s', ExtendedFamilySupport::recordName($referencePerson)) ?> — <?= $partnerStatus ?><?php if ($entry->family instanceof Family): ?>:&nbsp;<?= ExtendedFamilySupport::recordLink($entry->family) ?><?php endif ?></h5>
                                 <?php endif ?>
                             <?php endif ?>
                         <?php endif ?>

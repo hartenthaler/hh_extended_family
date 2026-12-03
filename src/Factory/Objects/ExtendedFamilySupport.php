@@ -30,8 +30,11 @@ use Fisharebest\Webtrees\Family;
 use Fisharebest\Webtrees\Fact;
 use Fisharebest\Webtrees\GedcomRecord;
 use Fisharebest\Webtrees\Registry;
+use Fisharebest\Webtrees\Http\Controllers\FamilyPage;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\MoreI18N;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Support\WebtreesCompatibility;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Relationships\RelationshipStatus;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Relationships\RelationshipStatusResolver;
 
 // string functions
 use function e;
@@ -194,11 +197,13 @@ class ExtendedFamilySupport
             return $name;
         }
 
-        // A URL slug can contain names too. Do not construct it if a spouse's
-        // name is restricted, even when the family itself is visible.
+        // A visible family remains navigable when a spouse's name is masked.
+        // Generate the official route without the optional name-bearing slug;
+        // never call Family::url() in this case.
         foreach ($record->spouses(WebtreesCompatibility::hiddenAccessLevel()) as $spouse) {
             if (!self::canShowIndividualName($spouse)) {
-                return $name;
+                $url = \route(FamilyPage::class, ['tree' => $record->tree()->name(), 'xref' => $record->xref()]);
+                return '<a href="' . e($url) . '">' . $name . '</a>';
             }
         }
 
@@ -915,74 +920,57 @@ class ExtendedFamilySupport
     * find status of a family
     *
     * @param Family $family
-    * @return string
+    * @return RelationshipStatus
     */
-    public static function findFamilyStatus(Family $family, string $defaultStatus = self::FAM_STATUS_PARTNERSHIP): string
+    public static function findFamilyStatus(Family $family): RelationshipStatus
     {
-        $event = $family->facts(['ANUL', 'DIV', 'ENGA', 'MARR'], true)->last();
-        if ($event instanceof Fact) {
-            switch ($event->tag()) {
-                case 'FAM:ANUL':
-                case 'FAM:DIV':
-                    return self::FAM_STATUS_EX;
-                case 'FAM:MARR':
-                    return self::FAM_STATUS_MARRIAGE;
-                case 'FAM:ENGA':
-                    return self::FAM_STATUS_FIANCEE;
-            }
-        }
-        return $defaultStatus;
+        return (new RelationshipStatusResolver())->resolve($family);
     }
 
     /**
      * Translate family status for parenthetical use.
      *
-     * @param string $familyStatus
+     * @param RelationshipStatus|string $familyStatus
      * @return string
      */
-    public static function translateFamilyStatusForParentheses(string $familyStatus): string
+    public static function translateFamilyStatusForParentheses(RelationshipStatus|string $familyStatus): string
     {
-        return match ($familyStatus) {
-            self::FAM_STATUS_EX          => I18N::translate('divorced'),
-            self::FAM_STATUS_MARRIAGE    => I18N::translate('married'),
-            self::FAM_STATUS_FIANCEE     => I18N::translate('engaged'),
-            self::FAM_STATUS_PARTNERSHIP => I18N::translate('partners'),
-            default                      => self::translateFamilyStatus($familyStatus),
-        };
+        return self::translateFamilyStatus($familyStatus);
     }
 
     /**
      * Translate family status for standalone use.
      *
-     * @param string $familyStatus
+     * @param RelationshipStatus|string $familyStatus
      * @return string
      */
-    public static function translateFamilyStatus(string $familyStatus): string
+    public static function translateFamilyStatus(RelationshipStatus|string $familyStatus): string
     {
-        return match ($familyStatus) {
-            self::FAM_STATUS_EX          => I18N::translate('Ex-marriage'),
-            self::FAM_STATUS_MARRIAGE    => I18N::translate('Marriage'),
-            self::FAM_STATUS_FIANCEE     => I18N::translate('Fiancée'),
-            self::FAM_STATUS_PARTNERSHIP => I18N::translate('Partnership'),
-            default                      => $familyStatus,
-        };
+        if ($familyStatus instanceof RelationshipStatus) {
+            return $familyStatus->label();
+        }
+        // Empty strings still mark entries with no family connection. Legacy
+        // values may be supplied by integrations; translate as status, not event.
+        if ($familyStatus === '') {
+            return '';
+        }
+        return (match ($familyStatus) {
+            self::FAM_STATUS_EX => new RelationshipStatus('marriage', 'divorced'),
+            self::FAM_STATUS_MARRIAGE => new RelationshipStatus('marriage'),
+            self::FAM_STATUS_FIANCEE => new RelationshipStatus('engagement'),
+            default => new RelationshipStatus(),
+        })->label();
     }
 
     /**
      * Translate family status as a modifier for a partner.
      *
-     * @param string $familyStatus
+     * @param RelationshipStatus|string $familyStatus
      * @return string
      */
-    public static function translateFamilyStatusAsPartner(string $familyStatus): string
+    public static function translateFamilyStatusAsPartner(RelationshipStatus|string $familyStatus): string
     {
-        return match ($familyStatus) {
-            self::FAM_STATUS_EX          => I18N::translate('divorced partner'),
-            self::FAM_STATUS_MARRIAGE    => I18N::translate('married partner'),
-            self::FAM_STATUS_FIANCEE     => I18N::translate('engaged partner'),
-            self::FAM_STATUS_PARTNERSHIP => I18N::translate('partner'),
-            default                      => $familyStatus,
-        };
+        return self::translateFamilyStatus($familyStatus);
     }
 
     /**

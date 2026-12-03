@@ -31,6 +31,16 @@ Registry::container(new Container());
 Registry::cache(new Fisharebest\Webtrees\Factories\CacheFactory());
 Registry::elementFactory(new Fisharebest\Webtrees\Factories\ElementFactory());
 Registry::calendarDateFactory(new Fisharebest\Webtrees\Factories\CalendarDateFactory());
+Registry::routeFactory(new class extends Fisharebest\Webtrees\Factories\RouteFactory {
+    public function route(string $route_name, array $parameters = []): string
+    {
+        if ($route_name !== Fisharebest\Webtrees\Http\Controllers\FamilyPage::class
+            || array_keys($parameters) !== ['tree', 'xref']) {
+            throw new RuntimeException('Expected a family route without a name-bearing slug');
+        }
+        return '/tree/' . rawurlencode($parameters['tree']) . '/family/' . rawurlencode($parameters['xref']);
+    }
+});
 Registry::container()->set(UserService::class, (new ReflectionClass(UserService::class))->newInstanceWithoutConstructor());
 $moduleCollection = (new ReflectionMethod(Fisharebest\Webtrees\Services\ModuleService::class, 'all'))->getReturnType()->getName();
 Registry::cache()->array()->remember('all-modules', static fn () => new $moduleCollection([new Fisharebest\Webtrees\Module\LanguageEnglishUnitedStates()]));
@@ -124,6 +134,7 @@ $family = $records['F1'] = new PrivacyFamily('F1', "0 @F1@ FAM\n1 HUSB @IPUBLIC@
 $check(!str_contains(Privacy::familyName($family), 'Restricted'), 'Family name redacts restricted spouse name');
 $check(str_contains(Privacy::familyName($family), 'Visible'), 'Public spouse name remains available');
 $check(!str_contains(Privacy::recordLink($family), 'name-bearing-slug'), 'Family URL cannot reveal restricted names');
+$check(str_contains(Privacy::recordLink($family), '/family/F1'), 'Visible family with a masked spouse name retains a slug-free link');
 foreach ([true, false] as $short) {
     $niceName = ProbandName::findNiceName($hiddenName, $short);
     $check($niceName->name === 'Private' && $niceName->forFamilyOf === 'Private' && $niceName->plain === 'Private', 'Proband names use same privacy checks');
@@ -289,9 +300,9 @@ $renderHeadings = static function (array $families, Individual $child) use ($pub
 };
 $headings = $renderHeadings([$marriage, $marriage, $divorce], $public);
 $check(substr_count($headings, '<h5>') === 2, 'Multiple partnerships get distinct headings; same family not repeated');
-$check(str_contains($headings, 'Marriage') && str_contains($headings, 'Ex-marriage'), 'Family types appear in the associated headings');
+$check(str_contains($headings, 'Marriage') && str_contains($headings, 'Marriage — divorced'), 'Family types appear in the associated headings');
 $unknownHeading = $renderHeadings([$unknown], $public);
-$check(!str_contains($unknownHeading, 'Partnership') && !str_contains($unknownHeading, ' — '), 'Missing type is not interpreted as an unmarried partnership');
+$check(!str_contains($unknownHeading, 'Partnership') && str_contains($unknownHeading, 'Connection — relationship type unknown'), 'Missing type is not interpreted as an unmarried partnership');
 $check(!str_contains($renderHeadings([$restrictedType], $public), 'Marriage'), 'Confidential family type omitted from heading');
 $marriage->visible = false;
 $check(!str_contains($renderHeadings([$marriage], $public), 'Marriage'), 'Private family supplies no type');

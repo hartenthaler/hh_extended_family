@@ -247,7 +247,8 @@ class ExtendedFamilyTabModule extends AbstractModule
             $thumbnailDimensions['width'],
             $thumbnailDimensions['height'],
             $selectionActive,
-            $effectiveSelection
+            $effectiveSelection,
+            $this->showGenerationTimeline()
         );
     }
 
@@ -307,6 +308,7 @@ class ExtendedFamilyTabModule extends AbstractModule
             'baptism_fallback_priority',
             'show_summary',
             'show_summary_statistics',
+            'show_generation_timeline',
             'summary_lineage_cols',
             'count_partner_chains',
             'show_print_button',
@@ -332,6 +334,7 @@ class ExtendedFamilyTabModule extends AbstractModule
             $response[$preference] = $this->getPreference($preference);
         }
         $response['show_sosa_numbers'] = $this->showSosaNumbers() ? '0' : '1';
+        $response['show_generation_timeline'] = $this->showGenerationTimeline() ? '0' : '1';
         $response['step_parent_concept'] = $this->stepParentConcept();
 
         $response['efps']           	   = $this->getShownFamilyParts();
@@ -426,6 +429,7 @@ class ExtendedFamilyTabModule extends AbstractModule
             'baptism_fallback_priority' => Validator::parsedBody($request)->isInArray(['CHR', 'BAPM'])->string('baptism_fallback_priority', 'CHR'),
             'show_summary'            => Validator::parsedBody($request)->isInArray(['0', '1'])->string('show_summary', '0'),
             'show_summary_statistics' => Validator::parsedBody($request)->isInArray(['0', '1'])->string('show_summary_statistics', '0'),
+            'show_generation_timeline' => Validator::parsedBody($request)->isInArray(['0', '1'])->string('show_generation_timeline', '0'),
             'summary_lineage_cols'     => implode(',', $this->validatedSummaryLineageColumns($request)),
             'count_partner_chains'    => Validator::parsedBody($request)->isInArray(['0', '1'])->string('count_partner_chains', '0'),
             'show_print_button'       => Validator::parsedBody($request)->isInArray(['0', '1'])->string('show_print_button', '0'),
@@ -610,6 +614,11 @@ class ExtendedFamilyTabModule extends AbstractModule
     private function showSummaryStatistics(): bool
     {
         return ($this->getPreference('show_summary_statistics', '0') == '0');
+    }
+
+    private function showGenerationTimeline(): bool
+    {
+        return $this->getPreference('show_generation_timeline', '0') === '0';
     }
 
     /**

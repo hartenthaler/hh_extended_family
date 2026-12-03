@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-03 07:42+0100\n"
+"POT-Creation-Date: 2026-12-03 12:34+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Ladislav Rosival <lacoros@gmail.com>\n"
 "Language-Team: \n"
@@ -118,8 +118,8 @@ msgstr "Nevlastná dcéra"
 msgid "Stepchild"
 msgstr "Nevlastné dieťa"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:28
-#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:35
+#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:29
+#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:36
 #: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:31
 #: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:44
 #: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:92
@@ -127,8 +127,8 @@ msgstr "Nevlastné dieťa"
 msgid "%1$s %2$s connected with %3$s"
 msgstr "%1$s %2$s prepojený s %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:30
-#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:37
+#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:31
+#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:38
 #, php-format
 msgid "Partners of %s"
 msgstr "Partneri osoby %s"
@@ -186,14 +186,14 @@ msgstr ""
 
 #: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:69
 #: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:95
-#: src/Factory/Objects/ExtendedFamilySupport.php:1302
+#: src/Factory/Objects/ExtendedFamilySupport.php:1290
 msgid "Full siblings"
 msgstr "Súrodenci"
 
 # Migrated from ExtendedFamilyTranslations.php.old
 #: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:69
 #: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:95
-#: src/Factory/Objects/ExtendedFamilySupport.php:1303
+#: src/Factory/Objects/ExtendedFamilySupport.php:1291
 msgid "Half siblings"
 msgstr "Poloviční súrodenci"
 
@@ -243,41 +243,32 @@ msgstr "%1$s %2$s partnera %3$s, %4$s s osobou %5$s"
 msgid "%1$s of %2$s"
 msgstr "%1$s osoby %2$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:43
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:45
 #, php-format
 msgid "Brother %1$s of partner %2$s"
 msgstr "Brat %1$s partnera %2$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:45
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:47
 #, php-format
 msgid "Sister %1$s of partner %2$s"
 msgstr "Sestra %1$s partnera %2$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:47
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:49
 #, php-format
 msgid "Sibling %1$s of partner %2$s"
 msgstr "Súrodenec %1$s partnera %2$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:52
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:65
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:54
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:67
 #, php-format
-msgid "Sibling of %1$s %2$s"
-msgstr "Súrodenec osoby %2$s (%1$s)"
+msgid "Sibling of partner %s"
+msgstr ""
 
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:56
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:68
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:58
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:70
 #, php-format
-msgid "Partner of %1$s sibling-in-law %2$s"
-msgstr "Partner osoby %1$s švagor (švagriná) %2$s"
-
-#: resources/views/partials/family-part-renderers/parents-in-law.phtml:22
-msgid "with"
-msgstr "s"
-
-#: resources/views/partials/family-part-renderers/parents-in-law.phtml:31
-#: src/Factory/Objects/ExtendedFamilySupport.php:966
-msgid "Partnership"
-msgstr "Partnerstvo"
+msgid "Partner of sibling-in-law %s"
+msgstr ""
 
 #: resources/views/partials/family-part-renderers/partner-chains.phtml:19
 #: resources/views/partials/summary.phtml:195
@@ -336,6 +327,14 @@ msgstr "zobraziť len zosnulé osoby"
 msgid "dead"
 msgstr "zosnulí"
 
+#: resources/views/partials/generation-timeline.phtml:14
+msgid "Generation timeline"
+msgstr ""
+
+#: resources/views/partials/generation-timeline.phtml:15
+msgid "Gray: earliest birth to latest death. Blue: median birth to median death."
+msgstr ""
+
 #: resources/views/partials/person-additional-details.phtml:21
 msgid "Last occupation"
 msgstr ""
@@ -349,36 +348,36 @@ msgid "Self"
 msgstr "Proband"
 
 #: resources/views/partials/summary.phtml:45
-#: src/Factory/Objects/ExtendedFamilySupport.php:1140
+#: src/Factory/Objects/ExtendedFamilySupport.php:1128
 msgid "Parents"
 msgstr "Rodičia"
 
 # Migrated from ExtendedFamilyTranslations.php.old
 #: resources/views/partials/summary.phtml:46
-#: src/Factory/Objects/ExtendedFamilySupport.php:1136
+#: src/Factory/Objects/ExtendedFamilySupport.php:1124
 msgid "Grandparents"
 msgstr "Starí rodičia"
 
 # Migrated from ExtendedFamilyTranslations.php.old
 #: resources/views/partials/summary.phtml:47
-#: src/Factory/Objects/ExtendedFamilySupport.php:1135
+#: src/Factory/Objects/ExtendedFamilySupport.php:1123
 msgid "Great-grandparents"
 msgstr "Prastarí rodičia"
 
 # Migrated from ExtendedFamilyTranslations.php.old
 #: resources/views/partials/summary.phtml:48
-#: src/Factory/Objects/ExtendedFamilySupport.php:1153
+#: src/Factory/Objects/ExtendedFamilySupport.php:1141
 msgid "Children"
 msgstr "Deti"
 
 # Migrated from ExtendedFamilyTranslations.php.old
 #: resources/views/partials/summary.phtml:49
-#: src/Factory/Objects/ExtendedFamilySupport.php:1155
+#: src/Factory/Objects/ExtendedFamilySupport.php:1143
 msgid "Grandchildren"
 msgstr "Vnúčatá"
 
 #: resources/views/partials/summary.phtml:50
-#: src/Factory/Objects/ExtendedFamilySupport.php:1156
+#: src/Factory/Objects/ExtendedFamilySupport.php:1144
 msgid "Great-grandchildren"
 msgstr "Pravnúčatá"
 
@@ -398,52 +397,52 @@ msgid "%s more"
 msgstr "%s viac"
 
 #: resources/views/partials/summary.phtml:130
-#: src/ExtendedFamilyTabModule.php:636
+#: src/ExtendedFamilyTabModule.php:645
 msgid "Relation"
 msgstr "Vzťah"
 
 #: resources/views/partials/summary.phtml:134
-#: src/ExtendedFamilyTabModule.php:637
+#: src/ExtendedFamilyTabModule.php:646
 msgid "Total profiles"
 msgstr "Spolu profilov"
 
 #: resources/views/partials/summary.phtml:138
-#: src/ExtendedFamilyTabModule.php:638
+#: src/ExtendedFamilyTabModule.php:647
 msgid "Living / deceased"
 msgstr "Žijúci / zosnulí"
 
 #: resources/views/partials/summary.phtml:142
-#: src/ExtendedFamilyTabModule.php:639
+#: src/ExtendedFamilyTabModule.php:648
 msgid "Biological"
 msgstr "Biologickí"
 
 #: resources/views/partials/summary.phtml:146
-#: src/ExtendedFamilyTabModule.php:640
+#: src/ExtendedFamilyTabModule.php:649
 msgid "Earliest / latest birth year"
 msgstr "Najskorší / najneskorší rok narodenia"
 
 #: resources/views/partials/summary.phtml:150
-#: src/ExtendedFamilyTabModule.php:641
+#: src/ExtendedFamilyTabModule.php:650
 msgid "Average birth year"
 msgstr "Priemerný rok narodenia"
 
 #: resources/views/partials/summary.phtml:154
-#: src/ExtendedFamilyTabModule.php:642
+#: src/ExtendedFamilyTabModule.php:651
 msgid "Average marriage age"
 msgstr "Priemerný vek pri sobáši"
 
 #: resources/views/partials/summary.phtml:158
-#: src/ExtendedFamilyTabModule.php:643
+#: src/ExtendedFamilyTabModule.php:652
 msgid "Generation length"
 msgstr "Dĺžka generácie"
 
 #: resources/views/partials/summary.phtml:162
-#: src/ExtendedFamilyTabModule.php:644
+#: src/ExtendedFamilyTabModule.php:653
 msgid "Average lifespan"
 msgstr "Priemerný vek"
 
 #: resources/views/partials/summary.phtml:166
-#: src/ExtendedFamilyTabModule.php:645
+#: src/ExtendedFamilyTabModule.php:654
 msgid "Average children"
 msgstr "Priemerný počet detí"
 
@@ -557,28 +556,28 @@ msgstr "Sumárna tabuľka pre priamu líniu"
 msgid "Generation"
 msgstr "Generácia"
 
-#: resources/views/partials/summary.phtml:326
+#: resources/views/partials/summary.phtml:329
 msgid "Degree shells"
 msgstr "Tabuľka širšej rodiny podľa stupňov príbuzenstva"
 
-#: resources/views/partials/summary.phtml:331
+#: resources/views/partials/summary.phtml:334
 #: resources/views/settings.phtml:109 resources/views/settings.phtml:110
 msgid "Degree"
 msgstr "Stupeň"
 
-#: resources/views/partials/summary.phtml:332
+#: resources/views/partials/summary.phtml:335
 msgid "Number of persons"
 msgstr "Počet osôb"
 
-#: resources/views/partials/summary.phtml:333
+#: resources/views/partials/summary.phtml:336
 msgid "List of linked persons"
 msgstr "Zoznam osôb, ktoré môžete zobraziť kliknutím na meno"
 
-#: resources/views/partials/summary.phtml:352
+#: resources/views/partials/summary.phtml:355
 msgid "Family role loops"
 msgstr "Rodinné slučky"
 
-#: resources/views/partials/summary.phtml:357
+#: resources/views/partials/summary.phtml:360
 msgid "family role loop"
 msgstr "rodinná slučka"
 
@@ -590,15 +589,15 @@ msgstr "Tlač/PDF"
 msgid "No family available"
 msgstr "Nenašla sa žiadna rodina"
 
-#: resources/views/settings.phtml:59 src/ExtendedFamilyTabModule.php:275
+#: resources/views/settings.phtml:59 src/ExtendedFamilyTabModule.php:276
 msgid "small"
 msgstr "malý"
 
-#: resources/views/settings.phtml:60 src/ExtendedFamilyTabModule.php:276
+#: resources/views/settings.phtml:60 src/ExtendedFamilyTabModule.php:277
 msgid "medium"
 msgstr "stredný"
 
-#: resources/views/settings.phtml:61 src/ExtendedFamilyTabModule.php:277
+#: resources/views/settings.phtml:61 src/ExtendedFamilyTabModule.php:278
 msgid "large"
 msgstr "veľký"
 
@@ -670,7 +669,7 @@ msgstr "Má sa zobraziť súhrnná štatistika?"
 msgid "The summary statistics contain additional information about living and deceased members, gender distribution, and the known date range."
 msgstr "Štatistický súhrn obsahuje dodatočné informácie o žijúcich a zosnulých členoch, rozdelení podľa pohlavia a rozsah známeho časového obdobia."
 
-#: resources/views/settings.phtml:213 resources/views/settings.phtml:264
+#: resources/views/settings.phtml:213 resources/views/settings.phtml:276
 msgid "This option only has an effect if the summary block is shown."
 msgstr "Táto voľba má vplyv len keď je zobrazený súhrnný blok."
 
@@ -682,341 +681,349 @@ msgstr "Súhrnná štatistika sa nemôže zobraziť, pokiaľ nie je zobrazený s
 msgid "Show summary statistics"
 msgstr "Zobraziť štatistický súhrn"
 
-#: resources/views/settings.phtml:230
+#: resources/views/settings.phtml:233
+msgid "Show generation timeline"
+msgstr ""
+
+#: resources/views/settings.phtml:237
+msgid "The generation timeline is shown with the summary statistics. Enabled by default."
+msgstr ""
+
+#: resources/views/settings.phtml:242
 msgid "Which columns should be shown in the direct-line summary table?"
 msgstr "Ktoré stĺpce sa majú zobrazi v sumárnej tabuľke priamej línie?"
 
-#: resources/views/settings.phtml:232
+#: resources/views/settings.phtml:244
 msgid "The generation column is always shown. All other columns can be selected by the administrator."
 msgstr "Stĺpec generácia sa zobrazí vždy. Administrátor môže rozhodnúť o zobrazení všetkých ostatných stĺpcov."
 
-#: resources/views/settings.phtml:235
+#: resources/views/settings.phtml:247
 msgid "The direct-line summary table cannot be shown while the summary block or the summary statistics are disabled."
 msgstr "Sumárna tabuľka priamej línie sa nemôže zobraziť, pokiaľ je zakázané zobrazenie sumárneho blok alebo súhrnnej štatistiky."
 
-#: resources/views/settings.phtml:240
+#: resources/views/settings.phtml:252
 msgid "Summary table columns"
 msgstr "Stĺpce sumárnej tabuľky"
 
-#: resources/views/settings.phtml:262
+#: resources/views/settings.phtml:274
 msgid "Should a Degree table be shown?"
 msgstr "Má sa ukázať tabuľka stupňov príbuzenstva?"
 
-#: resources/views/settings.phtml:263
+#: resources/views/settings.phtml:275
 msgid "The Degree table lists the number of persons at each distance and provides a list of linked persons."
 msgstr "Tabuľka stupňov príbuzenstva zobrazuje počet osôb v každej vzdialenosti a poskytuje zoznam prepojených osôb."
 
-#: resources/views/settings.phtml:266
+#: resources/views/settings.phtml:278
 msgid "The Degree table cannot be shown while the summary block is disabled."
 msgstr ""
 
-#: resources/views/settings.phtml:270
+#: resources/views/settings.phtml:282
 msgid "Show Degree table"
 msgstr "Ukázať tabuľku stupňov príbuzenstva"
 
-#: resources/views/settings.phtml:277
+#: resources/views/settings.phtml:289
 msgid "How should empty parts of extended family be presented?"
 msgstr "Ako zobraziť prázdne bloky?"
 
-#: resources/views/settings.phtml:279
+#: resources/views/settings.phtml:291
 msgid "The option to collect messages about empty family parts at the summary block only has an effect if the summary block is shown."
 msgstr "Voľba zobrazenia prázdnych blokov v sumárnom bloku je možná, len pokiaľ je zvolené zobrazenie sumárneho bloku."
 
-#: resources/views/settings.phtml:282
+#: resources/views/settings.phtml:294
 msgid "Empty family parts cannot be collected at the summary block while the summary block is disabled."
 msgstr "Prázdne bloky sa môžu zbierať do súhrnu len pokiaľ je zvolené zobrazenie sumárneho bloku."
 
-#: resources/views/settings.phtml:288
+#: resources/views/settings.phtml:300
 msgid "Show empty block"
 msgstr "Zobraziť prázdne bloky"
 
-#: resources/views/settings.phtml:291
+#: resources/views/settings.phtml:303
 msgid "never"
 msgstr "nikdy"
 
-#: resources/views/settings.phtml:291
+#: resources/views/settings.phtml:303
 msgid "no, but collect messages about empty blocks at the summary block"
 msgstr "nie, ale zobraz správy o prázdnych blokoch v sumárnom bloku"
 
-#: resources/views/settings.phtml:291
+#: resources/views/settings.phtml:303
 msgid "yes, always at standard location"
 msgstr "áno, vždy na bežnom mieste"
 
-#: resources/views/settings.phtml:296
+#: resources/views/settings.phtml:308
 msgid "Count the members of the partner chains as members of the extended family?"
 msgstr "Započítať členov zreťazenia partnerov medzi členov širšej rodiny?"
 
-#: resources/views/settings.phtml:298
+#: resources/views/settings.phtml:310
 msgid "If you select \"no\", then the additional members in the partner chains will not be counted to the total number of individuals in the extended family."
 msgstr "Ak zvolíte \"nie\", tak dodatoční členovia v zreťazení partnerov nebudú započítaní do celkového počtu členov širšej rodiny."
 
-#: resources/views/settings.phtml:299
+#: resources/views/settings.phtml:311
 msgid "And these persons and families will be not selected when a user decides to copy the extended family to the clippings cart."
 msgstr "Tieto osoby nebudú vybrané, keď sa užívateľ rozhodne kopírovať širšiu rodinu do schránky výstrižkov."
 
-#: resources/views/settings.phtml:300
+#: resources/views/settings.phtml:312
 msgid "But even in this case, you can copy these persons and families to the clippings cart by using a special menu topic of the custom module \"enhanced clippings cart\": \"add partner chains for an individual\"."
 msgstr "Aj v takomto prípade môžete kopírovať tieto osoby a rodiny do schránky výstrižkov použitím špeciálneho bodu menu v užívateľskom module \"enhanced clippings cart\": \"add partner chains for an individual\"."
 
-#: resources/views/settings.phtml:301
+#: resources/views/settings.phtml:313
 msgid "This is only relevant if you have chosen in the above table, that the partner chains should be shown as a part of the extended family."
 msgstr "Toto je relevantné len v prípade, ak ste vyššie zvolili možnosť, že partnerské zreťazenie má byť zobrazené ako časť širšej rodiny."
 
-#: resources/views/settings.phtml:307
+#: resources/views/settings.phtml:319
 msgid "Include them"
 msgstr "Zahrnúť ich"
 
-#: resources/views/settings.phtml:315
+#: resources/views/settings.phtml:327
 msgid "Which additional information should be shown?"
 msgstr ""
 
-#: resources/views/settings.phtml:316
+#: resources/views/settings.phtml:328
 msgid "Birth and death are always shown. The options below control additional information."
 msgstr ""
 
-#: resources/views/settings.phtml:318
+#: resources/views/settings.phtml:330
 msgid "Show last occupation"
 msgstr ""
 
-#: resources/views/settings.phtml:319
+#: resources/views/settings.phtml:331
 msgid "Show last residence"
 msgstr ""
 
-#: resources/views/settings.phtml:320
+#: resources/views/settings.phtml:332
 msgid "Use a baptismal date as a fallback for a missing birth date"
 msgstr ""
 
-#: resources/views/settings.phtml:333
+#: resources/views/settings.phtml:345
 msgid "Preferred baptismal event"
 msgstr ""
 
-#: resources/views/settings.phtml:336
+#: resources/views/settings.phtml:348
 msgid "Christening (CHR)"
 msgstr ""
 
-#: resources/views/settings.phtml:337
+#: resources/views/settings.phtml:349
 msgid "Baptism (BAPM)"
 msgstr ""
 
-#: resources/views/settings.phtml:339
+#: resources/views/settings.phtml:351
 msgid "If both events are available, this event is used first as the birth-date fallback."
 msgstr ""
 
-#: resources/views/settings.phtml:344
+#: resources/views/settings.phtml:356
 msgid "Which place information should be shown in event boxes?"
 msgstr ""
 
-#: resources/views/settings.phtml:345
+#: resources/views/settings.phtml:357
 msgid "You can show the place from the GEDCOM PLAC tag, the shared-place (_LOC) hierarchy at the event date, the current shared-place hierarchy, or any combination of these sources. PLAC place names can be shown in full or abbreviated form."
 msgstr ""
 
-#: resources/views/settings.phtml:350
+#: resources/views/settings.phtml:362
 msgid "PLAC place format"
 msgstr ""
 
-#: resources/views/settings.phtml:358
+#: resources/views/settings.phtml:370
 msgid "Place information sources"
 msgstr ""
 
-#: resources/views/settings.phtml:360
+#: resources/views/settings.phtml:372
 msgid "PLAC information"
 msgstr ""
 
-#: resources/views/settings.phtml:361
+#: resources/views/settings.phtml:373
 msgid "_LOC hierarchy at the event date"
 msgstr ""
 
-#: resources/views/settings.phtml:362
+#: resources/views/settings.phtml:374
 msgid "Current _LOC hierarchy"
 msgstr ""
 
-#: resources/views/settings.phtml:371
+#: resources/views/settings.phtml:383
 msgid "Show name of proband as short name or as full name?"
 msgstr "Zobraziť skrátené alebo plné meno probanda?"
 
-#: resources/views/settings.phtml:372
+#: resources/views/settings.phtml:384
 msgid "The short name is based on the probands Rufname or nickname. If these are not available, the first of the given names is used, if one is given. Otherwise the last name is used."
 msgstr "Skrátené meno je buď tzv. Rufname alebo prezývka. Ak tieto neexistujú, tak sa použije prvé krstné meno. Ak ani toto neexistuje, tak sa použije priezvisko."
 
-#: resources/views/settings.phtml:377
+#: resources/views/settings.phtml:389
 msgid "Show short name"
 msgstr "Zobraziť skrátené meno"
 
-#: resources/views/settings.phtml:385
+#: resources/views/settings.phtml:397
 msgid "Show parameters of extended family part?"
 msgstr "Zobraziť parametre pre časti širšej rodiny?"
 
-#: resources/views/settings.phtml:386
+#: resources/views/settings.phtml:398
 msgid "Display of additional information for each part of the extended family, such as the generation shift and the coefficient of relationship, which is a measure of the degree of consanguinity."
 msgstr "Zobraziť dodatočné informácie pre každú časť širšej rodiny, napr. posun generácie a koeficient vzťahu, ktorý je meradlom stupňa pokrvnej príbuznosti."
 
-#: resources/views/settings.phtml:391
+#: resources/views/settings.phtml:403
 msgid "Show parameters"
 msgstr "Zobraziť parametre"
 
-#: resources/views/settings.phtml:399
+#: resources/views/settings.phtml:411
 msgid "Use the compact design?"
 msgstr "Použiť kompaktný dizajn?"
 
-#: resources/views/settings.phtml:400
+#: resources/views/settings.phtml:412
 msgid "The compact design only shows the name and life span for each person. The enriched design also shows a photo (if this is activated for this tree) as well as birth and death information and optional additional information."
 msgstr ""
 
-#: resources/views/settings.phtml:405
+#: resources/views/settings.phtml:417
 msgid "Use the compact design"
 msgstr "Použiť kompaktný dizajn"
 
-#: resources/views/settings.phtml:413
+#: resources/views/settings.phtml:425
 msgid "Which thumbnail size should be used in the enriched design?"
 msgstr "Aká veľkosť náhľadu obrázku sa má použiť v rozšírenom dizajne?"
 
-#: resources/views/settings.phtml:414
+#: resources/views/settings.phtml:426
 msgid "This setting affects the photo or silhouette size in the enriched design. The compact design does not show thumbnails."
 msgstr "Toto nastavenie má vplyv na veľkosť fotky, alebo siluety v rozšírenom dizajne. Kompaktný dizajn nezobrazuje obrázky."
 
-#: resources/views/settings.phtml:419
+#: resources/views/settings.phtml:431
 msgid "Thumbnail size"
 msgstr "Veľkosť náhľadu obrázku"
 
-#: resources/views/settings.phtml:427
+#: resources/views/settings.phtml:439
 msgid "How should step-parent relationships be interpreted?"
 msgstr "Ako sa má interpretovať vzťah k nevlastným rodičom?"
 
-#: resources/views/settings.phtml:428
+#: resources/views/settings.phtml:440
 msgid "The strict concept treats a parent's earlier partner as no step-parent of children from a later partnership. The relaxed concept keeps the previous symmetrical patchwork interpretation."
 msgstr "Striktný koncept nepovažuje predchádzajúcich partnerov rodiča za nevlastného rodiča pre deti z neskoršieho zväzku. Voľnejší koncept zachováva predošlú symetrickú patchworkvú interpretáciu."
 
-#: resources/views/settings.phtml:433
+#: resources/views/settings.phtml:445
 msgid "Step-parent concept"
 msgstr "Koncept nevlastného rodiča"
 
-#: resources/views/settings.phtml:436
+#: resources/views/settings.phtml:448
 msgid "relaxed / symmetrical"
 msgstr "voľnejší / symetrický"
 
-#: resources/views/settings.phtml:436
+#: resources/views/settings.phtml:448
 msgid "strict / sequential"
 msgstr "striktný / sekvenčný"
 
-#: resources/views/settings.phtml:441
+#: resources/views/settings.phtml:453
 msgid "Labels"
 msgstr ""
 
-#: resources/views/settings.phtml:442
+#: resources/views/settings.phtml:454
 msgid "Labels (or stickers) are used for example for adopted persons or foster children."
 msgstr "Štítky sa použijú napr. pre adoptívne deti alebo deti zverené do opatery."
 
-#: resources/views/settings.phtml:443
+#: resources/views/settings.phtml:455
 msgid "Show labels in special situations?"
 msgstr "Zobraziť štítky pri špecifických situáciách?"
 
-#: resources/views/settings.phtml:448
+#: resources/views/settings.phtml:460
 msgid "Show labels"
 msgstr "Zobraziť štítky"
 
-#: resources/views/settings.phtml:456
+#: resources/views/settings.phtml:468
 msgid "Show SOSA numbers for the proband and biological ancestors?"
 msgstr "Zobraziť SOSA čísla pre probanda a jeho biologických predkov?"
 
-#: resources/views/settings.phtml:457
+#: resources/views/settings.phtml:469
 msgid "SOSA numbers are shown as separate labels for the proband and biological ancestors in the direct line."
 msgstr "SOSA čísla sa zobrazia ako samostatné štítky pre probanda a jeho biologických predkov v priamej línii."
 
-#: resources/views/settings.phtml:462
+#: resources/views/settings.phtml:474
 msgid "Show SOSA numbers"
 msgstr "Zobraziť SOSA čísla"
 
-#: resources/views/settings.phtml:470
+#: resources/views/settings.phtml:482
 msgid "Should Degree labels be shown?"
 msgstr "Majú sa zobrazovať štítky stupňov príbuzenstva?"
 
-#: resources/views/settings.phtml:471
+#: resources/views/settings.phtml:483
 msgid "Degree follows the WikiTree definition and counts parent, child, partner, and sibling relationships as one step."
 msgstr "Stupne príbuzenstva sa počítajú podľa definície WikiTree. Vzťahy rodiča, dieťaťa, partnera a súrodenca sa počítajú ako jeden krok."
 
-#: resources/views/settings.phtml:474
+#: resources/views/settings.phtml:486
 msgid "Show Degree labels"
 msgstr "Zobraziť štítky stupňov príbuzenstva"
 
-#: resources/views/settings.phtml:481
+#: resources/views/settings.phtml:493
 msgid "Show relationship to the proband as mouse-over text?"
 msgstr "Zobraziť vzťah k probandovi ako text po nastavení myši?"
 
-#: resources/views/settings.phtml:482
+#: resources/views/settings.phtml:494
 msgid "This shows the relationship of a person to the proband when the mouse pointer is over the name."
 msgstr "Táto voľba zobrazí vzťah k pobandovi keď sa presunie myš nad meno."
 
-#: resources/views/settings.phtml:484 src/ExtendedFamilyTabModule.php:967
+#: resources/views/settings.phtml:496 src/ExtendedFamilyTabModule.php:976
 msgid "Vesta relationship names are not available. Mouse-over text for relationships to the proband will not be shown."
 msgstr "Názvy vzťahov z modulov Vesty nie sú k dispozícii. Po nastavení myši na osobu sa nezobrazí text so vzťahom k probandovi."
 
-#: resources/views/settings.phtml:490
+#: resources/views/settings.phtml:502
 msgid "Show relationship"
 msgstr "Zobraziť vzťah"
 
-#: resources/views/settings.phtml:498
+#: resources/views/settings.phtml:510
 msgid "Buttons"
 msgstr ""
 
-#: resources/views/settings.phtml:500
+#: resources/views/settings.phtml:512
 msgid "Show options to filter the results?"
 msgstr "Zobraziť možnosti na filtrovanie výsledkov?"
 
-#: resources/views/settings.phtml:501
+#: resources/views/settings.phtml:513
 msgid "This allows a user to filter the members of the extended family by gender and if they are alive or dead."
 msgstr "Toto umožňuje filtrovať členov širšej rodiny podľa pohlavia a podľa toho či sú nažive alebo mŕtvi."
 
-#: resources/views/settings.phtml:506
+#: resources/views/settings.phtml:518
 msgid "Show filter options"
 msgstr "Zobraziť voľby filtra"
 
-#: resources/views/settings.phtml:514
+#: resources/views/settings.phtml:526
 msgid "Show a button \"Print/PDF\"?"
 msgstr "Zobraziť tlačidlo \"Tlač/PDF\"?"
 
-#: resources/views/settings.phtml:515
+#: resources/views/settings.phtml:527
 msgid "This allows a user to open a print-optimized view and save it as a PDF file from the browser print dialog."
 msgstr "Táto voľba umožní užívateľovi otvoriť stránku optimalizovanú na tlač a uložiť ako pdf súbor z tlačového dialógu prehliadača."
 
-#: resources/views/settings.phtml:520 resources/views/settings.phtml:539
+#: resources/views/settings.phtml:532 resources/views/settings.phtml:551
 msgid "Show button"
 msgstr "Zobraziť tlačidlo"
 
-#: resources/views/settings.phtml:528
+#: resources/views/settings.phtml:540
 msgid "Show a button \"Copy to clippings cart\"?"
 msgstr "Zobraziť tlačidlo \"Kopírovať do schránky výstrižkov\"?"
 
-#: resources/views/settings.phtml:529
+#: resources/views/settings.phtml:541
 msgid "This allows a user to copy all members of the extended family to the clippings cart."
 msgstr "Týmto sa umožňuje užívateľovi skopírovať všetkých členov širšej rodiny do schránky výstrižkov."
 
-#: resources/views/settings.phtml:532 src/ExtendedFamilyTabModule.php:957
+#: resources/views/settings.phtml:544 src/ExtendedFamilyTabModule.php:966
 msgid "The custom module “huhwt-cce” is not available. The button “Copy to clippings cart” will use the internal Extended Family action."
 msgstr "Užívateľský modul “huhwt-cce” nie je prístupný. Tlačidlo \"kopírovať do schránky výstrižkov\" použije internú akciu modulu širšia rodina."
 
-#: resources/views/settings.phtml:551
+#: resources/views/settings.phtml:563
 msgid "Clippings cart action"
 msgstr "Akcia schránky výstrižkov"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: resources/views/settings.phtml:554 src/ExtendedFamilyTabModule.php:977
-#: src/ExtendedFamilyTabModule.php:1181
+#: resources/views/settings.phtml:566 src/ExtendedFamilyTabModule.php:986
+#: src/ExtendedFamilyTabModule.php:1190
 msgid "Extended family"
 msgstr "Širšia rodina"
 
-#: resources/views/settings.phtml:554
+#: resources/views/settings.phtml:566
 msgid "huhwt-cce (recommended)"
 msgstr "huhwt-cce (doporučené)"
 
-#: resources/views/settings.phtml:562
+#: resources/views/settings.phtml:574
 msgid "When should the extended family tab be loaded?"
 msgstr "Kedy sa má načítať záložka Širšia rodina?"
 
-#: resources/views/settings.phtml:563
+#: resources/views/settings.phtml:575
 msgid "Choose whether the extended family tab content is calculated immediately while the individual page opens or later by Ajax when the user opens the tab. Loading it immediately can lead to generally longer page load times."
 msgstr ""
 
-#: resources/views/settings.phtml:568
+#: resources/views/settings.phtml:580
 msgid "Load later"
 msgstr "Načítať neskôr"
 
@@ -1033,19 +1040,19 @@ msgid "child of"
 msgstr "dieťa osoby"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/ExtendedFamilyTabModule.php:987
+#: src/ExtendedFamilyTabModule.php:996
 msgid "A tab showing the extended family of an individual."
 msgstr "Záložka širšej rodiny danej osoby."
 
-#: src/ExtendedFamilyTabModule.php:1134 src/ExtendedFamilyTabModule.php:1227
+#: src/ExtendedFamilyTabModule.php:1143 src/ExtendedFamilyTabModule.php:1236
 msgid "The selected individual could not be found."
 msgstr "Zvolená osoba sa nenašla."
 
-#: src/ExtendedFamilyTabModule.php:1220
+#: src/ExtendedFamilyTabModule.php:1229
 msgid "The selected tree could not be found."
 msgstr "Zvolený rodokmeň sa nenašiel."
 
-#: src/ExtendedFamilyTabModule.php:1254
+#: src/ExtendedFamilyTabModule.php:1263
 #, php-format
 msgid "The extended family has been copied to the clippings cart. New entries: %s"
 msgstr "Širšia rodina sa skopírovala do schránky výstrižkov. Nové záznamy: %s"
@@ -1057,6 +1064,21 @@ msgstr "Záznam"
 #: src/Factory/ExtendedFamilyParts/Godparents_witnesses.php:316
 msgid "Associated person"
 msgstr "Pripojená osoba"
+
+#: src/Factory/ExtendedFamilyParts/Godparents_witnesses.php:335
+msgctxt "Association role"
+msgid "Witness of marriage"
+msgstr ""
+
+#: src/Factory/ExtendedFamilyParts/Godparents_witnesses.php:336
+msgctxt "Association role"
+msgid "Landlord"
+msgstr ""
+
+#: src/Factory/ExtendedFamilyParts/Godparents_witnesses.php:337
+msgctxt "Association role"
+msgid "Godmother confirmation"
+msgstr ""
 
 #: src/Factory/ExtendedFamilyParts/Partner_chains.php:303
 msgid "a dead person"
@@ -1086,948 +1108,902 @@ msgstr "Levirát"
 msgid "Sororate"
 msgstr "Sororát"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:115
+#: src/Factory/Objects/ExtendedFamilySupport.php:118
 msgid "Private"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:331
+#: src/Factory/Objects/ExtendedFamilySupport.php:336
 msgid "all generations"
 msgstr "všetky generácie"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:493
+#: src/Factory/Objects/ExtendedFamilySupport.php:498
 msgid "Sosa"
 msgstr "Sosa"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:630
-#: src/Factory/Objects/ExtendedFamilySupport.php:671
+#: src/Factory/Objects/ExtendedFamilySupport.php:635
+#: src/Factory/Objects/ExtendedFamilySupport.php:676
 msgid "Baptismal date shown as birth date"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:665
-#: src/Factory/Objects/ExtendedFamilySupport.php:668
+#: src/Factory/Objects/ExtendedFamilySupport.php:670
+#: src/Factory/Objects/ExtendedFamilySupport.php:673
 msgid "…"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:675
+#: src/Factory/Objects/ExtendedFamilySupport.php:680
 #, php-format
 msgid "%1$s–%2$s"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:833
+#: src/Factory/Objects/ExtendedFamilySupport.php:838
 msgid "Linkage challenged"
 msgstr "Vzťah spochybnený"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:834
+#: src/Factory/Objects/ExtendedFamilySupport.php:839
 msgid "Linkage disproven"
 msgstr "Vzťah vyvrátený"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:835
+#: src/Factory/Objects/ExtendedFamilySupport.php:840
 msgid "Linkage proven"
 msgstr "Vzťah potvrdený"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:880
+#: src/Factory/Objects/ExtendedFamilySupport.php:885
 msgid "Twin"
 msgstr "Dvojča"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:881
+#: src/Factory/Objects/ExtendedFamilySupport.php:886
 msgid "Triplet"
 msgstr "Trojča"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:882
+#: src/Factory/Objects/ExtendedFamilySupport.php:887
 msgid "Quadruplet"
 msgstr "Štvorča"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:883
+#: src/Factory/Objects/ExtendedFamilySupport.php:888
 msgid "Quintuplet"
 msgstr "Pätorča"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:884
+#: src/Factory/Objects/ExtendedFamilySupport.php:889
 msgid "Sextuplet"
 msgstr "Šestorča"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:885
+#: src/Factory/Objects/ExtendedFamilySupport.php:890
 msgid "Septuplet"
 msgstr "Sedmorča"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:886
+#: src/Factory/Objects/ExtendedFamilySupport.php:891
 msgid "Octuplet"
 msgstr "Osmorča"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:887
+#: src/Factory/Objects/ExtendedFamilySupport.php:892
 msgid "Nonuplet"
 msgstr "Devätorča"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:888
+#: src/Factory/Objects/ExtendedFamilySupport.php:893
 msgid "Decuplet"
 msgstr "Ddesatorča"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:906
+#: src/Factory/Objects/ExtendedFamilySupport.php:911
 msgid "Stillborn"
 msgstr "Mŕtvonarodené"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:909
+#: src/Factory/Objects/ExtendedFamilySupport.php:914
 msgid "Died as infant"
 msgstr "Umrel/a ako dieťa"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:946
-msgid "divorced"
-msgstr "rozvedení"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:947
-msgid "married"
-msgstr "zosobášení"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:948
-msgid "engaged"
-msgstr "zasnúbení"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:949
-msgid "partners"
-msgstr "partneri"
-
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:963
-msgid "Ex-marriage"
-msgstr "Rozvedené manželstvo"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:964
-msgid "Marriage"
-msgstr "Manželstvo"
-
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:965
-msgid "Fiancée"
-msgstr "Zasnúbenie"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:980
-msgid "divorced partner"
-msgstr "rozvedený partner"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:981
-msgid "married partner"
-msgstr "zosobášený partner"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:982
-msgid "engaged partner"
-msgstr "zasnúbený partner"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:983
-msgid "partner"
-msgstr "partner"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1068
+#: src/Factory/Objects/ExtendedFamilySupport.php:1056
 msgid "Brother"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1068
+#: src/Factory/Objects/ExtendedFamilySupport.php:1056
 msgid "Half-brother"
 msgstr "Polovičný brat"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1069
+#: src/Factory/Objects/ExtendedFamilySupport.php:1057
 msgid "Half-sister"
 msgstr "Polovičná sestra"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1069
+#: src/Factory/Objects/ExtendedFamilySupport.php:1057
 msgid "Sister"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1070
+#: src/Factory/Objects/ExtendedFamilySupport.php:1058
 msgid "Half-sibling"
 msgstr "Polovičný súrodenec"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1070
+#: src/Factory/Objects/ExtendedFamilySupport.php:1058
 msgid "Sibling"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1137
+#: src/Factory/Objects/ExtendedFamilySupport.php:1125
 msgid "Grandaunts and Granduncles"
 msgstr "Pratety a prastrýkovia"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1138
+#: src/Factory/Objects/ExtendedFamilySupport.php:1126
 msgid "Uncles and Aunts"
 msgstr "Strýkovia a tety"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1139
+#: src/Factory/Objects/ExtendedFamilySupport.php:1127
 msgid "Uncles and Aunts by marriage"
 msgstr "Strýkovia a tety získané sobášom"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1141
+#: src/Factory/Objects/ExtendedFamilySupport.php:1129
 msgid "Ex-partners of parents"
 msgstr ""
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1142
+#: src/Factory/Objects/ExtendedFamilySupport.php:1130
 msgid "Parents-in-law"
 msgstr "Svokrovci"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1143
+#: src/Factory/Objects/ExtendedFamilySupport.php:1131
 msgid "Co-parents-in-law"
 msgstr "Svatovci"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1144
+#: src/Factory/Objects/ExtendedFamilySupport.php:1132
 msgid "Partners"
 msgstr "Partneri"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1145
+#: src/Factory/Objects/ExtendedFamilySupport.php:1133
 msgid "Partner chains"
 msgstr "Zreťazenie partnerov"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1146
+#: src/Factory/Objects/ExtendedFamilySupport.php:1134
 msgid "Godparents and witnesses"
 msgstr "Krstní rodičia a svedkovia"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1147
+#: src/Factory/Objects/ExtendedFamilySupport.php:1135
 msgid "Siblings"
 msgstr "Súrodenci"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1148
+#: src/Factory/Objects/ExtendedFamilySupport.php:1136
 msgid "Siblings-in-law"
 msgstr "Švagrovia a švagriné"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1149
+#: src/Factory/Objects/ExtendedFamilySupport.php:1137
 msgid "Co-siblings-in-law"
 msgstr "Súrodenci a partneri švagrov a švagrín"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1150
+#: src/Factory/Objects/ExtendedFamilySupport.php:1138
 msgid "Cousins"
 msgstr "Bratranci a sesternice"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1151
+#: src/Factory/Objects/ExtendedFamilySupport.php:1139
 msgid "Nephews and Nieces"
 msgstr "Synovci a netere"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1152
+#: src/Factory/Objects/ExtendedFamilySupport.php:1140
 msgid "Grandnephews and Grandnieces"
 msgstr "Prasynovci a pranetere"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1154
+#: src/Factory/Objects/ExtendedFamilySupport.php:1142
 msgid "Children-in-law"
 msgstr "Zaťovia a nevesty"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1157
+#: src/Factory/Objects/ExtendedFamilySupport.php:1145
 msgid "Grandchildren-in-law"
 msgstr "Partneri vnúčat"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1158
+#: src/Factory/Objects/ExtendedFamilySupport.php:1146
 msgid "Great-grandchildren-in-law"
 msgstr "Partneri pravnúčat"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1175
+#: src/Factory/Objects/ExtendedFamilySupport.php:1163
 msgctxt "Family part name in sentence"
 msgid "great-grandparents"
 msgstr "prastarí rodičia"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1176
+#: src/Factory/Objects/ExtendedFamilySupport.php:1164
 msgctxt "Family part name in sentence"
 msgid "grandparents"
 msgstr "starí rodičia"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1177
+#: src/Factory/Objects/ExtendedFamilySupport.php:1165
 msgctxt "Family part name in sentence"
 msgid "grandaunts and granduncles"
 msgstr "pratety a prastrýkovia"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1178
+#: src/Factory/Objects/ExtendedFamilySupport.php:1166
 msgctxt "Family part name in sentence"
 msgid "uncles and aunts"
 msgstr "strýkovia a tety"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1179
+#: src/Factory/Objects/ExtendedFamilySupport.php:1167
 msgctxt "Family part name in sentence"
 msgid "uncles and aunts by marriage"
 msgstr "strýkovia a tety získané manželstvom"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1180
+#: src/Factory/Objects/ExtendedFamilySupport.php:1168
 msgctxt "Family part name in sentence"
 msgid "parents"
 msgstr "rodičia"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1181
+#: src/Factory/Objects/ExtendedFamilySupport.php:1169
 msgctxt "Family part name in sentence"
 msgid "ex-partners of parents"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1182
+#: src/Factory/Objects/ExtendedFamilySupport.php:1170
 msgctxt "Family part name in sentence"
 msgid "parents-in-law"
 msgstr "svokrovci"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1183
+#: src/Factory/Objects/ExtendedFamilySupport.php:1171
 msgctxt "Family part name in sentence"
 msgid "co-parents-in-law"
 msgstr "svatovci"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1184
+#: src/Factory/Objects/ExtendedFamilySupport.php:1172
 msgctxt "Family part name in sentence"
 msgid "partners"
 msgstr "partneri"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1185
+#: src/Factory/Objects/ExtendedFamilySupport.php:1173
 msgctxt "Family part name in sentence"
 msgid "partner chains"
 msgstr "zreťazenie partnerov"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1186
+#: src/Factory/Objects/ExtendedFamilySupport.php:1174
 msgctxt "Family part name in sentence"
 msgid "godparents and witnesses"
 msgstr "krstní rodičia a svedkovia"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1187
+#: src/Factory/Objects/ExtendedFamilySupport.php:1175
 msgctxt "Family part name in sentence"
 msgid "siblings"
 msgstr "súrodenci"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1188
+#: src/Factory/Objects/ExtendedFamilySupport.php:1176
 msgctxt "Family part name in sentence"
 msgid "siblings-in-law"
 msgstr "švagriné a švagrovia"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1189
+#: src/Factory/Objects/ExtendedFamilySupport.php:1177
 msgctxt "Family part name in sentence"
 msgid "co-siblings-in-law"
 msgstr "súrodenci a partneri švagrov a švagrín"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1190
+#: src/Factory/Objects/ExtendedFamilySupport.php:1178
 msgctxt "Family part name in sentence"
 msgid "cousins"
 msgstr "bratranci a sesternice"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1191
+#: src/Factory/Objects/ExtendedFamilySupport.php:1179
 msgctxt "Family part name in sentence"
 msgid "nephews and nieces"
 msgstr "synovci a netere"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1192
+#: src/Factory/Objects/ExtendedFamilySupport.php:1180
 msgctxt "Family part name in sentence"
 msgid "grandnephews and grandnieces"
 msgstr "prasynovci a pranetere"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1193
+#: src/Factory/Objects/ExtendedFamilySupport.php:1181
 msgctxt "Family part name in sentence"
 msgid "children"
 msgstr "deti"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1194
+#: src/Factory/Objects/ExtendedFamilySupport.php:1182
 msgctxt "Family part name in sentence"
 msgid "children-in-law"
 msgstr "nevesty a zaťovia"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1195
+#: src/Factory/Objects/ExtendedFamilySupport.php:1183
 msgctxt "Family part name in sentence"
 msgid "grandchildren"
 msgstr "vnúčatá"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1196
+#: src/Factory/Objects/ExtendedFamilySupport.php:1184
 msgctxt "Family part name in sentence"
 msgid "great-grandchildren"
 msgstr "pravnúčatá"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1197
+#: src/Factory/Objects/ExtendedFamilySupport.php:1185
 msgctxt "Family part name in sentence"
 msgid "grandchildren-in-law"
 msgstr "partneri vnúčat"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1198
+#: src/Factory/Objects/ExtendedFamilySupport.php:1186
 msgctxt "Family part name in sentence"
 msgid "great-grandchildren-in-law"
 msgstr "partneri pravnúčat"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1212
+#: src/Factory/Objects/ExtendedFamilySupport.php:1200
 msgid "Biological great-grandparents"
 msgstr "Biologickí prarodičia"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1213
+#: src/Factory/Objects/ExtendedFamilySupport.php:1201
 msgid "Biological grandparents"
 msgstr "Biologickí starí rodičia"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1214
+#: src/Factory/Objects/ExtendedFamilySupport.php:1202
 msgid "Biological full siblings of biological grandparents"
 msgstr "Biologickí súrodenci biologických starých rodičov"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1215
+#: src/Factory/Objects/ExtendedFamilySupport.php:1203
 msgid "Biological full siblings of biological parents"
 msgstr "Biologickí súrodenci biologických rodičov"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1216
-#: src/Factory/Objects/ExtendedFamilySupport.php:1280
+#: src/Factory/Objects/ExtendedFamilySupport.php:1204
+#: src/Factory/Objects/ExtendedFamilySupport.php:1268
 msgid "Biological parents"
 msgstr "Biologickí rodičia"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1217
+#: src/Factory/Objects/ExtendedFamilySupport.php:1205
 msgid "Biological full siblings"
 msgstr "Biologickí súrodenci"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1218
+#: src/Factory/Objects/ExtendedFamilySupport.php:1206
 msgid "Biological children of biological full siblings of biological parents"
 msgstr "Biologické deti biologických súrodencov biologických rodičov"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1219
+#: src/Factory/Objects/ExtendedFamilySupport.php:1207
 msgid "Biological children of biological full siblings"
 msgstr "Biologické deti biologických súrodencov"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1220
+#: src/Factory/Objects/ExtendedFamilySupport.php:1208
 msgid "Biological grandchildren of biological full siblings"
 msgstr "Biologické vnúčatá biologických súrodencov"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1221
-#: src/Factory/Objects/ExtendedFamilySupport.php:1310
+#: src/Factory/Objects/ExtendedFamilySupport.php:1209
+#: src/Factory/Objects/ExtendedFamilySupport.php:1298
 msgid "Biological children"
 msgstr "Biologické deti"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1222
+#: src/Factory/Objects/ExtendedFamilySupport.php:1210
 msgid "Biological grandchildren"
 msgstr "Biologické vnúčatá"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1223
-#: src/Factory/Objects/ExtendedFamilySupport.php:1341
+#: src/Factory/Objects/ExtendedFamilySupport.php:1211
+#: src/Factory/Objects/ExtendedFamilySupport.php:1329
 msgid "Biological great-grandchildren"
 msgstr "Biologické pravnúčatá"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1237
+#: src/Factory/Objects/ExtendedFamilySupport.php:1225
 msgid "Biological grandparents of father"
 msgstr "Biologickí starí rodičia otca"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1238
+#: src/Factory/Objects/ExtendedFamilySupport.php:1226
 msgid "Biological grandparents of mother"
 msgstr "Biologickí starí rodičia matky"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1239
+#: src/Factory/Objects/ExtendedFamilySupport.php:1227
 msgid "Biological grandparents of parent"
 msgstr "Biologickí starí rodičia rodiča"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1240
+#: src/Factory/Objects/ExtendedFamilySupport.php:1228
 msgid "Stepparents of biological parent of father"
 msgstr "Nevlastní rodičia biologického rodiča otca"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1241
+#: src/Factory/Objects/ExtendedFamilySupport.php:1229
 msgid "Stepparents of biological parent of mother"
 msgstr "Nevlastní rodičia biologického rodiča matky"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1242
+#: src/Factory/Objects/ExtendedFamilySupport.php:1230
 msgid "Stepparents of biological grandparent"
 msgstr "Nevlastní rodičia bilogického starého rodiča"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1243
+#: src/Factory/Objects/ExtendedFamilySupport.php:1231
 msgid "Social parents of biological parent of father"
 msgstr "Sociálni rodičia otcovho biologického rodiča"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1244
+#: src/Factory/Objects/ExtendedFamilySupport.php:1232
 msgid "Social parents of biological parent of mother"
 msgstr "Sociálni rodičia matkinho biologického rodiča"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1245
+#: src/Factory/Objects/ExtendedFamilySupport.php:1233
 msgid "Social parents of biological grandparent"
 msgstr "Sociálni rodičia biologického starého rodiča"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1246
+#: src/Factory/Objects/ExtendedFamilySupport.php:1234
 msgid "Parents of stepparent of father"
 msgstr "Rodičia nevlastného rodiča otca"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1247
+#: src/Factory/Objects/ExtendedFamilySupport.php:1235
 msgid "Parents of stepparent of mother"
 msgstr "Rodičia nevlastného rodiča matky"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1248
+#: src/Factory/Objects/ExtendedFamilySupport.php:1236
 msgid "Parents of stepparent of parent"
 msgstr "Rodičia nevlastného rodiča rodiča"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1249
+#: src/Factory/Objects/ExtendedFamilySupport.php:1237
 msgid "Stepparents of stepparent of father"
 msgstr "Nevlastní rodičia otcovho nevlastného rodiča"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1250
+#: src/Factory/Objects/ExtendedFamilySupport.php:1238
 msgid "Stepparents of stepparent of mother"
 msgstr "Nevlastní rodičia matkinho nevlastného rodiča"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1251
+#: src/Factory/Objects/ExtendedFamilySupport.php:1239
 msgid "Stepparents of stepparent of parent"
 msgstr "Nevlastní rodičia rodičovho nevlastného rodiča"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1252
+#: src/Factory/Objects/ExtendedFamilySupport.php:1240
 msgid "Parents of social parent of father"
 msgstr "Rodičia otcových sociálnych rodičov"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1253
+#: src/Factory/Objects/ExtendedFamilySupport.php:1241
 msgid "Parents of social parent of mother"
 msgstr "Rodičia matkiných sociálnych rodičov"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1254
+#: src/Factory/Objects/ExtendedFamilySupport.php:1242
 msgid "Parents of social parent of parent"
 msgstr "Rodičia rodičových sociálnych rodičov"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1255
+#: src/Factory/Objects/ExtendedFamilySupport.php:1243
 msgid "Stepparents of social parent of father"
 msgstr "Nevlastní rodičia otcových sociálnych rodičov"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1256
+#: src/Factory/Objects/ExtendedFamilySupport.php:1244
 msgid "Stepparents of social parent of mother"
 msgstr "Nevlastní rodičia matkiných sociálnych rodičov"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1257
+#: src/Factory/Objects/ExtendedFamilySupport.php:1245
 msgid "Stepparents of social parent of parent"
 msgstr "Nevlastní rodičia rodičových sociálnych rodičov"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1258
+#: src/Factory/Objects/ExtendedFamilySupport.php:1246
 msgid "Grandparents of stepparent"
 msgstr "Starí rodičia nevlastného rodiča"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1259
+#: src/Factory/Objects/ExtendedFamilySupport.php:1247
 msgid "Grandparents of social parent"
 msgstr "Starí rodičia sociálneho rodiča"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1260
+#: src/Factory/Objects/ExtendedFamilySupport.php:1248
 msgid "Biological parents of father"
 msgstr "Biologickí rodičia otca"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1261
+#: src/Factory/Objects/ExtendedFamilySupport.php:1249
 msgid "Biological parents of mother"
 msgstr "Biologickí rodičia matky"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1262
+#: src/Factory/Objects/ExtendedFamilySupport.php:1250
 msgid "Biological parents of parent"
 msgstr "Biologickí rodičia rodiča"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1263
+#: src/Factory/Objects/ExtendedFamilySupport.php:1251
 msgid "Stepparents of father"
 msgstr "Nevlastní rodičia otca"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1264
+#: src/Factory/Objects/ExtendedFamilySupport.php:1252
 msgid "Stepparents of mother"
 msgstr "Nevlastní rodičia matky"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1265
+#: src/Factory/Objects/ExtendedFamilySupport.php:1253
 msgid "Stepparents of parent"
 msgstr "Nevlastní rodičia rodiča"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1266
+#: src/Factory/Objects/ExtendedFamilySupport.php:1254
 msgid "Parents of stepparent"
 msgstr "Rodičia nevlastného rodiča"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1267
+#: src/Factory/Objects/ExtendedFamilySupport.php:1255
 msgid "Social parents of father"
 msgstr "Sociálni rodičia otca"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1268
+#: src/Factory/Objects/ExtendedFamilySupport.php:1256
 msgid "Social parents of mother"
 msgstr "Sociálni rodičia matky"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1269
+#: src/Factory/Objects/ExtendedFamilySupport.php:1257
 msgid "Social parents of parent"
 msgstr "Sociálni rodičia rodiča"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1270
+#: src/Factory/Objects/ExtendedFamilySupport.php:1258
 msgid "Parents of social father"
 msgstr "Rodičia sociálneho otca"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1271
+#: src/Factory/Objects/ExtendedFamilySupport.php:1259
 msgid "Parents of social mother"
 msgstr "Rodičia sociálnej matky"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1272
+#: src/Factory/Objects/ExtendedFamilySupport.php:1260
 msgid "Parents of social parent"
 msgstr "Rodičia sociálneho rodiča"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1273
+#: src/Factory/Objects/ExtendedFamilySupport.php:1261
 msgid "Stepparents of social father"
 msgstr "Nevlastní rodičia sociálneho otca"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1274
+#: src/Factory/Objects/ExtendedFamilySupport.php:1262
 msgid "Stepparents of social mother"
 msgstr "Nevlastní rodičia sociálnej matky"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1275
+#: src/Factory/Objects/ExtendedFamilySupport.php:1263
 msgid "Stepparents of social parent"
 msgstr "Nevlastní rodičia sociálneho rodiča"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1276
+#: src/Factory/Objects/ExtendedFamilySupport.php:1264
 msgid "Stepparents of stepparent"
 msgstr "Nevlastní rodičia nevlastného rodiča"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1277
+#: src/Factory/Objects/ExtendedFamilySupport.php:1265
 msgid "Siblings and half siblings of biological grandparents"
 msgstr "Súrodenci a poloviční súrodenci biologických starých rodičov"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1278
+#: src/Factory/Objects/ExtendedFamilySupport.php:1266
 msgid "Siblings and half siblings of social grandparents"
 msgstr "Súrodenci a poloviční súrodenci sociálnych starých rodičov"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1279
+#: src/Factory/Objects/ExtendedFamilySupport.php:1267
 msgid "Siblings and half siblings of stepgrandparents"
 msgstr "Súrodenci a poloviční súrodenci nevlastných starých rodičov"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1281
+#: src/Factory/Objects/ExtendedFamilySupport.php:1269
 msgid "Social parents"
 msgstr "Sociálni rodičia"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1282
+#: src/Factory/Objects/ExtendedFamilySupport.php:1270
 msgid "Stepparents"
 msgstr "Nevlastní rodičia"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1283
+#: src/Factory/Objects/ExtendedFamilySupport.php:1271
 msgid "Ex-partners of biological parents"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1284
+#: src/Factory/Objects/ExtendedFamilySupport.php:1272
 msgid "Ex-partners of stepparents"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1285
+#: src/Factory/Objects/ExtendedFamilySupport.php:1273
 msgid "Ex-partners of social parents"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1286
+#: src/Factory/Objects/ExtendedFamilySupport.php:1274
 msgid "Siblings and half siblings of biological parents"
 msgstr "Súrodenci a poloviční súrodenci biologických rodičov"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1287
+#: src/Factory/Objects/ExtendedFamilySupport.php:1275
 msgid "Siblings and half siblings of social parents"
 msgstr "Súrodenci a poloviční súrodenci sociálnych rodičov"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1288
+#: src/Factory/Objects/ExtendedFamilySupport.php:1276
 msgid "Siblings and half siblings of stepparents"
 msgstr "Súrodenci a poloviční súrodenci nevlastných rodičov"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1289
+#: src/Factory/Objects/ExtendedFamilySupport.php:1277
 msgid "Partners of siblings and half siblings of biological parents"
 msgstr "Partneri súrodencov a nevlastných súrodencov biologických rodičov"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1290
+#: src/Factory/Objects/ExtendedFamilySupport.php:1278
 msgid "Partners of siblings and half siblings of social parents"
 msgstr "Partneri súrodencov a nevlastných súrodencov sociálnych rodičov"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1291
+#: src/Factory/Objects/ExtendedFamilySupport.php:1279
 msgid "Partners of siblings and half siblings of stepparents"
 msgstr "Partneri súrodencov a nevlastných súrodencov nevlastných rodičov"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1292
+#: src/Factory/Objects/ExtendedFamilySupport.php:1280
 msgid "Children of full siblings of father"
 msgstr "Deti otcových súrodencov"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1293
+#: src/Factory/Objects/ExtendedFamilySupport.php:1281
 msgid "Children of full siblings of mother"
 msgstr "Deti matkiných súrodencov"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1294
+#: src/Factory/Objects/ExtendedFamilySupport.php:1282
 msgid "Children of full siblings of parent"
 msgstr "Deti súrodencov jedného z rodičov"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1295
+#: src/Factory/Objects/ExtendedFamilySupport.php:1283
 msgid "Children of half siblings of father"
 msgstr "Deti otcových polovičných súrodencov"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1296
+#: src/Factory/Objects/ExtendedFamilySupport.php:1284
 msgid "Children of half siblings of mother"
 msgstr "Deti matkiných polovičných súrodencov"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1297
+#: src/Factory/Objects/ExtendedFamilySupport.php:1285
 msgid "Children of half siblings of parent"
 msgstr "Deti polovičných súrodencov jedného z rodičov"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1298
+#: src/Factory/Objects/ExtendedFamilySupport.php:1286
 msgid "Children of full siblings of social parents"
 msgstr "Deti súrodencov sociálnych rodičov"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1299
+#: src/Factory/Objects/ExtendedFamilySupport.php:1287
 msgid "Children of half siblings of social parents"
 msgstr "Deti polovičných súrodencov sociálnych rodičov"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1300
+#: src/Factory/Objects/ExtendedFamilySupport.php:1288
 msgid "Children of full siblings of stepparents"
 msgstr "Deti súrodencov nevlastných rodičov"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1301
+#: src/Factory/Objects/ExtendedFamilySupport.php:1289
 msgid "Children of half siblings of stepparents"
 msgstr "Deti polovičných súrodencov nevlastných rodičov"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1304
+#: src/Factory/Objects/ExtendedFamilySupport.php:1292
 msgid "Social siblings"
 msgstr "Sociálni súrodenci"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1305
+#: src/Factory/Objects/ExtendedFamilySupport.php:1293
 msgid "Stepsiblings"
 msgstr "Nevlastní súrodenci"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1306
+#: src/Factory/Objects/ExtendedFamilySupport.php:1294
 msgid "Siblings of partners"
 msgstr "Súrodenci partnera"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1307
+#: src/Factory/Objects/ExtendedFamilySupport.php:1295
 msgid "Partners of siblings"
 msgstr "Partneri súrodencov"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1308
+#: src/Factory/Objects/ExtendedFamilySupport.php:1296
 msgid "Siblings of siblings-in-law"
 msgstr "Súrodenci švagrov a švagrín"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1309
+#: src/Factory/Objects/ExtendedFamilySupport.php:1297
 msgid "Partners of siblings-in-law"
 msgstr "Partneri švagrov a švagrín"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1311
+#: src/Factory/Objects/ExtendedFamilySupport.php:1299
 msgid "Social children"
 msgstr "Sociálne deti"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1312
+#: src/Factory/Objects/ExtendedFamilySupport.php:1300
 msgid "Stepchildren"
 msgstr "Nevlastné deti"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1313
+#: src/Factory/Objects/ExtendedFamilySupport.php:1301
 msgid "Partners of biological children"
 msgstr "Partneri vlastných detí"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1314
+#: src/Factory/Objects/ExtendedFamilySupport.php:1302
 msgid "Partners of social children"
 msgstr "Partneri sociálnych detí"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1315
+#: src/Factory/Objects/ExtendedFamilySupport.php:1303
 msgid "Partners of stepchildren"
 msgstr "Partneri nevlastných detí"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1316
+#: src/Factory/Objects/ExtendedFamilySupport.php:1304
 msgid "Parents-in-law of biological children"
 msgstr "Svokrovci biologických detí"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1317
+#: src/Factory/Objects/ExtendedFamilySupport.php:1305
 msgid "Parents-in-law of stepchildren"
 msgstr "Svokrovci nevlastných detí"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1318
+#: src/Factory/Objects/ExtendedFamilySupport.php:1306
 msgid "Children of siblings"
 msgstr "Deti súrodencov"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1319
+#: src/Factory/Objects/ExtendedFamilySupport.php:1307
 msgid "Siblings' stepchildren"
 msgstr "Nevlastné deti súrodencov"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1320
+#: src/Factory/Objects/ExtendedFamilySupport.php:1308
 msgid "Children of siblings of partners"
 msgstr "Deti súrodencov partnerov"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1321
+#: src/Factory/Objects/ExtendedFamilySupport.php:1309
 msgid "Children of nephews and nieces"
 msgstr "Deti synovcov a neterí"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1322
+#: src/Factory/Objects/ExtendedFamilySupport.php:1310
 msgid "Social children of nephews and nieces"
 msgstr "Sociálne deti synovcov a neterí"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1323
+#: src/Factory/Objects/ExtendedFamilySupport.php:1311
 msgid "Stepchildren of nephews and nieces"
 msgstr "Nevlastné deti synovcov a neterí"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1324
+#: src/Factory/Objects/ExtendedFamilySupport.php:1312
 msgid "Children of nephews and nieces from the sibling line"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1325
+#: src/Factory/Objects/ExtendedFamilySupport.php:1313
 msgid "Social children of nephews and nieces from the sibling line"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1326
+#: src/Factory/Objects/ExtendedFamilySupport.php:1314
 msgid "Children of nephews and nieces from the step-sibling line"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1327
+#: src/Factory/Objects/ExtendedFamilySupport.php:1315
 msgid "Social children of nephews and nieces from the step-sibling line"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1328
+#: src/Factory/Objects/ExtendedFamilySupport.php:1316
 msgid "Children of nephews and nieces from the partners' sibling line"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1329
+#: src/Factory/Objects/ExtendedFamilySupport.php:1317
 msgid "Social children of nephews and nieces from the partners' sibling line"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1330
+#: src/Factory/Objects/ExtendedFamilySupport.php:1318
 msgid "Godparents, witnesses, and other linked persons"
 msgstr "Krstní rodičia, svedkovia a iné pripojené osoby"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1331
+#: src/Factory/Objects/ExtendedFamilySupport.php:1319
 msgid "Children of social children"
 msgstr "Deti sociálnych detí"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1332
+#: src/Factory/Objects/ExtendedFamilySupport.php:1320
 msgid "Social children of children"
 msgstr "Sociálne deti detí"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1333
+#: src/Factory/Objects/ExtendedFamilySupport.php:1321
 msgid "Stepchildren of children"
 msgstr "Nevlastné deti detí"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1334
+#: src/Factory/Objects/ExtendedFamilySupport.php:1322
 msgid "Children of stepchildren"
 msgstr "Deti nevlastných detí"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1335
+#: src/Factory/Objects/ExtendedFamilySupport.php:1323
 msgid "Stepchildren of stepchildren"
 msgstr "Nevlastné deti nevlastných detí"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1336
+#: src/Factory/Objects/ExtendedFamilySupport.php:1324
 msgid "Partners of biological grandchildren"
 msgstr "Partneri biologických vnúčat"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1337
+#: src/Factory/Objects/ExtendedFamilySupport.php:1325
 msgid "Partners of social children of children"
 msgstr "Partneri sociálnych detí detí"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1338
+#: src/Factory/Objects/ExtendedFamilySupport.php:1326
 msgid "Partners of stepchildren of children"
 msgstr "Partneri nevlastných detí detí"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1339
+#: src/Factory/Objects/ExtendedFamilySupport.php:1327
 msgid "Partners of children of stepchildren"
 msgstr "Partneri detí nevlastných detí"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1340
+#: src/Factory/Objects/ExtendedFamilySupport.php:1328
 msgid "Partners of stepchildren of stepchildren"
 msgstr "Partneri nevlastných detí nevlastných detí"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1342
+#: src/Factory/Objects/ExtendedFamilySupport.php:1330
 msgid "Children of biological grandchildren"
 msgstr "Deti biologických vnúčat"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1343
+#: src/Factory/Objects/ExtendedFamilySupport.php:1331
 msgid "Social children of grandchildren"
 msgstr "Sociálne deti vnúčat"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1344
+#: src/Factory/Objects/ExtendedFamilySupport.php:1332
 msgid "Children of social grandchildren"
 msgstr "Deti sociálnych vnúčat"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1345
+#: src/Factory/Objects/ExtendedFamilySupport.php:1333
 msgid "Children of stepgrandchildren"
 msgstr "Deti nevlastných vnúčat"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1346
+#: src/Factory/Objects/ExtendedFamilySupport.php:1334
 msgid "Stepchildren of grandchildren"
 msgstr "Nevlastné deti vnúčat"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1347
+#: src/Factory/Objects/ExtendedFamilySupport.php:1335
 msgid "Stepchildren of social grandchildren"
 msgstr "Nevlastné deti sociálnych vnúčat"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1348
+#: src/Factory/Objects/ExtendedFamilySupport.php:1336
 msgid "Stepchildren of stepgrandchildren"
 msgstr "Nevlastné deti nevlastných vnúčat"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1349
+#: src/Factory/Objects/ExtendedFamilySupport.php:1337
 msgid "Partners of biological great-grandchildren"
 msgstr "Partneri biologických pravnúčat"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1350
+#: src/Factory/Objects/ExtendedFamilySupport.php:1338
 msgid "Partners of social children of grandchildren"
 msgstr "Partneri sociálnych detí pravnúčat"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1351
+#: src/Factory/Objects/ExtendedFamilySupport.php:1339
 msgid "Partners of children of social grandchildren"
 msgstr "Partneri detí sociálnych vnúčat"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1352
+#: src/Factory/Objects/ExtendedFamilySupport.php:1340
 msgid "Partners of children of stepgrandchildren"
 msgstr "Partneri detí nevlastných vnúčat"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1353
+#: src/Factory/Objects/ExtendedFamilySupport.php:1341
 msgid "Partners of stepchildren of grandchildren"
 msgstr "Partneri nevlastných detí vnúčat"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1354
+#: src/Factory/Objects/ExtendedFamilySupport.php:1342
 msgid "Partners of stepchildren of social grandchildren"
 msgstr "Partneri nevlastných detí sociálnych cnúčat"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1355
+#: src/Factory/Objects/ExtendedFamilySupport.php:1343
 msgid "Partners of stepchildren of stepgrandchildren"
 msgstr "Partneri nevlastných detí nevlastných vnúčat"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1373
+#: src/Factory/Objects/ExtendedFamilySupport.php:1361
 #, php-format
 msgctxt "Date range: year to today"
 msgid "The known dates range from %1$s to today."
 msgstr "Známe časové obdobie siaha od roku %1$s po dnešok."
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1374
+#: src/Factory/Objects/ExtendedFamilySupport.php:1362
 #, php-format
 msgctxt "Date range: date to today"
 msgid "The known dates range from %1$s to today."
 msgstr "Známe časové obdobie siaha od %1$s po dnešok."
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1375
+#: src/Factory/Objects/ExtendedFamilySupport.php:1363
 #, php-format
 msgctxt "Date range: year to year"
 msgid "The known dates range from %1$s to %2$s."
 msgstr "Známe časové obdobie siaha od roku %1$s po rok %2$s."
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1376
+#: src/Factory/Objects/ExtendedFamilySupport.php:1364
 #, php-format
 msgctxt "Date range: year to date"
 msgid "The known dates range from %1$s to %2$s."
 msgstr "Známe časové obdobie siaha od roku %1$s po %2$s."
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1377
+#: src/Factory/Objects/ExtendedFamilySupport.php:1365
 #, php-format
 msgctxt "Date range: date to year"
 msgid "The known dates range from %1$s to %2$s."
 msgstr "Známe časové obdobie siaha od %1$s po rok %2$s."
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1378
-#: src/Factory/Objects/ExtendedFamilySupport.php:1379
+#: src/Factory/Objects/ExtendedFamilySupport.php:1366
+#: src/Factory/Objects/ExtendedFamilySupport.php:1367
 #, php-format
 msgctxt "Date range: date to date"
 msgid "The known dates range from %1$s to %2$s."
@@ -4050,3 +4026,103 @@ msgid_plural "%d great-grandchildren-in-law of diverse or unknown sex recorded (
 msgstr[0] "%d partnera/partnerku s iným alebo neznámym pohlavím pravnúčaťa (spolu %d)."
 msgstr[1] "%d partnerov/partnerky s iným alebo neznámym pohlavím pravnúčat (spolu %d)."
 msgstr[2] "%d partnerov/partneriek s iným alebo neznámym pohlavím pravnúčat (spolu %d)."
+
+#: src/Relationships/RelationshipStatus.php:27
+msgctxt "Family relationship status"
+msgid "Marriage — divorced"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:28
+msgctxt "Family relationship status"
+msgid "Annulled marriage"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:29
+msgctxt "Family relationship status"
+msgid "Marriage — ended by death"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:30
+msgctxt "Family relationship status"
+msgid "Marriage — remarried to each other"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:31
+msgctxt "Family relationship status"
+msgid "Marriage — course unclear"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:32
+msgctxt "Family relationship status"
+msgid "Marriage — separated"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:33
+msgctxt "Family relationship status"
+msgid "Marriage — divorce filed"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:34
+msgctxt "Family relationship status"
+msgid "Non-marital partnership — ended"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:36
+msgctxt "Family relationship status"
+msgid "Marriage"
+msgstr "Manželstvo"
+
+#: src/Relationships/RelationshipStatus.php:37
+msgctxt "Family relationship status"
+msgid "Engagement"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:38
+msgctxt "Family relationship status"
+msgid "Non-marital partnership"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:39
+msgctxt "Family relationship status"
+msgid "Parental connection — marital status unknown"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:40
+msgctxt "Family relationship status"
+msgid "Connection — status unclear"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:41
+msgctxt "Family relationship status"
+msgid "Connection — relationship type unknown"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:47
+msgctxt "Family relationship children"
+msgid "with shared biological children"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:48
+msgctxt "Family relationship children"
+msgid "with shared adopted children"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:49
+msgctxt "Family relationship children"
+msgid "with shared foster children"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:50
+msgctxt "Family relationship children"
+msgid "with shared rada children"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:51
+msgctxt "Family relationship children"
+msgid "without shared children"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:52
+msgctxt "Family relationship children"
+msgid "with shared children — parentage unspecified"
+msgstr ""

@@ -106,3 +106,37 @@ foreach (['Biological parents' => 'Biologische Eltern', 'Biological children' =>
     }
 }
 echo "2 German group-heading checks passed\n";
+
+// Module state labels must never replace webtrees event terminology globally.
+foreach (['de' => 'Heirat', 'sk' => 'Sobáš'] as $language => $eventLabel) {
+    I18N::init($language);
+    if (I18N::translate('Marriage') !== $eventLabel) {
+        throw new RuntimeException('Module overrides core marriage event in ' . $language);
+    }
+}
+I18N::init('de');
+$status = new Hartenthaler\Webtrees\Module\ExtendedFamily\Relationships\RelationshipStatus('marriage', 'divorced', ['birth', 'adopted']);
+if ($status->label() !== 'Ehe – geschieden; mit gemeinsamen biologischen Kindern; mit gemeinsamen Adoptivkindern') {
+    throw new RuntimeException('Unexpected contextual German state label: ' . $status->label());
+}
+echo "3 contextual relationship translation checks passed\n";
+
+// Additional GEDCOM association roles use contextual, extractable messages.
+Registry::elementFactory(new Fisharebest\Webtrees\Factories\ElementFactory());
+Registry::elementFactory()->registerTags(['INDI:ASSO:RELA' => new Fisharebest\Webtrees\Elements\RelationIsDescriptor('Role')]);
+$rolePart = (new ReflectionClass(Hartenthaler\Webtrees\Module\ExtendedFamily\Godparents_witnesses::class))->newInstanceWithoutConstructor();
+$roleLabel = new ReflectionMethod($rolePart, 'roleLabel');
+$roleChecks = 0;
+foreach (['Witness of Marriage' => 'Trauzeuge/Trauzeugin', 'Landlord' => 'Vermieter/Vermieterin', 'Godmother Confirmation' => 'Firmpatin'] as $role => $expected) {
+    foreach ([$role, strtoupper($role), str_replace(' ', '_', strtolower($role))] as $variant) {
+        if ($roleLabel->invoke($rolePart, $variant) !== $expected) {
+            throw new RuntimeException('Unexpected German association role: ' . $variant);
+        }
+        ++$roleChecks;
+    }
+}
+if ($roleLabel->invoke($rolePart, 'custom_role') !== 'Custom Role'
+    || $roleLabel->invoke($rolePart, 'witness') !== I18N::translate('Witness')) {
+    throw new RuntimeException('Custom role fallback or webtrees standard role changed');
+}
+echo ($roleChecks + 2) . " association role translation checks passed\n";

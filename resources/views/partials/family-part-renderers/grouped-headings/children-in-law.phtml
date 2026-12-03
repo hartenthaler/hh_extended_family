@@ -42,6 +42,6 @@ $childLabel = match ($group->groupName) {
     },
     default => $coreLabels->child,
 };
-$familyStatus = $family instanceof Family ? ExtendedFamilySupport::findFamilyStatus($family, '') : '';
+$familyStatus = $family instanceof Family ? ExtendedFamilySupport::findFamilyStatus($family) : '';
 ?>
-<h5><?= $childLabel ?>&nbsp;<?= ExtendedFamilySupport::recordLink($referencePerson) ?><?php if ($familyStatus !== ''): ?> — <?= ExtendedFamilySupport::translateFamilyStatus($familyStatus) ?><?php endif ?></h5>
+<h5><?= $childLabel ?>&nbsp;<?= ExtendedFamilySupport::recordLink($referencePerson) ?><?php if ($family instanceof Family): ?> — <?= ExtendedFamilySupport::translateFamilyStatus($familyStatus) ?>:&nbsp;<?= ExtendedFamilySupport::recordLink($family) ?><?php endif ?></h5>

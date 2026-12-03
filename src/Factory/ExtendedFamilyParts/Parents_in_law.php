@@ -112,11 +112,33 @@ class Parents_in_law extends ExtendedFamilyPart
      */
     private function addIndividualToFamilyAsParentInLaw(IndividualFamily $indifam)
     {
-        if ($this->isIndividualAlreadyMember($indifam)) {
-            return;
+        foreach ($this->efpObject->groups as $groupKey => $group) {
+            if ($group->partner?->xref() !== ($indifam->getReferencePersons()[1] ?? null)?->xref()) {
+                continue;
+            }
+            foreach ($group->entries as $entryKey => $entry) {
+                if ($entry->individual->xref() !== $indifam->getIndividual()->xref()) {
+                    continue;
+                }
+                if (!$indifam->getFamily()->canShow()) {
+                    return;
+                }
+                if (!$group->family->canShow()) {
+                    unset($group->entries[$entryKey]);
+                    if ($group->entries === []) {
+                        unset($this->efpObject->groups[$groupKey]);
+                    }
+                }
+            }
         }
         foreach ($this->efpObject->groups as $famkey => $groupObj) {                    // check if this family is already stored in this part of the extended family
-            if ($groupObj->family->xref() == $indifam->getFamily()->xref()) {           // family exists already
+            if ($groupObj->family->xref() == $indifam->getFamily()->xref()
+                && $groupObj->partner?->xref() === ($indifam->getReferencePersons()[1] ?? null)?->xref()) {
+                foreach ($groupObj->entries as $entry) {
+                    if ($entry->individual->xref() === $indifam->getIndividual()->xref()) {
+                        return;
+                    }
+                }
                 $this->addEntryToGroup(
                     $this->efpObject->groups[$famkey],
                     new GroupEntry(
@@ -141,9 +163,12 @@ class Parents_in_law extends ExtendedFamilyPart
         if (isset($indifam->getReferencePersons()[1])) {
             $newObj->partner = $indifam->getReferencePersons()[1];
             foreach ($this->getProband()->spouseFamilies() as $fam) {
+                if (!$fam->canShow()) {
+                    continue;
+                }
                 foreach ($fam->spouses() as $partner) {
                     if ($partner->xref() == $indifam->getReferencePersons()[1]->xref()) {
-                        $newObj->partnerFamilyStatus = ExtendedFamilySupport::findFamilyStatus($fam);
+                        $newObj->partnerFamilies[$fam->xref()] = $fam;
                     }
                 }
             }

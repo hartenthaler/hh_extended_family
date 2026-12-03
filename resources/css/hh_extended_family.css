@@ -1,3 +1,42 @@
+#hh-extended-family-summary-block .hh-generation-timeline {
+    margin: 1rem 20px;
+    min-width: 0;
+    max-width: calc(100% - 40px);
+    box-sizing: border-box;
+    break-inside: avoid;
+}
+.hh-generation-timeline-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 4fr);
+    gap: 0.4rem 1rem;
+    margin-top: 0.7rem;
+    font-size: 0.85rem;
+}
+.hh-generation-timeline-grid > div {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+#hh-extended-family-summary-block .hh-generation-timeline figcaption .hh-extended-family-table-caption {
+    margin: 0 0 0.35rem;
+    padding: 0;
+}
+.hh-generation-timeline-track {
+    direction: ltr;
+    position: relative;
+    min-height: 1.5rem;
+    border-bottom: 1px solid #ddd;
+    overflow: hidden;
+}
+.hh-generation-timeline-range, .hh-generation-timeline-median {
+    position: absolute;
+    display: block;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+}
+.hh-generation-timeline-range { top: 0.2rem; height: 1.1rem; background: #aaa; }
+.hh-generation-timeline-median { top: 0.45rem; height: 0.6rem; background: #2768b2; }
+.hh-generation-timeline-axis { direction: ltr; display: flex; justify-content: space-between; }
+
 #_hh_extended_family_ {
     width: 98%;
     padding: 10px 10px;
@@ -515,9 +554,13 @@
     display: none;
 }
 
-.hh-extended-family-part-selector p {
+/* Override the module-wide #_hh_extended_family_ p spacing as well as
+   theme paragraph alignment. The selector also appears outside that ID. */
+#_hh_extended_family_ .hh-extended-family-part-selector > form > p,
+.wt-tab-hh-extended-family .hh-extended-family-part-selector > form > p {
     margin: 0 0 0.5rem;
     padding: 0;
+    text-align: left;
 }
 
 .hh-extended-family-clippings-cart-form {

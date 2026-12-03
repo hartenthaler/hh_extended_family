@@ -715,7 +715,8 @@ abstract class ExtendedFamilyPart
     {
         foreach ($this->efpObject->groups as $groupObj) {
             foreach ($groupObj->entries as $entry) {
-                if ($entry->individual->xref() == $indifam->getIndividual()->xref()) {
+                if ($entry->individual->xref() == $indifam->getIndividual()->xref()
+                    && $entry->family?->xref() === $indifam->getFamily()?->xref()) {
                     return true;
                 }
             }
@@ -771,6 +772,20 @@ abstract class ExtendedFamilyPart
      */
     protected function addEntryToGroup(FamilyPartGroup $group, GroupEntry $entry): void
     {
+        foreach ($group->entries as $key => $existing) {
+            if ($existing->individual->xref() !== $entry->individual->xref()) {
+                continue;
+            }
+            // webtrees may allow a private relationship placeholder. Preserve
+            // that person, but never multiply placeholders for hidden FAMs.
+            if ($entry->family !== null && !$entry->family->canShow()) {
+                return;
+            }
+            if ($existing->family !== null && !$existing->family->canShow()) {
+                $group->entries[$key] = $entry;
+                return;
+            }
+        }
         $group->addEntry($entry);
     }
 
@@ -865,6 +880,10 @@ abstract class ExtendedFamilyPart
      */
     protected function individualsFromEntries(array $entries): array
     {
-        return array_map(static fn (GroupEntry $entry): Individual => $entry->individual, $entries);
+        $individuals = [];
+        foreach ($entries as $entry) {
+            $individuals[$entry->individual->xref()] = $entry->individual;
+        }
+        return array_values($individuals);
     }
 }

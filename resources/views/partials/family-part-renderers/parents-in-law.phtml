@@ -19,16 +19,19 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Nephews_and_nieces;
             <div class="hh_extended_family_box">
                 <h4>
                     <?php $relationshipName = $extfam_obj->config->showRelationshipToProband ? ExtendedFamilySupport::relationshipNameToProband($group->partner, $extfam_obj->proband->indi) : '' ?>
-                    <span class="hh_extended_family_name"><?= ExtendedFamilySupport::translateFamilyStatus($group->partnerFamilyStatus) ?> <?= I18N::translate('with') ?> <?= ExtendedFamilySupport::individualLink($group->partner, $relationshipName) ?></span>
+                    <span class="hh_extended_family_name"><?= ExtendedFamilySupport::individualLink($group->partner, $relationshipName) ?></span>
                     &nbsp;(<?= count($group->entries) ?>)
                 </h4>
+                <?php foreach ($group->partnerFamilies as $partnerFamily): ?>
+                    <h5><?= ExtendedFamilySupport::translateFamilyStatus(ExtendedFamilySupport::findFamilyStatus($partnerFamily)) ?>:&nbsp;<?= ExtendedFamilySupport::recordLink($partnerFamily) ?></h5>
+                <?php endforeach ?>
                 <?php $prev_fam_id = '-1'; ?>
                 <?php if ($group->family->xref() != $prev_fam_id) : ?>
                     <?php $prev_fam_id = $group->family->xref(); $i = 1; ?>
                     <?php if ($group->family->canShow()): ?>
-                        <h5><?= ExtendedFamilySupport::translateFamilyStatus($group->familyStatus) ?>&nbsp;<?= ExtendedFamilySupport::recordLink($group->family) ?></h5>
+                        <h5><?= ExtendedFamilySupport::translateFamilyStatus($group->familyStatus) ?>:&nbsp;<?= ExtendedFamilySupport::recordLink($group->family) ?></h5>
                     <?php else: ?>
-                        <h5><?= I18N::translate('Partnership') ?>&nbsp;<?= ExtendedFamilySupport::recordName($group->family) ?></h5>
+                        <h5><?= ExtendedFamilySupport::translateFamilyStatus(ExtendedFamilySupport::findFamilyStatus($group->family)) ?>:&nbsp;<?= ExtendedFamilySupport::recordName($group->family) ?></h5>
                     <?php endif ?>
                 <?php endif ?>
                 <?php foreach ($group->entries as $key => $entry) : ?>

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-03 07:42+0100\n"
+"POT-Creation-Date: 2026-12-03 12:34+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Hermann Hartenthaler <hermann@hartenthaler.de>\n"
 "Language-Team: \n"
@@ -125,8 +125,8 @@ msgstr "Styvdotter"
 msgid "Stepchild"
 msgstr "Styvbarn"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:28
-#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:35
+#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:29
+#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:36
 #: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:31
 #: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:44
 #: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:92
@@ -135,8 +135,8 @@ msgstr "Styvbarn"
 msgid "%1$s %2$s connected with %3$s"
 msgstr "Föräldrar %1$s (%2$s) till styvförälder %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:30
-#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:37
+#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:31
+#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:38
 #, php-format
 msgid "Partners of %s"
 msgstr "Partner till %s"
@@ -205,7 +205,7 @@ msgstr ""
 # Migrated from ExtendedFamilyTranslations.php.old
 #: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:69
 #: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:95
-#: src/Factory/Objects/ExtendedFamilySupport.php:1302
+#: src/Factory/Objects/ExtendedFamilySupport.php:1290
 msgid "Full siblings"
 msgstr "Helsyskon"
 
@@ -213,7 +213,7 @@ msgstr "Helsyskon"
 # Migrated from ExtendedFamilyTranslations.php.old
 #: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:69
 #: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:95
-#: src/Factory/Objects/ExtendedFamilySupport.php:1303
+#: src/Factory/Objects/ExtendedFamilySupport.php:1291
 msgid "Half siblings"
 msgstr "Halvsyskon"
 
@@ -267,47 +267,32 @@ msgstr ""
 msgid "%1$s of %2$s"
 msgstr "Föräldrar %1$s till %2$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:43
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:45
 #, php-format
 msgid "Brother %1$s of partner %2$s"
 msgstr "Bror %1$s till partner %2$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:45
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:47
 #, php-format
 msgid "Sister %1$s of partner %2$s"
 msgstr "Syster %1$s till partner %2$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:47
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:49
 #, php-format
 msgid "Sibling %1$s of partner %2$s"
 msgstr "Syskon %1$s till partner %2$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:52
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:65
-#, fuzzy, php-format
-#| msgid "Sibling %1$s of partner %2$s"
-msgid "Sibling of %1$s %2$s"
-msgstr "Syskon %1$s till partner %2$s"
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:54
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:67
+#, php-format
+msgid "Sibling of partner %s"
+msgstr ""
 
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:56
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:68
-#, fuzzy, php-format
-#| msgid "Partners of siblings-in-law"
-msgid "Partner of %1$s sibling-in-law %2$s"
-msgstr "Partners till svärsyskon"
-
-#: resources/views/partials/family-part-renderers/parents-in-law.phtml:22
-#, fuzzy
-#| msgid " with"
-msgid "with"
-msgstr " med"
-
-#: resources/views/partials/family-part-renderers/parents-in-law.phtml:31
-#: src/Factory/Objects/ExtendedFamilySupport.php:966
-msgid "Partnership"
-msgstr "Partnerskap"
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:58
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:70
+#, php-format
+msgid "Partner of sibling-in-law %s"
+msgstr ""
 
 #: resources/views/partials/family-part-renderers/partner-chains.phtml:19
 #: resources/views/partials/summary.phtml:195
@@ -366,6 +351,14 @@ msgstr "visa endast döda personer"
 msgid "dead"
 msgstr "döda"
 
+#: resources/views/partials/generation-timeline.phtml:14
+msgid "Generation timeline"
+msgstr ""
+
+#: resources/views/partials/generation-timeline.phtml:15
+msgid "Gray: earliest birth to latest death. Blue: median birth to median death."
+msgstr ""
+
 #: resources/views/partials/person-additional-details.phtml:21
 msgid "Last occupation"
 msgstr ""
@@ -379,39 +372,39 @@ msgid "Self"
 msgstr ""
 
 #: resources/views/partials/summary.phtml:45
-#: src/Factory/Objects/ExtendedFamilySupport.php:1140
+#: src/Factory/Objects/ExtendedFamilySupport.php:1128
 msgid "Parents"
 msgstr "Föräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
 #: resources/views/partials/summary.phtml:46
-#: src/Factory/Objects/ExtendedFamilySupport.php:1136
+#: src/Factory/Objects/ExtendedFamilySupport.php:1124
 msgid "Grandparents"
 msgstr "Far- och morföräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
 #: resources/views/partials/summary.phtml:47
-#: src/Factory/Objects/ExtendedFamilySupport.php:1135
+#: src/Factory/Objects/ExtendedFamilySupport.php:1123
 msgid "Great-grandparents"
 msgstr "Gammelfar- och gammelmorföräldrar"
 
 # Migrated from ExtendedFamilyTranslations.php.old
 #: resources/views/partials/summary.phtml:48
-#: src/Factory/Objects/ExtendedFamilySupport.php:1153
+#: src/Factory/Objects/ExtendedFamilySupport.php:1141
 msgid "Children"
 msgstr "Barn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
 #: resources/views/partials/summary.phtml:49
-#: src/Factory/Objects/ExtendedFamilySupport.php:1155
+#: src/Factory/Objects/ExtendedFamilySupport.php:1143
 msgid "Grandchildren"
 msgstr "Barnbarn"
 
 #: resources/views/partials/summary.phtml:50
-#: src/Factory/Objects/ExtendedFamilySupport.php:1156
+#: src/Factory/Objects/ExtendedFamilySupport.php:1144
 msgid "Great-grandchildren"
 msgstr "Great-grandchildren"
 
@@ -431,60 +424,60 @@ msgid "%s more"
 msgstr ""
 
 #: resources/views/partials/summary.phtml:130
-#: src/ExtendedFamilyTabModule.php:636
+#: src/ExtendedFamilyTabModule.php:645
 msgid "Relation"
 msgstr ""
 
 #: resources/views/partials/summary.phtml:134
-#: src/ExtendedFamilyTabModule.php:637
+#: src/ExtendedFamilyTabModule.php:646
 msgid "Total profiles"
 msgstr ""
 
 #: resources/views/partials/summary.phtml:138
-#: src/ExtendedFamilyTabModule.php:638
+#: src/ExtendedFamilyTabModule.php:647
 msgid "Living / deceased"
 msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
 #: resources/views/partials/summary.phtml:142
-#: src/ExtendedFamilyTabModule.php:639
+#: src/ExtendedFamilyTabModule.php:648
 #, fuzzy
 #| msgid "Biological parents"
 msgid "Biological"
 msgstr "Biologiska föräldrar"
 
 #: resources/views/partials/summary.phtml:146
-#: src/ExtendedFamilyTabModule.php:640
+#: src/ExtendedFamilyTabModule.php:649
 msgid "Earliest / latest birth year"
 msgstr ""
 
 #: resources/views/partials/summary.phtml:150
-#: src/ExtendedFamilyTabModule.php:641
+#: src/ExtendedFamilyTabModule.php:650
 msgid "Average birth year"
 msgstr ""
 
 #: resources/views/partials/summary.phtml:154
-#: src/ExtendedFamilyTabModule.php:642
+#: src/ExtendedFamilyTabModule.php:651
 msgid "Average marriage age"
 msgstr ""
 
 #: resources/views/partials/summary.phtml:158
-#: src/ExtendedFamilyTabModule.php:643
+#: src/ExtendedFamilyTabModule.php:652
 #, fuzzy
 #| msgid "generation %s"
 msgid "Generation length"
 msgstr "generationslängd"
 
 #: resources/views/partials/summary.phtml:162
-#: src/ExtendedFamilyTabModule.php:644
+#: src/ExtendedFamilyTabModule.php:653
 msgid "Average lifespan"
 msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
 #: resources/views/partials/summary.phtml:166
-#: src/ExtendedFamilyTabModule.php:645
+#: src/ExtendedFamilyTabModule.php:654
 #, fuzzy
 #| msgid "Grandchildren"
 msgid "Average children"
@@ -607,28 +600,28 @@ msgstr ""
 msgid "Generation"
 msgstr "generation"
 
-#: resources/views/partials/summary.phtml:326
+#: resources/views/partials/summary.phtml:329
 msgid "Degree shells"
 msgstr ""
 
-#: resources/views/partials/summary.phtml:331
+#: resources/views/partials/summary.phtml:334
 #: resources/views/settings.phtml:109 resources/views/settings.phtml:110
 msgid "Degree"
 msgstr ""
 
-#: resources/views/partials/summary.phtml:332
+#: resources/views/partials/summary.phtml:335
 msgid "Number of persons"
 msgstr ""
 
-#: resources/views/partials/summary.phtml:333
+#: resources/views/partials/summary.phtml:336
 msgid "List of linked persons"
 msgstr ""
 
-#: resources/views/partials/summary.phtml:352
+#: resources/views/partials/summary.phtml:355
 msgid "Family role loops"
 msgstr ""
 
-#: resources/views/partials/summary.phtml:357
+#: resources/views/partials/summary.phtml:360
 msgid "family role loop"
 msgstr ""
 
@@ -640,15 +633,15 @@ msgstr ""
 msgid "No family available"
 msgstr "Familj saknas"
 
-#: resources/views/settings.phtml:59 src/ExtendedFamilyTabModule.php:275
+#: resources/views/settings.phtml:59 src/ExtendedFamilyTabModule.php:276
 msgid "small"
 msgstr ""
 
-#: resources/views/settings.phtml:60 src/ExtendedFamilyTabModule.php:276
+#: resources/views/settings.phtml:60 src/ExtendedFamilyTabModule.php:277
 msgid "medium"
 msgstr ""
 
-#: resources/views/settings.phtml:61 src/ExtendedFamilyTabModule.php:277
+#: resources/views/settings.phtml:61 src/ExtendedFamilyTabModule.php:278
 msgid "large"
 msgstr ""
 
@@ -722,7 +715,7 @@ msgstr "Ska sammanfattning visas?"
 msgid "The summary statistics contain additional information about living and deceased members, gender distribution, and the known date range."
 msgstr ""
 
-#: resources/views/settings.phtml:213 resources/views/settings.phtml:264
+#: resources/views/settings.phtml:213 resources/views/settings.phtml:276
 msgid "This option only has an effect if the summary block is shown."
 msgstr ""
 
@@ -736,348 +729,356 @@ msgstr ""
 msgid "Show summary statistics"
 msgstr "Visa sammanfattning"
 
-#: resources/views/settings.phtml:230
+#: resources/views/settings.phtml:233
+msgid "Show generation timeline"
+msgstr ""
+
+#: resources/views/settings.phtml:237
+msgid "The generation timeline is shown with the summary statistics. Enabled by default."
+msgstr ""
+
+#: resources/views/settings.phtml:242
 msgid "Which columns should be shown in the direct-line summary table?"
 msgstr ""
 
-#: resources/views/settings.phtml:232
+#: resources/views/settings.phtml:244
 msgid "The generation column is always shown. All other columns can be selected by the administrator."
 msgstr ""
 
-#: resources/views/settings.phtml:235
+#: resources/views/settings.phtml:247
 msgid "The direct-line summary table cannot be shown while the summary block or the summary statistics are disabled."
 msgstr ""
 
-#: resources/views/settings.phtml:240
+#: resources/views/settings.phtml:252
 msgid "Summary table columns"
 msgstr ""
 
-#: resources/views/settings.phtml:262
+#: resources/views/settings.phtml:274
 msgid "Should a Degree table be shown?"
 msgstr ""
 
-#: resources/views/settings.phtml:263
+#: resources/views/settings.phtml:275
 msgid "The Degree table lists the number of persons at each distance and provides a list of linked persons."
 msgstr ""
 
-#: resources/views/settings.phtml:266
+#: resources/views/settings.phtml:278
 msgid "The Degree table cannot be shown while the summary block is disabled."
 msgstr ""
 
-#: resources/views/settings.phtml:270
+#: resources/views/settings.phtml:282
 msgid "Show Degree table"
 msgstr ""
 
-#: resources/views/settings.phtml:277
+#: resources/views/settings.phtml:289
 msgid "How should empty parts of extended family be presented?"
 msgstr "Hur ska rutor som saknar innehåll visas?"
 
-#: resources/views/settings.phtml:279
+#: resources/views/settings.phtml:291
 #, fuzzy
 #| msgid "no, but collect messages about empty blocks at the summary block"
 msgid "The option to collect messages about empty family parts at the summary block only has an effect if the summary block is shown."
 msgstr "nej, men summera information om tomma rutor i slutet"
 
-#: resources/views/settings.phtml:282
+#: resources/views/settings.phtml:294
 msgid "Empty family parts cannot be collected at the summary block while the summary block is disabled."
 msgstr ""
 
-#: resources/views/settings.phtml:288
+#: resources/views/settings.phtml:300
 msgid "Show empty block"
 msgstr "Visa tomma rutor"
 
-#: resources/views/settings.phtml:291
+#: resources/views/settings.phtml:303
 msgid "never"
 msgstr "aldrig"
 
-#: resources/views/settings.phtml:291
+#: resources/views/settings.phtml:303
 msgid "no, but collect messages about empty blocks at the summary block"
 msgstr "nej, men summera information om tomma rutor i slutet"
 
-#: resources/views/settings.phtml:291
+#: resources/views/settings.phtml:303
 msgid "yes, always at standard location"
 msgstr "ja, alltid på standardplats"
 
-#: resources/views/settings.phtml:296
+#: resources/views/settings.phtml:308
 msgid "Count the members of the partner chains as members of the extended family?"
 msgstr "Inkludera personer i partnerföljd i släktband ?"
 
-#: resources/views/settings.phtml:298
+#: resources/views/settings.phtml:310
 msgid "If you select \"no\", then the additional members in the partner chains will not be counted to the total number of individuals in the extended family."
 msgstr "Om du väljer \"Nej\", så inkluderas inte personer i partnerföljd i släktbandet."
 
-#: resources/views/settings.phtml:299
+#: resources/views/settings.phtml:311
 msgid "And these persons and families will be not selected when a user decides to copy the extended family to the clippings cart."
 msgstr "Dessa personer och familjer kommer inte heller inkluderas när en användare kopierar släktbandet till urklippskorgen."
 
-#: resources/views/settings.phtml:300
+#: resources/views/settings.phtml:312
 msgid "But even in this case, you can copy these persons and families to the clippings cart by using a special menu topic of the custom module \"enhanced clippings cart\": \"add partner chains for an individual\"."
 msgstr "Men det finns ett tillägg, \"Enhanced Clippings cart\", som möjliggör att ta med även dessa personer och familjer till urklippskorgen."
 
-#: resources/views/settings.phtml:301
+#: resources/views/settings.phtml:313
 msgid "This is only relevant if you have chosen in the above table, that the partner chains should be shown as a part of the extended family."
 msgstr "Det här blir bara relevant om man valt att inkludera partnerföljder i släktbanden, i inställningen här nedan."
 
-#: resources/views/settings.phtml:307
+#: resources/views/settings.phtml:319
 msgid "Include them"
 msgstr "Inkludera dem"
 
-#: resources/views/settings.phtml:315
+#: resources/views/settings.phtml:327
 msgid "Which additional information should be shown?"
 msgstr ""
 
-#: resources/views/settings.phtml:316
+#: resources/views/settings.phtml:328
 msgid "Birth and death are always shown. The options below control additional information."
 msgstr ""
 
-#: resources/views/settings.phtml:318
+#: resources/views/settings.phtml:330
 msgid "Show last occupation"
 msgstr ""
 
-#: resources/views/settings.phtml:319
+#: resources/views/settings.phtml:331
 msgid "Show last residence"
 msgstr ""
 
-#: resources/views/settings.phtml:320
+#: resources/views/settings.phtml:332
 msgid "Use a baptismal date as a fallback for a missing birth date"
 msgstr ""
 
-#: resources/views/settings.phtml:333
+#: resources/views/settings.phtml:345
 msgid "Preferred baptismal event"
 msgstr ""
 
-#: resources/views/settings.phtml:336
+#: resources/views/settings.phtml:348
 msgid "Christening (CHR)"
 msgstr ""
 
-#: resources/views/settings.phtml:337
+#: resources/views/settings.phtml:349
 msgid "Baptism (BAPM)"
 msgstr ""
 
-#: resources/views/settings.phtml:339
+#: resources/views/settings.phtml:351
 msgid "If both events are available, this event is used first as the birth-date fallback."
 msgstr ""
 
-#: resources/views/settings.phtml:344
+#: resources/views/settings.phtml:356
 msgid "Which place information should be shown in event boxes?"
 msgstr ""
 
-#: resources/views/settings.phtml:345
+#: resources/views/settings.phtml:357
 msgid "You can show the place from the GEDCOM PLAC tag, the shared-place (_LOC) hierarchy at the event date, the current shared-place hierarchy, or any combination of these sources. PLAC place names can be shown in full or abbreviated form."
 msgstr ""
 
-#: resources/views/settings.phtml:350
+#: resources/views/settings.phtml:362
 msgid "PLAC place format"
 msgstr ""
 
-#: resources/views/settings.phtml:358
+#: resources/views/settings.phtml:370
 msgid "Place information sources"
 msgstr ""
 
-#: resources/views/settings.phtml:360
+#: resources/views/settings.phtml:372
 msgid "PLAC information"
 msgstr ""
 
-#: resources/views/settings.phtml:361
+#: resources/views/settings.phtml:373
 msgid "_LOC hierarchy at the event date"
 msgstr ""
 
-#: resources/views/settings.phtml:362
+#: resources/views/settings.phtml:374
 msgid "Current _LOC hierarchy"
 msgstr ""
 
-#: resources/views/settings.phtml:371
+#: resources/views/settings.phtml:383
 msgid "Show name of proband as short name or as full name?"
 msgstr "Visa kort eller fullständigt namn på proband?"
 
-#: resources/views/settings.phtml:372
+#: resources/views/settings.phtml:384
 msgid "The short name is based on the probands Rufname or nickname. If these are not available, the first of the given names is used, if one is given. Otherwise the last name is used."
 msgstr "Kort namn baseras på probandets tilltalsnamn eller smeknamn. Om dessa saknas, används första förnamnet om det finns. Annars används efternamnet."
 
-#: resources/views/settings.phtml:377
+#: resources/views/settings.phtml:389
 msgid "Show short name"
 msgstr "Vis kort namn"
 
-#: resources/views/settings.phtml:385
+#: resources/views/settings.phtml:397
 msgid "Show parameters of extended family part?"
 msgstr "Visa parametrar för släktband?"
 
-#: resources/views/settings.phtml:386
+#: resources/views/settings.phtml:398
 msgid "Display of additional information for each part of the extended family, such as the generation shift and the coefficient of relationship, which is a measure of the degree of consanguinity."
 msgstr "Visning av ytterligare information för varje släktband, t.ex. generationsavstånd och släktskapskoefficient i procent."
 
-#: resources/views/settings.phtml:391
+#: resources/views/settings.phtml:403
 msgid "Show parameters"
 msgstr "Vis parametrar"
 
-#: resources/views/settings.phtml:399
+#: resources/views/settings.phtml:411
 msgid "Use the compact design?"
 msgstr "Använd kompakt design?"
 
-#: resources/views/settings.phtml:400
+#: resources/views/settings.phtml:412
 msgid "The compact design only shows the name and life span for each person. The enriched design also shows a photo (if this is activated for this tree) as well as birth and death information and optional additional information."
 msgstr ""
 
-#: resources/views/settings.phtml:405
+#: resources/views/settings.phtml:417
 msgid "Use the compact design"
 msgstr "Använd kompakt design"
 
-#: resources/views/settings.phtml:413
+#: resources/views/settings.phtml:425
 msgid "Which thumbnail size should be used in the enriched design?"
 msgstr ""
 
-#: resources/views/settings.phtml:414
+#: resources/views/settings.phtml:426
 msgid "This setting affects the photo or silhouette size in the enriched design. The compact design does not show thumbnails."
 msgstr ""
 
-#: resources/views/settings.phtml:419
+#: resources/views/settings.phtml:431
 msgid "Thumbnail size"
 msgstr ""
 
-#: resources/views/settings.phtml:427
+#: resources/views/settings.phtml:439
 msgid "How should step-parent relationships be interpreted?"
 msgstr ""
 
-#: resources/views/settings.phtml:428
+#: resources/views/settings.phtml:440
 msgid "The strict concept treats a parent's earlier partner as no step-parent of children from a later partnership. The relaxed concept keeps the previous symmetrical patchwork interpretation."
 msgstr ""
 
-#: resources/views/settings.phtml:433
+#: resources/views/settings.phtml:445
 msgid "Step-parent concept"
 msgstr ""
 
-#: resources/views/settings.phtml:436
+#: resources/views/settings.phtml:448
 msgid "relaxed / symmetrical"
 msgstr ""
 
-#: resources/views/settings.phtml:436
+#: resources/views/settings.phtml:448
 msgid "strict / sequential"
 msgstr ""
 
-#: resources/views/settings.phtml:441
+#: resources/views/settings.phtml:453
 msgid "Labels"
 msgstr ""
 
-#: resources/views/settings.phtml:442
+#: resources/views/settings.phtml:454
 msgid "Labels (or stickers) are used for example for adopted persons or foster children."
 msgstr "Etiketter används t.ex. för adoptiv- eller fosterbarn."
 
-#: resources/views/settings.phtml:443
+#: resources/views/settings.phtml:455
 msgid "Show labels in special situations?"
 msgstr "Visa etiketter i speciella situationer?"
 
-#: resources/views/settings.phtml:448
+#: resources/views/settings.phtml:460
 msgid "Show labels"
 msgstr "Visa etiketter"
 
-#: resources/views/settings.phtml:456
+#: resources/views/settings.phtml:468
 msgid "Show SOSA numbers for the proband and biological ancestors?"
 msgstr ""
 
-#: resources/views/settings.phtml:457
+#: resources/views/settings.phtml:469
 msgid "SOSA numbers are shown as separate labels for the proband and biological ancestors in the direct line."
 msgstr ""
 
-#: resources/views/settings.phtml:462
+#: resources/views/settings.phtml:474
 msgid "Show SOSA numbers"
 msgstr ""
 
-#: resources/views/settings.phtml:470
+#: resources/views/settings.phtml:482
 msgid "Should Degree labels be shown?"
 msgstr ""
 
-#: resources/views/settings.phtml:471
+#: resources/views/settings.phtml:483
 msgid "Degree follows the WikiTree definition and counts parent, child, partner, and sibling relationships as one step."
 msgstr ""
 
-#: resources/views/settings.phtml:474
+#: resources/views/settings.phtml:486
 msgid "Show Degree labels"
 msgstr ""
 
-#: resources/views/settings.phtml:481
+#: resources/views/settings.phtml:493
 msgid "Show relationship to the proband as mouse-over text?"
 msgstr ""
 
-#: resources/views/settings.phtml:482
+#: resources/views/settings.phtml:494
 msgid "This shows the relationship of a person to the proband when the mouse pointer is over the name."
 msgstr ""
 
-#: resources/views/settings.phtml:484 src/ExtendedFamilyTabModule.php:967
+#: resources/views/settings.phtml:496 src/ExtendedFamilyTabModule.php:976
 msgid "Vesta relationship names are not available. Mouse-over text for relationships to the proband will not be shown."
 msgstr ""
 
-#: resources/views/settings.phtml:490
+#: resources/views/settings.phtml:502
 #, fuzzy
 #| msgid "no blood relationship"
 msgid "Show relationship"
 msgstr "saknar blodsband"
 
-#: resources/views/settings.phtml:498
+#: resources/views/settings.phtml:510
 msgid "Buttons"
 msgstr ""
 
-#: resources/views/settings.phtml:500
+#: resources/views/settings.phtml:512
 msgid "Show options to filter the results?"
 msgstr "Visa alternativet filtrera resultat?"
 
-#: resources/views/settings.phtml:501
+#: resources/views/settings.phtml:513
 msgid "This allows a user to filter the members of the extended family by gender and if they are alive or dead."
 msgstr "Möjliggör filtrering utifrån kön och om levande eller död."
 
-#: resources/views/settings.phtml:506
+#: resources/views/settings.phtml:518
 msgid "Show filter options"
 msgstr "Visa filteralternativ"
 
-#: resources/views/settings.phtml:514
+#: resources/views/settings.phtml:526
 #, fuzzy
 #| msgid "Show a button \"copy to clippings cart\"?"
 msgid "Show a button \"Print/PDF\"?"
 msgstr "Visa knappen \"Kopiera till urklippskorgen\"?"
 
-#: resources/views/settings.phtml:515
+#: resources/views/settings.phtml:527
 msgid "This allows a user to open a print-optimized view and save it as a PDF file from the browser print dialog."
 msgstr ""
 
-#: resources/views/settings.phtml:520 resources/views/settings.phtml:539
+#: resources/views/settings.phtml:532 resources/views/settings.phtml:551
 msgid "Show button"
 msgstr "Visa knapp"
 
-#: resources/views/settings.phtml:528
+#: resources/views/settings.phtml:540
 msgid "Show a button \"Copy to clippings cart\"?"
 msgstr ""
 
-#: resources/views/settings.phtml:529
+#: resources/views/settings.phtml:541
 msgid "This allows a user to copy all members of the extended family to the clippings cart."
 msgstr "Den tillåter användaren att kopiera släktbanden till urklippskorgen."
 
-#: resources/views/settings.phtml:532 src/ExtendedFamilyTabModule.php:957
+#: resources/views/settings.phtml:544 src/ExtendedFamilyTabModule.php:966
 msgid "The custom module “huhwt-cce” is not available. The button “Copy to clippings cart” will use the internal Extended Family action."
 msgstr ""
 
-#: resources/views/settings.phtml:551
+#: resources/views/settings.phtml:563
 msgid "Clippings cart action"
 msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: resources/views/settings.phtml:554 src/ExtendedFamilyTabModule.php:977
-#: src/ExtendedFamilyTabModule.php:1181
+#: resources/views/settings.phtml:566 src/ExtendedFamilyTabModule.php:986
+#: src/ExtendedFamilyTabModule.php:1190
 msgid "Extended family"
 msgstr "Släktband"
 
-#: resources/views/settings.phtml:554
+#: resources/views/settings.phtml:566
 msgid "huhwt-cce (recommended)"
 msgstr ""
 
-#: resources/views/settings.phtml:562
+#: resources/views/settings.phtml:574
 msgid "When should the extended family tab be loaded?"
 msgstr ""
 
-#: resources/views/settings.phtml:563
+#: resources/views/settings.phtml:575
 msgid "Choose whether the extended family tab content is calculated immediately while the individual page opens or later by Ajax when the user opens the tab. Loading it immediately can lead to generally longer page load times."
 msgstr ""
 
-#: resources/views/settings.phtml:568
+#: resources/views/settings.phtml:580
 msgid "Load later"
 msgstr ""
 
@@ -1095,19 +1096,19 @@ msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/ExtendedFamilyTabModule.php:987
+#: src/ExtendedFamilyTabModule.php:996
 msgid "A tab showing the extended family of an individual."
 msgstr "En flik som visar en persons släktband."
 
-#: src/ExtendedFamilyTabModule.php:1134 src/ExtendedFamilyTabModule.php:1227
+#: src/ExtendedFamilyTabModule.php:1143 src/ExtendedFamilyTabModule.php:1236
 msgid "The selected individual could not be found."
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:1220
+#: src/ExtendedFamilyTabModule.php:1229
 msgid "The selected tree could not be found."
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:1254
+#: src/ExtendedFamilyTabModule.php:1263
 #, php-format
 msgid "The extended family has been copied to the clippings cart. New entries: %s"
 msgstr ""
@@ -1118,6 +1119,21 @@ msgstr ""
 
 #: src/Factory/ExtendedFamilyParts/Godparents_witnesses.php:316
 msgid "Associated person"
+msgstr ""
+
+#: src/Factory/ExtendedFamilyParts/Godparents_witnesses.php:335
+msgctxt "Association role"
+msgid "Witness of marriage"
+msgstr ""
+
+#: src/Factory/ExtendedFamilyParts/Godparents_witnesses.php:336
+msgctxt "Association role"
+msgid "Landlord"
+msgstr ""
+
+#: src/Factory/ExtendedFamilyParts/Godparents_witnesses.php:337
+msgctxt "Association role"
+msgid "Godmother confirmation"
 msgstr ""
 
 #: src/Factory/ExtendedFamilyParts/Partner_chains.php:303
@@ -1148,281 +1164,231 @@ msgstr ""
 msgid "Sororate"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:115
+#: src/Factory/Objects/ExtendedFamilySupport.php:118
 msgid "Private"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:331
+#: src/Factory/Objects/ExtendedFamilySupport.php:336
 msgid "all generations"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:493
+#: src/Factory/Objects/ExtendedFamilySupport.php:498
 msgid "Sosa"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:630
-#: src/Factory/Objects/ExtendedFamilySupport.php:671
+#: src/Factory/Objects/ExtendedFamilySupport.php:635
+#: src/Factory/Objects/ExtendedFamilySupport.php:676
 msgid "Baptismal date shown as birth date"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:665
-#: src/Factory/Objects/ExtendedFamilySupport.php:668
+#: src/Factory/Objects/ExtendedFamilySupport.php:670
+#: src/Factory/Objects/ExtendedFamilySupport.php:673
 msgid "…"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:675
+#: src/Factory/Objects/ExtendedFamilySupport.php:680
 #, php-format
 msgid "%1$s–%2$s"
 msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:833
+#: src/Factory/Objects/ExtendedFamilySupport.php:838
 msgid "Linkage challenged"
 msgstr "osäkert släktskap"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:834
+#: src/Factory/Objects/ExtendedFamilySupport.php:839
 msgid "Linkage disproven"
 msgstr "släktskap ej påvisat"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:835
+#: src/Factory/Objects/ExtendedFamilySupport.php:840
 msgid "Linkage proven"
 msgstr "påvisat släktskap"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:880
+#: src/Factory/Objects/ExtendedFamilySupport.php:885
 msgid "Twin"
 msgstr "tvilling"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:881
+#: src/Factory/Objects/ExtendedFamilySupport.php:886
 msgid "Triplet"
 msgstr "trilling"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:882
+#: src/Factory/Objects/ExtendedFamilySupport.php:887
 msgid "Quadruplet"
 msgstr "fyrling"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:883
+#: src/Factory/Objects/ExtendedFamilySupport.php:888
 msgid "Quintuplet"
 msgstr "femling"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:884
+#: src/Factory/Objects/ExtendedFamilySupport.php:889
 msgid "Sextuplet"
 msgstr "sexling"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:885
+#: src/Factory/Objects/ExtendedFamilySupport.php:890
 msgid "Septuplet"
 msgstr "sjuling"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:886
+#: src/Factory/Objects/ExtendedFamilySupport.php:891
 msgid "Octuplet"
 msgstr "åttling"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:887
+#: src/Factory/Objects/ExtendedFamilySupport.php:892
 msgid "Nonuplet"
 msgstr "niling"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:888
+#: src/Factory/Objects/ExtendedFamilySupport.php:893
 msgid "Decuplet"
 msgstr "tiling"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:906
+#: src/Factory/Objects/ExtendedFamilySupport.php:911
 msgid "Stillborn"
 msgstr "dödfödd"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:909
+#: src/Factory/Objects/ExtendedFamilySupport.php:914
 msgid "Died as infant"
 msgstr "dog som spädbarn"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:946
-msgid "divorced"
-msgstr "divorced"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:947
-msgid "married"
-msgstr "married"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:948
-msgid "engaged"
-msgstr "engaged"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:949
-msgid "partners"
-msgstr "partners"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:963
-msgid "Ex-marriage"
-msgstr "Tidigare äktenskap"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:964
-msgid "Marriage"
-msgstr "Äktenskap"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:965
-msgid "Fiancée"
-msgstr "Trolovad"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:980
-msgid "divorced partner"
-msgstr "divorced partner"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:981
-msgid "married partner"
-msgstr "married partner"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:982
-msgid "engaged partner"
-msgstr "engaged partner"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:983
-msgid "partner"
-msgstr "partner"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1068
+#: src/Factory/Objects/ExtendedFamilySupport.php:1056
 msgid "Brother"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1068
+#: src/Factory/Objects/ExtendedFamilySupport.php:1056
 msgid "Half-brother"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1069
+#: src/Factory/Objects/ExtendedFamilySupport.php:1057
 msgid "Half-sister"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1069
+#: src/Factory/Objects/ExtendedFamilySupport.php:1057
 msgid "Sister"
 msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1070
+#: src/Factory/Objects/ExtendedFamilySupport.php:1058
 #, fuzzy
 #| msgid "Half siblings"
 msgid "Half-sibling"
 msgstr "Halvsyskon"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1070
+#: src/Factory/Objects/ExtendedFamilySupport.php:1058
 msgid "Sibling"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1137
+#: src/Factory/Objects/ExtendedFamilySupport.php:1125
 msgid "Grandaunts and Granduncles"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1138
+#: src/Factory/Objects/ExtendedFamilySupport.php:1126
 msgid "Uncles and Aunts"
 msgstr "Farbröder/fastrar och morbröder/mostrar"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1139
+#: src/Factory/Objects/ExtendedFamilySupport.php:1127
 msgid "Uncles and Aunts by marriage"
 msgstr "Ingifta syskon till föräldrar"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1141
+#: src/Factory/Objects/ExtendedFamilySupport.php:1129
 msgid "Ex-partners of parents"
 msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1142
+#: src/Factory/Objects/ExtendedFamilySupport.php:1130
 msgid "Parents-in-law"
 msgstr "Svärföräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1143
+#: src/Factory/Objects/ExtendedFamilySupport.php:1131
 msgid "Co-parents-in-law"
 msgstr "Barns svärföräldrar"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1144
+#: src/Factory/Objects/ExtendedFamilySupport.php:1132
 msgid "Partners"
 msgstr "Partners"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1145
+#: src/Factory/Objects/ExtendedFamilySupport.php:1133
 msgid "Partner chains"
 msgstr "Partnerföljd"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1146
+#: src/Factory/Objects/ExtendedFamilySupport.php:1134
 msgid "Godparents and witnesses"
 msgstr ""
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1147
+#: src/Factory/Objects/ExtendedFamilySupport.php:1135
 msgid "Siblings"
 msgstr "Syskon"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1148
+#: src/Factory/Objects/ExtendedFamilySupport.php:1136
 msgid "Siblings-in-law"
 msgstr "Svärsyskon"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1149
+#: src/Factory/Objects/ExtendedFamilySupport.php:1137
 msgid "Co-siblings-in-law"
 msgstr "Syskon till svärsyskon"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1150
+#: src/Factory/Objects/ExtendedFamilySupport.php:1138
 msgid "Cousins"
 msgstr "Kusiner"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1151
+#: src/Factory/Objects/ExtendedFamilySupport.php:1139
 msgid "Nephews and Nieces"
 msgstr "Syskonbarn"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1152
+#: src/Factory/Objects/ExtendedFamilySupport.php:1140
 msgid "Grandnephews and Grandnieces"
 msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1154
+#: src/Factory/Objects/ExtendedFamilySupport.php:1142
 msgid "Children-in-law"
 msgstr "Svärbarn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1157
+#: src/Factory/Objects/ExtendedFamilySupport.php:1145
 msgid "Grandchildren-in-law"
 msgstr "Svärbarnbarn"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1158
+#: src/Factory/Objects/ExtendedFamilySupport.php:1146
 msgid "Great-grandchildren-in-law"
 msgstr "Great-grandchildren-in-law"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1175
+#: src/Factory/Objects/ExtendedFamilySupport.php:1163
 #, fuzzy
 #| msgid "Great-grandparents"
 msgctxt "Family part name in sentence"
@@ -1431,47 +1397,47 @@ msgstr "Gammelfar- och gammelmorföräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1176
+#: src/Factory/Objects/ExtendedFamilySupport.php:1164
 #, fuzzy
 #| msgid "Grandparents"
 msgctxt "Family part name in sentence"
 msgid "grandparents"
 msgstr "Far- och morföräldrar"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1177
+#: src/Factory/Objects/ExtendedFamilySupport.php:1165
 msgctxt "Family part name in sentence"
 msgid "grandaunts and granduncles"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1178
+#: src/Factory/Objects/ExtendedFamilySupport.php:1166
 #, fuzzy
 #| msgid "Uncles and Aunts"
 msgctxt "Family part name in sentence"
 msgid "uncles and aunts"
 msgstr "Farbröder/fastrar och morbröder/mostrar"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1179
+#: src/Factory/Objects/ExtendedFamilySupport.php:1167
 #, fuzzy
 #| msgid "Uncles and Aunts by marriage"
 msgctxt "Family part name in sentence"
 msgid "uncles and aunts by marriage"
 msgstr "Ingifta syskon till föräldrar"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1180
+#: src/Factory/Objects/ExtendedFamilySupport.php:1168
 #, fuzzy
 #| msgid "Parents"
 msgctxt "Family part name in sentence"
 msgid "parents"
 msgstr "Föräldrar"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1181
+#: src/Factory/Objects/ExtendedFamilySupport.php:1169
 msgctxt "Family part name in sentence"
 msgid "ex-partners of parents"
 msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1182
+#: src/Factory/Objects/ExtendedFamilySupport.php:1170
 #, fuzzy
 #| msgid "Parents-in-law"
 msgctxt "Family part name in sentence"
@@ -1480,34 +1446,34 @@ msgstr "Svärföräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1183
+#: src/Factory/Objects/ExtendedFamilySupport.php:1171
 #, fuzzy
 #| msgid "Co-parents-in-law"
 msgctxt "Family part name in sentence"
 msgid "co-parents-in-law"
 msgstr "Barns svärföräldrar"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1184
+#: src/Factory/Objects/ExtendedFamilySupport.php:1172
 #, fuzzy
 #| msgid "partners"
 msgctxt "Family part name in sentence"
 msgid "partners"
 msgstr "partners"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1185
+#: src/Factory/Objects/ExtendedFamilySupport.php:1173
 #, fuzzy
 #| msgid "Partner chains"
 msgctxt "Family part name in sentence"
 msgid "partner chains"
 msgstr "Partnerföljd"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1186
+#: src/Factory/Objects/ExtendedFamilySupport.php:1174
 msgctxt "Family part name in sentence"
 msgid "godparents and witnesses"
 msgstr ""
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1187
+#: src/Factory/Objects/ExtendedFamilySupport.php:1175
 #, fuzzy
 #| msgid "Siblings"
 msgctxt "Family part name in sentence"
@@ -1516,7 +1482,7 @@ msgstr "Syskon"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1188
+#: src/Factory/Objects/ExtendedFamilySupport.php:1176
 #, fuzzy
 #| msgid "Siblings-in-law"
 msgctxt "Family part name in sentence"
@@ -1525,7 +1491,7 @@ msgstr "Svärsyskon"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1189
+#: src/Factory/Objects/ExtendedFamilySupport.php:1177
 #, fuzzy
 #| msgid "Co-siblings-in-law"
 msgctxt "Family part name in sentence"
@@ -1534,27 +1500,27 @@ msgstr "Syskon till svärsyskon"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1190
+#: src/Factory/Objects/ExtendedFamilySupport.php:1178
 #, fuzzy
 #| msgid "Cousins"
 msgctxt "Family part name in sentence"
 msgid "cousins"
 msgstr "Kusiner"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1191
+#: src/Factory/Objects/ExtendedFamilySupport.php:1179
 #, fuzzy
 #| msgid "Nephews and Nieces"
 msgctxt "Family part name in sentence"
 msgid "nephews and nieces"
 msgstr "Syskonbarn"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1192
+#: src/Factory/Objects/ExtendedFamilySupport.php:1180
 msgctxt "Family part name in sentence"
 msgid "grandnephews and grandnieces"
 msgstr ""
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1193
+#: src/Factory/Objects/ExtendedFamilySupport.php:1181
 #, fuzzy
 #| msgid "Children"
 msgctxt "Family part name in sentence"
@@ -1563,7 +1529,7 @@ msgstr "Barn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1194
+#: src/Factory/Objects/ExtendedFamilySupport.php:1182
 #, fuzzy
 #| msgid "Children-in-law"
 msgctxt "Family part name in sentence"
@@ -1572,14 +1538,14 @@ msgstr "Svärbarn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1195
+#: src/Factory/Objects/ExtendedFamilySupport.php:1183
 #, fuzzy
 #| msgid "Grandchildren"
 msgctxt "Family part name in sentence"
 msgid "grandchildren"
 msgstr "Barnbarn"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1196
+#: src/Factory/Objects/ExtendedFamilySupport.php:1184
 #, fuzzy
 #| msgid "Great-grandchildren"
 msgctxt "Family part name in sentence"
@@ -1588,14 +1554,14 @@ msgstr "Great-grandchildren"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1197
+#: src/Factory/Objects/ExtendedFamilySupport.php:1185
 #, fuzzy
 #| msgid "Grandchildren-in-law"
 msgctxt "Family part name in sentence"
 msgid "grandchildren-in-law"
 msgstr "Svärbarnbarn"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1198
+#: src/Factory/Objects/ExtendedFamilySupport.php:1186
 #, fuzzy
 #| msgid "Great-grandchildren-in-law"
 msgctxt "Family part name in sentence"
@@ -1604,104 +1570,104 @@ msgstr "Great-grandchildren-in-law"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1212
+#: src/Factory/Objects/ExtendedFamilySupport.php:1200
 msgid "Biological great-grandparents"
 msgstr "Biologiska gammelfar- och gammelmorföräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1213
+#: src/Factory/Objects/ExtendedFamilySupport.php:1201
 msgid "Biological grandparents"
 msgstr "Biologiska far- och morföräldrar"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1214
+#: src/Factory/Objects/ExtendedFamilySupport.php:1202
 msgid "Biological full siblings of biological grandparents"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1215
+#: src/Factory/Objects/ExtendedFamilySupport.php:1203
 msgid "Biological full siblings of biological parents"
 msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1216
-#: src/Factory/Objects/ExtendedFamilySupport.php:1280
+#: src/Factory/Objects/ExtendedFamilySupport.php:1204
+#: src/Factory/Objects/ExtendedFamilySupport.php:1268
 msgid "Biological parents"
 msgstr "Biologiska föräldrar"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1217
+#: src/Factory/Objects/ExtendedFamilySupport.php:1205
 msgid "Biological full siblings"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1218
+#: src/Factory/Objects/ExtendedFamilySupport.php:1206
 msgid "Biological children of biological full siblings of biological parents"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1219
+#: src/Factory/Objects/ExtendedFamilySupport.php:1207
 msgid "Biological children of biological full siblings"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1220
+#: src/Factory/Objects/ExtendedFamilySupport.php:1208
 msgid "Biological grandchildren of biological full siblings"
 msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1221
-#: src/Factory/Objects/ExtendedFamilySupport.php:1310
+#: src/Factory/Objects/ExtendedFamilySupport.php:1209
+#: src/Factory/Objects/ExtendedFamilySupport.php:1298
 msgid "Biological children"
 msgstr "Biologiska barn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1222
+#: src/Factory/Objects/ExtendedFamilySupport.php:1210
 msgid "Biological grandchildren"
 msgstr "Biologiska barnbarn"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1223
-#: src/Factory/Objects/ExtendedFamilySupport.php:1341
+#: src/Factory/Objects/ExtendedFamilySupport.php:1211
+#: src/Factory/Objects/ExtendedFamilySupport.php:1329
 msgid "Biological great-grandchildren"
 msgstr "Biological great-grandchildren"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1237
+#: src/Factory/Objects/ExtendedFamilySupport.php:1225
 msgid "Biological grandparents of father"
 msgstr "Faderns biologiska far- och morföräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1238
+#: src/Factory/Objects/ExtendedFamilySupport.php:1226
 msgid "Biological grandparents of mother"
 msgstr "Moderns biologiska far- och morföräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1239
+#: src/Factory/Objects/ExtendedFamilySupport.php:1227
 msgid "Biological grandparents of parent"
 msgstr "Förälders biologiska far- och morföräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1240
+#: src/Factory/Objects/ExtendedFamilySupport.php:1228
 msgid "Stepparents of biological parent of father"
 msgstr "Styvföräldrar till faderns biologiska föräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1241
+#: src/Factory/Objects/ExtendedFamilySupport.php:1229
 msgid "Stepparents of biological parent of mother"
 msgstr "Styvföräldrar till moderns biologiska föräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1242
+#: src/Factory/Objects/ExtendedFamilySupport.php:1230
 msgid "Stepparents of biological grandparent"
 msgstr "Styvföräldrar till biologiska far- och morföräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1243
+#: src/Factory/Objects/ExtendedFamilySupport.php:1231
 #, fuzzy
 #| msgid "Stepparents of biological parent of father"
 msgid "Social parents of biological parent of father"
@@ -1709,7 +1675,7 @@ msgstr "Styvföräldrar till faderns biologiska föräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1244
+#: src/Factory/Objects/ExtendedFamilySupport.php:1232
 #, fuzzy
 #| msgid "Stepparents of biological parent of mother"
 msgid "Social parents of biological parent of mother"
@@ -1717,7 +1683,7 @@ msgstr "Styvföräldrar till moderns biologiska föräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1245
+#: src/Factory/Objects/ExtendedFamilySupport.php:1233
 #, fuzzy
 #| msgid "Stepparents of biological grandparent"
 msgid "Social parents of biological grandparent"
@@ -1725,25 +1691,25 @@ msgstr "Styvföräldrar till biologiska far- och morföräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1246
+#: src/Factory/Objects/ExtendedFamilySupport.php:1234
 msgid "Parents of stepparent of father"
 msgstr "Föräldrar till faders styvförälder"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1247
+#: src/Factory/Objects/ExtendedFamilySupport.php:1235
 msgid "Parents of stepparent of mother"
 msgstr "Föräldrar till moders styvförälder"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1248
+#: src/Factory/Objects/ExtendedFamilySupport.php:1236
 msgid "Parents of stepparent of parent"
 msgstr "Föräldrar till förälders styvförälder"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1249
+#: src/Factory/Objects/ExtendedFamilySupport.php:1237
 #, fuzzy
 #| msgid "Parents of stepparent of father"
 msgid "Stepparents of stepparent of father"
@@ -1751,7 +1717,7 @@ msgstr "Föräldrar till faders styvförälder"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1250
+#: src/Factory/Objects/ExtendedFamilySupport.php:1238
 #, fuzzy
 #| msgid "Parents of stepparent of mother"
 msgid "Stepparents of stepparent of mother"
@@ -1759,7 +1725,7 @@ msgstr "Föräldrar till moders styvförälder"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1251
+#: src/Factory/Objects/ExtendedFamilySupport.php:1239
 #, fuzzy
 #| msgid "Parents of stepparent of parent"
 msgid "Stepparents of stepparent of parent"
@@ -1767,7 +1733,7 @@ msgstr "Föräldrar till förälders styvförälder"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1252
+#: src/Factory/Objects/ExtendedFamilySupport.php:1240
 #, fuzzy
 #| msgid "Parents of stepparent of father"
 msgid "Parents of social parent of father"
@@ -1775,7 +1741,7 @@ msgstr "Föräldrar till faders styvförälder"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1253
+#: src/Factory/Objects/ExtendedFamilySupport.php:1241
 #, fuzzy
 #| msgid "Parents of stepparent of mother"
 msgid "Parents of social parent of mother"
@@ -1783,7 +1749,7 @@ msgstr "Föräldrar till moders styvförälder"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1254
+#: src/Factory/Objects/ExtendedFamilySupport.php:1242
 #, fuzzy
 #| msgid "Parents of stepparent of parent"
 msgid "Parents of social parent of parent"
@@ -1791,7 +1757,7 @@ msgstr "Föräldrar till förälders styvförälder"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1255
+#: src/Factory/Objects/ExtendedFamilySupport.php:1243
 #, fuzzy
 #| msgid "Stepparents of biological parent of father"
 msgid "Stepparents of social parent of father"
@@ -1799,7 +1765,7 @@ msgstr "Styvföräldrar till faderns biologiska föräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1256
+#: src/Factory/Objects/ExtendedFamilySupport.php:1244
 #, fuzzy
 #| msgid "Stepparents of biological parent of mother"
 msgid "Stepparents of social parent of mother"
@@ -1807,7 +1773,7 @@ msgstr "Styvföräldrar till moderns biologiska föräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1257
+#: src/Factory/Objects/ExtendedFamilySupport.php:1245
 #, fuzzy
 #| msgid "Stepparents of biological parent of father"
 msgid "Stepparents of social parent of parent"
@@ -1815,13 +1781,13 @@ msgstr "Styvföräldrar till faderns biologiska föräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1258
+#: src/Factory/Objects/ExtendedFamilySupport.php:1246
 msgid "Grandparents of stepparent"
 msgstr "Styvförälders far- och morföräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1259
+#: src/Factory/Objects/ExtendedFamilySupport.php:1247
 #, fuzzy
 #| msgid "Grandparents of stepparent"
 msgid "Grandparents of social parent"
@@ -1829,49 +1795,49 @@ msgstr "Styvförälders far- och morföräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1260
+#: src/Factory/Objects/ExtendedFamilySupport.php:1248
 msgid "Biological parents of father"
 msgstr "Faders biologiska föräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1261
+#: src/Factory/Objects/ExtendedFamilySupport.php:1249
 msgid "Biological parents of mother"
 msgstr "Moders biologiska föräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1262
+#: src/Factory/Objects/ExtendedFamilySupport.php:1250
 msgid "Biological parents of parent"
 msgstr "Förälders biologiska föräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1263
+#: src/Factory/Objects/ExtendedFamilySupport.php:1251
 msgid "Stepparents of father"
 msgstr "Faders styvföräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1264
+#: src/Factory/Objects/ExtendedFamilySupport.php:1252
 msgid "Stepparents of mother"
 msgstr "Moders styvföräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1265
+#: src/Factory/Objects/ExtendedFamilySupport.php:1253
 msgid "Stepparents of parent"
 msgstr "Förälders styvföräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1266
+#: src/Factory/Objects/ExtendedFamilySupport.php:1254
 msgid "Parents of stepparent"
 msgstr "Styvförälders föräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1267
+#: src/Factory/Objects/ExtendedFamilySupport.php:1255
 #, fuzzy
 #| msgid "Biological parents of father"
 msgid "Social parents of father"
@@ -1879,7 +1845,7 @@ msgstr "Faders biologiska föräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1268
+#: src/Factory/Objects/ExtendedFamilySupport.php:1256
 #, fuzzy
 #| msgid "Biological parents of mother"
 msgid "Social parents of mother"
@@ -1887,7 +1853,7 @@ msgstr "Moders biologiska föräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1269
+#: src/Factory/Objects/ExtendedFamilySupport.php:1257
 #, fuzzy
 #| msgid "Biological parents of parent"
 msgid "Social parents of parent"
@@ -1895,7 +1861,7 @@ msgstr "Förälders biologiska föräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1270
+#: src/Factory/Objects/ExtendedFamilySupport.php:1258
 #, fuzzy
 #| msgid "Parents of stepparent of father"
 msgid "Parents of social father"
@@ -1903,7 +1869,7 @@ msgstr "Föräldrar till faders styvförälder"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1271
+#: src/Factory/Objects/ExtendedFamilySupport.php:1259
 #, fuzzy
 #| msgid "Parents of stepparent of mother"
 msgid "Parents of social mother"
@@ -1911,7 +1877,7 @@ msgstr "Föräldrar till moders styvförälder"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1272
+#: src/Factory/Objects/ExtendedFamilySupport.php:1260
 #, fuzzy
 #| msgid "Parents of stepparent"
 msgid "Parents of social parent"
@@ -1919,7 +1885,7 @@ msgstr "Styvförälders föräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1273
+#: src/Factory/Objects/ExtendedFamilySupport.php:1261
 #, fuzzy
 #| msgid "Stepparents of father"
 msgid "Stepparents of social father"
@@ -1927,7 +1893,7 @@ msgstr "Faders styvföräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1274
+#: src/Factory/Objects/ExtendedFamilySupport.php:1262
 #, fuzzy
 #| msgid "Stepparents of mother"
 msgid "Stepparents of social mother"
@@ -1935,7 +1901,7 @@ msgstr "Moders styvföräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1275
+#: src/Factory/Objects/ExtendedFamilySupport.php:1263
 #, fuzzy
 #| msgid "Stepparents of parent"
 msgid "Stepparents of social parent"
@@ -1943,27 +1909,27 @@ msgstr "Förälders styvföräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1276
+#: src/Factory/Objects/ExtendedFamilySupport.php:1264
 #, fuzzy
 #| msgid "Stepparents of parent"
 msgid "Stepparents of stepparent"
 msgstr "Förälders styvföräldrar"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1277
+#: src/Factory/Objects/ExtendedFamilySupport.php:1265
 msgid "Siblings and half siblings of biological grandparents"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1278
+#: src/Factory/Objects/ExtendedFamilySupport.php:1266
 msgid "Siblings and half siblings of social grandparents"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1279
+#: src/Factory/Objects/ExtendedFamilySupport.php:1267
 msgid "Siblings and half siblings of stepgrandparents"
 msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1281
+#: src/Factory/Objects/ExtendedFamilySupport.php:1269
 #, fuzzy
 #| msgid "Biological parents"
 msgid "Social parents"
@@ -1971,25 +1937,25 @@ msgstr "Biologiska föräldrar"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1282
+#: src/Factory/Objects/ExtendedFamilySupport.php:1270
 msgid "Stepparents"
 msgstr "Styvföräldrar"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1283
+#: src/Factory/Objects/ExtendedFamilySupport.php:1271
 msgid "Ex-partners of biological parents"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1284
+#: src/Factory/Objects/ExtendedFamilySupport.php:1272
 msgid "Ex-partners of stepparents"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1285
+#: src/Factory/Objects/ExtendedFamilySupport.php:1273
 msgid "Ex-partners of social parents"
 msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1286
+#: src/Factory/Objects/ExtendedFamilySupport.php:1274
 #, fuzzy
 #| msgid "Full siblings of biological parents"
 msgid "Siblings and half siblings of biological parents"
@@ -1997,7 +1963,7 @@ msgstr "Biologisk förälders helsyskon"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1287
+#: src/Factory/Objects/ExtendedFamilySupport.php:1275
 #, fuzzy
 #| msgid "Children of half siblings of parent"
 msgid "Siblings and half siblings of social parents"
@@ -2005,7 +1971,7 @@ msgstr "Förälders halvsyskons barn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1288
+#: src/Factory/Objects/ExtendedFamilySupport.php:1276
 #, fuzzy
 #| msgid "Children of half siblings of parent"
 msgid "Siblings and half siblings of stepparents"
@@ -2013,7 +1979,7 @@ msgstr "Förälders halvsyskons barn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1289
+#: src/Factory/Objects/ExtendedFamilySupport.php:1277
 #, fuzzy
 #| msgid "Children of full siblings of biological parents"
 msgid "Partners of siblings and half siblings of biological parents"
@@ -2021,7 +1987,7 @@ msgstr "Biologiska föräldrars helsyskons barn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1290
+#: src/Factory/Objects/ExtendedFamilySupport.php:1278
 #, fuzzy
 #| msgid "Children of full siblings of biological parents"
 msgid "Partners of siblings and half siblings of social parents"
@@ -2029,7 +1995,7 @@ msgstr "Biologiska föräldrars helsyskons barn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1291
+#: src/Factory/Objects/ExtendedFamilySupport.php:1279
 #, fuzzy
 #| msgid "Children of half siblings of parent"
 msgid "Partners of siblings and half siblings of stepparents"
@@ -2037,43 +2003,43 @@ msgstr "Förälders halvsyskons barn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1292
+#: src/Factory/Objects/ExtendedFamilySupport.php:1280
 msgid "Children of full siblings of father"
 msgstr "Faders helsyskons barn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1293
+#: src/Factory/Objects/ExtendedFamilySupport.php:1281
 msgid "Children of full siblings of mother"
 msgstr "Moders helsyskons barn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1294
+#: src/Factory/Objects/ExtendedFamilySupport.php:1282
 msgid "Children of full siblings of parent"
 msgstr "Förälders helsyskons barn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1295
+#: src/Factory/Objects/ExtendedFamilySupport.php:1283
 msgid "Children of half siblings of father"
 msgstr "Faders halvsyskons barn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1296
+#: src/Factory/Objects/ExtendedFamilySupport.php:1284
 msgid "Children of half siblings of mother"
 msgstr "Moders halvsyskons barn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1297
+#: src/Factory/Objects/ExtendedFamilySupport.php:1285
 msgid "Children of half siblings of parent"
 msgstr "Förälders halvsyskons barn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1298
+#: src/Factory/Objects/ExtendedFamilySupport.php:1286
 #, fuzzy
 #| msgid "Children of full siblings of biological parents"
 msgid "Children of full siblings of social parents"
@@ -2081,7 +2047,7 @@ msgstr "Biologiska föräldrars helsyskons barn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1299
+#: src/Factory/Objects/ExtendedFamilySupport.php:1287
 #, fuzzy
 #| msgid "Children of half siblings of parent"
 msgid "Children of half siblings of social parents"
@@ -2089,7 +2055,7 @@ msgstr "Förälders halvsyskons barn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1300
+#: src/Factory/Objects/ExtendedFamilySupport.php:1288
 #, fuzzy
 #| msgid "Children of full siblings of parent"
 msgid "Children of full siblings of stepparents"
@@ -2097,7 +2063,7 @@ msgstr "Förälders helsyskons barn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1301
+#: src/Factory/Objects/ExtendedFamilySupport.php:1289
 #, fuzzy
 #| msgid "Children of half siblings of parent"
 msgid "Children of half siblings of stepparents"
@@ -2105,7 +2071,7 @@ msgstr "Förälders halvsyskons barn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1304
+#: src/Factory/Objects/ExtendedFamilySupport.php:1292
 #, fuzzy
 #| msgid "Half siblings"
 msgid "Social siblings"
@@ -2113,37 +2079,37 @@ msgstr "Halvsyskon"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1305
+#: src/Factory/Objects/ExtendedFamilySupport.php:1293
 msgid "Stepsiblings"
 msgstr "Styvsyskon"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1306
+#: src/Factory/Objects/ExtendedFamilySupport.php:1294
 msgid "Siblings of partners"
 msgstr "Partners syskon"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1307
+#: src/Factory/Objects/ExtendedFamilySupport.php:1295
 msgid "Partners of siblings"
 msgstr "Syskons partners"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1308
+#: src/Factory/Objects/ExtendedFamilySupport.php:1296
 msgid "Siblings of siblings-in-law"
 msgstr "Syskon till svärsyskon"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1309
+#: src/Factory/Objects/ExtendedFamilySupport.php:1297
 msgid "Partners of siblings-in-law"
 msgstr "Partners till svärsyskon"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1311
+#: src/Factory/Objects/ExtendedFamilySupport.php:1299
 #, fuzzy
 #| msgid "Biological children"
 msgid "Social children"
@@ -2151,19 +2117,19 @@ msgstr "Biologiska barn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1312
+#: src/Factory/Objects/ExtendedFamilySupport.php:1300
 msgid "Stepchildren"
 msgstr "Styvbarn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1313
+#: src/Factory/Objects/ExtendedFamilySupport.php:1301
 msgid "Partners of biological children"
 msgstr "Biologiska barns partners"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1314
+#: src/Factory/Objects/ExtendedFamilySupport.php:1302
 #, fuzzy
 #| msgid "Partners of biological children"
 msgid "Partners of social children"
@@ -2171,81 +2137,81 @@ msgstr "Biologiska barns partners"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1315
+#: src/Factory/Objects/ExtendedFamilySupport.php:1303
 msgid "Partners of stepchildren"
 msgstr "Styvbarns partner"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1316
+#: src/Factory/Objects/ExtendedFamilySupport.php:1304
 msgid "Parents-in-law of biological children"
 msgstr "Svärföräldrar till biologiska barn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1317
+#: src/Factory/Objects/ExtendedFamilySupport.php:1305
 msgid "Parents-in-law of stepchildren"
 msgstr "Svärföräldrar till styvbarn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1318
+#: src/Factory/Objects/ExtendedFamilySupport.php:1306
 msgid "Children of siblings"
 msgstr "Syskonbarn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1319
+#: src/Factory/Objects/ExtendedFamilySupport.php:1307
 msgid "Siblings' stepchildren"
 msgstr "Syskons styvbarn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1320
+#: src/Factory/Objects/ExtendedFamilySupport.php:1308
 msgid "Children of siblings of partners"
 msgstr "Partners syskons barn"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1321
+#: src/Factory/Objects/ExtendedFamilySupport.php:1309
 msgid "Children of nephews and nieces"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1322
+#: src/Factory/Objects/ExtendedFamilySupport.php:1310
 msgid "Social children of nephews and nieces"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1323
+#: src/Factory/Objects/ExtendedFamilySupport.php:1311
 msgid "Stepchildren of nephews and nieces"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1324
+#: src/Factory/Objects/ExtendedFamilySupport.php:1312
 msgid "Children of nephews and nieces from the sibling line"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1325
+#: src/Factory/Objects/ExtendedFamilySupport.php:1313
 msgid "Social children of nephews and nieces from the sibling line"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1326
+#: src/Factory/Objects/ExtendedFamilySupport.php:1314
 msgid "Children of nephews and nieces from the step-sibling line"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1327
+#: src/Factory/Objects/ExtendedFamilySupport.php:1315
 msgid "Social children of nephews and nieces from the step-sibling line"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1328
+#: src/Factory/Objects/ExtendedFamilySupport.php:1316
 msgid "Children of nephews and nieces from the partners' sibling line"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1329
+#: src/Factory/Objects/ExtendedFamilySupport.php:1317
 msgid "Social children of nephews and nieces from the partners' sibling line"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1330
+#: src/Factory/Objects/ExtendedFamilySupport.php:1318
 msgid "Godparents, witnesses, and other linked persons"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1331
+#: src/Factory/Objects/ExtendedFamilySupport.php:1319
 #, fuzzy
 #| msgid "Children of social grandchildren"
 msgid "Children of social children"
@@ -2253,7 +2219,7 @@ msgstr "Children of social grandchildren"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1332
+#: src/Factory/Objects/ExtendedFamilySupport.php:1320
 #, fuzzy
 #| msgid "Stepchildren of children"
 msgid "Social children of children"
@@ -2261,79 +2227,79 @@ msgstr "Barns styvbarn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1333
+#: src/Factory/Objects/ExtendedFamilySupport.php:1321
 msgid "Stepchildren of children"
 msgstr "Barns styvbarn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1334
+#: src/Factory/Objects/ExtendedFamilySupport.php:1322
 msgid "Children of stepchildren"
 msgstr "Styvbarns barn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1335
+#: src/Factory/Objects/ExtendedFamilySupport.php:1323
 msgid "Stepchildren of stepchildren"
 msgstr "styvbarns styvbarn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1336
+#: src/Factory/Objects/ExtendedFamilySupport.php:1324
 msgid "Partners of biological grandchildren"
 msgstr "Biologiska barnbarns partners"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1337
+#: src/Factory/Objects/ExtendedFamilySupport.php:1325
 msgid "Partners of social children of children"
 msgstr "Partners of social children of children"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1338
+#: src/Factory/Objects/ExtendedFamilySupport.php:1326
 msgid "Partners of stepchildren of children"
 msgstr "Barns styvbarns partners"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1339
+#: src/Factory/Objects/ExtendedFamilySupport.php:1327
 msgid "Partners of children of stepchildren"
 msgstr "Styvbarns barns partners"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1340
+#: src/Factory/Objects/ExtendedFamilySupport.php:1328
 msgid "Partners of stepchildren of stepchildren"
 msgstr "Styvbarns styvbarns partners"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1342
+#: src/Factory/Objects/ExtendedFamilySupport.php:1330
 msgid "Children of biological grandchildren"
 msgstr "Children of biological grandchildren"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1343
+#: src/Factory/Objects/ExtendedFamilySupport.php:1331
 #, fuzzy
 #| msgid "Stepchildren of children"
 msgid "Social children of grandchildren"
 msgstr "Barns styvbarn"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1344
+#: src/Factory/Objects/ExtendedFamilySupport.php:1332
 msgid "Children of social grandchildren"
 msgstr "Children of social grandchildren"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1345
+#: src/Factory/Objects/ExtendedFamilySupport.php:1333
 msgid "Children of stepgrandchildren"
 msgstr "Children of stepgrandchildren"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1346
+#: src/Factory/Objects/ExtendedFamilySupport.php:1334
 #, fuzzy
 #| msgid "Stepchildren of children"
 msgid "Stepchildren of grandchildren"
 msgstr "Barns styvbarn"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1347
+#: src/Factory/Objects/ExtendedFamilySupport.php:1335
 #, fuzzy
 #| msgid "Children of social grandchildren"
 msgid "Stepchildren of social grandchildren"
@@ -2341,7 +2307,7 @@ msgstr "Children of social grandchildren"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1348
+#: src/Factory/Objects/ExtendedFamilySupport.php:1336
 #, fuzzy
 #| msgid "Stepchildren of stepchildren"
 msgid "Stepchildren of stepgrandchildren"
@@ -2349,13 +2315,13 @@ msgstr "styvbarns styvbarn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1349
+#: src/Factory/Objects/ExtendedFamilySupport.php:1337
 #, fuzzy
 #| msgid "Partners of biological grandchildren"
 msgid "Partners of biological great-grandchildren"
 msgstr "Biologiska barnbarns partners"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1350
+#: src/Factory/Objects/ExtendedFamilySupport.php:1338
 #, fuzzy
 #| msgid "Partners of social children of children"
 msgid "Partners of social children of grandchildren"
@@ -2363,7 +2329,7 @@ msgstr "Partners of social children of children"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1351
+#: src/Factory/Objects/ExtendedFamilySupport.php:1339
 #, fuzzy
 #| msgid "Partners of children of stepchildren"
 msgid "Partners of children of social grandchildren"
@@ -2371,7 +2337,7 @@ msgstr "Styvbarns barns partners"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1352
+#: src/Factory/Objects/ExtendedFamilySupport.php:1340
 #, fuzzy
 #| msgid "Partners of children of stepchildren"
 msgid "Partners of children of stepgrandchildren"
@@ -2379,7 +2345,7 @@ msgstr "Styvbarns barns partners"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1353
+#: src/Factory/Objects/ExtendedFamilySupport.php:1341
 #, fuzzy
 #| msgid "Partners of stepchildren of children"
 msgid "Partners of stepchildren of grandchildren"
@@ -2387,7 +2353,7 @@ msgstr "Barns styvbarns partners"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1354
+#: src/Factory/Objects/ExtendedFamilySupport.php:1342
 #, fuzzy
 #| msgid "Partners of stepchildren of children"
 msgid "Partners of stepchildren of social grandchildren"
@@ -2395,44 +2361,44 @@ msgstr "Barns styvbarns partners"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1355
+#: src/Factory/Objects/ExtendedFamilySupport.php:1343
 #, fuzzy
 #| msgid "Partners of stepchildren of stepchildren"
 msgid "Partners of stepchildren of stepgrandchildren"
 msgstr "Styvbarns styvbarns partners"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1373
+#: src/Factory/Objects/ExtendedFamilySupport.php:1361
 #, php-format
 msgctxt "Date range: year to today"
 msgid "The known dates range from %1$s to today."
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1374
+#: src/Factory/Objects/ExtendedFamilySupport.php:1362
 #, php-format
 msgctxt "Date range: date to today"
 msgid "The known dates range from %1$s to today."
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1375
+#: src/Factory/Objects/ExtendedFamilySupport.php:1363
 #, php-format
 msgctxt "Date range: year to year"
 msgid "The known dates range from %1$s to %2$s."
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1376
+#: src/Factory/Objects/ExtendedFamilySupport.php:1364
 #, php-format
 msgctxt "Date range: year to date"
 msgid "The known dates range from %1$s to %2$s."
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1377
+#: src/Factory/Objects/ExtendedFamilySupport.php:1365
 #, php-format
 msgctxt "Date range: date to year"
 msgid "The known dates range from %1$s to %2$s."
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1378
-#: src/Factory/Objects/ExtendedFamilySupport.php:1379
+#: src/Factory/Objects/ExtendedFamilySupport.php:1366
+#: src/Factory/Objects/ExtendedFamilySupport.php:1367
 #, php-format
 msgctxt "Date range: date to date"
 msgid "The known dates range from %1$s to %2$s."
@@ -4303,3 +4269,103 @@ msgid "%d great-grandchild-in-law of diverse or unknown sex recorded (%d in tota
 msgid_plural "%d great-grandchildren-in-law of diverse or unknown sex recorded (%d in total)."
 msgstr[0] "%d svärbarnbarn av okänt kön inlagt (totalt %d)."
 msgstr[1] "%d svärbarnbarn av okänt kön inlagda (totalt %d)."
+
+#: src/Relationships/RelationshipStatus.php:27
+msgctxt "Family relationship status"
+msgid "Marriage — divorced"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:28
+msgctxt "Family relationship status"
+msgid "Annulled marriage"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:29
+msgctxt "Family relationship status"
+msgid "Marriage — ended by death"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:30
+msgctxt "Family relationship status"
+msgid "Marriage — remarried to each other"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:31
+msgctxt "Family relationship status"
+msgid "Marriage — course unclear"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:32
+msgctxt "Family relationship status"
+msgid "Marriage — separated"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:33
+msgctxt "Family relationship status"
+msgid "Marriage — divorce filed"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:34
+msgctxt "Family relationship status"
+msgid "Non-marital partnership — ended"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:36
+msgctxt "Family relationship status"
+msgid "Marriage"
+msgstr "Äktenskap"
+
+#: src/Relationships/RelationshipStatus.php:37
+msgctxt "Family relationship status"
+msgid "Engagement"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:38
+msgctxt "Family relationship status"
+msgid "Non-marital partnership"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:39
+msgctxt "Family relationship status"
+msgid "Parental connection — marital status unknown"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:40
+msgctxt "Family relationship status"
+msgid "Connection — status unclear"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:41
+msgctxt "Family relationship status"
+msgid "Connection — relationship type unknown"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:47
+msgctxt "Family relationship children"
+msgid "with shared biological children"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:48
+msgctxt "Family relationship children"
+msgid "with shared adopted children"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:49
+msgctxt "Family relationship children"
+msgid "with shared foster children"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:50
+msgctxt "Family relationship children"
+msgid "with shared rada children"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:51
+msgctxt "Family relationship children"
+msgid "without shared children"
+msgstr ""
+
+#: src/Relationships/RelationshipStatus.php:52
+msgctxt "Family relationship children"
+msgid "with shared children — parentage unspecified"
+msgstr ""

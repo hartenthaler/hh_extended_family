@@ -46,7 +46,8 @@ class ExtendedFamilyConfig
         public int $sizeThumbnailW,
         public int $sizeThumbnailH,
         public bool $familyPartSelectionActive = false,
-        public array $selectedFamilyParts = []
+        public array $selectedFamilyParts = [],
+        public bool $showGenerationTimeline = true,
     ) {
     }
 }

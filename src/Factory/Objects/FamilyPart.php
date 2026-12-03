@@ -24,6 +24,7 @@ namespace Hartenthaler\Webtrees\Module\ExtendedFamily;
 
 use Fisharebest\Webtrees\Individual;
 use Fisharebest\Webtrees\Family;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Relationships\RelationshipStatus;
 
 /**
  * class FamilyPart
@@ -59,7 +60,7 @@ class FamilyPart
             Individual $member,
             array $labels,
             ?Family $family,
-            string $familyStatus,
+            RelationshipStatus|string $familyStatus,
             array $referencePersons,
             string $vitalEventsSummary
         )

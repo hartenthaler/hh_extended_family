@@ -111,11 +111,11 @@ class Partners extends ExtendedFamilyPart
      * @param string $familyStatus
      * @param Family|null $family
      */
-    private function addIndividualToFamilyAsPartner(Individual $individual, Individual $spouse, string $familyStatus, ?Family $family)
+    private function addIndividualToFamilyAsPartner(Individual $individual, Individual $spouse, \Hartenthaler\Webtrees\Module\ExtendedFamily\Relationships\RelationshipStatus|string $familyStatus, ?Family $family)
     {
         if ( array_key_exists($spouse->xref(), $this->efpObject->groups)) {    // check if this spouse is already stored as group in this part of the extended family
             foreach ($this->efpObject->groups[$spouse->xref()]->entries as $entry) {                                // check if individual is already a partner of this partner
-                if ($individual->xref() == $entry->individual->xref()) {
+                if ($individual->xref() == $entry->individual->xref() && $family?->xref() === $entry->family?->xref()) {
                     return;
                 }
             }
@@ -167,7 +167,7 @@ class Partners extends ExtendedFamilyPart
         }
 
         foreach ($partners as $otherKey => $otherPartner) {
-            if ($otherKey === $partnerKey || $otherPartner->individual->sex() !== $partner->sex()) {
+            if ($otherKey === $partnerKey || $otherPartner->individual->xref() === $partner->xref() || $otherPartner->individual->sex() !== $partner->sex()) {
                 continue;
             }
 

@@ -304,9 +304,9 @@ class Godparents_witnesses extends ExtendedFamilyPart
     /**
      * Resolve role labels through the webtrees core role catalogue.
      *
-     * The module must not maintain its own translations for relationship
-     * roles.  The core element for INDI:ASSO:RELA is the authoritative source
-     * for the standard role identifiers and their localized labels.
+     * The core element for INDI:ASSO:RELA remains authoritative for standard
+     * roles. A finite set of additional role identifiers has contextual module
+     * translations; other custom roles remain user data.
      */
     private function roleLabel(string $role): string
     {
@@ -328,6 +328,17 @@ class Godparents_witnesses extends ExtendedFamilyPart
 
         if (isset($roleValues[$normalizedRole]) && $roleValues[$normalizedRole] !== '') {
             return $roleValues[$normalizedRole];
+        }
+
+        $customRole = preg_replace('/[\s_]+/u', ' ', $normalizedRole);
+        $customLabel = match ($customRole) {
+            'witness of marriage' => I18N::translateContext('Association role', 'Witness of marriage'),
+            'landlord' => I18N::translateContext('Association role', 'Landlord'),
+            'godmother confirmation' => I18N::translateContext('Association role', 'Godmother confirmation'),
+            default => null,
+        };
+        if ($customLabel !== null) {
+            return $customLabel;
         }
 
         // Known roles use the core element labels above. Unknown custom roles

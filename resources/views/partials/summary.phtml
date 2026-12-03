@@ -321,6 +321,9 @@ if ($extfam_obj->config->showEmptyBlock == 1 && count($emptyFamilyParts) > 0) {
                 </tbody>
             </table>
         </div>
+        <?php if ($extfam_obj->config->showGenerationTimeline ?? true): ?>
+            <?php include __DIR__ . '/generation-timeline.phtml'; ?>
+        <?php endif ?>
     <?php endif ?>
     <?php if ($extfam_obj->config->showDegreeTable && $filterObj->efp->summary->degrees !== []) : ?>
         <p class="hh-extended-family-table-caption"><em><?= I18N::translate('Degree shells') ?></em></p>

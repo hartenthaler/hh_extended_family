@@ -11,8 +11,12 @@
 
 Current module version: **2.2.6.16**.
 
+The summary statistics can display a generation timeline with gray overall birth/death ranges and blue median ranges. Administrators can turn it off using **Show generation timeline**; the default is **Yes**. Only visible records and events contribute. Where death dates are missing and a birth was within the last 110 years, the gray range extends to the current year.
+
 This [webtrees](https://www.webtrees.net) custom module adds an **Extended family** tab to the individual page.
 It shows the core and extended family of a selected person and lets site administrators decide which relationship groups are visible, in which order they are shown, and how much detail is displayed.
+
+Family headings describe the documented relationship status, its course, and visible shared-child assignments for each family connection. Missing marriage or child records do not imply an unmarried or childless couple. The agreed rules, case matrix, and privacy requirements are documented in [Relationship status](docs/relationship-status.md) (German).
 
 <a name="Contents"></a>
 ## 📚 Contents

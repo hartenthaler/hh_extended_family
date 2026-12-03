@@ -1,0 +1,32 @@
+<?php
+
+use Fisharebest\Webtrees\I18N;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\GenerationTimeline;
+
+$timeline = (new GenerationTimeline())->build($lineageRows, (int) date('Y'));
+if ($timeline['rows'] === []) {
+    return;
+}
+$position = static fn (float $year): float => 100 * ($year - $timeline['min']) / ($timeline['max'] - $timeline['min']);
+?>
+<figure class="hh-generation-timeline">
+    <figcaption>
+        <p class="hh-extended-family-table-caption"><em><?= I18N::translate('Generation timeline') ?></em></p>
+        <?= I18N::translate('Gray: earliest birth to latest death. Blue: median birth to median death.') ?>
+    </figcaption>
+    <div class="hh-generation-timeline-grid">
+        <?php foreach ($timeline['rows'] as $timelineRow): ?>
+            <div><?= e($formatGeneration($timelineRow['generation'])) ?>: <?= $formatRelation($timelineRow['relation']) ?></div>
+            <div class="hh-generation-timeline-track">
+                <?php if ($timelineRow['end'] !== null): ?>
+                    <span class="hh-generation-timeline-range" style="left:<?= sprintf('%.3F', $position($timelineRow['start'])) ?>%;width:<?= sprintf('%.3F', max(0.5, $position($timelineRow['end']) - $position($timelineRow['start']))) ?>%" title="<?= e($timelineRow['start'] . ' – ' . $timelineRow['end']) ?>"></span>
+                <?php endif ?>
+                <?php if ($timelineRow['medianDeath'] !== null): ?>
+                    <span class="hh-generation-timeline-median" style="left:<?= sprintf('%.3F', $position($timelineRow['medianBirth'])) ?>%;width:<?= sprintf('%.3F', max(0.5, $position($timelineRow['medianDeath']) - $position($timelineRow['medianBirth']))) ?>%" title="<?= e($timelineRow['medianBirth'] . ' – ' . $timelineRow['medianDeath']) ?>"></span>
+                <?php endif ?>
+                <span class="visually-hidden"><?= e($timelineRow['start'] . ' – ' . ($timelineRow['end'] ?? '?')) ?></span>
+            </div>
+        <?php endforeach ?>
+        <div></div><div class="hh-generation-timeline-axis"><span><?= e((string) $timeline['min']) ?></span><span><?= e((string) $timeline['max']) ?></span></div>
+    </div>
+</figure>
