@@ -35,16 +35,13 @@ final class FamilyRecords
         $entries = [];
 
         foreach (ExtendedFamilySupport::listFamilyParts() as $familyPart) {
-            if (!isset($extendedFamily->efp->$familyPart->groups) ||
-                !is_iterable($extendedFamily->efp->$familyPart->groups)) {
+            $part = $extendedFamily->efp->$familyPart ?? null;
+            if (!is_object($part)) {
                 continue;
             }
-
-            foreach ($extendedFamily->efp->$familyPart->groups as $group) {
-                foreach ($group->entries ?? [] as $entry) {
-                    if ($entry instanceof GroupEntry) {
-                        $entries[] = $entry;
-                    }
+            foreach ($this->groupEntries($part) as $entry) {
+                if ($entry instanceof GroupEntry) {
+                    $entries[] = $entry;
                 }
             }
         }
@@ -63,9 +60,7 @@ final class FamilyRecords
         $individuals = [];
 
         foreach ($this->collectAllIndividuals($extendedFamily) as $individual) {
-            if ($individual instanceof Individual) {
-                $individuals[$individual->xref()] = $individual;
-            }
+            $individuals[$individual->xref()] = $individual;
         }
 
         ksort($individuals);
@@ -73,135 +68,87 @@ final class FamilyRecords
         return $individuals;
     }
 
-    /**
-     * collect all members of the extended family (individuals)
-     * including the proband, maybe excluding the additional members of the partner chains
-     *
-     * @param object $extendedFamily
-     * @return Collection
-     */
+    /** Collect members, including the proband and optionally additional partner-chain people. */
     public function collectAllIndividuals(object $extendedFamily): Collection|ModernCollection
     {
-        $collection = WebtreesCompatibility::collection();
-        $this->addIndividualToCollection($collection, $this->proband->indi);
-
-        foreach ($extendedFamily->efp as $propName => $propValue) {
-            if ($propName === 'summary') {
-                continue;
-            }
-
-            if ($propName === 'godparents_witnesses') {
-                continue;
-            }
-
-            if ($propName === 'partner_chains') {
-                if ($this->config->countPartnerChainsToTotal && isset($propValue->collectionIndividuals) &&
-                    is_iterable($propValue->collectionIndividuals)) {
-                    foreach ($propValue->collectionIndividuals as $individual) {
-                        $this->addIndividualToCollection($collection, $individual);
-                    }
-                }
-                continue;
-            }
-
-            if (!isset($propValue->groups) || !is_iterable($propValue->groups)) {
-                continue;
-            }
-
-            foreach ($propValue->groups as $group) {
-                if (!isset($group->entries) || !is_iterable($group->entries)) {
-                    continue;
-                }
-
-                foreach ($group->entries as $entry) {
-                    $individual = $entry->individual ?? $entry->associatedIndividual ?? null;
-                    $this->addIndividualToCollection($collection, $individual);
-                }
-            }
-        }
-
-        return $collection->unique(function ($item) {
-            return $item->xref();
-        })->values();
+        return $this->collectUniqueRecords($this->individualCandidates($extendedFamily), Individual::class);
     }
 
-    /**
-     * collect all families of the extended family,
-     * maybe excluding the additional families of the partner chains
-     *
-     * @param object $extendedFamily
-     * @return Collection
-     */
+    /** Collect members' families, optionally including additional partner-chain families. */
     public function collectAllFamilies(object $extendedFamily): Collection|ModernCollection
     {
+        return $this->collectUniqueRecords($this->familyCandidates($extendedFamily), Family::class);
+    }
+
+    /** Skip summary/associations and apply the partner-chain membership setting in one place. */
+    private function memberParts(object $extendedFamily): iterable
+    {
+        foreach ($extendedFamily->efp as $name => $part) {
+            if (!is_object($part) || in_array($name, ['summary', 'godparents_witnesses'], true)
+                || ($name === 'partner_chains' && !$this->config->countPartnerChainsToTotal)) {
+                continue;
+            }
+            yield $name => $part;
+        }
+    }
+
+    private function individualCandidates(object $extendedFamily): iterable
+    {
+        yield $this->proband->indi;
+        foreach ($this->memberParts($extendedFamily) as $name => $part) {
+            if ($name === 'partner_chains') {
+                yield from $this->iterableValues($part->collectionIndividuals ?? null);
+                continue;
+            }
+            foreach ($this->groupEntries($part) as $entry) {
+                yield $entry->individual ?? $entry->associatedIndividual ?? null;
+            }
+        }
+    }
+
+    private function familyCandidates(object $extendedFamily): iterable
+    {
+        foreach ($this->memberParts($extendedFamily) as $name => $part) {
+            if ($name === 'partner_chains') {
+                yield from $this->iterableValues($part->collectionFamilies ?? null);
+                continue;
+            }
+            foreach ($this->iterableValues($part->groups ?? null) as $group) {
+                foreach ($this->iterableValues($group->entries ?? null) as $entry) {
+                    yield $entry->family ?? $entry->referenceFamily ?? null;
+                }
+                yield $group->family ?? null;
+            }
+        }
+    }
+
+    /** Preserve group and entry order, including for incomplete family parts. */
+    private function groupEntries(object $part): iterable
+    {
+        foreach ($this->iterableValues($part->groups ?? null) as $group) {
+            yield from $this->iterableValues($group->entries ?? null);
+        }
+    }
+
+    /** Treat missing or malformed lists as empty. */
+    private function iterableValues(mixed $value): iterable
+    {
+        return is_iterable($value) ? $value : [];
+    }
+
+    /**
+     * Ignore incomplete entries and keep the first record for each XREF in encounter order.
+     *
+     * @param class-string<Individual>|class-string<Family> $recordClass
+     */
+    private function collectUniqueRecords(iterable $candidates, string $recordClass): Collection|ModernCollection
+    {
         $collection = WebtreesCompatibility::collection();
-        foreach ($extendedFamily->efp as $propName => $propValue) {
-            if ($propName === 'summary') {
-                continue;
-            }
-
-            if ($propName === 'godparents_witnesses') {
-                continue;
-            }
-
-            if ($propName === 'partner_chains') {
-                if ($this->config->countPartnerChainsToTotal && isset($propValue->collectionFamilies) &&
-                    is_iterable($propValue->collectionFamilies)) {
-                    foreach ($propValue->collectionFamilies as $family) {
-                        $this->addFamilyToCollection($collection, $family);
-                    }
-                }
-                continue;
-            }
-
-            if (!isset($propValue->groups) || !is_iterable($propValue->groups)) {
-                continue;
-            }
-
-            foreach ($propValue->groups as $group) {
-                if (isset($group->entries) && is_iterable($group->entries)) {
-                    foreach ($group->entries as $entry) {
-                        $family = $entry->family ?? $entry->referenceFamily ?? null;
-                        $this->addFamilyToCollection($collection, $family);
-                    }
-                }
-
-                if (isset($group->family)) {
-                    $this->addFamilyToCollection($collection, $group->family);
-                }
+        foreach ($candidates as $record) {
+            if ($record instanceof $recordClass) {
+                $collection->push($record);
             }
         }
-
-        return $collection->unique(function ($item) {
-            return $item->xref();
-        })->values();
-    }
-
-    /**
-     * Add an individual to a collection, ignoring incomplete family-part entries.
-     *
-     * @param Collection|ModernCollection $collection
-     * @param mixed $individual
-     * @return void
-     */
-    private function addIndividualToCollection(Collection|ModernCollection $collection, $individual): void
-    {
-        if ($individual instanceof Individual) {
-            $collection->push($individual);
-        }
-    }
-
-    /**
-     * Add a family to a collection, ignoring incomplete family-part entries.
-     *
-     * @param Collection|ModernCollection $collection
-     * @param mixed $family
-     * @return void
-     */
-    private function addFamilyToCollection(Collection|ModernCollection $collection, $family): void
-    {
-        if ($family instanceof Family) {
-            $collection->push($family);
-        }
+        return $collection->unique(static fn (Individual|Family $record): string => $record->xref())->values();
     }
 }

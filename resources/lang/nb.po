@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-03 19:05+0100\n"
+"POT-Creation-Date: 2026-12-03 19:57+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Hermann Hartenthaler <hermann@hartenthaler.de>\n"
 "Language-Team: \n"
@@ -295,7 +295,7 @@ msgid "Partner of sibling-in-law %s"
 msgstr ""
 
 #: resources/views/partials/family-part-renderers/partner-chains.phtml:19
-#: resources/views/partials/summary.phtml:195
+#: src/Presentation/SummaryTextPresenter.php:68
 msgid "(additional members of the partner chains are not counted)"
 msgstr ""
 
@@ -367,261 +367,44 @@ msgstr ""
 msgid "Last residence"
 msgstr ""
 
-#: resources/views/partials/summary.phtml:44
-msgid "Self"
-msgstr ""
-
-#: resources/views/partials/summary.phtml:45
-#: src/Factory/Objects/ExtendedFamilySupport.php:1129
-msgid "Parents"
-msgstr "Foreldre"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: resources/views/partials/summary.phtml:46
-#: src/Factory/Objects/ExtendedFamilySupport.php:1125
-msgid "Grandparents"
-msgstr "Besteforeldre"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: resources/views/partials/summary.phtml:47
-#: src/Factory/Objects/ExtendedFamilySupport.php:1124
-msgid "Great-grandparents"
-msgstr "Oldeforeldre"
-
-# Migrated from ExtendedFamilyTranslations.php.old
-#: resources/views/partials/summary.phtml:48
-#: src/Factory/Objects/ExtendedFamilySupport.php:1142
-msgid "Children"
-msgstr "Barn"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: resources/views/partials/summary.phtml:49
-#: src/Factory/Objects/ExtendedFamilySupport.php:1144
-msgid "Grandchildren"
-msgstr "Barnebarn"
-
-#: resources/views/partials/summary.phtml:50
-#: src/Factory/Objects/ExtendedFamilySupport.php:1145
-msgid "Great-grandchildren"
-msgstr "Great-grandchildren"
-
-#: resources/views/partials/summary.phtml:67
-#, php-format
-msgid "%1$s, %2$s years old"
-msgstr ""
-
-#: resources/views/partials/summary.phtml:89
-#, php-format
-msgid "%1$s (%2$s positions)"
-msgstr ""
-
-#: resources/views/partials/summary.phtml:96
-#, php-format
-msgid "%s more"
-msgstr ""
-
-#: resources/views/partials/summary.phtml:130
-#: src/ExtendedFamilyTabModule.php:645
-msgid "Relation"
-msgstr ""
-
-#: resources/views/partials/summary.phtml:134
-#: src/ExtendedFamilyTabModule.php:646
-msgid "Total profiles"
-msgstr ""
-
-#: resources/views/partials/summary.phtml:138
-#: src/ExtendedFamilyTabModule.php:647
-msgid "Living / deceased"
-msgstr ""
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: resources/views/partials/summary.phtml:142
-#: src/ExtendedFamilyTabModule.php:648
-#, fuzzy
-#| msgid "Biological parents"
-msgid "Biological"
-msgstr "Biologiske foreldre"
-
-#: resources/views/partials/summary.phtml:146
-#: src/ExtendedFamilyTabModule.php:649
-msgid "Earliest / latest birth year"
-msgstr ""
-
-#: resources/views/partials/summary.phtml:150
-#: src/ExtendedFamilyTabModule.php:650
-msgid "Average birth year"
-msgstr ""
-
-#: resources/views/partials/summary.phtml:154
-#: src/ExtendedFamilyTabModule.php:651
-msgid "Average marriage age"
-msgstr ""
-
-#: resources/views/partials/summary.phtml:158
-#: src/ExtendedFamilyTabModule.php:652
-#, fuzzy
-#| msgid "generation %s"
-msgid "Generation length"
-msgstr "generasjonslengde"
-
-#: resources/views/partials/summary.phtml:162
-#: src/ExtendedFamilyTabModule.php:653
-msgid "Average lifespan"
-msgstr ""
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: resources/views/partials/summary.phtml:166
-#: src/ExtendedFamilyTabModule.php:654
-#, fuzzy
-#| msgid "Grandchildren"
-msgid "Average children"
-msgstr "Barnebarn"
-
-#: resources/views/partials/summary.phtml:187
-#, php-format
-msgid "The extended family has only %1$s as a member."
-msgid_plural "The extended family of %1$s has %2$d members (including %3$s)."
-msgstr[0] "%1$s er det eneste medlemmet av storfamilien."
-msgstr[1] "Storfamilien til %1$s har %2$d medlemmer (medregnet %3$s)."
-
-#: resources/views/partials/summary.phtml:200
-msgid "Some of them are member in more than one part of the extended family."
-msgstr ""
-
-#: resources/views/partials/summary.phtml:205
-#, php-format
-msgid "One family role loop was detected in the extended family."
-msgid_plural "%s family role loops were detected in the extended family."
-msgstr[0] ""
-msgstr[1] ""
-
-#: resources/views/partials/summary.phtml:215
-#, php-format
-msgid "Ancestor implex: %s."
-msgstr ""
-
-#: resources/views/partials/summary.phtml:218
-#, php-format
-msgid "Descendant implex: %s."
-msgstr ""
-
-#: resources/views/partials/summary.phtml:221
-msgid "No ancestor or descendant implex was detected in the selected direct-line generations."
-msgstr ""
-
-#: resources/views/partials/summary.phtml:227
-#, php-format
-msgid "The selected direct line covers a span of %s."
-msgstr ""
-
-#: resources/views/partials/summary.phtml:228
-#, fuzzy, php-format
-#| msgid "same generation"
-msgid "%s generation"
-msgid_plural "%s generations"
-msgstr[0] "samme generasjon"
-msgstr[1] "samme generasjon"
-
-#: resources/views/partials/summary.phtml:239
-#, php-format
-msgid "Living members: %1$s (%2$s); deceased members: %3$s (%4$s)."
-msgstr ""
-
-#: resources/views/partials/summary.phtml:250
-#, php-format
-msgid "Gender distribution: %1$s male (%2$s), %3$s female (%4$s), %5$s other or unknown (%6$s)."
-msgstr ""
-
-#: resources/views/partials/summary.phtml:259
-#, php-format
-msgid "Gender distribution: %1$s male (%2$s), %3$s female (%4$s)."
-msgstr ""
-
-#: resources/views/partials/summary.phtml:270
-#, php-format
-msgid "Average generation length: %s years."
-msgstr ""
-
-#: resources/views/partials/summary.phtml:273
-#, php-format
-msgid "Average lifespan: %s years."
-msgstr ""
-
-#: resources/views/partials/summary.phtml:276
-#, php-format
-msgid "Oldest person: %s."
-msgstr ""
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: resources/views/partials/summary.phtml:279
-#, fuzzy, php-format
-#| msgid "not a male person"
-msgid "Oldest male person: %s."
-msgstr "ingen person av hankjønn"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: resources/views/partials/summary.phtml:282
-#, fuzzy, php-format
-#| msgid "not a female person"
-msgid "Oldest female person: %s."
-msgstr "ingen person av hunkjønn"
-
-#: resources/views/partials/summary.phtml:289
-#, php-format
-msgid "%s has no %s recorded."
-msgstr "%s har ingen registrerte %s."
-
-#: resources/views/partials/summary.phtml:293
-#, php-format
-msgid "%s has no %s, and no %s recorded."
-msgstr "%s har ingen registrerte %s og ingen %s."
-
-#: resources/views/partials/summary.phtml:299
+#: resources/views/partials/summary.phtml:28
 #, fuzzy, php-format
 #| msgid "Summary for the shown extended family"
 msgid "Summary for the extended family of %s"
 msgstr "Sammendrag for den viste storfamilien"
 
-#: resources/views/partials/summary.phtml:301
+#: resources/views/partials/summary.phtml:30
 msgid "Summary table for direct line"
 msgstr ""
 
-#: resources/views/partials/summary.phtml:306
+#: resources/views/partials/summary.phtml:35
 #, fuzzy
 #| msgid "generation %s"
 msgid "Generation"
 msgstr "generasjon"
 
-#: resources/views/partials/summary.phtml:329
+#: resources/views/partials/summary.phtml:58
 msgid "Degree shells"
 msgstr ""
 
-#: resources/views/partials/summary.phtml:334
-#: resources/views/settings.phtml:109 resources/views/settings.phtml:110
+#: resources/views/partials/summary.phtml:63 resources/views/settings.phtml:109
+#: resources/views/settings.phtml:110
 msgid "Degree"
 msgstr ""
 
-#: resources/views/partials/summary.phtml:335
+#: resources/views/partials/summary.phtml:64
 msgid "Number of persons"
 msgstr ""
 
-#: resources/views/partials/summary.phtml:336
+#: resources/views/partials/summary.phtml:65
 msgid "List of linked persons"
 msgstr ""
 
-#: resources/views/partials/summary.phtml:355
+#: resources/views/partials/summary.phtml:84
 msgid "Family role loops"
 msgstr ""
 
-#: resources/views/partials/summary.phtml:360
+#: resources/views/partials/summary.phtml:89
 msgid "family role loop"
 msgstr ""
 
@@ -1089,6 +872,66 @@ msgstr ""
 msgid "child of"
 msgstr ""
 
+#: src/ExtendedFamilyTabModule.php:645
+#: src/Presentation/LineageTablePresenter.php:56
+msgid "Relation"
+msgstr ""
+
+#: src/ExtendedFamilyTabModule.php:646
+#: src/Presentation/LineageTablePresenter.php:60
+msgid "Total profiles"
+msgstr ""
+
+#: src/ExtendedFamilyTabModule.php:647
+#: src/Presentation/LineageTablePresenter.php:64
+msgid "Living / deceased"
+msgstr ""
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/ExtendedFamilyTabModule.php:648
+#: src/Presentation/LineageTablePresenter.php:68
+#, fuzzy
+#| msgid "Biological parents"
+msgid "Biological"
+msgstr "Biologiske foreldre"
+
+#: src/ExtendedFamilyTabModule.php:649
+#: src/Presentation/LineageTablePresenter.php:72
+msgid "Earliest / latest birth year"
+msgstr ""
+
+#: src/ExtendedFamilyTabModule.php:650
+#: src/Presentation/LineageTablePresenter.php:78
+msgid "Average birth year"
+msgstr ""
+
+#: src/ExtendedFamilyTabModule.php:651
+#: src/Presentation/LineageTablePresenter.php:83
+msgid "Average marriage age"
+msgstr ""
+
+#: src/ExtendedFamilyTabModule.php:652
+#: src/Presentation/LineageTablePresenter.php:88
+#, fuzzy
+#| msgid "generation %s"
+msgid "Generation length"
+msgstr "generasjonslengde"
+
+#: src/ExtendedFamilyTabModule.php:653
+#: src/Presentation/LineageTablePresenter.php:93
+msgid "Average lifespan"
+msgstr ""
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/ExtendedFamilyTabModule.php:654
+#: src/Presentation/LineageTablePresenter.php:98
+#, fuzzy
+#| msgid "Grandchildren"
+msgid "Average children"
+msgstr "Barnebarn"
+
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
 #: src/ExtendedFamilyTabModule.php:996
@@ -1293,6 +1136,20 @@ msgstr "Halvsøsken"
 msgid "Sibling"
 msgstr ""
 
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:1124
+#: src/Presentation/SummaryValueFormatter.php:43
+msgid "Great-grandparents"
+msgstr "Oldeforeldre"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:1125
+#: src/Presentation/SummaryValueFormatter.php:42
+msgid "Grandparents"
+msgstr "Besteforeldre"
+
 #: src/Factory/Objects/ExtendedFamilySupport.php:1126
 msgid "Grandaunts and Granduncles"
 msgstr ""
@@ -1304,6 +1161,11 @@ msgstr "Onkler og tanter"
 #: src/Factory/Objects/ExtendedFamilySupport.php:1128
 msgid "Uncles and Aunts by marriage"
 msgstr "Inngifte onkler og tanter"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:1129
+#: src/Presentation/SummaryValueFormatter.php:41
+msgid "Parents"
+msgstr "Foreldre"
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1130
 msgid "Ex-partners of parents"
@@ -1365,11 +1227,29 @@ msgstr "Nevøer og nieser"
 msgid "Grandnephews and Grandnieces"
 msgstr ""
 
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:1142
+#: src/Presentation/SummaryValueFormatter.php:44
+msgid "Children"
+msgstr "Barn"
+
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
 #: src/Factory/Objects/ExtendedFamilySupport.php:1143
 msgid "Children-in-law"
 msgstr "Svigerbarn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Factory/Objects/ExtendedFamilySupport.php:1144
+#: src/Presentation/SummaryValueFormatter.php:45
+msgid "Grandchildren"
+msgstr "Barnebarn"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:1145
+#: src/Presentation/SummaryValueFormatter.php:46
+msgid "Great-grandchildren"
+msgstr "Great-grandchildren"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
@@ -4262,6 +4142,126 @@ msgid "%d great-grandchild-in-law of diverse or unknown sex recorded (%d in tota
 msgid_plural "%d great-grandchildren-in-law of diverse or unknown sex recorded (%d in total)."
 msgstr[0] "%d svigerbarnebarn av ukjent kjønn (til sammen %d)."
 msgstr[1] "%d svigerbarnebarn av ukjent kjønn (til sammen %d)."
+
+#: src/Presentation/SummaryTextPresenter.php:28
+#, php-format
+msgid "One family role loop was detected in the extended family."
+msgid_plural "%s family role loops were detected in the extended family."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Presentation/SummaryTextPresenter.php:39
+#, php-format
+msgid "The selected direct line covers a span of %s."
+msgstr ""
+
+#: src/Presentation/SummaryTextPresenter.php:40
+#, fuzzy, php-format
+#| msgid "same generation"
+msgid "%s generation"
+msgid_plural "%s generations"
+msgstr[0] "samme generasjon"
+msgstr[1] "samme generasjon"
+
+#: src/Presentation/SummaryTextPresenter.php:60
+#, php-format
+msgid "The extended family has only %1$s as a member."
+msgid_plural "The extended family of %1$s has %2$d members (including %3$s)."
+msgstr[0] "%1$s er det eneste medlemmet av storfamilien."
+msgstr[1] "Storfamilien til %1$s har %2$d medlemmer (medregnet %3$s)."
+
+#: src/Presentation/SummaryTextPresenter.php:74
+msgid "Some of them are member in more than one part of the extended family."
+msgstr ""
+
+#: src/Presentation/SummaryTextPresenter.php:84
+#, php-format
+msgid "Ancestor implex: %s."
+msgstr ""
+
+#: src/Presentation/SummaryTextPresenter.php:88
+#, php-format
+msgid "Descendant implex: %s."
+msgstr ""
+
+#: src/Presentation/SummaryTextPresenter.php:93
+msgid "No ancestor or descendant implex was detected in the selected direct-line generations."
+msgstr ""
+
+#: src/Presentation/SummaryTextPresenter.php:110
+#, php-format
+msgid "Living members: %1$s (%2$s); deceased members: %3$s (%4$s)."
+msgstr ""
+
+#: src/Presentation/SummaryTextPresenter.php:128
+#, php-format
+msgid "Gender distribution: %1$s male (%2$s), %3$s female (%4$s), %5$s other or unknown (%6$s)."
+msgstr ""
+
+#: src/Presentation/SummaryTextPresenter.php:137
+#, php-format
+msgid "Gender distribution: %1$s male (%2$s), %3$s female (%4$s)."
+msgstr ""
+
+#: src/Presentation/SummaryTextPresenter.php:153
+#, php-format
+msgid "Average generation length: %s years."
+msgstr ""
+
+#: src/Presentation/SummaryTextPresenter.php:157
+#, php-format
+msgid "Average lifespan: %s years."
+msgstr ""
+
+#: src/Presentation/SummaryTextPresenter.php:163
+#, php-format
+msgid "Oldest person: %s."
+msgstr ""
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Presentation/SummaryTextPresenter.php:167
+#, fuzzy, php-format
+#| msgid "not a male person"
+msgid "Oldest male person: %s."
+msgstr "ingen person av hankjønn"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Presentation/SummaryTextPresenter.php:171
+#, fuzzy, php-format
+#| msgid "not a female person"
+msgid "Oldest female person: %s."
+msgstr "ingen person av hunkjønn"
+
+#: src/Presentation/SummaryTextPresenter.php:189
+#, php-format
+msgid "%s has no %s recorded."
+msgstr "%s har ingen registrerte %s."
+
+#: src/Presentation/SummaryTextPresenter.php:194
+#, php-format
+msgid "%s has no %s, and no %s recorded."
+msgstr "%s har ingen registrerte %s og ingen %s."
+
+#: src/Presentation/SummaryValueFormatter.php:40
+msgid "Self"
+msgstr ""
+
+#: src/Presentation/SummaryValueFormatter.php:69
+#, php-format
+msgid "%1$s, %2$s years old"
+msgstr ""
+
+#: src/Presentation/SummaryValueFormatter.php:95
+#, php-format
+msgid "%1$s (%2$s positions)"
+msgstr ""
+
+#: src/Presentation/SummaryValueFormatter.php:102
+#, php-format
+msgid "%s more"
+msgstr ""
 
 #: src/Relationships/RelationshipStatus.php:27
 msgctxt "Family relationship status"

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Extended Family\n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-03 19:05+0100\n"
+"POT-Creation-Date: 2026-12-03 19:57+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Josef Prause <josef.prause@gmail.com>\n"
 "Language-Team: Josef Prause (josef.prause@gmail.com)\n"
@@ -274,7 +274,7 @@ msgid "Partner of sibling-in-law %s"
 msgstr ""
 
 #: resources/views/partials/family-part-renderers/partner-chains.phtml:19
-#: resources/views/partials/summary.phtml:195
+#: src/Presentation/SummaryTextPresenter.php:68
 msgid "(additional members of the partner chains are not counted)"
 msgstr "(další členové řetězců partnerů nejsou započítáni)"
 
@@ -346,237 +346,41 @@ msgstr ""
 msgid "Last residence"
 msgstr ""
 
-#: resources/views/partials/summary.phtml:44
-msgid "Self"
-msgstr "Já"
-
-#: resources/views/partials/summary.phtml:45
-#: src/Factory/Objects/ExtendedFamilySupport.php:1129
-msgid "Parents"
-msgstr "Rodiče"
-
-#: resources/views/partials/summary.phtml:46
-#: src/Factory/Objects/ExtendedFamilySupport.php:1125
-msgid "Grandparents"
-msgstr "Prarodiče"
-
-#: resources/views/partials/summary.phtml:47
-#: src/Factory/Objects/ExtendedFamilySupport.php:1124
-msgid "Great-grandparents"
-msgstr "Praprarodiče"
-
-#: resources/views/partials/summary.phtml:48
-#: src/Factory/Objects/ExtendedFamilySupport.php:1142
-msgid "Children"
-msgstr "Děti"
-
-#: resources/views/partials/summary.phtml:49
-#: src/Factory/Objects/ExtendedFamilySupport.php:1144
-msgid "Grandchildren"
-msgstr "Vnoučata"
-
-#: resources/views/partials/summary.phtml:50
-#: src/Factory/Objects/ExtendedFamilySupport.php:1145
-msgid "Great-grandchildren"
-msgstr "Pravnoučata"
-
-#: resources/views/partials/summary.phtml:67
-#, php-format
-msgid "%1$s, %2$s years old"
-msgstr "%1$s, %2$s let"
-
-#: resources/views/partials/summary.phtml:89
-#, php-format
-msgid "%1$s (%2$s positions)"
-msgstr "%1$s (%2$s pozic)"
-
-#: resources/views/partials/summary.phtml:96
-#, php-format
-msgid "%s more"
-msgstr "ještě %s"
-
-#: resources/views/partials/summary.phtml:130
-#: src/ExtendedFamilyTabModule.php:645
-msgid "Relation"
-msgstr "Vztah"
-
-#: resources/views/partials/summary.phtml:134
-#: src/ExtendedFamilyTabModule.php:646
-msgid "Total profiles"
-msgstr "Celkem profilů"
-
-#: resources/views/partials/summary.phtml:138
-#: src/ExtendedFamilyTabModule.php:647
-msgid "Living / deceased"
-msgstr "Žijící / zemřelý"
-
-#: resources/views/partials/summary.phtml:142
-#: src/ExtendedFamilyTabModule.php:648
-msgid "Biological"
-msgstr "Biologický/á"
-
-#: resources/views/partials/summary.phtml:146
-#: src/ExtendedFamilyTabModule.php:649
-msgid "Earliest / latest birth year"
-msgstr "Nejstarší / nejnovější rok narození"
-
-#: resources/views/partials/summary.phtml:150
-#: src/ExtendedFamilyTabModule.php:650
-msgid "Average birth year"
-msgstr "Průměrný rok narození"
-
-#: resources/views/partials/summary.phtml:154
-#: src/ExtendedFamilyTabModule.php:651
-msgid "Average marriage age"
-msgstr "Průměrný věk při sňatku"
-
-#: resources/views/partials/summary.phtml:158
-#: src/ExtendedFamilyTabModule.php:652
-msgid "Generation length"
-msgstr "Délka generace"
-
-#: resources/views/partials/summary.phtml:162
-#: src/ExtendedFamilyTabModule.php:653
-msgid "Average lifespan"
-msgstr "Průměrná délka života"
-
-#: resources/views/partials/summary.phtml:166
-#: src/ExtendedFamilyTabModule.php:654
-msgid "Average children"
-msgstr "Průměrný počet dětí"
-
-#: resources/views/partials/summary.phtml:187
-#, php-format
-msgid "The extended family has only %1$s as a member."
-msgid_plural "The extended family of %1$s has %2$d members (including %3$s)."
-msgstr[0] "Širší rodina má jako jednoho člena pouze %1$s."
-msgstr[1] "Širší rodina osoby %1$s má %2$d členy (včetně %3$s)."
-msgstr[2] "Širší rodina osoby %1$s má %2$d členů (včetně %3$s)."
-
-#: resources/views/partials/summary.phtml:200
-msgid "Some of them are member in more than one part of the extended family."
-msgstr "Někteří z nich jsou členy více než jedné části širší rodiny."
-
-#: resources/views/partials/summary.phtml:205
-#, php-format
-msgid "One family role loop was detected in the extended family."
-msgid_plural "%s family role loops were detected in the extended family."
-msgstr[0] "V širší rodině byl zjištěn jeden cyklus rodinných rolí."
-msgstr[1] "V širší rodině byly zjištěny %s cykly rodinných rolí."
-msgstr[2] "V širší rodině bylo zjištěno %s cyklů rodinných rolí."
-
-#: resources/views/partials/summary.phtml:215
-#, php-format
-msgid "Ancestor implex: %s."
-msgstr "Implex předků: %s."
-
-#: resources/views/partials/summary.phtml:218
-#, php-format
-msgid "Descendant implex: %s."
-msgstr "Implex potomků: %s."
-
-#: resources/views/partials/summary.phtml:221
-msgid "No ancestor or descendant implex was detected in the selected direct-line generations."
-msgstr "Ve vybraných generacích přímé linie nebyl zjištěn žádný implex předků ani potomků."
-
-#: resources/views/partials/summary.phtml:227
-#, php-format
-msgid "The selected direct line covers a span of %s."
-msgstr ""
-
-#: resources/views/partials/summary.phtml:228
-#, php-format
-msgid "%s generation"
-msgid_plural "%s generations"
-msgstr[0] "%s generace"
-msgstr[1] "%s generace"
-msgstr[2] "%s generací"
-
-#: resources/views/partials/summary.phtml:239
-#, php-format
-msgid "Living members: %1$s (%2$s); deceased members: %3$s (%4$s)."
-msgstr "Žijící členové: %1$s (%2$s); zemřelí členové: %3$s (%4$s)."
-
-#: resources/views/partials/summary.phtml:250
-#, php-format
-msgid "Gender distribution: %1$s male (%2$s), %3$s female (%4$s), %5$s other or unknown (%6$s)."
-msgstr "Rozdělení podle pohlaví: %1$s mužů (%2$s), %3$s žen (%4$s), %5$s jiné nebo neznámé (%6$s)."
-
-#: resources/views/partials/summary.phtml:259
-#, php-format
-msgid "Gender distribution: %1$s male (%2$s), %3$s female (%4$s)."
-msgstr "Rozdělení podle pohlaví: %1$s mužů (%2$s), %3$s žen (%4$s)."
-
-#: resources/views/partials/summary.phtml:270
-#, php-format
-msgid "Average generation length: %s years."
-msgstr "Průměrná délka generace: %s let."
-
-#: resources/views/partials/summary.phtml:273
-#, php-format
-msgid "Average lifespan: %s years."
-msgstr "Průměrná délka života: %s let."
-
-#: resources/views/partials/summary.phtml:276
-#, php-format
-msgid "Oldest person: %s."
-msgstr "Nejstarší osoba: %s."
-
-#: resources/views/partials/summary.phtml:279
-#, php-format
-msgid "Oldest male person: %s."
-msgstr "Nejstarší mužská osoba: %s."
-
-#: resources/views/partials/summary.phtml:282
-#, php-format
-msgid "Oldest female person: %s."
-msgstr "Nejstarší ženská osoba: %s."
-
-#: resources/views/partials/summary.phtml:289
-#, php-format
-msgid "%s has no %s recorded."
-msgstr "%s nemá zaznamenány žádné %s."
-
-#: resources/views/partials/summary.phtml:293
-#, php-format
-msgid "%s has no %s, and no %s recorded."
-msgstr "%s nemá zaznamenány žádné %s ani %s."
-
-#: resources/views/partials/summary.phtml:299
+#: resources/views/partials/summary.phtml:28
 #, php-format
 msgid "Summary for the extended family of %s"
 msgstr "Souhrn širší rodiny osoby %s"
 
-#: resources/views/partials/summary.phtml:301
+#: resources/views/partials/summary.phtml:30
 msgid "Summary table for direct line"
 msgstr "Souhrnná tabulka přímé linie"
 
-#: resources/views/partials/summary.phtml:306
+#: resources/views/partials/summary.phtml:35
 msgid "Generation"
 msgstr "Generace"
 
-#: resources/views/partials/summary.phtml:329
+#: resources/views/partials/summary.phtml:58
 msgid "Degree shells"
 msgstr "Skupiny stupňů příbuzenství"
 
-#: resources/views/partials/summary.phtml:334
-#: resources/views/settings.phtml:109 resources/views/settings.phtml:110
+#: resources/views/partials/summary.phtml:63 resources/views/settings.phtml:109
+#: resources/views/settings.phtml:110
 msgid "Degree"
 msgstr "Stupeň"
 
-#: resources/views/partials/summary.phtml:335
+#: resources/views/partials/summary.phtml:64
 msgid "Number of persons"
 msgstr "Počet osob"
 
-#: resources/views/partials/summary.phtml:336
+#: resources/views/partials/summary.phtml:65
 msgid "List of linked persons"
 msgstr "Seznam spřízněných osob"
 
-#: resources/views/partials/summary.phtml:355
+#: resources/views/partials/summary.phtml:84
 msgid "Family role loops"
 msgstr "Cykly rodinných rolí"
 
-#: resources/views/partials/summary.phtml:360
+#: resources/views/partials/summary.phtml:89
 msgid "family role loop"
 msgstr "cyklus rodinných rolí"
 
@@ -1037,6 +841,56 @@ msgstr "rodič osoby"
 msgid "child of"
 msgstr "dítě osoby"
 
+#: src/ExtendedFamilyTabModule.php:645
+#: src/Presentation/LineageTablePresenter.php:56
+msgid "Relation"
+msgstr "Vztah"
+
+#: src/ExtendedFamilyTabModule.php:646
+#: src/Presentation/LineageTablePresenter.php:60
+msgid "Total profiles"
+msgstr "Celkem profilů"
+
+#: src/ExtendedFamilyTabModule.php:647
+#: src/Presentation/LineageTablePresenter.php:64
+msgid "Living / deceased"
+msgstr "Žijící / zemřelý"
+
+#: src/ExtendedFamilyTabModule.php:648
+#: src/Presentation/LineageTablePresenter.php:68
+msgid "Biological"
+msgstr "Biologický/á"
+
+#: src/ExtendedFamilyTabModule.php:649
+#: src/Presentation/LineageTablePresenter.php:72
+msgid "Earliest / latest birth year"
+msgstr "Nejstarší / nejnovější rok narození"
+
+#: src/ExtendedFamilyTabModule.php:650
+#: src/Presentation/LineageTablePresenter.php:78
+msgid "Average birth year"
+msgstr "Průměrný rok narození"
+
+#: src/ExtendedFamilyTabModule.php:651
+#: src/Presentation/LineageTablePresenter.php:83
+msgid "Average marriage age"
+msgstr "Průměrný věk při sňatku"
+
+#: src/ExtendedFamilyTabModule.php:652
+#: src/Presentation/LineageTablePresenter.php:88
+msgid "Generation length"
+msgstr "Délka generace"
+
+#: src/ExtendedFamilyTabModule.php:653
+#: src/Presentation/LineageTablePresenter.php:93
+msgid "Average lifespan"
+msgstr "Průměrná délka života"
+
+#: src/ExtendedFamilyTabModule.php:654
+#: src/Presentation/LineageTablePresenter.php:98
+msgid "Average children"
+msgstr "Průměrný počet dětí"
+
 #: src/ExtendedFamilyTabModule.php:996
 msgid "A tab showing the extended family of an individual."
 msgstr "Záložka zobrazující širší rodinu osoby."
@@ -1212,6 +1066,16 @@ msgstr "Nevlastní sourozenec"
 msgid "Sibling"
 msgstr ""
 
+#: src/Factory/Objects/ExtendedFamilySupport.php:1124
+#: src/Presentation/SummaryValueFormatter.php:43
+msgid "Great-grandparents"
+msgstr "Praprarodiče"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:1125
+#: src/Presentation/SummaryValueFormatter.php:42
+msgid "Grandparents"
+msgstr "Prarodiče"
+
 #: src/Factory/Objects/ExtendedFamilySupport.php:1126
 msgid "Grandaunts and Granduncles"
 msgstr "Pratety a prastrýcové"
@@ -1223,6 +1087,11 @@ msgstr "Strýcové a tety"
 #: src/Factory/Objects/ExtendedFamilySupport.php:1128
 msgid "Uncles and Aunts by marriage"
 msgstr "Strýcové a tety přiženěním/přivdáním"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:1129
+#: src/Presentation/SummaryValueFormatter.php:41
+msgid "Parents"
+msgstr "Rodiče"
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1130
 msgid "Ex-partners of parents"
@@ -1272,9 +1141,24 @@ msgstr "Synovci a neteře"
 msgid "Grandnephews and Grandnieces"
 msgstr "Prasynovci a praneteře"
 
+#: src/Factory/Objects/ExtendedFamilySupport.php:1142
+#: src/Presentation/SummaryValueFormatter.php:44
+msgid "Children"
+msgstr "Děti"
+
 #: src/Factory/Objects/ExtendedFamilySupport.php:1143
 msgid "Children-in-law"
 msgstr "Zeťové a snachy"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:1144
+#: src/Presentation/SummaryValueFormatter.php:45
+msgid "Grandchildren"
+msgstr "Vnoučata"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:1145
+#: src/Presentation/SummaryValueFormatter.php:46
+msgid "Great-grandchildren"
+msgstr "Pravnoučata"
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1146
 msgid "Grandchildren-in-law"
@@ -3965,6 +3849,122 @@ msgid_plural "%d great-grandchildren-in-law of diverse or unknown sex recorded (
 msgstr[0] "%d partnera pravnoučete neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[1] "%d partnery pravnoučat neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[2] "%d partnerů pravnoučat neurčeného nebo neznámého pohlaví (celkem %d)."
+
+#: src/Presentation/SummaryTextPresenter.php:28
+#, php-format
+msgid "One family role loop was detected in the extended family."
+msgid_plural "%s family role loops were detected in the extended family."
+msgstr[0] "V širší rodině byl zjištěn jeden cyklus rodinných rolí."
+msgstr[1] "V širší rodině byly zjištěny %s cykly rodinných rolí."
+msgstr[2] "V širší rodině bylo zjištěno %s cyklů rodinných rolí."
+
+#: src/Presentation/SummaryTextPresenter.php:39
+#, php-format
+msgid "The selected direct line covers a span of %s."
+msgstr ""
+
+#: src/Presentation/SummaryTextPresenter.php:40
+#, php-format
+msgid "%s generation"
+msgid_plural "%s generations"
+msgstr[0] "%s generace"
+msgstr[1] "%s generace"
+msgstr[2] "%s generací"
+
+#: src/Presentation/SummaryTextPresenter.php:60
+#, php-format
+msgid "The extended family has only %1$s as a member."
+msgid_plural "The extended family of %1$s has %2$d members (including %3$s)."
+msgstr[0] "Širší rodina má jako jednoho člena pouze %1$s."
+msgstr[1] "Širší rodina osoby %1$s má %2$d členy (včetně %3$s)."
+msgstr[2] "Širší rodina osoby %1$s má %2$d členů (včetně %3$s)."
+
+#: src/Presentation/SummaryTextPresenter.php:74
+msgid "Some of them are member in more than one part of the extended family."
+msgstr "Někteří z nich jsou členy více než jedné části širší rodiny."
+
+#: src/Presentation/SummaryTextPresenter.php:84
+#, php-format
+msgid "Ancestor implex: %s."
+msgstr "Implex předků: %s."
+
+#: src/Presentation/SummaryTextPresenter.php:88
+#, php-format
+msgid "Descendant implex: %s."
+msgstr "Implex potomků: %s."
+
+#: src/Presentation/SummaryTextPresenter.php:93
+msgid "No ancestor or descendant implex was detected in the selected direct-line generations."
+msgstr "Ve vybraných generacích přímé linie nebyl zjištěn žádný implex předků ani potomků."
+
+#: src/Presentation/SummaryTextPresenter.php:110
+#, php-format
+msgid "Living members: %1$s (%2$s); deceased members: %3$s (%4$s)."
+msgstr "Žijící členové: %1$s (%2$s); zemřelí členové: %3$s (%4$s)."
+
+#: src/Presentation/SummaryTextPresenter.php:128
+#, php-format
+msgid "Gender distribution: %1$s male (%2$s), %3$s female (%4$s), %5$s other or unknown (%6$s)."
+msgstr "Rozdělení podle pohlaví: %1$s mužů (%2$s), %3$s žen (%4$s), %5$s jiné nebo neznámé (%6$s)."
+
+#: src/Presentation/SummaryTextPresenter.php:137
+#, php-format
+msgid "Gender distribution: %1$s male (%2$s), %3$s female (%4$s)."
+msgstr "Rozdělení podle pohlaví: %1$s mužů (%2$s), %3$s žen (%4$s)."
+
+#: src/Presentation/SummaryTextPresenter.php:153
+#, php-format
+msgid "Average generation length: %s years."
+msgstr "Průměrná délka generace: %s let."
+
+#: src/Presentation/SummaryTextPresenter.php:157
+#, php-format
+msgid "Average lifespan: %s years."
+msgstr "Průměrná délka života: %s let."
+
+#: src/Presentation/SummaryTextPresenter.php:163
+#, php-format
+msgid "Oldest person: %s."
+msgstr "Nejstarší osoba: %s."
+
+#: src/Presentation/SummaryTextPresenter.php:167
+#, php-format
+msgid "Oldest male person: %s."
+msgstr "Nejstarší mužská osoba: %s."
+
+#: src/Presentation/SummaryTextPresenter.php:171
+#, php-format
+msgid "Oldest female person: %s."
+msgstr "Nejstarší ženská osoba: %s."
+
+#: src/Presentation/SummaryTextPresenter.php:189
+#, php-format
+msgid "%s has no %s recorded."
+msgstr "%s nemá zaznamenány žádné %s."
+
+#: src/Presentation/SummaryTextPresenter.php:194
+#, php-format
+msgid "%s has no %s, and no %s recorded."
+msgstr "%s nemá zaznamenány žádné %s ani %s."
+
+#: src/Presentation/SummaryValueFormatter.php:40
+msgid "Self"
+msgstr "Já"
+
+#: src/Presentation/SummaryValueFormatter.php:69
+#, php-format
+msgid "%1$s, %2$s years old"
+msgstr "%1$s, %2$s let"
+
+#: src/Presentation/SummaryValueFormatter.php:95
+#, php-format
+msgid "%1$s (%2$s positions)"
+msgstr "%1$s (%2$s pozic)"
+
+#: src/Presentation/SummaryValueFormatter.php:102
+#, php-format
+msgid "%s more"
+msgstr "ještě %s"
 
 #: src/Relationships/RelationshipStatus.php:27
 msgctxt "Family relationship status"

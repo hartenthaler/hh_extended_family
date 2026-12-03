@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-03 19:05+0100\n"
+"POT-Creation-Date: 2026-12-03 19:57+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: TheDutchJewel <thedutchjewel@gmail.com>\n"
 "Language-Team: \n"
@@ -273,7 +273,7 @@ msgid "Partner of sibling-in-law %s"
 msgstr ""
 
 #: resources/views/partials/family-part-renderers/partner-chains.phtml:19
-#: resources/views/partials/summary.phtml:195
+#: src/Presentation/SummaryTextPresenter.php:68
 msgid "(additional members of the partner chains are not counted)"
 msgstr "(extra leden van de partnerketens worden niet meegeteld)"
 
@@ -345,234 +345,41 @@ msgstr "Laatste beroep"
 msgid "Last residence"
 msgstr "Laatste woonplaats"
 
-#: resources/views/partials/summary.phtml:44
-msgid "Self"
-msgstr "Zelf"
-
-#: resources/views/partials/summary.phtml:45
-#: src/Factory/Objects/ExtendedFamilySupport.php:1129
-msgid "Parents"
-msgstr "Ouders"
-
-#: resources/views/partials/summary.phtml:46
-#: src/Factory/Objects/ExtendedFamilySupport.php:1125
-msgid "Grandparents"
-msgstr "Grootouders"
-
-#: resources/views/partials/summary.phtml:47
-#: src/Factory/Objects/ExtendedFamilySupport.php:1124
-msgid "Great-grandparents"
-msgstr "Overgrootouders"
-
-#: resources/views/partials/summary.phtml:48
-#: src/Factory/Objects/ExtendedFamilySupport.php:1142
-msgid "Children"
-msgstr "Kinderen"
-
-#: resources/views/partials/summary.phtml:49
-#: src/Factory/Objects/ExtendedFamilySupport.php:1144
-msgid "Grandchildren"
-msgstr "Kleinkinderen"
-
-#: resources/views/partials/summary.phtml:50
-#: src/Factory/Objects/ExtendedFamilySupport.php:1145
-msgid "Great-grandchildren"
-msgstr "Achterkleinkinderen"
-
-#: resources/views/partials/summary.phtml:67
-#, php-format
-msgid "%1$s, %2$s years old"
-msgstr "%1$s, %2$s jaar oud"
-
-#: resources/views/partials/summary.phtml:89
-#, php-format
-msgid "%1$s (%2$s positions)"
-msgstr "%1$s (%2$s posities)"
-
-#: resources/views/partials/summary.phtml:96
-#, php-format
-msgid "%s more"
-msgstr "%s meer"
-
-#: resources/views/partials/summary.phtml:130
-#: src/ExtendedFamilyTabModule.php:645
-msgid "Relation"
-msgstr "Relatie"
-
-#: resources/views/partials/summary.phtml:134
-#: src/ExtendedFamilyTabModule.php:646
-msgid "Total profiles"
-msgstr "Aantal personen"
-
-#: resources/views/partials/summary.phtml:138
-#: src/ExtendedFamilyTabModule.php:647
-msgid "Living / deceased"
-msgstr "Levend / overleden"
-
-#: resources/views/partials/summary.phtml:142
-#: src/ExtendedFamilyTabModule.php:648
-msgid "Biological"
-msgstr "Biologisch"
-
-#: resources/views/partials/summary.phtml:146
-#: src/ExtendedFamilyTabModule.php:649
-msgid "Earliest / latest birth year"
-msgstr "Vroegste / laatste geboortejaar"
-
-#: resources/views/partials/summary.phtml:150
-#: src/ExtendedFamilyTabModule.php:650
-msgid "Average birth year"
-msgstr "Gemiddeld geboortejaar"
-
-#: resources/views/partials/summary.phtml:154
-#: src/ExtendedFamilyTabModule.php:651
-msgid "Average marriage age"
-msgstr "Gemiddelde huwelijksleeftijd"
-
-#: resources/views/partials/summary.phtml:158
-#: src/ExtendedFamilyTabModule.php:652
-msgid "Generation length"
-msgstr "Generatieduur"
-
-#: resources/views/partials/summary.phtml:162
-#: src/ExtendedFamilyTabModule.php:653
-msgid "Average lifespan"
-msgstr "Gemiddelde levensduur"
-
-#: resources/views/partials/summary.phtml:166
-#: src/ExtendedFamilyTabModule.php:654
-msgid "Average children"
-msgstr "Gemiddeld aantal kinderen"
-
-#: resources/views/partials/summary.phtml:187
-#, php-format
-msgid "The extended family has only %1$s as a member."
-msgid_plural "The extended family of %1$s has %2$d members (including %3$s)."
-msgstr[0] "De uitgebreide familie heeft alleen %1$s als lid."
-msgstr[1] "De uitgebreide familie van %1$s heeft %2$d leden (inclusief %3$s)."
-
-#: resources/views/partials/summary.phtml:200
-msgid "Some of them are member in more than one part of the extended family."
-msgstr "Sommigen van hen zijn lid van meer dan één deel van de uitgebreide familie."
-
-#: resources/views/partials/summary.phtml:205
-#, php-format
-msgid "One family role loop was detected in the extended family."
-msgid_plural "%s family role loops were detected in the extended family."
-msgstr[0] "Er is één familierol-lus gedetecteerd in de uitgebreide familie."
-msgstr[1] "Er zijn %s familierol-lussen gedetecteerd in de uitgebreide familie."
-
-#: resources/views/partials/summary.phtml:215
-#, php-format
-msgid "Ancestor implex: %s."
-msgstr "Voorouder-implex: %s."
-
-#: resources/views/partials/summary.phtml:218
-#, php-format
-msgid "Descendant implex: %s."
-msgstr "Nakomeling-implex: %s."
-
-#: resources/views/partials/summary.phtml:221
-msgid "No ancestor or descendant implex was detected in the selected direct-line generations."
-msgstr "Geen voorouder- of nakomeling-implexen aangetroffen in de geselecteerde generaties in directe lijn."
-
-#: resources/views/partials/summary.phtml:227
-#, php-format
-msgid "The selected direct line covers a span of %s."
-msgstr "De geselecteerde directe lijn beslaat een bereik van %s."
-
-#: resources/views/partials/summary.phtml:228
-#, php-format
-msgid "%s generation"
-msgid_plural "%s generations"
-msgstr[0] "%s generatie"
-msgstr[1] "%s generaties"
-
-#: resources/views/partials/summary.phtml:239
-#, php-format
-msgid "Living members: %1$s (%2$s); deceased members: %3$s (%4$s)."
-msgstr "Levende leden: %1$s (%2$s); overleden leden: %3$s (%4$s)."
-
-#: resources/views/partials/summary.phtml:250
-#, php-format
-msgid "Gender distribution: %1$s male (%2$s), %3$s female (%4$s), %5$s other or unknown (%6$s)."
-msgstr "Geslachtsverdeling: %1$s mannen (%2$s), %3$s vrouwen (%4$s), %5$s overig of onbekend (%6$s)."
-
-#: resources/views/partials/summary.phtml:259
-#, php-format
-msgid "Gender distribution: %1$s male (%2$s), %3$s female (%4$s)."
-msgstr "Geslachtsverdeling: %1$s mannen (%2$s), %3$s vrouwen (%4$s)."
-
-#: resources/views/partials/summary.phtml:270
-#, php-format
-msgid "Average generation length: %s years."
-msgstr "Gemiddelde generatieduur: %s jaar."
-
-#: resources/views/partials/summary.phtml:273
-#, php-format
-msgid "Average lifespan: %s years."
-msgstr "Gemiddelde levensduur: %s jaar."
-
-#: resources/views/partials/summary.phtml:276
-#, php-format
-msgid "Oldest person: %s."
-msgstr "Oudste persoon: %s."
-
-#: resources/views/partials/summary.phtml:279
-#, php-format
-msgid "Oldest male person: %s."
-msgstr "Oudste man: %s."
-
-#: resources/views/partials/summary.phtml:282
-#, php-format
-msgid "Oldest female person: %s."
-msgstr "Oudste vrouw: %s."
-
-#: resources/views/partials/summary.phtml:289
-#, php-format
-msgid "%s has no %s recorded."
-msgstr "Voor %s zijn geen %s geregistreerd."
-
-#: resources/views/partials/summary.phtml:293
-#, php-format
-msgid "%s has no %s, and no %s recorded."
-msgstr "Voor %s zijn geen %s en geen %s geregistreerd."
-
-#: resources/views/partials/summary.phtml:299
+#: resources/views/partials/summary.phtml:28
 #, php-format
 msgid "Summary for the extended family of %s"
 msgstr "Samenvatting voor de getoonde uitgebreide familie van %s"
 
-#: resources/views/partials/summary.phtml:301
+#: resources/views/partials/summary.phtml:30
 msgid "Summary table for direct line"
 msgstr "Overzichtstabel voor rechte lijn"
 
-#: resources/views/partials/summary.phtml:306
+#: resources/views/partials/summary.phtml:35
 msgid "Generation"
 msgstr "Generatie"
 
-#: resources/views/partials/summary.phtml:329
+#: resources/views/partials/summary.phtml:58
 msgid "Degree shells"
 msgstr "Graadlagen"
 
-#: resources/views/partials/summary.phtml:334
-#: resources/views/settings.phtml:109 resources/views/settings.phtml:110
+#: resources/views/partials/summary.phtml:63 resources/views/settings.phtml:109
+#: resources/views/settings.phtml:110
 msgid "Degree"
 msgstr "Graad"
 
-#: resources/views/partials/summary.phtml:335
+#: resources/views/partials/summary.phtml:64
 msgid "Number of persons"
 msgstr "Aantal personen"
 
-#: resources/views/partials/summary.phtml:336
+#: resources/views/partials/summary.phtml:65
 msgid "List of linked persons"
 msgstr "Lijst met aanklikbare personen"
 
-#: resources/views/partials/summary.phtml:355
+#: resources/views/partials/summary.phtml:84
 msgid "Family role loops"
 msgstr "Familierol-lussen"
 
-#: resources/views/partials/summary.phtml:360
+#: resources/views/partials/summary.phtml:89
 msgid "family role loop"
 msgstr "familierol-lus"
 
@@ -1033,6 +840,56 @@ msgstr "ouder van"
 msgid "child of"
 msgstr "kind van"
 
+#: src/ExtendedFamilyTabModule.php:645
+#: src/Presentation/LineageTablePresenter.php:56
+msgid "Relation"
+msgstr "Relatie"
+
+#: src/ExtendedFamilyTabModule.php:646
+#: src/Presentation/LineageTablePresenter.php:60
+msgid "Total profiles"
+msgstr "Aantal personen"
+
+#: src/ExtendedFamilyTabModule.php:647
+#: src/Presentation/LineageTablePresenter.php:64
+msgid "Living / deceased"
+msgstr "Levend / overleden"
+
+#: src/ExtendedFamilyTabModule.php:648
+#: src/Presentation/LineageTablePresenter.php:68
+msgid "Biological"
+msgstr "Biologisch"
+
+#: src/ExtendedFamilyTabModule.php:649
+#: src/Presentation/LineageTablePresenter.php:72
+msgid "Earliest / latest birth year"
+msgstr "Vroegste / laatste geboortejaar"
+
+#: src/ExtendedFamilyTabModule.php:650
+#: src/Presentation/LineageTablePresenter.php:78
+msgid "Average birth year"
+msgstr "Gemiddeld geboortejaar"
+
+#: src/ExtendedFamilyTabModule.php:651
+#: src/Presentation/LineageTablePresenter.php:83
+msgid "Average marriage age"
+msgstr "Gemiddelde huwelijksleeftijd"
+
+#: src/ExtendedFamilyTabModule.php:652
+#: src/Presentation/LineageTablePresenter.php:88
+msgid "Generation length"
+msgstr "Generatieduur"
+
+#: src/ExtendedFamilyTabModule.php:653
+#: src/Presentation/LineageTablePresenter.php:93
+msgid "Average lifespan"
+msgstr "Gemiddelde levensduur"
+
+#: src/ExtendedFamilyTabModule.php:654
+#: src/Presentation/LineageTablePresenter.php:98
+msgid "Average children"
+msgstr "Gemiddeld aantal kinderen"
+
 #: src/ExtendedFamilyTabModule.php:996
 msgid "A tab showing the extended family of an individual."
 msgstr "Een tabblad met de uitgebreide familie van een persoon."
@@ -1208,6 +1065,16 @@ msgstr "Halfbroer/-zus"
 msgid "Sibling"
 msgstr ""
 
+#: src/Factory/Objects/ExtendedFamilySupport.php:1124
+#: src/Presentation/SummaryValueFormatter.php:43
+msgid "Great-grandparents"
+msgstr "Overgrootouders"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:1125
+#: src/Presentation/SummaryValueFormatter.php:42
+msgid "Grandparents"
+msgstr "Grootouders"
+
 #: src/Factory/Objects/ExtendedFamilySupport.php:1126
 msgid "Grandaunts and Granduncles"
 msgstr "Oudooms en oudtantes"
@@ -1219,6 +1086,11 @@ msgstr "Ooms en tantes"
 #: src/Factory/Objects/ExtendedFamilySupport.php:1128
 msgid "Uncles and Aunts by marriage"
 msgstr "Aangetrouwde ooms en tantes"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:1129
+#: src/Presentation/SummaryValueFormatter.php:41
+msgid "Parents"
+msgstr "Ouders"
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1130
 msgid "Ex-partners of parents"
@@ -1268,9 +1140,24 @@ msgstr "Neefjes en nichtjes (kinderen van broer of zus)"
 msgid "Grandnephews and Grandnieces"
 msgstr "Achterneven en achternichtjes"
 
+#: src/Factory/Objects/ExtendedFamilySupport.php:1142
+#: src/Presentation/SummaryValueFormatter.php:44
+msgid "Children"
+msgstr "Kinderen"
+
 #: src/Factory/Objects/ExtendedFamilySupport.php:1143
 msgid "Children-in-law"
 msgstr "Schoonkinderen"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:1144
+#: src/Presentation/SummaryValueFormatter.php:45
+msgid "Grandchildren"
+msgstr "Kleinkinderen"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:1145
+#: src/Presentation/SummaryValueFormatter.php:46
+msgid "Great-grandchildren"
+msgstr "Achterkleinkinderen"
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1146
 msgid "Grandchildren-in-law"
@@ -3761,6 +3648,119 @@ msgid "%d great-grandchild-in-law of diverse or unknown sex recorded (%d in tota
 msgid_plural "%d great-grandchildren-in-law of diverse or unknown sex recorded (%d in total)."
 msgstr[0] "%d schoonachterkleinkind van onbekend geslacht geregistreerd (%d in totaal)."
 msgstr[1] "%d schoonachterkleinkinderen van onbekend geslacht geregistreerd (%d in totaal)."
+
+#: src/Presentation/SummaryTextPresenter.php:28
+#, php-format
+msgid "One family role loop was detected in the extended family."
+msgid_plural "%s family role loops were detected in the extended family."
+msgstr[0] "Er is één familierol-lus gedetecteerd in de uitgebreide familie."
+msgstr[1] "Er zijn %s familierol-lussen gedetecteerd in de uitgebreide familie."
+
+#: src/Presentation/SummaryTextPresenter.php:39
+#, php-format
+msgid "The selected direct line covers a span of %s."
+msgstr "De geselecteerde directe lijn beslaat een bereik van %s."
+
+#: src/Presentation/SummaryTextPresenter.php:40
+#, php-format
+msgid "%s generation"
+msgid_plural "%s generations"
+msgstr[0] "%s generatie"
+msgstr[1] "%s generaties"
+
+#: src/Presentation/SummaryTextPresenter.php:60
+#, php-format
+msgid "The extended family has only %1$s as a member."
+msgid_plural "The extended family of %1$s has %2$d members (including %3$s)."
+msgstr[0] "De uitgebreide familie heeft alleen %1$s als lid."
+msgstr[1] "De uitgebreide familie van %1$s heeft %2$d leden (inclusief %3$s)."
+
+#: src/Presentation/SummaryTextPresenter.php:74
+msgid "Some of them are member in more than one part of the extended family."
+msgstr "Sommigen van hen zijn lid van meer dan één deel van de uitgebreide familie."
+
+#: src/Presentation/SummaryTextPresenter.php:84
+#, php-format
+msgid "Ancestor implex: %s."
+msgstr "Voorouder-implex: %s."
+
+#: src/Presentation/SummaryTextPresenter.php:88
+#, php-format
+msgid "Descendant implex: %s."
+msgstr "Nakomeling-implex: %s."
+
+#: src/Presentation/SummaryTextPresenter.php:93
+msgid "No ancestor or descendant implex was detected in the selected direct-line generations."
+msgstr "Geen voorouder- of nakomeling-implexen aangetroffen in de geselecteerde generaties in directe lijn."
+
+#: src/Presentation/SummaryTextPresenter.php:110
+#, php-format
+msgid "Living members: %1$s (%2$s); deceased members: %3$s (%4$s)."
+msgstr "Levende leden: %1$s (%2$s); overleden leden: %3$s (%4$s)."
+
+#: src/Presentation/SummaryTextPresenter.php:128
+#, php-format
+msgid "Gender distribution: %1$s male (%2$s), %3$s female (%4$s), %5$s other or unknown (%6$s)."
+msgstr "Geslachtsverdeling: %1$s mannen (%2$s), %3$s vrouwen (%4$s), %5$s overig of onbekend (%6$s)."
+
+#: src/Presentation/SummaryTextPresenter.php:137
+#, php-format
+msgid "Gender distribution: %1$s male (%2$s), %3$s female (%4$s)."
+msgstr "Geslachtsverdeling: %1$s mannen (%2$s), %3$s vrouwen (%4$s)."
+
+#: src/Presentation/SummaryTextPresenter.php:153
+#, php-format
+msgid "Average generation length: %s years."
+msgstr "Gemiddelde generatieduur: %s jaar."
+
+#: src/Presentation/SummaryTextPresenter.php:157
+#, php-format
+msgid "Average lifespan: %s years."
+msgstr "Gemiddelde levensduur: %s jaar."
+
+#: src/Presentation/SummaryTextPresenter.php:163
+#, php-format
+msgid "Oldest person: %s."
+msgstr "Oudste persoon: %s."
+
+#: src/Presentation/SummaryTextPresenter.php:167
+#, php-format
+msgid "Oldest male person: %s."
+msgstr "Oudste man: %s."
+
+#: src/Presentation/SummaryTextPresenter.php:171
+#, php-format
+msgid "Oldest female person: %s."
+msgstr "Oudste vrouw: %s."
+
+#: src/Presentation/SummaryTextPresenter.php:189
+#, php-format
+msgid "%s has no %s recorded."
+msgstr "Voor %s zijn geen %s geregistreerd."
+
+#: src/Presentation/SummaryTextPresenter.php:194
+#, php-format
+msgid "%s has no %s, and no %s recorded."
+msgstr "Voor %s zijn geen %s en geen %s geregistreerd."
+
+#: src/Presentation/SummaryValueFormatter.php:40
+msgid "Self"
+msgstr "Zelf"
+
+#: src/Presentation/SummaryValueFormatter.php:69
+#, php-format
+msgid "%1$s, %2$s years old"
+msgstr "%1$s, %2$s jaar oud"
+
+#: src/Presentation/SummaryValueFormatter.php:95
+#, php-format
+msgid "%1$s (%2$s positions)"
+msgstr "%1$s (%2$s posities)"
+
+#: src/Presentation/SummaryValueFormatter.php:102
+#, php-format
+msgid "%s more"
+msgstr "%s meer"
 
 #: src/Relationships/RelationshipStatus.php:27
 msgctxt "Family relationship status"
