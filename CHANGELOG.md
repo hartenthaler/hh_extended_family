@@ -7,10 +7,12 @@ User-visible translation updates must be mentioned in both the changelog and the
 
 ## After the latest release / Nach dem letzten Release
 
+## 2.2.6.17 - 2026-12-03
+
 - Introduce a consistent relationship-status display per family connection, distinguishing marriage, divorce, annulment, death, engagement, and explicitly non-marital partnerships. Preserve remarriages and separate family records, handle uncertain chronology, and describe documented shared-child assignments without assuming that missing records mean unmarried or childless (#240).
 - Recognize visible death events without dates when identifying marriages ended by death. Keep status translations separate from webtrees event terminology and document the agreed case matrix.
 - Show the appropriate family reference with relationship status throughout the family headings, including partners of siblings, partners of uncles and aunts, and children-in-law. Use a colon between status and family; accessible family links remain available without exposing protected names in URLs. Remove the special relationship badge from private children-in-law person boxes (#343).
-- Add a generation timeline after the direct-line summary table: gray bars show overall birth/death ranges and blue bars show median ranges. Administrators can disable the diagram; the default is enabled. Align its heading, legend, and chart with the summary tables, including narrow layouts (#279).
+- Add a generation timeline after the direct-line summary table: gray bars show overall birth/death ranges and blue bars show median ranges. Administrators can disable the diagram; the default is enabled (#279).
 - Left-align the family-part selector instructions and remove inherited spacing above them (#275).
 - Unify privacy handling across displays and output actions, following webtrees access rules and settings (#252).
 - Complete and correct partner and partner-chain summary translations in 11 language catalogs, including plural forms, placeholders, and remaining English fragments (#344).

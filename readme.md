@@ -9,7 +9,7 @@
 
 [![Maintainability](https://api.codeclimate.com/v1/badges/0f3951ce4532e3837215/maintainability)](https://codeclimate.com/github/hartenthaler/hh_extended_family/maintainability)
 
-Current module version: **2.2.6.16**.
+Current module version: **2.2.6.17**.
 
 The summary statistics can display a generation timeline with gray overall birth/death ranges and blue median ranges. Administrators can turn it off using **Show generation timeline**; the default is **Yes**. Only visible records and events contribute. Where death dates are missing and a birth was within the last 110 years, the gray range extends to the current year.
 
