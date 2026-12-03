@@ -264,13 +264,13 @@ msgstr "Broer/zus %1$s van partner %2$s"
 #: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:67
 #, php-format
 msgid "Sibling of partner %s"
-msgstr ""
+msgstr "Broer/zus van partner %s"
 
 #: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:58
 #: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:70
 #, php-format
 msgid "Partner of sibling-in-law %s"
-msgstr ""
+msgstr "Partner van zwager/schoonzus %s"
 
 #: resources/views/partials/family-part-renderers/partner-chains.phtml:19
 #: resources/views/partials/summary.phtml:195
@@ -331,11 +331,11 @@ msgstr "overleden"
 
 #: resources/views/partials/generation-timeline.phtml:14
 msgid "Generation timeline"
-msgstr ""
+msgstr "Generatietijdlijn"
 
 #: resources/views/partials/generation-timeline.phtml:15
 msgid "Gray: earliest birth to latest death. Blue: median birth to median death."
-msgstr ""
+msgstr "Grijs: van vroegste geboorte tot laatste overlijden. Blauw: van mediaan geboortejaar tot mediaan overlijdensjaar."
 
 #: resources/views/partials/person-additional-details.phtml:21
 msgid "Last occupation"
@@ -678,11 +678,11 @@ msgstr "Toon samenvattingsstatistieken"
 
 #: resources/views/settings.phtml:233
 msgid "Show generation timeline"
-msgstr ""
+msgstr "Toon generatietijdlijn"
 
 #: resources/views/settings.phtml:237
 msgid "The generation timeline is shown with the summary statistics. Enabled by default."
-msgstr ""
+msgstr "De generatietijdlijn wordt samen met de samenvattende statistieken weergegeven. Standaard ingeschakeld."
 
 #: resources/views/settings.phtml:242
 msgid "Which columns should be shown in the direct-line summary table?"
@@ -1061,12 +1061,12 @@ msgstr "Gerelateerde persoon"
 #: src/Factory/ExtendedFamilyParts/Godparents_witnesses.php:335
 msgctxt "Association role"
 msgid "Witness of marriage"
-msgstr ""
+msgstr "Huwelijksgetuige"
 
 #: src/Factory/ExtendedFamilyParts/Godparents_witnesses.php:336
 msgctxt "Association role"
 msgid "Landlord"
-msgstr ""
+msgstr "Verhuurder"
 
 #: src/Factory/ExtendedFamilyParts/Godparents_witnesses.php:337
 msgctxt "Association role"
@@ -3765,42 +3765,42 @@ msgstr[1] "%d schoonachterkleinkinderen van onbekend geslacht geregistreerd (%d 
 #: src/Relationships/RelationshipStatus.php:27
 msgctxt "Family relationship status"
 msgid "Marriage — divorced"
-msgstr ""
+msgstr "Huwelijk — gescheiden"
 
 #: src/Relationships/RelationshipStatus.php:28
 msgctxt "Family relationship status"
 msgid "Annulled marriage"
-msgstr ""
+msgstr "Nietig verklaard huwelijk"
 
 #: src/Relationships/RelationshipStatus.php:29
 msgctxt "Family relationship status"
 msgid "Marriage — ended by death"
-msgstr ""
+msgstr "Huwelijk — beëindigd door overlijden"
 
 #: src/Relationships/RelationshipStatus.php:30
 msgctxt "Family relationship status"
 msgid "Marriage — remarried to each other"
-msgstr ""
+msgstr "Huwelijk — opnieuw met elkaar gehuwd"
 
 #: src/Relationships/RelationshipStatus.php:31
 msgctxt "Family relationship status"
 msgid "Marriage — course unclear"
-msgstr ""
+msgstr "Huwelijk — verloop onduidelijk"
 
 #: src/Relationships/RelationshipStatus.php:32
 msgctxt "Family relationship status"
 msgid "Marriage — separated"
-msgstr ""
+msgstr "Huwelijk — gescheiden levend"
 
 #: src/Relationships/RelationshipStatus.php:33
 msgctxt "Family relationship status"
 msgid "Marriage — divorce filed"
-msgstr ""
+msgstr "Huwelijk — echtscheiding aangevraagd"
 
 #: src/Relationships/RelationshipStatus.php:34
 msgctxt "Family relationship status"
 msgid "Non-marital partnership — ended"
-msgstr ""
+msgstr "Niet-huwelijkse relatie — beëindigd"
 
 #: src/Relationships/RelationshipStatus.php:36
 msgctxt "Family relationship status"
@@ -3810,54 +3810,54 @@ msgstr "Huwelijk"
 #: src/Relationships/RelationshipStatus.php:37
 msgctxt "Family relationship status"
 msgid "Engagement"
-msgstr ""
+msgstr "Verloving"
 
 #: src/Relationships/RelationshipStatus.php:38
 msgctxt "Family relationship status"
 msgid "Non-marital partnership"
-msgstr ""
+msgstr "Niet-huwelijkse relatie"
 
 #: src/Relationships/RelationshipStatus.php:39
 msgctxt "Family relationship status"
 msgid "Parental connection — marital status unknown"
-msgstr ""
+msgstr "Ouderlijke relatie — burgerlijke staat onbekend"
 
 #: src/Relationships/RelationshipStatus.php:40
 msgctxt "Family relationship status"
 msgid "Connection — status unclear"
-msgstr ""
+msgstr "Relatie — status onduidelijk"
 
 #: src/Relationships/RelationshipStatus.php:41
 msgctxt "Family relationship status"
 msgid "Connection — relationship type unknown"
-msgstr ""
+msgstr "Relatie — relatietype onbekend"
 
 #: src/Relationships/RelationshipStatus.php:47
 msgctxt "Family relationship children"
 msgid "with shared biological children"
-msgstr ""
+msgstr "met gezamenlijke biologische kinderen"
 
 #: src/Relationships/RelationshipStatus.php:48
 msgctxt "Family relationship children"
 msgid "with shared adopted children"
-msgstr ""
+msgstr "met gezamenlijke adoptiekinderen"
 
 #: src/Relationships/RelationshipStatus.php:49
 msgctxt "Family relationship children"
 msgid "with shared foster children"
-msgstr ""
+msgstr "met gezamenlijke pleegkinderen"
 
 #: src/Relationships/RelationshipStatus.php:50
 msgctxt "Family relationship children"
 msgid "with shared rada children"
-msgstr ""
+msgstr "met gezamenlijke geadopteerde familiekinderen"
 
 #: src/Relationships/RelationshipStatus.php:51
 msgctxt "Family relationship children"
 msgid "without shared children"
-msgstr ""
+msgstr "zonder gezamenlijke kinderen"
 
 #: src/Relationships/RelationshipStatus.php:52
 msgctxt "Family relationship children"
 msgid "with shared children — parentage unspecified"
-msgstr ""
+msgstr "met gezamenlijke kinderen — afstamming niet gespecificeerd"
