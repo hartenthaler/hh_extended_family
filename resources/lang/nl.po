@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-03 19:57+0100\n"
+"POT-Creation-Date: 2026-12-04 01:36+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: TheDutchJewel <thedutchjewel@gmail.com>\n"
 "Language-Team: \n"
@@ -828,6 +828,29 @@ msgstr "Kies of de inhoud van het tabblad \"Uitgebreide familie\" onmiddellijk w
 msgid "Load later"
 msgstr "Later laden"
 
+#: src/Associations/AssociationLabels.php:16
+msgid "Record"
+msgstr "Record"
+
+#: src/Associations/AssociationLabels.php:27
+msgid "Associated person"
+msgstr "Gerelateerde persoon"
+
+#: src/Associations/AssociationLabels.php:46
+msgctxt "Association role"
+msgid "Witness of marriage"
+msgstr "Huwelijksgetuige"
+
+#: src/Associations/AssociationLabels.php:47
+msgctxt "Association role"
+msgid "Landlord"
+msgstr "Verhuurder"
+
+#: src/Associations/AssociationLabels.php:48
+msgctxt "Association role"
+msgid "Godmother confirmation"
+msgstr ""
+
 #: src/Calculation/FamilyRoleLoopDetector.php:129
 msgid "spouse of"
 msgstr "echtgenoot van"
@@ -906,29 +929,6 @@ msgstr "De geselecteerde stamboom is niet gevonden."
 #, php-format
 msgid "The extended family has been copied to the clippings cart. New entries: %s"
 msgstr "De uitgebreide familie is naar de stamboomknipsels gekopieerd. Nieuwe items: %s"
-
-#: src/Factory/ExtendedFamilyParts/Godparents_witnesses.php:298
-msgid "Record"
-msgstr "Record"
-
-#: src/Factory/ExtendedFamilyParts/Godparents_witnesses.php:316
-msgid "Associated person"
-msgstr "Gerelateerde persoon"
-
-#: src/Factory/ExtendedFamilyParts/Godparents_witnesses.php:335
-msgctxt "Association role"
-msgid "Witness of marriage"
-msgstr "Huwelijksgetuige"
-
-#: src/Factory/ExtendedFamilyParts/Godparents_witnesses.php:336
-msgctxt "Association role"
-msgid "Landlord"
-msgstr "Verhuurder"
-
-#: src/Factory/ExtendedFamilyParts/Godparents_witnesses.php:337
-msgctxt "Association role"
-msgid "Godmother confirmation"
-msgstr ""
 
 #: src/Factory/ExtendedFamilyParts/Partner_chains.php:303
 msgid "a dead person"

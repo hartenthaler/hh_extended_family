@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Extended Family\n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-03 19:57+0100\n"
+"POT-Creation-Date: 2026-12-04 01:36+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Hermann Hartenthaler <hermann@hartenthaler.de>\n"
 "Language-Team: \n"
@@ -828,6 +828,29 @@ msgstr "Choisissez si le contenu de l'onglet « Famille élargie » doit être c
 msgid "Load later"
 msgstr "Charger plus tard"
 
+#: src/Associations/AssociationLabels.php:16
+msgid "Record"
+msgstr "Enregistrement"
+
+#: src/Associations/AssociationLabels.php:27
+msgid "Associated person"
+msgstr "Personne liée"
+
+#: src/Associations/AssociationLabels.php:46
+msgctxt "Association role"
+msgid "Witness of marriage"
+msgstr ""
+
+#: src/Associations/AssociationLabels.php:47
+msgctxt "Association role"
+msgid "Landlord"
+msgstr ""
+
+#: src/Associations/AssociationLabels.php:48
+msgctxt "Association role"
+msgid "Godmother confirmation"
+msgstr ""
+
 #: src/Calculation/FamilyRoleLoopDetector.php:129
 msgid "spouse of"
 msgstr "conjoint de"
@@ -906,29 +929,6 @@ msgstr "L'arborescence sélectionnée est introuvable."
 #, php-format
 msgid "The extended family has been copied to the clippings cart. New entries: %s"
 msgstr "La famille élargie a été ajoutée au panier de coupures de presse. Nouvelles entrées : %s"
-
-#: src/Factory/ExtendedFamilyParts/Godparents_witnesses.php:298
-msgid "Record"
-msgstr "Enregistrement"
-
-#: src/Factory/ExtendedFamilyParts/Godparents_witnesses.php:316
-msgid "Associated person"
-msgstr "Personne liée"
-
-#: src/Factory/ExtendedFamilyParts/Godparents_witnesses.php:335
-msgctxt "Association role"
-msgid "Witness of marriage"
-msgstr ""
-
-#: src/Factory/ExtendedFamilyParts/Godparents_witnesses.php:336
-msgctxt "Association role"
-msgid "Landlord"
-msgstr ""
-
-#: src/Factory/ExtendedFamilyParts/Godparents_witnesses.php:337
-msgctxt "Association role"
-msgid "Godmother confirmation"
-msgstr ""
 
 #: src/Factory/ExtendedFamilyParts/Partner_chains.php:303
 msgid "a dead person"

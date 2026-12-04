@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Extended Family\n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-03 19:57+0100\n"
+"POT-Creation-Date: 2026-12-04 01:36+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Hermann Hartenthaler <hermann@hartenthaler.de>\n"
 "Language-Team: \n"
@@ -828,6 +828,29 @@ msgstr "Legen Sie fest, ob der Inhalt der Registerkarte „Großfamilie“ sofor
 msgid "Load later"
 msgstr "Später laden"
 
+#: src/Associations/AssociationLabels.php:16
+msgid "Record"
+msgstr "Datensatz"
+
+#: src/Associations/AssociationLabels.php:27
+msgid "Associated person"
+msgstr "Verknüpfte Person"
+
+#: src/Associations/AssociationLabels.php:46
+msgctxt "Association role"
+msgid "Witness of marriage"
+msgstr "Trauzeuge/Trauzeugin"
+
+#: src/Associations/AssociationLabels.php:47
+msgctxt "Association role"
+msgid "Landlord"
+msgstr "Vermieter/Vermieterin"
+
+#: src/Associations/AssociationLabels.php:48
+msgctxt "Association role"
+msgid "Godmother confirmation"
+msgstr "Firmpatin"
+
 #: src/Calculation/FamilyRoleLoopDetector.php:129
 msgid "spouse of"
 msgstr "Partner von"
@@ -906,29 +929,6 @@ msgstr "Der ausgewählte Stammbaum wurde nicht gefunden."
 #, php-format
 msgid "The extended family has been copied to the clippings cart. New entries: %s"
 msgstr "Die Großfamilie wurde in den Sammelbehälter kopiert. Neue Einträge: %s"
-
-#: src/Factory/ExtendedFamilyParts/Godparents_witnesses.php:298
-msgid "Record"
-msgstr "Datensatz"
-
-#: src/Factory/ExtendedFamilyParts/Godparents_witnesses.php:316
-msgid "Associated person"
-msgstr "Verknüpfte Person"
-
-#: src/Factory/ExtendedFamilyParts/Godparents_witnesses.php:335
-msgctxt "Association role"
-msgid "Witness of marriage"
-msgstr "Trauzeuge/Trauzeugin"
-
-#: src/Factory/ExtendedFamilyParts/Godparents_witnesses.php:336
-msgctxt "Association role"
-msgid "Landlord"
-msgstr "Vermieter/Vermieterin"
-
-#: src/Factory/ExtendedFamilyParts/Godparents_witnesses.php:337
-msgctxt "Association role"
-msgid "Godmother confirmation"
-msgstr "Firmpatin"
 
 #: src/Factory/ExtendedFamilyParts/Partner_chains.php:303
 msgid "a dead person"

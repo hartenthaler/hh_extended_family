@@ -575,3 +575,5 @@ This is straightforward and keeps the templates simple, but it may need optimiza
 
 Partner-chain handling is a unique feature of this module. It is more complex than most other family parts.
 Changes in this area should be tested with simple couples, multiple partnerships, and longer partner chains.
+
+The association processing services used by the godparents and witnesses family part are documented in [associations.md](associations.md).

@@ -124,19 +124,18 @@ echo "3 contextual relationship translation checks passed\n";
 // Additional GEDCOM association roles use contextual, extractable messages.
 Registry::elementFactory(new Fisharebest\Webtrees\Factories\ElementFactory());
 Registry::elementFactory()->registerTags(['INDI:ASSO:RELA' => new Fisharebest\Webtrees\Elements\RelationIsDescriptor('Role')]);
-$rolePart = (new ReflectionClass(Hartenthaler\Webtrees\Module\ExtendedFamily\Godparents_witnesses::class))->newInstanceWithoutConstructor();
-$roleLabel = new ReflectionMethod($rolePart, 'roleLabel');
+$rolePart = new Hartenthaler\Webtrees\Module\ExtendedFamily\Associations\AssociationLabels();
 $roleChecks = 0;
 foreach (['Witness of Marriage' => 'Trauzeuge/Trauzeugin', 'Landlord' => 'Vermieter/Vermieterin', 'Godmother Confirmation' => 'Firmpatin'] as $role => $expected) {
     foreach ([$role, strtoupper($role), str_replace(' ', '_', strtolower($role))] as $variant) {
-        if ($roleLabel->invoke($rolePart, $variant) !== $expected) {
+        if ($rolePart->role($variant) !== $expected) {
             throw new RuntimeException('Unexpected German association role: ' . $variant);
         }
         ++$roleChecks;
     }
 }
-if ($roleLabel->invoke($rolePart, 'custom_role') !== 'Custom Role'
-    || $roleLabel->invoke($rolePart, 'witness') !== I18N::translate('Witness')) {
+if ($rolePart->role('custom_role') !== 'Custom Role'
+    || $rolePart->role('witness') !== I18N::translate('Witness')) {
     throw new RuntimeException('Custom role fallback or webtrees standard role changed');
 }
 echo ($roleChecks + 2) . " association role translation checks passed\n";

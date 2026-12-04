@@ -10,7 +10,7 @@ User-visible translation updates must be mentioned in both the changelog and the
 - Complete 27 Dutch translations for relationship statuses, generation timeline, headings, and association roles; thanks to TheDutchJewel (#345).
 
 - Improve compatibility with webtrees 2.3 collection APIs and sex values in family calculations and partner chains.
-- Restructure relationship-status, Degree, SOSA, and summary calculations into focused services for easier maintenance (#283).
+- Restructure relationship-status, Degree, SOSA, summary, and association processing into focused services for easier maintenance (#283).
 
 ## 2.2.6.17 - 2026-12-03
 
