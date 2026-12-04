@@ -83,6 +83,59 @@ foreach ($languageCodes as $language) {
     echo $language . ': ' . $languageChecks . " composed summaries passed\n";
 }
 
+// Issue #347: network totals describe people, not direct partners of the proband.
+$networkExamples = [
+    'en-US' => [
+        'Jean has 3 male persons and 2 female persons in this partner network recorded '
+            . '(5 in total, including Jean).',
+        'There are 3 branches in the partner network.',
+    ],
+    'de' => [
+        'Für Jean sind 3 männliche Personen und 2 weibliche Personen in diesem Partnernetzwerk verzeichnet '
+            . '(insgesamt 5, einschließlich Jean).',
+        'Es gibt 3 Zweige im Partnernetzwerk.',
+    ],
+    'nl' => [
+        'Voor Jean zijn 3 mannelijke personen en 2 vrouwelijke personen in dit partnernetwerk geregistreerd '
+            . '(5 in totaal, inclusief Jean).',
+        'Er zijn 3 takken in het partnernetwerk.',
+    ],
+];
+foreach ($networkExamples as $language => [$expected, $branch]) {
+    I18N::init($language);
+    $proband->gender = 'M';
+    $networkCounts = new FamilyPartCounts(maleCount: 3, femaleCount: 2, allCount: 5);
+    $networkPart = (object) ['counts' => $networkCounts, 'chains' => (object) [
+        'chainsCount' => 3, 'longestChainCount' => 5, 'mostDistantPartner' => $distant,
+    ]];
+    $networkFilter = (object) ['efp' => (object) ['partner_chains' => $networkPart]];
+    $lines = $presenter->summaryLines($extfam, $networkFilter, 'all', 'partner_chains', 'Jean');
+    if ($lines[0] !== $expected || !str_starts_with($lines[1], $branch)) {
+        throw new RuntimeException('Unexpected partner-network example: ' . $language . ': ' . implode(' ', $lines));
+    }
+}
+// webtrees 2.3 returns a backed enum for sex; inclusion wording must still identify the proband.
+if (enum_exists('Fisharebest\\Webtrees\\Enums\\Sex')) {
+    I18N::init('en-US');
+    $enumProband = new class {
+        public function sex(): Fisharebest\Webtrees\Enums\Sex
+        {
+            return Fisharebest\Webtrees\Enums\Sex::Male;
+        }
+    };
+    $enumExtfam = (object) ['proband' => (object) ['indi' => $enumProband]];
+    $lines = $presenter->summaryLines($enumExtfam, $networkFilter, 'all', 'partner_chains', 'Jean');
+    if ($lines[0] !== $networkExamples['en-US'][0]) {
+        throw new RuntimeException('Proband inclusion differs for enum sex values');
+    }
+}
+I18N::init('de');
+if (Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport::translateFamilyPart('partner_chains')
+    !== 'Partnernetzwerk') {
+    throw new RuntimeException('Partner-network family-part heading still uses the old terminology');
+}
+echo "3 exact partner-network examples passed\n";
+
 // Exact user-reported case, including a partner of partners.
 I18N::init('de');
 $proband->gender = 'M';

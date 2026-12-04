@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Extended Family\n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-04 10:56+0100\n"
+"POT-Creation-Date: 2026-12-04 16:04+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Josef Prause <josef.prause@gmail.com>\n"
 "Language-Team: Josef Prause (josef.prause@gmail.com)\n"
@@ -43,8 +43,8 @@ msgstr "%s nemá zaznamenány žádné strýce ani tety přiženěním/přivdán
 
 #: resources/views/partials/empty-family-part.phtml:14
 #, php-format
-msgid "%s has no members of a partner chain recorded."
-msgstr "%s nemá zaznamenány žádné členy řetězce partnerů."
+msgid "%s has no members of a partner network recorded."
+msgstr "%s nemá zaznamenány žádné členy sítě partnerských vztahů."
 
 #: resources/views/partials/empty-family-part.phtml:16
 #, php-format
@@ -275,12 +275,12 @@ msgstr ""
 
 #: resources/views/partials/family-part-renderers/partner-chains.phtml:19
 #: src/Presentation/SummaryTextPresenter.php:68
-msgid "(additional members of the partner chains are not counted)"
-msgstr "(další členové řetězců partnerů nejsou započítáni)"
+msgid "(additional members of the partner network are not counted)"
+msgstr "(další členové sítí partnerských vztahů nejsou započítáni)"
 
 #: resources/views/partials/family-part-renderers/partner-chains.phtml:26
-msgid "partner chains"
-msgstr ""
+msgid "partner network"
+msgstr "síť partnerských vztahů"
 
 #: resources/views/partials/family-part-renderers/partners.phtml:16
 msgid "Partner of"
@@ -553,12 +553,12 @@ msgid "yes, always at standard location"
 msgstr "ano, vždy na standardním místě"
 
 #: resources/views/settings.phtml:308
-msgid "Count the members of the partner chains as members of the extended family?"
-msgstr "Počítat členy řetězců partnerů jako členy širší rodiny?"
+msgid "Count the members of the partner network as members of the extended family?"
+msgstr "Počítat členy sítí partnerských vztahů jako členy širší rodiny?"
 
 #: resources/views/settings.phtml:310
-msgid "If you select \"no\", then the additional members in the partner chains will not be counted to the total number of individuals in the extended family."
-msgstr "Pokud vyberete \"ne\", nebudou další členové v řetězcích partnerů započítáni do celkového počtu osob v širší rodině."
+msgid "If you select \"no\", then the additional members in the partner network will not be counted to the total number of individuals in the extended family."
+msgstr "Pokud vyberete \"ne\", nebudou další členové v síti partnerských vztahů započítáni do celkového počtu osob v širší rodině."
 
 #: resources/views/settings.phtml:311
 msgid "And these persons and families will be not selected when a user decides to copy the extended family to the clippings cart."
@@ -569,8 +569,8 @@ msgid "But even in this case, you can copy these persons and families to the cli
 msgstr "Ale i v tomto případě lze tyto osoby a rodiny zkopírovat do schránky pomocí speciální položky nabídky vlastního modulu \"rozšířená schránka\": \"přidat řetězce partnerů pro osobu\"."
 
 #: resources/views/settings.phtml:313
-msgid "This is only relevant if you have chosen in the above table, that the partner chains should be shown as a part of the extended family."
-msgstr "To je relevantní pouze pokud jste ve výše uvedené tabulce zvolili, že řetězce partnerů mají být zobrazeny jako součást širší rodiny."
+msgid "This is only relevant if you have chosen in the above table, that the partner network should be shown as a part of the extended family."
+msgstr "To je relevantní pouze pokud jste ve výše uvedené tabulce zvolili, že sítě partnerských vztahů mají být zobrazeny jako součást širší rodiny."
 
 #: resources/views/settings.phtml:319
 msgid "Include them"
@@ -1110,8 +1110,8 @@ msgid "Partners"
 msgstr "Partneři"
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1134
-msgid "Partner chains"
-msgstr "Řetězce partnerů"
+msgid "Partner network"
+msgstr "Síť partnerských vztahů"
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1135
 msgid "Godparents and witnesses"
@@ -1220,8 +1220,8 @@ msgstr "partnery"
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1174
 msgctxt "Family part name in sentence"
-msgid "partner chains"
-msgstr "řetězce partnerů"
+msgid "partner networks"
+msgstr "sítě partnerských vztahů"
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1175
 msgctxt "Family part name in sentence"
@@ -1895,26 +1895,25 @@ msgid "For %s, %d ex-partners of parents are recorded."
 msgstr ""
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:110
-#: src/Presentation/FamilyPartSummaryPresenter.php:346
+#: src/Presentation/FamilyPartSummaryPresenter.php:347
 #, php-format
 msgid "%s has one female partner recorded."
 msgstr "%s má zaznamenánu jednu partnerku."
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:114
-#: src/Presentation/FamilyPartSummaryPresenter.php:347
+#: src/Presentation/FamilyPartSummaryPresenter.php:348
 #, php-format
 msgid "%s has one male partner recorded."
 msgstr "%s má zaznamenaného jednoho partnera."
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:117
-#: src/Presentation/FamilyPartSummaryPresenter.php:348
+#: src/Presentation/FamilyPartSummaryPresenter.php:349
 #, php-format
 msgid "%s has one partner of diverse or unknown sex recorded."
 msgstr "%s má zaznamenán jednoho partnera neurčeného nebo neznámého pohlaví."
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:126
-#: src/Presentation/FamilyPartSummaryPresenter.php:180
-#: src/Presentation/FamilyPartSummaryPresenter.php:353
+#: src/Presentation/FamilyPartSummaryPresenter.php:354
 #, php-format
 msgid "%2$s has %1$d female partner and"
 msgid_plural "%2$s has %1$d female partners and"
@@ -1931,10 +1930,7 @@ msgstr[1] "%d partnery (mužské) ženských partnerek (celkem %d)."
 msgstr[2] "%d partnerů (mužských) ženských partnerek (celkem %d)."
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:134
-#: src/Presentation/FamilyPartSummaryPresenter.php:168
-#: src/Presentation/FamilyPartSummaryPresenter.php:174
-#: src/Presentation/FamilyPartSummaryPresenter.php:186
-#: src/Presentation/FamilyPartSummaryPresenter.php:352
+#: src/Presentation/FamilyPartSummaryPresenter.php:353
 #, php-format
 msgid "%2$s has %1$d male partner and"
 msgid_plural "%2$s has %1$d male partners and"
@@ -1966,95 +1962,112 @@ msgstr[0] "%1$d partner partnerů (celkem %2$d)."
 msgstr[1] "%1$d partnery partnerů (celkem %2$d)."
 msgstr[2] "%1$d partnerů partnerů (celkem %2$d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:156
-#, php-format
-msgid "%d female partner in this partner chain recorded"
-msgid_plural "%d female partners in this partner chain recorded"
-msgstr[0] "%d zaznamenaná partnerka v tomto řetězci partnerů"
-msgstr[1] "%d zaznamenané partnerky v tomto řetězci partnerů"
-msgstr[2] "%d zaznamenaných partnerek v tomto řetězci partnerů"
-
 #: src/Presentation/FamilyPartSummaryPresenter.php:157
-#: src/Presentation/FamilyPartSummaryPresenter.php:161
-#: src/Presentation/FamilyPartSummaryPresenter.php:165
-#: src/Presentation/FamilyPartSummaryPresenter.php:171
-#: src/Presentation/FamilyPartSummaryPresenter.php:177
-#: src/Presentation/FamilyPartSummaryPresenter.php:183
+#, php-format
+msgid "%d female person in this partner network recorded"
+msgid_plural "%d female persons in this partner network recorded"
+msgstr[0] "%d zaznamenaná žena v této síti partnerských vztahů"
+msgstr[1] "%d zaznamenané ženy v této síti partnerských vztahů"
+msgstr[2] "%d zaznamenaných žen v této síti partnerských vztahů"
+
+#: src/Presentation/FamilyPartSummaryPresenter.php:158
+#: src/Presentation/FamilyPartSummaryPresenter.php:162
+#: src/Presentation/FamilyPartSummaryPresenter.php:166
+#: src/Presentation/FamilyPartSummaryPresenter.php:172
+#: src/Presentation/FamilyPartSummaryPresenter.php:178
+#: src/Presentation/FamilyPartSummaryPresenter.php:184
 #, php-format
 msgid "including %s"
 msgstr "včetně %s"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:160
+#: src/Presentation/FamilyPartSummaryPresenter.php:161
 #, php-format
-msgid "%d male partner in this partner chain recorded"
-msgid_plural "%d male partners in this partner chain recorded"
-msgstr[0] "%d zaznamenaný partner v tomto řetězci partnerů"
-msgstr[1] "%d zaznamenané partnery v tomto řetězci partnerů"
-msgstr[2] "%d zaznamenaných partnerů v tomto řetězci partnerů"
+msgid "%d male person in this partner network recorded"
+msgid_plural "%d male persons in this partner network recorded"
+msgstr[0] "%d zaznamenaný muž v této síti partnerských vztahů"
+msgstr[1] "%d zaznamenané muže v této síti partnerských vztahů"
+msgstr[2] "%d zaznamenaných mužů v této síti partnerských vztahů"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:164
+#: src/Presentation/FamilyPartSummaryPresenter.php:165
 #, php-format
-msgid "%d partner of diverse or unknown sex in this partner chain recorded"
-msgid_plural "%d partners of diverse or unknown sex in this partner chain recorded"
-msgstr[0] "%d zaznamenaný partner neurčeného nebo neznámého pohlaví v tomto řetězci partnerů"
-msgstr[1] "%d zaznamenané partnery neurčeného nebo neznámého pohlaví v tomto řetězci partnerů"
-msgstr[2] "%d zaznamenaných partnerů neurčeného nebo neznámého pohlaví v tomto řetězci partnerů"
+msgid "%d person of diverse or unknown sex in this partner network recorded"
+msgid_plural "%d persons of diverse or unknown sex in this partner network recorded"
+msgstr[0] "%d zaznamenaný člověk neurčeného nebo neznámého pohlaví v této síti partnerských vztahů"
+msgstr[1] "%d zaznamenané lidi neurčeného nebo neznámého pohlaví v této síti partnerských vztahů"
+msgstr[2] "%d zaznamenaných lidí neurčeného nebo neznámého pohlaví v této síti partnerských vztahů"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:170
+#: src/Presentation/FamilyPartSummaryPresenter.php:169
+#: src/Presentation/FamilyPartSummaryPresenter.php:175
+#: src/Presentation/FamilyPartSummaryPresenter.php:187
 #, php-format
-msgid "%1$d female partner in this partner chain recorded (%2$d in total"
-msgid_plural "%1$d female partners in this partner chain recorded (%2$d in total"
-msgstr[0] "%1$d partnerka v tomto řetězci partnerů (celkem %2$d"
-msgstr[1] "%1$d partnerky v tomto řetězci partnerů (celkem %2$d"
-msgstr[2] "%1$d partnerek v tomto řetězci partnerů (celkem %2$d"
+msgid "%2$s has %1$d male person and"
+msgid_plural "%2$s has %1$d male persons and"
+msgstr[0] "%2$s má zaznamenaného %1$d muže a"
+msgstr[1] "%2$s má zaznamenány %1$d muže a"
+msgstr[2] "%2$s má zaznamenáno %1$d mužů a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:176
-#: src/Presentation/FamilyPartSummaryPresenter.php:182
+#: src/Presentation/FamilyPartSummaryPresenter.php:171
 #, php-format
-msgid "%1$d partner of diverse or unknown sex in this partner chain recorded (%2$d in total"
-msgid_plural "%1$d partners of diverse or unknown sex in this partner chain recorded (%2$d in total"
-msgstr[0] "%1$d partner neurčeného nebo neznámého pohlaví v tomto řetězci partnerů (celkem %2$d"
-msgstr[1] "%1$d partnery neurčeného nebo neznámého pohlaví v tomto řetězci partnerů (celkem %2$d"
-msgstr[2] "%1$d partnerů neurčeného nebo neznámého pohlaví v tomto řetězci partnerů (celkem %2$d"
+msgid "%1$d female person in this partner network recorded (%2$d in total"
+msgid_plural "%1$d female persons in this partner network recorded (%2$d in total"
+msgstr[0] "%1$d žena v této síti partnerských vztahů (celkem %2$d"
+msgstr[1] "%1$d ženy v této síti partnerských vztahů (celkem %2$d"
+msgstr[2] "%1$d žen v této síti partnerských vztahů (celkem %2$d"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:188
-#: src/Presentation/FamilyPartSummaryPresenter.php:355
+#: src/Presentation/FamilyPartSummaryPresenter.php:177
+#: src/Presentation/FamilyPartSummaryPresenter.php:183
 #, php-format
-msgid "%d female partner, and"
-msgid_plural "%d female partners, and"
-msgstr[0] "%d partnerku a"
-msgstr[1] "%d partnerky a"
-msgstr[2] "%d partnerek a"
+msgid "%1$d person of diverse or unknown sex in this partner network recorded (%2$d in total"
+msgid_plural "%1$d persons of diverse or unknown sex in this partner network recorded (%2$d in total"
+msgstr[0] "%1$d člověk neurčeného nebo neznámého pohlaví v této síti partnerských vztahů (celkem %2$d"
+msgstr[1] "%1$d lidi neurčeného nebo neznámého pohlaví v této síti partnerských vztahů (celkem %2$d"
+msgstr[2] "%1$d lidí neurčeného nebo neznámého pohlaví v této síti partnerských vztahů (celkem %2$d"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:190
+#: src/Presentation/FamilyPartSummaryPresenter.php:181
 #, php-format
-msgid "%1$d partner of diverse or unknown sex in this partner chain recorded (%2$d in total, including %3$s)."
-msgid_plural "%1$d partners of diverse or unknown sex in this partner chain recorded (%2$d in total, including %3$s)."
-msgstr[0] "%1$d partner neurčeného nebo neznámého pohlaví v tomto řetězci partnerů (celkem %2$d, včetně %3$s)."
-msgstr[1] "%1$d partnery neurčeného nebo neznámého pohlaví v tomto řetězci partnerů (celkem %2$d, včetně %3$s)."
-msgstr[2] "%1$d partnerů neurčeného nebo neznámého pohlaví v tomto řetězci partnerů (celkem %2$d, včetně %3$s)."
+msgid "%2$s has %1$d female person and"
+msgid_plural "%2$s has %1$d female persons and"
+msgstr[0] "%2$s má zaznamenánu %1$d ženu a"
+msgstr[1] "%2$s má zaznamenány %1$d ženy a"
+msgstr[2] "%2$s má zaznamenáno %1$d žen a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:194
+#: src/Presentation/FamilyPartSummaryPresenter.php:189
 #, php-format
-msgid "There are %d branches in the partner chain."
-msgstr "V řetězci partnerů je %d větví."
+msgid "%d female person, and"
+msgid_plural "%d female persons, and"
+msgstr[0] "%d ženu a"
+msgstr[1] "%d ženy a"
+msgstr[2] "%d žen a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:196
+#: src/Presentation/FamilyPartSummaryPresenter.php:191
 #, php-format
-msgid "The longest branch in the partner chain to %2$s consists of %1$d partners (including %3$s)."
-msgstr "Nejdelší větev řetězce partnerů k %2$s sestává z %1$d partnerů (včetně %3$s)."
+msgid "%1$d person of diverse or unknown sex in this partner network recorded (%2$d in total, including %3$s)."
+msgid_plural "%1$d persons of diverse or unknown sex in this partner network recorded (%2$d in total, including %3$s)."
+msgstr[0] "%1$d člověk neurčeného nebo neznámého pohlaví v této síti partnerských vztahů (celkem %2$d, včetně %3$s)."
+msgstr[1] "%1$d lidi neurčeného nebo neznámého pohlaví v této síti partnerských vztahů (celkem %2$d, včetně %3$s)."
+msgstr[2] "%1$d lidí neurčeného nebo neznámého pohlaví v této síti partnerských vztahů (celkem %2$d, včetně %3$s)."
+
+#: src/Presentation/FamilyPartSummaryPresenter.php:195
+#, php-format
+msgid "There are %d branches in the partner network."
+msgstr "V síti partnerských vztahů je %d větví."
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:197
 #, php-format
-msgid "The longest branch in the partner chain consists of %1$d partners (including %2$s)."
-msgstr "Nejdelší větev řetězce partnerů sestává z %1$d partnerů (včetně %2$s)."
+msgid "The longest branch in the partner network to %2$s consists of %1$d persons (including %3$s)."
+msgstr "Nejdelší větev sítě partnerských vztahů k %2$s sestává z %1$d osob (včetně %3$s)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:210
+#: src/Presentation/FamilyPartSummaryPresenter.php:198
+#, php-format
+msgid "The longest branch in the partner network consists of %1$d persons (including %2$s)."
+msgstr "Nejdelší větev sítě partnerských vztahů sestává z %1$d osob (včetně %2$s)."
+
+#: src/Presentation/FamilyPartSummaryPresenter.php:211
 #, php-format
 msgid "The extended family of %s has one godparent, witness, or other linked person recorded."
 msgstr "Širší rodina %s má zaznamenánu jednu osobu — kmotra, svědka nebo jinak přidruženou osobu."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:215
+#: src/Presentation/FamilyPartSummaryPresenter.php:216
 #, php-format
 msgid "The extended family of %2$s has %1$d godparent, witness, or other linked person recorded."
 msgid_plural "The extended family of %2$s has %1$d godparents, witnesses, or other linked persons recorded."
@@ -2062,22 +2075,22 @@ msgstr[0] "Širší rodina %2$s má zaznamenanou %1$d osobu — kmotra, svědka 
 msgstr[1] "Širší rodina %2$s má zaznamenány %1$d osoby — kmotry, svědky nebo jinak přidružené osoby."
 msgstr[2] "Širší rodina %2$s má zaznamenáno %1$d osob — kmotrů, svědků nebo jinak přidružených osob."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:234
+#: src/Presentation/FamilyPartSummaryPresenter.php:235
 #, php-format
 msgid "%s has one great-grandmother recorded."
 msgstr "%s má zaznamenánu jednu prababičku."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:235
+#: src/Presentation/FamilyPartSummaryPresenter.php:236
 #, php-format
 msgid "%s has one great-grandfather recorded."
 msgstr "%s má zaznamenaného jednoho pradědečka."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:236
+#: src/Presentation/FamilyPartSummaryPresenter.php:237
 #, php-format
 msgid "%s has one great-grandparent of diverse or unknown sex recorded."
 msgstr "%s má zaznamenaného jednoho praprarodiče neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:237
+#: src/Presentation/FamilyPartSummaryPresenter.php:238
 #, php-format
 msgid "%2$s has %1$d great-grandmother recorded."
 msgid_plural "%2$s has %1$d great-grandmothers recorded."
@@ -2085,7 +2098,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d prababičku."
 msgstr[1] "%2$s má zaznamenány %1$d prababičky."
 msgstr[2] "%2$s má zaznamenáno %1$d prababiček."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:238
+#: src/Presentation/FamilyPartSummaryPresenter.php:239
 #, php-format
 msgid "%2$s has %1$d great-grandfather recorded."
 msgid_plural "%2$s has %1$d great-grandfathers recorded."
@@ -2093,7 +2106,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d pradědečka."
 msgstr[1] "%2$s má zaznamenány %1$d pradědečky."
 msgstr[2] "%2$s má zaznamenáno %1$d pradědečků."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:239
+#: src/Presentation/FamilyPartSummaryPresenter.php:240
 #, php-format
 msgid "%2$s has %1$d great-grandparent of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d great-grandparents of diverse or unknown sex recorded."
@@ -2101,7 +2114,7 @@ msgstr[0] "%2$s má zaznamenán %1$d praprarodiče neurčeného nebo neznámého
 msgstr[1] "%2$s má zaznamenány %1$d praprarodiče neurčeného nebo neznámého pohlaví."
 msgstr[2] "%2$s má zaznamenáno %1$d praprarodičů neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:240
+#: src/Presentation/FamilyPartSummaryPresenter.php:241
 #, php-format
 msgid "%2$s has %1$d great-grandfather and"
 msgid_plural "%2$s has %1$d great-grandfathers and"
@@ -2109,7 +2122,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d pradědečka a"
 msgstr[1] "%2$s má zaznamenány %1$d pradědečky a"
 msgstr[2] "%2$s má zaznamenáno %1$d pradědečků a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:241
+#: src/Presentation/FamilyPartSummaryPresenter.php:242
 #, php-format
 msgid "%2$s has %1$d great-grandmother and"
 msgid_plural "%2$s has %1$d great-grandmothers and"
@@ -2117,7 +2130,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d prababičku a"
 msgstr[1] "%2$s má zaznamenány %1$d prababičky a"
 msgstr[2] "%2$s má zaznamenáno %1$d prababiček a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:242
+#: src/Presentation/FamilyPartSummaryPresenter.php:243
 #, php-format
 msgid "%2$s has %1$d great-grandfather,"
 msgid_plural "%2$s has %1$d great-grandfathers,"
@@ -2125,7 +2138,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d pradědečka,"
 msgstr[1] "%2$s má zaznamenány %1$d pradědečky,"
 msgstr[2] "%2$s má zaznamenáno %1$d pradědečků,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:243
+#: src/Presentation/FamilyPartSummaryPresenter.php:244
 #, php-format
 msgid "%d great-grandmother, and"
 msgid_plural "%d great-grandmothers, and"
@@ -2133,7 +2146,7 @@ msgstr[0] "%d prababičku a"
 msgstr[1] "%d prababičky a"
 msgstr[2] "%d prababiček a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:244
+#: src/Presentation/FamilyPartSummaryPresenter.php:245
 #, php-format
 msgid "%d great-grandmother recorded (%d in total)."
 msgid_plural "%d great-grandmothers recorded (%d in total)."
@@ -2141,7 +2154,7 @@ msgstr[0] "%d prababičku (celkem %d)."
 msgstr[1] "%d prababičky (celkem %d)."
 msgstr[2] "%d prababiček (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:245
+#: src/Presentation/FamilyPartSummaryPresenter.php:246
 #, php-format
 msgid "%d great-grandparent of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d great-grandparents of diverse or unknown sex recorded (%d in total)."
@@ -2149,22 +2162,22 @@ msgstr[0] "%d praprarodič neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[1] "%d praprarodiče neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[2] "%d praprarodičů neurčeného nebo neznámého pohlaví (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:248
+#: src/Presentation/FamilyPartSummaryPresenter.php:249
 #, php-format
 msgid "%s has one grandmother recorded."
 msgstr "%s má zaznamenánu jednu babičku."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:249
+#: src/Presentation/FamilyPartSummaryPresenter.php:250
 #, php-format
 msgid "%s has one grandfather recorded."
 msgstr "%s má zaznamenaného jednoho dědečka."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:250
+#: src/Presentation/FamilyPartSummaryPresenter.php:251
 #, php-format
 msgid "%s has one grandparent of diverse or unknown sex recorded."
 msgstr "%s má zaznamenaného jednoho prarodiče neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:251
+#: src/Presentation/FamilyPartSummaryPresenter.php:252
 #, php-format
 msgid "%2$s has %1$d grandmother recorded."
 msgid_plural "%2$s has %1$d grandmothers recorded."
@@ -2172,7 +2185,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d babičku."
 msgstr[1] "%2$s má zaznamenány %1$d babičky."
 msgstr[2] "%2$s má zaznamenáno %1$d babiček."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:252
+#: src/Presentation/FamilyPartSummaryPresenter.php:253
 #, php-format
 msgid "%2$s has %1$d grandfather recorded."
 msgid_plural "%2$s has %1$d grandfathers recorded."
@@ -2180,7 +2193,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d dědečka."
 msgstr[1] "%2$s má zaznamenány %1$d dědečky."
 msgstr[2] "%2$s má zaznamenáno %1$d dědečků."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:253
+#: src/Presentation/FamilyPartSummaryPresenter.php:254
 #, php-format
 msgid "%2$s has %1$d grandparent of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d grandparents of diverse or unknown sex recorded."
@@ -2188,7 +2201,7 @@ msgstr[0] "%2$s má zaznamenán %1$d prarodiče neurčeného nebo neznámého po
 msgstr[1] "%2$s má zaznamenány %1$d prarodiče neurčeného nebo neznámého pohlaví."
 msgstr[2] "%2$s má zaznamenáno %1$d prarodičů neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:254
+#: src/Presentation/FamilyPartSummaryPresenter.php:255
 #, php-format
 msgid "%2$s has %1$d grandfather and"
 msgid_plural "%2$s has %1$d grandfathers and"
@@ -2196,7 +2209,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d dědečka a"
 msgstr[1] "%2$s má zaznamenány %1$d dědečky a"
 msgstr[2] "%2$s má zaznamenáno %1$d dědečků a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:255
+#: src/Presentation/FamilyPartSummaryPresenter.php:256
 #, php-format
 msgid "%2$s has %1$d grandmother and"
 msgid_plural "%2$s has %1$d grandmothers and"
@@ -2204,7 +2217,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d babičku a"
 msgstr[1] "%2$s má zaznamenány %1$d babičky a"
 msgstr[2] "%2$s má zaznamenáno %1$d babiček a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:256
+#: src/Presentation/FamilyPartSummaryPresenter.php:257
 #, php-format
 msgid "%2$s has %1$d grandfather,"
 msgid_plural "%2$s has %1$d grandfathers,"
@@ -2212,7 +2225,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d dědečka,"
 msgstr[1] "%2$s má zaznamenány %1$d dědečky,"
 msgstr[2] "%2$s má zaznamenáno %1$d dědečků,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:257
+#: src/Presentation/FamilyPartSummaryPresenter.php:258
 #, php-format
 msgid "%d grandmother, and"
 msgid_plural "%d grandmothers, and"
@@ -2220,7 +2233,7 @@ msgstr[0] "%d babičku a"
 msgstr[1] "%d babičky a"
 msgstr[2] "%d babiček a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:258
+#: src/Presentation/FamilyPartSummaryPresenter.php:259
 #, php-format
 msgid "%d grandmother recorded (%d in total)."
 msgid_plural "%d grandmothers recorded (%d in total)."
@@ -2228,7 +2241,7 @@ msgstr[0] "%d babičku (celkem %d)."
 msgstr[1] "%d babičky (celkem %d)."
 msgstr[2] "%d babiček (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:259
+#: src/Presentation/FamilyPartSummaryPresenter.php:260
 #, php-format
 msgid "%d grandparent of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d grandparents of diverse or unknown sex recorded (%d in total)."
@@ -2236,22 +2249,22 @@ msgstr[0] "%d prarodič neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[1] "%d prarodiče neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[2] "%d prarodičů neurčeného nebo neznámého pohlaví (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:262
+#: src/Presentation/FamilyPartSummaryPresenter.php:263
 #, php-format
 msgid "%s has one grandaunt recorded."
 msgstr "%s má zaznamenánu jednu pratetu."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:263
+#: src/Presentation/FamilyPartSummaryPresenter.php:264
 #, php-format
 msgid "%s has one granduncle recorded."
 msgstr "%s má zaznamenaného jednoho prastrýce."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:264
+#: src/Presentation/FamilyPartSummaryPresenter.php:265
 #, php-format
 msgid "%s has one grandaunt or granduncle of diverse or unknown sex recorded."
 msgstr "%s má zaznamenánu jednu pratetu nebo prastrýce neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:265
+#: src/Presentation/FamilyPartSummaryPresenter.php:266
 #, php-format
 msgid "%2$s has %1$d grandaunt recorded."
 msgid_plural "%2$s has %1$d grandaunts recorded."
@@ -2259,7 +2272,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d pratetu."
 msgstr[1] "%2$s má zaznamenány %1$d pratety."
 msgstr[2] "%2$s má zaznamenáno %1$d pratet."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:266
+#: src/Presentation/FamilyPartSummaryPresenter.php:267
 #, php-format
 msgid "%2$s has %1$d granduncle recorded."
 msgid_plural "%2$s has %1$d granduncles recorded."
@@ -2267,7 +2280,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d prastrýce."
 msgstr[1] "%2$s má zaznamenány %1$d prastrýce."
 msgstr[2] "%2$s má zaznamenáno %1$d prastrýců."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:267
+#: src/Presentation/FamilyPartSummaryPresenter.php:268
 #, php-format
 msgid "%2$s has %1$d grandaunt or granduncle of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d grandaunts or granduncles of diverse or unknown sex recorded."
@@ -2275,7 +2288,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d pratetu nebo prastrýce neurčeného nebo 
 msgstr[1] "%2$s má zaznamenány %1$d pratety nebo prastrýce neurčeného nebo neznámého pohlaví."
 msgstr[2] "%2$s má zaznamenáno %1$d pratet nebo prastrýců neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:268
+#: src/Presentation/FamilyPartSummaryPresenter.php:269
 #, php-format
 msgid "%2$s has %1$d granduncle and"
 msgid_plural "%2$s has %1$d granduncles and"
@@ -2283,7 +2296,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d prastrýce a"
 msgstr[1] "%2$s má zaznamenány %1$d prastrýce a"
 msgstr[2] "%2$s má zaznamenáno %1$d prastrýců a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:269
+#: src/Presentation/FamilyPartSummaryPresenter.php:270
 #, php-format
 msgid "%2$s has %1$d grandaunt and"
 msgid_plural "%2$s has %1$d grandaunts and"
@@ -2291,7 +2304,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d pratetu a"
 msgstr[1] "%2$s má zaznamenány %1$d pratety a"
 msgstr[2] "%2$s má zaznamenáno %1$d pratet a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:270
+#: src/Presentation/FamilyPartSummaryPresenter.php:271
 #, php-format
 msgid "%2$s has %1$d granduncle,"
 msgid_plural "%2$s has %1$d granduncles,"
@@ -2299,7 +2312,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d prastrýce,"
 msgstr[1] "%2$s má zaznamenány %1$d prastrýce,"
 msgstr[2] "%2$s má zaznamenáno %1$d prastrýců,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:271
+#: src/Presentation/FamilyPartSummaryPresenter.php:272
 #, php-format
 msgid "%d grandaunt, and"
 msgid_plural "%d grandaunts, and"
@@ -2307,7 +2320,7 @@ msgstr[0] "%d pratetu a"
 msgstr[1] "%d pratety a"
 msgstr[2] "%d pratet a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:272
+#: src/Presentation/FamilyPartSummaryPresenter.php:273
 #, php-format
 msgid "%d grandaunt recorded (%d in total)."
 msgid_plural "%d grandaunts recorded (%d in total)."
@@ -2315,7 +2328,7 @@ msgstr[0] "%d pratetu (celkem %d)."
 msgstr[1] "%d pratety (celkem %d)."
 msgstr[2] "%d pratet (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:273
+#: src/Presentation/FamilyPartSummaryPresenter.php:274
 #, php-format
 msgid "%d grandaunt or granduncle of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d grandaunts or granduncles of diverse or unknown sex recorded (%d in total)."
@@ -2323,22 +2336,22 @@ msgstr[0] "%d pratetu nebo prastrýce neurčeného nebo neznámého pohlaví (ce
 msgstr[1] "%d pratety nebo prastrýce neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[2] "%d pratet nebo prastrýců neurčeného nebo neznámého pohlaví (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:276
+#: src/Presentation/FamilyPartSummaryPresenter.php:277
 #, php-format
 msgid "%s has one aunt recorded."
 msgstr "%s má zaznamenánu jednu tetu."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:277
+#: src/Presentation/FamilyPartSummaryPresenter.php:278
 #, php-format
 msgid "%s has one uncle recorded."
 msgstr "%s má zaznamenaného jednoho strýce."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:278
+#: src/Presentation/FamilyPartSummaryPresenter.php:279
 #, php-format
 msgid "%s has one uncle or aunt of diverse or unknown sex recorded."
 msgstr "%s má zaznamenaného jednoho strýce nebo tetu neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:279
+#: src/Presentation/FamilyPartSummaryPresenter.php:280
 #, php-format
 msgid "%2$s has %1$d aunt recorded."
 msgid_plural "%2$s has %1$d aunts recorded."
@@ -2346,7 +2359,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d tetu."
 msgstr[1] "%2$s má zaznamenány %1$d tety."
 msgstr[2] "%2$s má zaznamenáno %1$d tet."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:280
+#: src/Presentation/FamilyPartSummaryPresenter.php:281
 #, php-format
 msgid "%2$s has %1$d uncle recorded."
 msgid_plural "%2$s has %1$d uncles recorded."
@@ -2354,7 +2367,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d strýce."
 msgstr[1] "%2$s má zaznamenány %1$d strýce."
 msgstr[2] "%2$s má zaznamenáno %1$d strýců."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:281
+#: src/Presentation/FamilyPartSummaryPresenter.php:282
 #, php-format
 msgid "%2$s has %1$d uncle or aunt of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d uncles or aunts of diverse or unknown sex recorded."
@@ -2362,7 +2375,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d strýce nebo tetu neurčeného nebo nezn
 msgstr[1] "%2$s má zaznamenány %1$d strýce nebo tety neurčeného nebo neznámého pohlaví."
 msgstr[2] "%2$s má zaznamenáno %1$d strýců nebo tet neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:282
+#: src/Presentation/FamilyPartSummaryPresenter.php:283
 #, php-format
 msgid "%2$s has %1$d uncle and"
 msgid_plural "%2$s has %1$d uncles and"
@@ -2370,7 +2383,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d strýce a"
 msgstr[1] "%2$s má zaznamenány %1$d strýce a"
 msgstr[2] "%2$s má zaznamenáno %1$d strýců a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:283
+#: src/Presentation/FamilyPartSummaryPresenter.php:284
 #, php-format
 msgid "%2$s has %1$d aunt and"
 msgid_plural "%2$s has %1$d aunts and"
@@ -2378,7 +2391,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d tetu a"
 msgstr[1] "%2$s má zaznamenány %1$d tety a"
 msgstr[2] "%2$s má zaznamenáno %1$d tet a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:284
+#: src/Presentation/FamilyPartSummaryPresenter.php:285
 #, php-format
 msgid "%2$s has %1$d uncle,"
 msgid_plural "%2$s has %1$d uncles,"
@@ -2386,7 +2399,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d strýce,"
 msgstr[1] "%2$s má zaznamenány %1$d strýce,"
 msgstr[2] "%2$s má zaznamenáno %1$d strýců,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:285
+#: src/Presentation/FamilyPartSummaryPresenter.php:286
 #, php-format
 msgid "%d aunt, and"
 msgid_plural "%d aunts, and"
@@ -2394,7 +2407,7 @@ msgstr[0] "%d tetu a"
 msgstr[1] "%d tety a"
 msgstr[2] "%d tet a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:286
+#: src/Presentation/FamilyPartSummaryPresenter.php:287
 #, php-format
 msgid "%d aunt recorded (%d in total)."
 msgid_plural "%d aunts recorded (%d in total)."
@@ -2402,7 +2415,7 @@ msgstr[0] "%d tetu (celkem %d)."
 msgstr[1] "%d tety (celkem %d)."
 msgstr[2] "%d tet (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:287
+#: src/Presentation/FamilyPartSummaryPresenter.php:288
 #, php-format
 msgid "%d uncle or aunt of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d uncles or aunts of diverse or unknown sex recorded (%d in total)."
@@ -2410,22 +2423,22 @@ msgstr[0] "%d strýce nebo tetu neurčeného nebo neznámého pohlaví (celkem %
 msgstr[1] "%d strýce nebo tety neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[2] "%d strýců nebo tet neurčeného nebo neznámého pohlaví (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:290
+#: src/Presentation/FamilyPartSummaryPresenter.php:291
 #, php-format
 msgid "%s has one aunt by marriage recorded."
 msgstr "%s má zaznamenánu jednu tetu přivdáním."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:291
+#: src/Presentation/FamilyPartSummaryPresenter.php:292
 #, php-format
 msgid "%s has one uncle by marriage recorded."
 msgstr "%s má zaznamenaného jednoho strýce přiženěním."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:292
+#: src/Presentation/FamilyPartSummaryPresenter.php:293
 #, php-format
 msgid "%s has one uncle or aunt by marriage of diverse or unknown sex recorded."
 msgstr "%s má zaznamenán jednoho strýce nebo tetu přiženěním/přivdáním neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:293
+#: src/Presentation/FamilyPartSummaryPresenter.php:294
 #, php-format
 msgid "%2$s has %1$d aunt by marriage recorded."
 msgid_plural "%2$s has %1$d aunts by marriage recorded."
@@ -2433,7 +2446,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d tetu přivdáním."
 msgstr[1] "%2$s má zaznamenány %1$d tety přivdáním."
 msgstr[2] "%2$s má zaznamenáno %1$d tet přivdáním."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:294
+#: src/Presentation/FamilyPartSummaryPresenter.php:295
 #, php-format
 msgid "%2$s has %1$d uncle by marriage recorded."
 msgid_plural "%2$s has %1$d uncles by marriage recorded."
@@ -2441,7 +2454,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d strýce přiženěním."
 msgstr[1] "%2$s má zaznamenány %1$d strýce přiženěním."
 msgstr[2] "%2$s má zaznamenáno %1$d strýců přiženěním."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:295
+#: src/Presentation/FamilyPartSummaryPresenter.php:296
 #, php-format
 msgid "%2$s has %1$d uncle or aunt by marriage of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d uncles or aunts by marriage of diverse or unknown sex recorded."
@@ -2449,7 +2462,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d strýce nebo tetu přiženěním/přivd�
 msgstr[1] "%2$s má zaznamenány %1$d strýce nebo tety přiženěním/přivdáním neurčeného nebo neznámého pohlaví."
 msgstr[2] "%2$s má zaznamenáno %1$d strýců nebo tet přiženěním/přivdáním neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:296
+#: src/Presentation/FamilyPartSummaryPresenter.php:297
 #, php-format
 msgid "%2$s has %1$d uncle by marriage and"
 msgid_plural "%2$s has %1$d uncles by marriage and"
@@ -2457,7 +2470,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d strýce přiženěním a"
 msgstr[1] "%2$s má zaznamenány %1$d strýce přiženěním a"
 msgstr[2] "%2$s má zaznamenáno %1$d strýců přiženěním a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:297
+#: src/Presentation/FamilyPartSummaryPresenter.php:298
 #, php-format
 msgid "%2$s has %1$d aunt by marriage and"
 msgid_plural "%2$s has %1$d aunts by marriage and"
@@ -2465,7 +2478,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d tetu přivdáním a"
 msgstr[1] "%2$s má zaznamenány %1$d tety přivdáním a"
 msgstr[2] "%2$s má zaznamenáno %1$d tet přivdáním a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:298
+#: src/Presentation/FamilyPartSummaryPresenter.php:299
 #, php-format
 msgid "%2$s has %1$d uncle by marriage,"
 msgid_plural "%2$s has %1$d uncles by marriage,"
@@ -2473,7 +2486,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d strýce přiženěním,"
 msgstr[1] "%2$s má zaznamenány %1$d strýce přiženěním,"
 msgstr[2] "%2$s má zaznamenáno %1$d strýců přiženěním,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:299
+#: src/Presentation/FamilyPartSummaryPresenter.php:300
 #, php-format
 msgid "%d aunt by marriage, and"
 msgid_plural "%d aunts by marriage, and"
@@ -2481,7 +2494,7 @@ msgstr[0] "%d tetu přivdáním a"
 msgstr[1] "%d tety přivdáním a"
 msgstr[2] "%d tet přivdáním a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:300
+#: src/Presentation/FamilyPartSummaryPresenter.php:301
 #, php-format
 msgid "%d aunt by marriage recorded (%d in total)."
 msgid_plural "%d aunts by marriage recorded (%d in total)."
@@ -2489,7 +2502,7 @@ msgstr[0] "%d tetu přivdáním (celkem %d)."
 msgstr[1] "%d tety přivdáním (celkem %d)."
 msgstr[2] "%d tet přivdáním (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:301
+#: src/Presentation/FamilyPartSummaryPresenter.php:302
 #, php-format
 msgid "%d uncle or aunt by marriage of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d uncles or aunts by marriage of diverse or unknown sex recorded (%d in total)."
@@ -2497,22 +2510,22 @@ msgstr[0] "%d strýce nebo tetu přiženěním/přivdáním neurčeného nebo ne
 msgstr[1] "%d strýce nebo tety přiženěním/přivdáním neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[2] "%d strýců nebo tet přiženěním/přivdáním neurčeného nebo neznámého pohlaví (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:304
+#: src/Presentation/FamilyPartSummaryPresenter.php:305
 #, php-format
 msgid "%s has one mother recorded."
 msgstr "%s má zaznamenánu jednu matku."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:305
+#: src/Presentation/FamilyPartSummaryPresenter.php:306
 #, php-format
 msgid "%s has one father recorded."
 msgstr "%s má zaznamenaného jednoho otce."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:306
+#: src/Presentation/FamilyPartSummaryPresenter.php:307
 #, php-format
 msgid "%s has one parent of diverse or unknown sex recorded."
 msgstr "%s má zaznamenán jeden rodič neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:307
+#: src/Presentation/FamilyPartSummaryPresenter.php:308
 #, php-format
 msgid "%2$s has %1$d mother recorded."
 msgid_plural "%2$s has %1$d mothers recorded."
@@ -2520,7 +2533,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d matku."
 msgstr[1] "%2$s má zaznamenány %1$d matky."
 msgstr[2] "%2$s má zaznamenáno %1$d matek."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:308
+#: src/Presentation/FamilyPartSummaryPresenter.php:309
 #, php-format
 msgid "%2$s has %1$d father recorded."
 msgid_plural "%2$s has %1$d fathers recorded."
@@ -2528,7 +2541,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d otce."
 msgstr[1] "%2$s má zaznamenány %1$d otce."
 msgstr[2] "%2$s má zaznamenáno %1$d otců."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:309
+#: src/Presentation/FamilyPartSummaryPresenter.php:310
 #, php-format
 msgid "%2$s has %1$d parent of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d parents of diverse or unknown sex recorded."
@@ -2536,7 +2549,7 @@ msgstr[0] "%2$s má zaznamenán %1$d rodič neurčeného nebo neznámého pohlav
 msgstr[1] "%2$s má zaznamenány %1$d rodiče neurčeného nebo neznámého pohlaví."
 msgstr[2] "%2$s má zaznamenáno %1$d rodičů neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:310
+#: src/Presentation/FamilyPartSummaryPresenter.php:311
 #, php-format
 msgid "%2$s has %1$d father and"
 msgid_plural "%2$s has %1$d fathers and"
@@ -2544,7 +2557,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d otce a"
 msgstr[1] "%2$s má zaznamenány %1$d otce a"
 msgstr[2] "%2$s má zaznamenáno %1$d otců a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:311
+#: src/Presentation/FamilyPartSummaryPresenter.php:312
 #, php-format
 msgid "%2$s has %1$d mother and"
 msgid_plural "%2$s has %1$d mothers and"
@@ -2552,7 +2565,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d matku a"
 msgstr[1] "%2$s má zaznamenány %1$d matky a"
 msgstr[2] "%2$s má zaznamenáno %1$d matek a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:312
+#: src/Presentation/FamilyPartSummaryPresenter.php:313
 #, php-format
 msgid "%2$s has %1$d father,"
 msgid_plural "%2$s has %1$d fathers,"
@@ -2560,7 +2573,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d otce,"
 msgstr[1] "%2$s má zaznamenány %1$d otce,"
 msgstr[2] "%2$s má zaznamenáno %1$d otců,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:313
+#: src/Presentation/FamilyPartSummaryPresenter.php:314
 #, php-format
 msgid "%d mother, and"
 msgid_plural "%d mothers, and"
@@ -2568,7 +2581,7 @@ msgstr[0] "%d matku a"
 msgstr[1] "%d matky a"
 msgstr[2] "%d matek a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:314
+#: src/Presentation/FamilyPartSummaryPresenter.php:315
 #, php-format
 msgid "%d mother recorded (%d in total)."
 msgid_plural "%d mothers recorded (%d in total)."
@@ -2576,7 +2589,7 @@ msgstr[0] "%d matku (celkem %d)."
 msgstr[1] "%d matky (celkem %d)."
 msgstr[2] "%d matek (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:315
+#: src/Presentation/FamilyPartSummaryPresenter.php:316
 #, php-format
 msgid "%d parent of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d parents of diverse or unknown sex recorded (%d in total)."
@@ -2584,22 +2597,22 @@ msgstr[0] "%d rodiče neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[1] "%d rodiče neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[2] "%d rodičů neurčeného nebo neznámého pohlaví (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:318
+#: src/Presentation/FamilyPartSummaryPresenter.php:319
 #, php-format
 msgid "%s has one mother-in-law recorded."
 msgstr "%s má zaznamenánu jednu tchyni."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:319
+#: src/Presentation/FamilyPartSummaryPresenter.php:320
 #, php-format
 msgid "%s has one father-in-law recorded."
 msgstr "%s má zaznamenaného jednoho tchána."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:320
+#: src/Presentation/FamilyPartSummaryPresenter.php:321
 #, php-format
 msgid "%s has one parent-in-law of diverse or unknown sex recorded."
 msgstr "%s má zaznamenaného jednoho tchána nebo tchyni neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:321
+#: src/Presentation/FamilyPartSummaryPresenter.php:322
 #, php-format
 msgid "%2$s has %1$d mother-in-law recorded."
 msgid_plural "%2$s has %1$d mothers-in-law recorded."
@@ -2607,7 +2620,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d tchyni."
 msgstr[1] "%2$s má zaznamenány %1$d tchyně."
 msgstr[2] "%2$s má zaznamenáno %1$d tchyní."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:322
+#: src/Presentation/FamilyPartSummaryPresenter.php:323
 #, php-format
 msgid "%2$s has %1$d father-in-law recorded."
 msgid_plural "%2$s has %1$d fathers-in-law recorded."
@@ -2615,7 +2628,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d tchána."
 msgstr[1] "%2$s má zaznamenány %1$d tchány."
 msgstr[2] "%2$s má zaznamenáno %1$d tchánů."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:323
+#: src/Presentation/FamilyPartSummaryPresenter.php:324
 #, php-format
 msgid "%2$s has %1$d parent-in-law of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d parents-in-law of diverse or unknown sex recorded."
@@ -2623,7 +2636,7 @@ msgstr[0] "%2$s má zaznamenán %1$d tchána nebo tchyni neurčeného nebo nezn�
 msgstr[1] "%2$s má zaznamenány %1$d tchány nebo tchyně neurčeného nebo neznámého pohlaví."
 msgstr[2] "%2$s má zaznamenáno %1$d tchánů nebo tchyní neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:324
+#: src/Presentation/FamilyPartSummaryPresenter.php:325
 #, php-format
 msgid "%2$s has %1$d father-in-law and"
 msgid_plural "%2$s has %1$d fathers-in-law and"
@@ -2631,7 +2644,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d tchána a"
 msgstr[1] "%2$s má zaznamenány %1$d tchány a"
 msgstr[2] "%2$s má zaznamenáno %1$d tchánů a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:325
+#: src/Presentation/FamilyPartSummaryPresenter.php:326
 #, php-format
 msgid "%2$s has %1$d mother-in-law and"
 msgid_plural "%2$s has %1$d mothers-in-law and"
@@ -2639,7 +2652,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d tchyni a"
 msgstr[1] "%2$s má zaznamenány %1$d tchyně a"
 msgstr[2] "%2$s má zaznamenáno %1$d tchyní a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:326
+#: src/Presentation/FamilyPartSummaryPresenter.php:327
 #, php-format
 msgid "%2$s has %1$d father-in-law,"
 msgid_plural "%2$s has %1$d fathers-in-law,"
@@ -2647,7 +2660,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d tchána,"
 msgstr[1] "%2$s má zaznamenány %1$d tchány,"
 msgstr[2] "%2$s má zaznamenáno %1$d tchánů,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:327
+#: src/Presentation/FamilyPartSummaryPresenter.php:328
 #, php-format
 msgid "%d mother-in-law, and"
 msgid_plural "%d mothers-in-law, and"
@@ -2655,7 +2668,7 @@ msgstr[0] "%d tchyni a"
 msgstr[1] "%d tchyně a"
 msgstr[2] "%d tchyní a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:328
+#: src/Presentation/FamilyPartSummaryPresenter.php:329
 #, php-format
 msgid "%d mother-in-law recorded (%d in total)."
 msgid_plural "%d mothers-in-law recorded (%d in total)."
@@ -2663,7 +2676,7 @@ msgstr[0] "%d tchyni (celkem %d)."
 msgstr[1] "%d tchyně (celkem %d)."
 msgstr[2] "%d tchyní (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:329
+#: src/Presentation/FamilyPartSummaryPresenter.php:330
 #, php-format
 msgid "%d parent-in-law of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d parents-in-law of diverse or unknown sex recorded (%d in total)."
@@ -2671,22 +2684,22 @@ msgstr[0] "%d tchána nebo tchyni neurčeného nebo neznámého pohlaví (celkem
 msgstr[1] "%d tchány nebo tchyně neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[2] "%d tchánů nebo tchyní neurčeného nebo neznámého pohlaví (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:332
+#: src/Presentation/FamilyPartSummaryPresenter.php:333
 #, php-format
 msgid "%s has one co-mother-in-law recorded."
 msgstr "%s má zaznamenánu jednu tchyni dětí."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:333
+#: src/Presentation/FamilyPartSummaryPresenter.php:334
 #, php-format
 msgid "%s has one co-father-in-law recorded."
 msgstr "%s má zaznamenaného jednoho tchána dětí."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:334
+#: src/Presentation/FamilyPartSummaryPresenter.php:335
 #, php-format
 msgid "%s has one co-parent-in-law of diverse or unknown sex recorded."
 msgstr "%s má zaznamenaného jednoho rodiče partnerů dětí neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:335
+#: src/Presentation/FamilyPartSummaryPresenter.php:336
 #, php-format
 msgid "%2$s has %1$d co-mother-in-law recorded."
 msgid_plural "%2$s has %1$d co-mothers-in-law recorded."
@@ -2694,7 +2707,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d tchyni dětí."
 msgstr[1] "%2$s má zaznamenány %1$d tchyně dětí."
 msgstr[2] "%2$s má zaznamenáno %1$d tchyní dětí."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:336
+#: src/Presentation/FamilyPartSummaryPresenter.php:337
 #, php-format
 msgid "%2$s has %1$d co-father-in-law recorded."
 msgid_plural "%2$s has %1$d co-fathers-in-law recorded."
@@ -2702,7 +2715,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d tchána dětí."
 msgstr[1] "%2$s má zaznamenány %1$d tchány dětí."
 msgstr[2] "%2$s má zaznamenáno %1$d tchánů dětí."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:337
+#: src/Presentation/FamilyPartSummaryPresenter.php:338
 #, php-format
 msgid "%2$s has %1$d co-parent-in-law of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d co-parents-in-law of diverse or unknown sex recorded."
@@ -2710,7 +2723,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d rodiče partnerů dětí neurčeného ne
 msgstr[1] "%2$s má zaznamenány %1$d rodiče partnerů dětí neurčeného nebo neznámého pohlaví."
 msgstr[2] "%2$s má zaznamenáno %1$d rodičů partnerů dětí neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:338
+#: src/Presentation/FamilyPartSummaryPresenter.php:339
 #, php-format
 msgid "%2$s has %1$d co-father-in-law and"
 msgid_plural "%2$s has %1$d co-fathers-in-law and"
@@ -2718,7 +2731,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d tchána dětí a"
 msgstr[1] "%2$s má zaznamenány %1$d tchány dětí a"
 msgstr[2] "%2$s má zaznamenáno %1$d tchánů dětí a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:339
+#: src/Presentation/FamilyPartSummaryPresenter.php:340
 #, php-format
 msgid "%2$s has %1$d co-mother-in-law and"
 msgid_plural "%2$s has %1$d co-mothers-in-law and"
@@ -2726,7 +2739,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d tchyni partnerů dětí a"
 msgstr[1] "%2$s má zaznamenány %1$d tchyně partnerů dětí a"
 msgstr[2] "%2$s má zaznamenáno %1$d tchyní partnerů dětí a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:340
+#: src/Presentation/FamilyPartSummaryPresenter.php:341
 #, php-format
 msgid "%2$s has %1$d co-father-in-law,"
 msgid_plural "%2$s has %1$d co-fathers-in-law,"
@@ -2734,7 +2747,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d tchána partnerů dětí,"
 msgstr[1] "%2$s má zaznamenány %1$d tchány partnerů dětí,"
 msgstr[2] "%2$s má zaznamenáno %1$d tchánů partnerů dětí,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:341
+#: src/Presentation/FamilyPartSummaryPresenter.php:342
 #, php-format
 msgid "%d co-mother-in-law, and"
 msgid_plural "%d co-mothers-in-law, and"
@@ -2742,7 +2755,7 @@ msgstr[0] "%d tchyni partnerů dětí a"
 msgstr[1] "%d tchyně partnerů dětí a"
 msgstr[2] "%d tchyní partnerů dětí a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:342
+#: src/Presentation/FamilyPartSummaryPresenter.php:343
 #, php-format
 msgid "%d co-mother-in-law recorded (%d in total)."
 msgid_plural "%d co-mothers-in-law recorded (%d in total)."
@@ -2750,7 +2763,7 @@ msgstr[0] "%d tchyni dětí (celkem %d)."
 msgstr[1] "%d tchyně dětí (celkem %d)."
 msgstr[2] "%d tchyní dětí (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:343
+#: src/Presentation/FamilyPartSummaryPresenter.php:344
 #, php-format
 msgid "%d co-parent-in-law of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d co-parents-in-law of diverse or unknown sex recorded (%d in total)."
@@ -2758,7 +2771,7 @@ msgstr[0] "%d rodiče partnerů dětí neurčeného nebo neznámého pohlaví (c
 msgstr[1] "%d rodiče partnerů dětí neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[2] "%d rodičů partnerů dětí neurčeného nebo neznámého pohlaví (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:349
+#: src/Presentation/FamilyPartSummaryPresenter.php:350
 #, php-format
 msgid "%2$s has %1$d female partner recorded."
 msgid_plural "%2$s has %1$d female partners recorded."
@@ -2766,7 +2779,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d partnerku."
 msgstr[1] "%2$s má zaznamenány %1$d partnerky."
 msgstr[2] "%2$s má zaznamenáno %1$d partnerek."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:350
+#: src/Presentation/FamilyPartSummaryPresenter.php:351
 #, php-format
 msgid "%2$s has %1$d male partner recorded."
 msgid_plural "%2$s has %1$d male partners recorded."
@@ -2774,7 +2787,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d partnera."
 msgstr[1] "%2$s má zaznamenány %1$d partnery."
 msgstr[2] "%2$s má zaznamenáno %1$d partnerů."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:351
+#: src/Presentation/FamilyPartSummaryPresenter.php:352
 #, php-format
 msgid "%2$s has %1$d partner of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d partners of diverse or unknown sex recorded."
@@ -2782,7 +2795,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d partnera neurčeného nebo neznámého p
 msgstr[1] "%2$s má zaznamenány %1$d partneři neurčeného nebo neznámého pohlaví."
 msgstr[2] "%2$s má zaznamenáno %1$d partnerů neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:354
+#: src/Presentation/FamilyPartSummaryPresenter.php:355
 #, php-format
 msgid "%2$s has %1$d male partner,"
 msgid_plural "%2$s has %1$d male partners,"
@@ -2792,13 +2805,21 @@ msgstr[2] "%2$s má zaznamenáno %1$d partnerů,"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:356
 #, php-format
+msgid "%d female partner, and"
+msgid_plural "%d female partners, and"
+msgstr[0] "%d partnerku a"
+msgstr[1] "%d partnerky a"
+msgstr[2] "%d partnerek a"
+
+#: src/Presentation/FamilyPartSummaryPresenter.php:357
+#, php-format
 msgid "%d female partner recorded (%d in total)."
 msgid_plural "%d female partners recorded (%d in total)."
 msgstr[0] "%d partnerku (celkem %d)."
 msgstr[1] "%d partnerky (celkem %d)."
 msgstr[2] "%d partnerek (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:357
+#: src/Presentation/FamilyPartSummaryPresenter.php:358
 #, php-format
 msgid "%d partner of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d partners of diverse or unknown sex recorded (%d in total)."
@@ -2806,22 +2827,22 @@ msgstr[0] "%d partnera neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[1] "%d partnery neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[2] "%d partnerů neurčeného nebo neznámého pohlaví (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:360
+#: src/Presentation/FamilyPartSummaryPresenter.php:361
 #, php-format
 msgid "%s has one sister recorded."
 msgstr "%s má zaznamenánu jednu sestru."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:361
+#: src/Presentation/FamilyPartSummaryPresenter.php:362
 #, php-format
 msgid "%s has one brother recorded."
 msgstr "%s má zaznamenaného jednoho bratra."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:362
+#: src/Presentation/FamilyPartSummaryPresenter.php:363
 #, php-format
 msgid "%s has one sibling of diverse or unknown sex recorded."
 msgstr "%s má zaznamenán jeden sourozenec neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:363
+#: src/Presentation/FamilyPartSummaryPresenter.php:364
 #, php-format
 msgid "%2$s has %1$d sister recorded."
 msgid_plural "%2$s has %1$d sisters recorded."
@@ -2829,7 +2850,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d sestru."
 msgstr[1] "%2$s má zaznamenány %1$d sestry."
 msgstr[2] "%2$s má zaznamenáno %1$d sester."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:364
+#: src/Presentation/FamilyPartSummaryPresenter.php:365
 #, php-format
 msgid "%2$s has %1$d brother recorded."
 msgid_plural "%2$s has %1$d brothers recorded."
@@ -2837,7 +2858,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d bratra."
 msgstr[1] "%2$s má zaznamenány %1$d bratry."
 msgstr[2] "%2$s má zaznamenáno %1$d bratrů."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:365
+#: src/Presentation/FamilyPartSummaryPresenter.php:366
 #, php-format
 msgid "%2$s has %1$d sibling of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d siblings of diverse or unknown sex recorded."
@@ -2845,7 +2866,7 @@ msgstr[0] "%2$s má zaznamenán %1$d sourozenec neurčeného nebo neznámého po
 msgstr[1] "%2$s má zaznamenány %1$d sourozence neurčeného nebo neznámého pohlaví."
 msgstr[2] "%2$s má zaznamenáno %1$d sourozenců neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:366
+#: src/Presentation/FamilyPartSummaryPresenter.php:367
 #, php-format
 msgid "%2$s has %1$d brother and"
 msgid_plural "%2$s has %1$d brothers and"
@@ -2853,7 +2874,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d bratra a"
 msgstr[1] "%2$s má zaznamenány %1$d bratry a"
 msgstr[2] "%2$s má zaznamenáno %1$d bratrů a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:367
+#: src/Presentation/FamilyPartSummaryPresenter.php:368
 #, php-format
 msgid "%2$s has %1$d sister and"
 msgid_plural "%2$s has %1$d sisters and"
@@ -2861,7 +2882,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d sestru a"
 msgstr[1] "%2$s má zaznamenány %1$d sestry a"
 msgstr[2] "%2$s má zaznamenáno %1$d sester a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:368
+#: src/Presentation/FamilyPartSummaryPresenter.php:369
 #, php-format
 msgid "%2$s has %1$d brother,"
 msgid_plural "%2$s has %1$d brothers,"
@@ -2869,7 +2890,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d bratra,"
 msgstr[1] "%2$s má zaznamenány %1$d bratry,"
 msgstr[2] "%2$s má zaznamenáno %1$d bratrů,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:369
+#: src/Presentation/FamilyPartSummaryPresenter.php:370
 #, php-format
 msgid "%d sister, and"
 msgid_plural "%d sisters, and"
@@ -2877,7 +2898,7 @@ msgstr[0] "%d sestru a"
 msgstr[1] "%d sestry a"
 msgstr[2] "%d sester a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:370
+#: src/Presentation/FamilyPartSummaryPresenter.php:371
 #, php-format
 msgid "%d sister recorded (%d in total)."
 msgid_plural "%d sisters recorded (%d in total)."
@@ -2885,7 +2906,7 @@ msgstr[0] "%d sestru (celkem %d)."
 msgstr[1] "%d sestry (celkem %d)."
 msgstr[2] "%d sester (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:371
+#: src/Presentation/FamilyPartSummaryPresenter.php:372
 #, php-format
 msgid "%d sibling of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d siblings of diverse or unknown sex recorded (%d in total)."
@@ -2893,22 +2914,22 @@ msgstr[0] "%d sourozence neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[1] "%d sourozence neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[2] "%d sourozenců neurčeného nebo neznámého pohlaví (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:374
+#: src/Presentation/FamilyPartSummaryPresenter.php:375
 #, php-format
 msgid "%s has one sister-in-law recorded."
 msgstr "%s má zaznamenánu jednu švagrovou."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:375
+#: src/Presentation/FamilyPartSummaryPresenter.php:376
 #, php-format
 msgid "%s has one brother-in-law recorded."
 msgstr "%s má zaznamenaného jednoho švagra."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:376
+#: src/Presentation/FamilyPartSummaryPresenter.php:377
 #, php-format
 msgid "%s has one sibling-in-law of diverse or unknown sex recorded."
 msgstr "%s má zaznamenán jeden švagor neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:377
+#: src/Presentation/FamilyPartSummaryPresenter.php:378
 #, php-format
 msgid "%2$s has %1$d sister-in-law recorded."
 msgid_plural "%2$s has %1$d sisters-in-law recorded."
@@ -2916,7 +2937,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d švagrovou."
 msgstr[1] "%2$s má zaznamenány %1$d švagrové."
 msgstr[2] "%2$s má zaznamenáno %1$d švagrových."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:378
+#: src/Presentation/FamilyPartSummaryPresenter.php:379
 #, php-format
 msgid "%2$s has %1$d brother-in-law recorded."
 msgid_plural "%2$s has %1$d brothers-in-law recorded."
@@ -2924,7 +2945,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d švagra."
 msgstr[1] "%2$s má zaznamenány %1$d švagry."
 msgstr[2] "%2$s má zaznamenáno %1$d švagrů."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:379
+#: src/Presentation/FamilyPartSummaryPresenter.php:380
 #, php-format
 msgid "%2$s has %1$d sibling-in-law of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d siblings-in-law of diverse or unknown sex recorded."
@@ -2932,7 +2953,7 @@ msgstr[0] "%2$s má zaznamenán %1$d švagr neurčeného nebo neznámého pohlav
 msgstr[1] "%2$s má zaznamenány %1$d švagory neurčeného nebo neznámého pohlaví."
 msgstr[2] "%2$s má zaznamenáno %1$d švagorů neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:380
+#: src/Presentation/FamilyPartSummaryPresenter.php:381
 #, php-format
 msgid "%2$s has %1$d brother-in-law and"
 msgid_plural "%2$s has %1$d brothers-in-law and"
@@ -2940,7 +2961,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d švagra a"
 msgstr[1] "%2$s má zaznamenány %1$d švagry a"
 msgstr[2] "%2$s má zaznamenáno %1$d švagrů a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:381
+#: src/Presentation/FamilyPartSummaryPresenter.php:382
 #, php-format
 msgid "%2$s has %1$d sister-in-law and"
 msgid_plural "%2$s has %1$d sisters-in-law and"
@@ -2948,7 +2969,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d švagrovou a"
 msgstr[1] "%2$s má zaznamenány %1$d švagrové a"
 msgstr[2] "%2$s má zaznamenáno %1$d švagrových a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:382
+#: src/Presentation/FamilyPartSummaryPresenter.php:383
 #, php-format
 msgid "%2$s has %1$d brother-in-law,"
 msgid_plural "%2$s has %1$d brothers-in-law,"
@@ -2956,7 +2977,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d švagra,"
 msgstr[1] "%2$s má zaznamenány %1$d švagry,"
 msgstr[2] "%2$s má zaznamenáno %1$d švagrů,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:383
+#: src/Presentation/FamilyPartSummaryPresenter.php:384
 #, php-format
 msgid "%d sister-in-law, and"
 msgid_plural "%d sisters-in-law, and"
@@ -2964,7 +2985,7 @@ msgstr[0] "%d švagrovou a"
 msgstr[1] "%d švagrové a"
 msgstr[2] "%d švagrových a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:384
+#: src/Presentation/FamilyPartSummaryPresenter.php:385
 #, php-format
 msgid "%d sister-in-law recorded (%d in total)."
 msgid_plural "%d sisters-in-law recorded (%d in total)."
@@ -2972,7 +2993,7 @@ msgstr[0] "%d švagrovou (celkem %d)."
 msgstr[1] "%d švagrové (celkem %d)."
 msgstr[2] "%d švagrových (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:385
+#: src/Presentation/FamilyPartSummaryPresenter.php:386
 #, php-format
 msgid "%d sibling-in-law of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d siblings-in-law of diverse or unknown sex recorded (%d in total)."
@@ -2980,22 +3001,22 @@ msgstr[0] "%d švagra neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[1] "%d švagry neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[2] "%d švagrů neurčeného nebo neznámého pohlaví (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:388
+#: src/Presentation/FamilyPartSummaryPresenter.php:389
 #, php-format
 msgid "%s has one co-sister-in-law recorded."
 msgstr "%s má zaznamenánu jednu spolusourozenkyni partnera/ky."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:389
+#: src/Presentation/FamilyPartSummaryPresenter.php:390
 #, php-format
 msgid "%s has one co-brother-in-law recorded."
 msgstr "%s má zaznamenaného jednoho spolušvagra."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:390
+#: src/Presentation/FamilyPartSummaryPresenter.php:391
 #, php-format
 msgid "%s has one co-sibling-in-law of diverse or unknown sex recorded."
 msgstr "%s má zaznamenán jeden spolusourozenec partnera/ky neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:391
+#: src/Presentation/FamilyPartSummaryPresenter.php:392
 #, php-format
 msgid "%2$s has %1$d co-sister-in-law recorded."
 msgid_plural "%2$s has %1$d co-sisters-in-law recorded."
@@ -3003,7 +3024,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d spolusourozenkyni partnera/ky."
 msgstr[1] "%2$s má zaznamenány %1$d spolusourozenkyně partnera/ky."
 msgstr[2] "%2$s má zaznamenáno %1$d spolusourozenkyň partnera/ky."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:392
+#: src/Presentation/FamilyPartSummaryPresenter.php:393
 #, php-format
 msgid "%2$s has %1$d co-brother-in-law recorded."
 msgid_plural "%2$s has %1$d co-brothers-in-law recorded."
@@ -3011,7 +3032,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d spolušvagra."
 msgstr[1] "%2$s má zaznamenány %1$d spolušvagry."
 msgstr[2] "%2$s má zaznamenáno %1$d spolušvagrů."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:393
+#: src/Presentation/FamilyPartSummaryPresenter.php:394
 #, php-format
 msgid "%2$s has %1$d co-sibling-in-law of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d co-siblings-in-law of diverse or unknown sex recorded."
@@ -3019,7 +3040,7 @@ msgstr[0] "%2$s má zaznamenán %1$d spolusourozenec partnera/ky neurčeného ne
 msgstr[1] "%2$s má zaznamenány %1$d spolusourozenec partnera/ky neurčeného nebo neznámého pohlaví."
 msgstr[2] "%2$s má zaznamenáno %1$d spolusourozenců partnera/ky neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:394
+#: src/Presentation/FamilyPartSummaryPresenter.php:395
 #, php-format
 msgid "%2$s has %1$d co-brother-in-law and"
 msgid_plural "%2$s has %1$d co-brothers-in-law and"
@@ -3027,7 +3048,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d spolušvagra a"
 msgstr[1] "%2$s má zaznamenány %1$d spolušvagry a"
 msgstr[2] "%2$s má zaznamenáno %1$d spolušvagrů a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:395
+#: src/Presentation/FamilyPartSummaryPresenter.php:396
 #, php-format
 msgid "%2$s has %1$d co-sister-in-law and"
 msgid_plural "%2$s has %1$d co-sisters-in-law and"
@@ -3035,7 +3056,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d spolusourozenkyni partnera/ky a"
 msgstr[1] "%2$s má zaznamenány %1$d spolusourozenkyně partnera/ky a"
 msgstr[2] "%2$s má zaznamenáno %1$d spolusourozenkyň partnera/ky a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:396
+#: src/Presentation/FamilyPartSummaryPresenter.php:397
 #, php-format
 msgid "%2$s has %1$d co-brother-in-law,"
 msgid_plural "%2$s has %1$d co-brothers-in-law,"
@@ -3043,7 +3064,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d spolušvagra,"
 msgstr[1] "%2$s má zaznamenány %1$d spolušvagry,"
 msgstr[2] "%2$s má zaznamenáno %1$d spolušvagrů,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:397
+#: src/Presentation/FamilyPartSummaryPresenter.php:398
 #, php-format
 msgid "%d co-sister-in-law, and"
 msgid_plural "%d co-sisters-in-law, and"
@@ -3051,7 +3072,7 @@ msgstr[0] "%d spolusourozenkyni partnera/ky a"
 msgstr[1] "%d spolusourozenkyně partnera/ky a"
 msgstr[2] "%d spolusourozenkyň partnera/ky a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:398
+#: src/Presentation/FamilyPartSummaryPresenter.php:399
 #, php-format
 msgid "%d co-sister-in-law recorded (%d in total)."
 msgid_plural "%d co-sisters-in-law recorded (%d in total)."
@@ -3059,7 +3080,7 @@ msgstr[0] "%d spolusourozenkyni partnera/ky (celkem %d)."
 msgstr[1] "%d spolusourozenkyně partnera/ky (celkem %d)."
 msgstr[2] "%d spolusourozenkyň partnera/ky (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:399
+#: src/Presentation/FamilyPartSummaryPresenter.php:400
 #, php-format
 msgid "%d co-sibling-in-law of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d co-siblings-in-law of diverse or unknown sex recorded (%d in total)."
@@ -3067,22 +3088,22 @@ msgstr[0] "%d spolusourozenec partnera/ky neurčeného nebo neznámého pohlaví
 msgstr[1] "%d spolusourozenec partnera/ky neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[2] "%d spolusourozenců partnera/ky neurčeného nebo neznámého pohlaví (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:402
+#: src/Presentation/FamilyPartSummaryPresenter.php:403
 #, php-format
 msgid "%s has one female first cousin recorded."
 msgstr "%s má zaznamenánu jednu sestřenici."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:403
+#: src/Presentation/FamilyPartSummaryPresenter.php:404
 #, php-format
 msgid "%s has one male first cousin recorded."
 msgstr "%s má zaznamenaného jednoho bratrance."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:404
+#: src/Presentation/FamilyPartSummaryPresenter.php:405
 #, php-format
 msgid "%s has one first cousin of diverse or unknown sex recorded."
 msgstr "%s má zaznamenán jeden bratranec nebo sestřenice neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:405
+#: src/Presentation/FamilyPartSummaryPresenter.php:406
 #, php-format
 msgid "%2$s has %1$d female first cousin recorded."
 msgid_plural "%2$s has %1$d female first cousins recorded."
@@ -3090,7 +3111,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d sestřenici."
 msgstr[1] "%2$s má zaznamenány %1$d sestřenice."
 msgstr[2] "%2$s má zaznamenáno %1$d sestřenic."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:406
+#: src/Presentation/FamilyPartSummaryPresenter.php:407
 #, php-format
 msgid "%2$s has %1$d male first cousin recorded."
 msgid_plural "%2$s has %1$d male first cousins recorded."
@@ -3098,7 +3119,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d bratrance."
 msgstr[1] "%2$s má zaznamenány %1$d bratrance."
 msgstr[2] "%2$s má zaznamenáno %1$d bratranců."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:407
+#: src/Presentation/FamilyPartSummaryPresenter.php:408
 #, php-format
 msgid "%2$s has %1$d first cousin of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d first cousins of diverse or unknown sex recorded."
@@ -3106,7 +3127,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d bratrance nebo sestřenici neurčeného 
 msgstr[1] "%2$s má zaznamenány %1$d bratrance nebo sestřenice neurčeného nebo neznámého pohlaví."
 msgstr[2] "%2$s má zaznamenáno %1$d bratranců nebo sestřenic neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:408
+#: src/Presentation/FamilyPartSummaryPresenter.php:409
 #, php-format
 msgid "%2$s has %1$d male first cousin and"
 msgid_plural "%2$s has %1$d male first cousins and"
@@ -3114,7 +3135,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d bratrance a"
 msgstr[1] "%2$s má zaznamenány %1$d bratrance a"
 msgstr[2] "%2$s má zaznamenáno %1$d bratranců a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:409
+#: src/Presentation/FamilyPartSummaryPresenter.php:410
 #, php-format
 msgid "%2$s has %1$d female first cousin and"
 msgid_plural "%2$s has %1$d female first cousins and"
@@ -3122,7 +3143,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d sestřenici a"
 msgstr[1] "%2$s má zaznamenány %1$d sestřenice a"
 msgstr[2] "%2$s má zaznamenáno %1$d sestřenic a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:410
+#: src/Presentation/FamilyPartSummaryPresenter.php:411
 #, php-format
 msgid "%2$s has %1$d male first cousin,"
 msgid_plural "%2$s has %1$d male first cousins,"
@@ -3130,7 +3151,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d bratrance,"
 msgstr[1] "%2$s má zaznamenány %1$d bratrance,"
 msgstr[2] "%2$s má zaznamenáno %1$d bratranců,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:411
+#: src/Presentation/FamilyPartSummaryPresenter.php:412
 #, php-format
 msgid "%d female first cousin, and"
 msgid_plural "%d female first cousins, and"
@@ -3138,7 +3159,7 @@ msgstr[0] "%d sestřenici a"
 msgstr[1] "%d sestřenice a"
 msgstr[2] "%d sestřenic a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:412
+#: src/Presentation/FamilyPartSummaryPresenter.php:413
 #, php-format
 msgid "%d female first cousin recorded (%d in total)."
 msgid_plural "%d female first cousins recorded (%d in total)."
@@ -3146,7 +3167,7 @@ msgstr[0] "%d sestřenici (celkem %d)."
 msgstr[1] "%d sestřenice (celkem %d)."
 msgstr[2] "%d sestřenic (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:413
+#: src/Presentation/FamilyPartSummaryPresenter.php:414
 #, php-format
 msgid "%d first cousin of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d first cousins of diverse or unknown sex recorded (%d in total)."
@@ -3154,22 +3175,22 @@ msgstr[0] "%d bratrance nebo sestřenici neurčeného nebo neznámého pohlaví 
 msgstr[1] "%d bratrance nebo sestřenice neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[2] "%d bratranců nebo sestřenic neurčeného nebo neznámého pohlaví (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:416
+#: src/Presentation/FamilyPartSummaryPresenter.php:417
 #, php-format
 msgid "%s has one niece recorded."
 msgstr "%s má zaznamenánu jednu neteř."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:417
+#: src/Presentation/FamilyPartSummaryPresenter.php:418
 #, php-format
 msgid "%s has one nephew recorded."
 msgstr "%s má zaznamenaného jednoho synovce."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:418
+#: src/Presentation/FamilyPartSummaryPresenter.php:419
 #, php-format
 msgid "%s has one nephew or niece of diverse or unknown sex recorded."
 msgstr "%s má zaznamenán jednoho synovce nebo neteř neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:419
+#: src/Presentation/FamilyPartSummaryPresenter.php:420
 #, php-format
 msgid "%2$s has %1$d niece recorded."
 msgid_plural "%2$s has %1$d nieces recorded."
@@ -3177,7 +3198,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d neteř."
 msgstr[1] "%2$s má zaznamenány %1$d neteře."
 msgstr[2] "%2$s má zaznamenáno %1$d neteří."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:420
+#: src/Presentation/FamilyPartSummaryPresenter.php:421
 #, php-format
 msgid "%2$s has %1$d nephew recorded."
 msgid_plural "%2$s has %1$d nephews recorded."
@@ -3185,7 +3206,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d synovce."
 msgstr[1] "%2$s má zaznamenány %1$d synovce."
 msgstr[2] "%2$s má zaznamenáno %1$d synovců."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:421
+#: src/Presentation/FamilyPartSummaryPresenter.php:422
 #, php-format
 msgid "%2$s has %1$d nephew or niece of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d nephews or nieces of diverse or unknown sex recorded."
@@ -3193,7 +3214,7 @@ msgstr[0] "%2$s má zaznamenán %1$d synovce nebo neteř neurčeného nebo nezn�
 msgstr[1] "%2$s má zaznamenány %1$d synovce nebo neteře neurčeného nebo neznámého pohlaví."
 msgstr[2] "%2$s má zaznamenáno %1$d synovců nebo neteří neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:422
+#: src/Presentation/FamilyPartSummaryPresenter.php:423
 #, php-format
 msgid "%2$s has %1$d nephew and"
 msgid_plural "%2$s has %1$d nephews and"
@@ -3201,7 +3222,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d synovce a"
 msgstr[1] "%2$s má zaznamenány %1$d synovce a"
 msgstr[2] "%2$s má zaznamenáno %1$d synovců a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:423
+#: src/Presentation/FamilyPartSummaryPresenter.php:424
 #, php-format
 msgid "%2$s has %1$d niece and"
 msgid_plural "%2$s has %1$d nieces and"
@@ -3209,7 +3230,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d neteř a"
 msgstr[1] "%2$s má zaznamenány %1$d neteře a"
 msgstr[2] "%2$s má zaznamenáno %1$d neteří a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:424
+#: src/Presentation/FamilyPartSummaryPresenter.php:425
 #, php-format
 msgid "%2$s has %1$d nephew,"
 msgid_plural "%2$s has %1$d nephews,"
@@ -3217,7 +3238,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d synovce,"
 msgstr[1] "%2$s má zaznamenány %1$d synovce,"
 msgstr[2] "%2$s má zaznamenáno %1$d synovců,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:425
+#: src/Presentation/FamilyPartSummaryPresenter.php:426
 #, php-format
 msgid "%d niece, and"
 msgid_plural "%d nieces, and"
@@ -3225,7 +3246,7 @@ msgstr[0] "%d neteř a"
 msgstr[1] "%d neteře a"
 msgstr[2] "%d neteří a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:426
+#: src/Presentation/FamilyPartSummaryPresenter.php:427
 #, php-format
 msgid "%d niece recorded (%d in total)."
 msgid_plural "%d nieces recorded (%d in total)."
@@ -3233,7 +3254,7 @@ msgstr[0] "%d neteř (celkem %d)."
 msgstr[1] "%d neteře (celkem %d)."
 msgstr[2] "%d neteří (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:427
+#: src/Presentation/FamilyPartSummaryPresenter.php:428
 #, php-format
 msgid "%d nephew or niece of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d nephews or nieces of diverse or unknown sex recorded (%d in total)."
@@ -3241,22 +3262,22 @@ msgstr[0] "%d synovce nebo neteř neurčeného nebo neznámého pohlaví (celkem
 msgstr[1] "%d synovce nebo neteře neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[2] "%d synovců nebo neteří neurčeného nebo neznámého pohlaví (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:430
+#: src/Presentation/FamilyPartSummaryPresenter.php:431
 #, php-format
 msgid "%s has one grandniece recorded."
 msgstr "%s má zaznamenánu jednu praneteř."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:431
+#: src/Presentation/FamilyPartSummaryPresenter.php:432
 #, php-format
 msgid "%s has one grandnephew recorded."
 msgstr "%s má zaznamenaného jednoho prasynovce."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:432
+#: src/Presentation/FamilyPartSummaryPresenter.php:433
 #, php-format
 msgid "%s has one grandnephew or grandniece of diverse or unknown sex recorded."
 msgstr "%s má zaznamenán jednoho prasynovce nebo praneteř neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:433
+#: src/Presentation/FamilyPartSummaryPresenter.php:434
 #, php-format
 msgid "%2$s has %1$d grandniece recorded."
 msgid_plural "%2$s has %1$d grandnieces recorded."
@@ -3264,7 +3285,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d praneteř."
 msgstr[1] "%2$s má zaznamenány %1$d praneteře."
 msgstr[2] "%2$s má zaznamenáno %1$d praneteří."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:434
+#: src/Presentation/FamilyPartSummaryPresenter.php:435
 #, php-format
 msgid "%2$s has %1$d grandnephew recorded."
 msgid_plural "%2$s has %1$d grandnephews recorded."
@@ -3272,7 +3293,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d prasynovce."
 msgstr[1] "%2$s má zaznamenány %1$d prasynovce."
 msgstr[2] "%2$s má zaznamenáno %1$d prasynovců."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:435
+#: src/Presentation/FamilyPartSummaryPresenter.php:436
 #, php-format
 msgid "%2$s has %1$d grandnephew or grandniece of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d grandnephews or grandnieces of diverse or unknown sex recorded."
@@ -3280,7 +3301,7 @@ msgstr[0] "%2$s má zaznamenán %1$d prasynovce nebo praneteř neurčeného nebo
 msgstr[1] "%2$s má zaznamenány %1$d prasynovce nebo praneteře neurčeného nebo neznámého pohlaví."
 msgstr[2] "%2$s má zaznamenáno %1$d prasynovců nebo praneteří neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:436
+#: src/Presentation/FamilyPartSummaryPresenter.php:437
 #, php-format
 msgid "%2$s has %1$d grandnephew and"
 msgid_plural "%2$s has %1$d grandnephews and"
@@ -3288,7 +3309,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d prasynovce a"
 msgstr[1] "%2$s má zaznamenány %1$d prasynovce a"
 msgstr[2] "%2$s má zaznamenáno %1$d prasynovců a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:437
+#: src/Presentation/FamilyPartSummaryPresenter.php:438
 #, php-format
 msgid "%2$s has %1$d grandniece and"
 msgid_plural "%2$s has %1$d grandnieces and"
@@ -3296,7 +3317,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d praneteř a"
 msgstr[1] "%2$s má zaznamenány %1$d praneteře a"
 msgstr[2] "%2$s má zaznamenáno %1$d praneteří a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:438
+#: src/Presentation/FamilyPartSummaryPresenter.php:439
 #, php-format
 msgid "%2$s has %1$d grandnephew,"
 msgid_plural "%2$s has %1$d grandnephews,"
@@ -3304,7 +3325,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d prasynovce,"
 msgstr[1] "%2$s má zaznamenány %1$d prasynovce,"
 msgstr[2] "%2$s má zaznamenáno %1$d prasynovců,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:439
+#: src/Presentation/FamilyPartSummaryPresenter.php:440
 #, php-format
 msgid "%d grandniece, and"
 msgid_plural "%d grandnieces, and"
@@ -3312,7 +3333,7 @@ msgstr[0] "%d praneteř a"
 msgstr[1] "%d praneteře a"
 msgstr[2] "%d praneteří a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:440
+#: src/Presentation/FamilyPartSummaryPresenter.php:441
 #, php-format
 msgid "%d grandniece recorded (%d in total)."
 msgid_plural "%d grandnieces recorded (%d in total)."
@@ -3320,7 +3341,7 @@ msgstr[0] "%d praneteř (celkem %d)."
 msgstr[1] "%d praneteře (celkem %d)."
 msgstr[2] "%d praneteří (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:441
+#: src/Presentation/FamilyPartSummaryPresenter.php:442
 #, php-format
 msgid "%d grandnephew or grandniece of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d grandnephews or grandnieces of diverse or unknown sex recorded (%d in total)."
@@ -3328,22 +3349,22 @@ msgstr[0] "%d prasynovce nebo praneteř neurčeného nebo neznámého pohlaví (
 msgstr[1] "%d prasynovce nebo praneteře neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[2] "%d prasynovců nebo praneteří neurčeného nebo neznámého pohlaví (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:444
+#: src/Presentation/FamilyPartSummaryPresenter.php:445
 #, php-format
 msgid "%s has one daughter recorded."
 msgstr "%s má zaznamenánu jednu dceru."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:445
+#: src/Presentation/FamilyPartSummaryPresenter.php:446
 #, php-format
 msgid "%s has one son recorded."
 msgstr "%s má zaznamenaného jednoho syna."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:446
+#: src/Presentation/FamilyPartSummaryPresenter.php:447
 #, php-format
 msgid "%s has one child of diverse or unknown sex recorded."
 msgstr "%s má zaznamenán jedno dítě neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:447
+#: src/Presentation/FamilyPartSummaryPresenter.php:448
 #, php-format
 msgid "%2$s has %1$d daughter recorded."
 msgid_plural "%2$s has %1$d daughters recorded."
@@ -3351,7 +3372,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d dceru."
 msgstr[1] "%2$s má zaznamenány %1$d dcery."
 msgstr[2] "%2$s má zaznamenáno %1$d dcer."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:448
+#: src/Presentation/FamilyPartSummaryPresenter.php:449
 #, php-format
 msgid "%2$s has %1$d son recorded."
 msgid_plural "%2$s has %1$d sons recorded."
@@ -3359,7 +3380,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d syna."
 msgstr[1] "%2$s má zaznamenány %1$d syny."
 msgstr[2] "%2$s má zaznamenáno %1$d synů."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:449
+#: src/Presentation/FamilyPartSummaryPresenter.php:450
 #, php-format
 msgid "%2$s has %1$d child of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d children of diverse or unknown sex recorded."
@@ -3367,7 +3388,7 @@ msgstr[0] "%2$s má zaznamenáno %1$d dítě neurčeného nebo neznámého pohla
 msgstr[1] "%2$s má zaznamenány %1$d děti neurčeného nebo neznámého pohlaví."
 msgstr[2] "%2$s má zaznamenáno %1$d dětí neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:450
+#: src/Presentation/FamilyPartSummaryPresenter.php:451
 #, php-format
 msgid "%2$s has %1$d son and"
 msgid_plural "%2$s has %1$d sons and"
@@ -3375,7 +3396,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d syna a"
 msgstr[1] "%2$s má zaznamenány %1$d syny a"
 msgstr[2] "%2$s má zaznamenáno %1$d synů a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:451
+#: src/Presentation/FamilyPartSummaryPresenter.php:452
 #, php-format
 msgid "%2$s has %1$d daughter and"
 msgid_plural "%2$s has %1$d daughters and"
@@ -3383,7 +3404,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d dceru a"
 msgstr[1] "%2$s má zaznamenány %1$d dcery a"
 msgstr[2] "%2$s má zaznamenáno %1$d dcer a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:452
+#: src/Presentation/FamilyPartSummaryPresenter.php:453
 #, php-format
 msgid "%2$s has %1$d son,"
 msgid_plural "%2$s has %1$d sons,"
@@ -3391,7 +3412,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d syna,"
 msgstr[1] "%2$s má zaznamenány %1$d syny,"
 msgstr[2] "%2$s má zaznamenáno %1$d synů,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:453
+#: src/Presentation/FamilyPartSummaryPresenter.php:454
 #, php-format
 msgid "%d daughter, and"
 msgid_plural "%d daughters, and"
@@ -3399,7 +3420,7 @@ msgstr[0] "%d dceru a"
 msgstr[1] "%d dcery a"
 msgstr[2] "%d dcer a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:454
+#: src/Presentation/FamilyPartSummaryPresenter.php:455
 #, php-format
 msgid "%d daughter recorded (%d in total)."
 msgid_plural "%d daughters recorded (%d in total)."
@@ -3407,7 +3428,7 @@ msgstr[0] "%d dceru (celkem %d)."
 msgstr[1] "%d dcery (celkem %d)."
 msgstr[2] "%d dcer (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:455
+#: src/Presentation/FamilyPartSummaryPresenter.php:456
 #, php-format
 msgid "%d child of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d children of diverse or unknown sex recorded (%d in total)."
@@ -3415,22 +3436,22 @@ msgstr[0] "%d dítě neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[1] "%d děti neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[2] "%d dětí neurčeného nebo neznámého pohlaví (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:458
+#: src/Presentation/FamilyPartSummaryPresenter.php:459
 #, php-format
 msgid "%s has one daughter-in-law recorded."
 msgstr "%s má zaznamenánu jednu snachu."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:459
+#: src/Presentation/FamilyPartSummaryPresenter.php:460
 #, php-format
 msgid "%s has one son-in-law recorded."
 msgstr "%s má zaznamenaného jednoho zetě."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:460
+#: src/Presentation/FamilyPartSummaryPresenter.php:461
 #, php-format
 msgid "%s has one child-in-law of diverse or unknown sex recorded."
 msgstr "%s má zaznamenán jeden zeť nebo snacha neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:461
+#: src/Presentation/FamilyPartSummaryPresenter.php:462
 #, php-format
 msgid "%2$s has %1$d daughter-in-law recorded."
 msgid_plural "%2$s has %1$d daughters-in-law recorded."
@@ -3438,7 +3459,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d snachu."
 msgstr[1] "%2$s má zaznamenány %1$d snachy."
 msgstr[2] "%2$s má zaznamenáno %1$d snach."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:462
+#: src/Presentation/FamilyPartSummaryPresenter.php:463
 #, php-format
 msgid "%2$s has %1$d son-in-law recorded."
 msgid_plural "%2$s has %1$d sons-in-law recorded."
@@ -3446,7 +3467,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d zetě."
 msgstr[1] "%2$s má zaznamenány %1$d zetě."
 msgstr[2] "%2$s má zaznamenáno %1$d zeťů."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:463
+#: src/Presentation/FamilyPartSummaryPresenter.php:464
 #, php-format
 msgid "%2$s has %1$d child-in-law of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d children-in-law of diverse or unknown sex recorded."
@@ -3454,7 +3475,7 @@ msgstr[0] "%2$s má zaznamenán %1$d zeť nebo snacha neurčeného nebo neznám�
 msgstr[1] "%2$s má zaznamenány %1$d zeťů nebo snach neurčeného nebo neznámého pohlaví."
 msgstr[2] "%2$s má zaznamenáno %1$d zeťů nebo snach neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:464
+#: src/Presentation/FamilyPartSummaryPresenter.php:465
 #, php-format
 msgid "%2$s has %1$d son-in-law and"
 msgid_plural "%2$s has %1$d sons-in-law and"
@@ -3462,7 +3483,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d zetě a"
 msgstr[1] "%2$s má zaznamenány %1$d zetě a"
 msgstr[2] "%2$s má zaznamenáno %1$d zeťů a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:465
+#: src/Presentation/FamilyPartSummaryPresenter.php:466
 #, php-format
 msgid "%2$s has %1$d daughter-in-law and"
 msgid_plural "%2$s has %1$d daughters-in-law and"
@@ -3470,7 +3491,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d snachu a"
 msgstr[1] "%2$s má zaznamenány %1$d snachy a"
 msgstr[2] "%2$s má zaznamenáno %1$d snach a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:466
+#: src/Presentation/FamilyPartSummaryPresenter.php:467
 #, php-format
 msgid "%2$s has %1$d son-in-law,"
 msgid_plural "%2$s has %1$d sons-in-law,"
@@ -3478,7 +3499,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d zetě,"
 msgstr[1] "%2$s má zaznamenány %1$d zetě,"
 msgstr[2] "%2$s má zaznamenáno %1$d zeťů,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:467
+#: src/Presentation/FamilyPartSummaryPresenter.php:468
 #, php-format
 msgid "%d daughter-in-law, and"
 msgid_plural "%d daughters-in-law, and"
@@ -3486,7 +3507,7 @@ msgstr[0] "%d snachu a"
 msgstr[1] "%d snachy a"
 msgstr[2] "%d snach a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:468
+#: src/Presentation/FamilyPartSummaryPresenter.php:469
 #, php-format
 msgid "%d daughter-in-law recorded (%d in total)."
 msgid_plural "%d daughters-in-law recorded (%d in total)."
@@ -3494,7 +3515,7 @@ msgstr[0] "%d snachu (celkem %d)."
 msgstr[1] "%d snachy (celkem %d)."
 msgstr[2] "%d snach (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:469
+#: src/Presentation/FamilyPartSummaryPresenter.php:470
 #, php-format
 msgid "%d child-in-law of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d children-in-law of diverse or unknown sex recorded (%d in total)."
@@ -3502,22 +3523,22 @@ msgstr[0] "%d zetě nebo snachu neurčeného nebo neznámého pohlaví (celkem %
 msgstr[1] "%d zetě nebo snachy neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[2] "%d zeťů nebo snach neurčeného nebo neznámého pohlaví (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:472
+#: src/Presentation/FamilyPartSummaryPresenter.php:473
 #, php-format
 msgid "%s has one granddaughter recorded."
 msgstr "%s má zaznamenánu jednu vnučku."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:473
+#: src/Presentation/FamilyPartSummaryPresenter.php:474
 #, php-format
 msgid "%s has one grandson recorded."
 msgstr "%s má zaznamenaného jednoho vnuka."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:474
+#: src/Presentation/FamilyPartSummaryPresenter.php:475
 #, php-format
 msgid "%s has one grandchild of diverse or unknown sex recorded."
 msgstr "%s má zaznamenán jedno vnouče neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:475
+#: src/Presentation/FamilyPartSummaryPresenter.php:476
 #, php-format
 msgid "%2$s has %1$d granddaughter recorded."
 msgid_plural "%2$s has %1$d granddaughters recorded."
@@ -3525,7 +3546,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d vnučku."
 msgstr[1] "%2$s má zaznamenány %1$d vnučky."
 msgstr[2] "%2$s má zaznamenáno %1$d vnuček."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:476
+#: src/Presentation/FamilyPartSummaryPresenter.php:477
 #, php-format
 msgid "%2$s has %1$d grandson recorded."
 msgid_plural "%2$s has %1$d grandsons recorded."
@@ -3533,7 +3554,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d vnuka."
 msgstr[1] "%2$s má zaznamenány %1$d vnuky."
 msgstr[2] "%2$s má zaznamenáno %1$d vnuků."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:477
+#: src/Presentation/FamilyPartSummaryPresenter.php:478
 #, php-format
 msgid "%2$s has %1$d grandchild of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d grandchildren of diverse or unknown sex recorded."
@@ -3541,7 +3562,7 @@ msgstr[0] "%2$s má zaznamenáno %1$d vnouče neurčeného nebo neznámého pohl
 msgstr[1] "%2$s má zaznamenány %1$d vnoučata neurčeného nebo neznámého pohlaví."
 msgstr[2] "%2$s má zaznamenáno %1$d vnoučat neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:478
+#: src/Presentation/FamilyPartSummaryPresenter.php:479
 #, php-format
 msgid "%2$s has %1$d grandson and"
 msgid_plural "%2$s has %1$d grandsons and"
@@ -3549,7 +3570,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d vnuka a"
 msgstr[1] "%2$s má zaznamenány %1$d vnuky a"
 msgstr[2] "%2$s má zaznamenáno %1$d vnuků a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:479
+#: src/Presentation/FamilyPartSummaryPresenter.php:480
 #, php-format
 msgid "%2$s has %1$d granddaughter and"
 msgid_plural "%2$s has %1$d granddaughters and"
@@ -3557,7 +3578,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d vnučku a"
 msgstr[1] "%2$s má zaznamenány %1$d vnučky a"
 msgstr[2] "%2$s má zaznamenáno %1$d vnuček a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:480
+#: src/Presentation/FamilyPartSummaryPresenter.php:481
 #, php-format
 msgid "%2$s has %1$d grandson,"
 msgid_plural "%2$s has %1$d grandsons,"
@@ -3565,7 +3586,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d vnuka,"
 msgstr[1] "%2$s má zaznamenány %1$d vnuky,"
 msgstr[2] "%2$s má zaznamenáno %1$d vnuků,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:481
+#: src/Presentation/FamilyPartSummaryPresenter.php:482
 #, php-format
 msgid "%d granddaughter, and"
 msgid_plural "%d granddaughters, and"
@@ -3573,7 +3594,7 @@ msgstr[0] "%d vnučku a"
 msgstr[1] "%d vnučky a"
 msgstr[2] "%d vnuček a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:482
+#: src/Presentation/FamilyPartSummaryPresenter.php:483
 #, php-format
 msgid "%d granddaughter recorded (%d in total)."
 msgid_plural "%d granddaughters recorded (%d in total)."
@@ -3581,7 +3602,7 @@ msgstr[0] "%d vnučku (celkem %d)."
 msgstr[1] "%d vnučky (celkem %d)."
 msgstr[2] "%d vnuček (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:483
+#: src/Presentation/FamilyPartSummaryPresenter.php:484
 #, php-format
 msgid "%d grandchild of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d grandchildren of diverse or unknown sex recorded (%d in total)."
@@ -3589,22 +3610,22 @@ msgstr[0] "%d vnouče neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[1] "%d vnoučata neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[2] "%d vnoučat neurčeného nebo neznámého pohlaví (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:486
+#: src/Presentation/FamilyPartSummaryPresenter.php:487
 #, php-format
 msgid "%s has one great-granddaughter recorded."
 msgstr "%s má zaznamenánu jednu pravnučku."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:487
+#: src/Presentation/FamilyPartSummaryPresenter.php:488
 #, php-format
 msgid "%s has one great-grandson recorded."
 msgstr "%s má zaznamenaného jednoho pravnuka."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:488
+#: src/Presentation/FamilyPartSummaryPresenter.php:489
 #, php-format
 msgid "%s has one great-grandchild of diverse or unknown sex recorded."
 msgstr "%s má zaznamenáno jedno pravnouče neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:489
+#: src/Presentation/FamilyPartSummaryPresenter.php:490
 #, php-format
 msgid "%2$s has %1$d great-granddaughter recorded."
 msgid_plural "%2$s has %1$d great-granddaughters recorded."
@@ -3612,7 +3633,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d pravnučku."
 msgstr[1] "%2$s má zaznamenány %1$d pravnučky."
 msgstr[2] "%2$s má zaznamenáno %1$d pravnuček."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:490
+#: src/Presentation/FamilyPartSummaryPresenter.php:491
 #, php-format
 msgid "%2$s has %1$d great-grandson recorded."
 msgid_plural "%2$s has %1$d great-grandsons recorded."
@@ -3620,7 +3641,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d pravnuka."
 msgstr[1] "%2$s má zaznamenány %1$d pravnuky."
 msgstr[2] "%2$s má zaznamenáno %1$d pravnuků."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:491
+#: src/Presentation/FamilyPartSummaryPresenter.php:492
 #, php-format
 msgid "%2$s has %1$d great-grandchild of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d great-grandchildren of diverse or unknown sex recorded."
@@ -3628,7 +3649,7 @@ msgstr[0] "%2$s má zaznamenáno %1$d pravnouče neurčeného nebo neznámého p
 msgstr[1] "%2$s má zaznamenány %1$d pravnoučata neurčeného nebo neznámého pohlaví."
 msgstr[2] "%2$s má zaznamenáno %1$d pravnoučat neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:492
+#: src/Presentation/FamilyPartSummaryPresenter.php:493
 #, php-format
 msgid "%2$s has %1$d great-grandson and"
 msgid_plural "%2$s has %1$d great-grandsons and"
@@ -3636,7 +3657,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d pravnuka a"
 msgstr[1] "%2$s má zaznamenány %1$d pravnuky a"
 msgstr[2] "%2$s má zaznamenáno %1$d pravnuků a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:493
+#: src/Presentation/FamilyPartSummaryPresenter.php:494
 #, php-format
 msgid "%2$s has %1$d great-granddaughter and"
 msgid_plural "%2$s has %1$d great-granddaughters and"
@@ -3644,7 +3665,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d pravnučku a"
 msgstr[1] "%2$s má zaznamenány %1$d pravnučky a"
 msgstr[2] "%2$s má zaznamenáno %1$d pravnuček a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:494
+#: src/Presentation/FamilyPartSummaryPresenter.php:495
 #, php-format
 msgid "%2$s has %1$d great-grandson,"
 msgid_plural "%2$s has %1$d great-grandsons,"
@@ -3652,7 +3673,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d pravnuka,"
 msgstr[1] "%2$s má zaznamenány %1$d pravnuky,"
 msgstr[2] "%2$s má zaznamenáno %1$d pravnuků,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:495
+#: src/Presentation/FamilyPartSummaryPresenter.php:496
 #, php-format
 msgid "%d great-granddaughter, and"
 msgid_plural "%d great-granddaughters, and"
@@ -3660,7 +3681,7 @@ msgstr[0] "%d pravnučku a"
 msgstr[1] "%d pravnučky a"
 msgstr[2] "%d pravnuček a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:496
+#: src/Presentation/FamilyPartSummaryPresenter.php:497
 #, php-format
 msgid "%d great-granddaughter recorded (%d in total)."
 msgid_plural "%d great-granddaughters recorded (%d in total)."
@@ -3668,7 +3689,7 @@ msgstr[0] "%d pravnučku (celkem %d)."
 msgstr[1] "%d pravnučky (celkem %d)."
 msgstr[2] "%d pravnuček (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:497
+#: src/Presentation/FamilyPartSummaryPresenter.php:498
 #, php-format
 msgid "%d great-grandchild of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d great-grandchildren of diverse or unknown sex recorded (%d in total)."
@@ -3676,22 +3697,22 @@ msgstr[0] "%d pravnouče neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[1] "%d pravnoučata neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[2] "%d pravnoučat neurčeného nebo neznámého pohlaví (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:500
+#: src/Presentation/FamilyPartSummaryPresenter.php:501
 #, php-format
 msgid "%s has one granddaughter-in-law recorded."
 msgstr "%s má zaznamenánu jednu manželku vnuka."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:501
+#: src/Presentation/FamilyPartSummaryPresenter.php:502
 #, php-format
 msgid "%s has one grandson-in-law recorded."
 msgstr "%s má zaznamenaného jednoho manžela vnučky."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:502
+#: src/Presentation/FamilyPartSummaryPresenter.php:503
 #, php-format
 msgid "%s has one grandchild-in-law of diverse or unknown sex recorded."
 msgstr "%s má zaznamenán jeden partner vnoučat neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:503
+#: src/Presentation/FamilyPartSummaryPresenter.php:504
 #, php-format
 msgid "%2$s has %1$d granddaughter-in-law recorded."
 msgid_plural "%2$s has %1$d granddaughters-in-law recorded."
@@ -3699,7 +3720,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d manželku vnuka."
 msgstr[1] "%2$s má zaznamenány %1$d manželky vnuků."
 msgstr[2] "%2$s má zaznamenáno %1$d manželek vnuků."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:504
+#: src/Presentation/FamilyPartSummaryPresenter.php:505
 #, php-format
 msgid "%2$s has %1$d grandson-in-law recorded."
 msgid_plural "%2$s has %1$d grandsons-in-law recorded."
@@ -3707,7 +3728,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d manžela vnučky."
 msgstr[1] "%2$s má zaznamenány %1$d manžele vnuček."
 msgstr[2] "%2$s má zaznamenáno %1$d manželů vnuček."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:505
+#: src/Presentation/FamilyPartSummaryPresenter.php:506
 #, php-format
 msgid "%2$s has %1$d grandchild-in-law of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d grandchildren-in-law of diverse or unknown sex recorded."
@@ -3715,7 +3736,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d partnera vnoučat neurčeného nebo nezn
 msgstr[1] "%2$s má zaznamenány %1$d partnery vnoučat neurčeného nebo neznámého pohlaví."
 msgstr[2] "%2$s má zaznamenáno %1$d partnerů vnoučat neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:506
+#: src/Presentation/FamilyPartSummaryPresenter.php:507
 #, php-format
 msgid "%2$s has %1$d grandson-in-law and"
 msgid_plural "%2$s has %1$d grandsons-in-law and"
@@ -3723,7 +3744,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d manžela vnučky a"
 msgstr[1] "%2$s má zaznamenány %1$d manžele vnuček a"
 msgstr[2] "%2$s má zaznamenáno %1$d manželů vnuček a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:507
+#: src/Presentation/FamilyPartSummaryPresenter.php:508
 #, php-format
 msgid "%2$s has %1$d granddaughter-in-law and"
 msgid_plural "%2$s has %1$d granddaughters-in-law and"
@@ -3731,7 +3752,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d manželku vnuka a"
 msgstr[1] "%2$s má zaznamenány %1$d manželky vnuků a"
 msgstr[2] "%2$s má zaznamenáno %1$d manželek vnuků a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:508
+#: src/Presentation/FamilyPartSummaryPresenter.php:509
 #, php-format
 msgid "%2$s has %1$d grandson-in-law,"
 msgid_plural "%2$s has %1$d grandsons-in-law,"
@@ -3739,7 +3760,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d manžela vnučky,"
 msgstr[1] "%2$s má zaznamenány %1$d manžele vnuček,"
 msgstr[2] "%2$s má zaznamenáno %1$d manželů vnuček,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:509
+#: src/Presentation/FamilyPartSummaryPresenter.php:510
 #, php-format
 msgid "%d granddaughter-in-law, and"
 msgid_plural "%d granddaughters-in-law, and"
@@ -3747,7 +3768,7 @@ msgstr[0] "%d manželku vnuka a"
 msgstr[1] "%d manželky vnuků a"
 msgstr[2] "%d manželek vnuků a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:510
+#: src/Presentation/FamilyPartSummaryPresenter.php:511
 #, php-format
 msgid "%d granddaughter-in-law recorded (%d in total)."
 msgid_plural "%d granddaughters-in-law recorded (%d in total)."
@@ -3755,7 +3776,7 @@ msgstr[0] "%d manželku vnuka (celkem %d)."
 msgstr[1] "%d manželky vnuků (celkem %d)."
 msgstr[2] "%d manželek vnuků (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:511
+#: src/Presentation/FamilyPartSummaryPresenter.php:512
 #, php-format
 msgid "%d grandchild-in-law of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d grandchildren-in-law of diverse or unknown sex recorded (%d in total)."
@@ -3763,22 +3784,22 @@ msgstr[0] "%d partnera vnoučat neurčeného nebo neznámého pohlaví (celkem %
 msgstr[1] "%d partnery vnoučat neurčeného nebo neznámého pohlaví (celkem %d)."
 msgstr[2] "%d partnerů vnoučat neurčeného nebo neznámého pohlaví (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:514
+#: src/Presentation/FamilyPartSummaryPresenter.php:515
 #, php-format
 msgid "%s has one great-granddaughter-in-law recorded."
 msgstr "%s má zaznamenánu jednu manželku pravnuka."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:515
+#: src/Presentation/FamilyPartSummaryPresenter.php:516
 #, php-format
 msgid "%s has one great-grandson-in-law recorded."
 msgstr "%s má zaznamenaného jednoho manželak pravnučky."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:516
+#: src/Presentation/FamilyPartSummaryPresenter.php:517
 #, php-format
 msgid "%s has one great-grandchild-in-law of diverse or unknown sex recorded."
 msgstr "%s má zaznamenaného jednoho partnera pravnoučat neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:517
+#: src/Presentation/FamilyPartSummaryPresenter.php:518
 #, php-format
 msgid "%2$s has %1$d great-granddaughter-in-law recorded."
 msgid_plural "%2$s has %1$d great-granddaughters-in-law recorded."
@@ -3786,7 +3807,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d manželku pravnuka."
 msgstr[1] "%2$s má zaznamenány %1$d manželky pravnuků."
 msgstr[2] "%2$s má zaznamenáno %1$d manželek pravnuků."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:518
+#: src/Presentation/FamilyPartSummaryPresenter.php:519
 #, php-format
 msgid "%2$s has %1$d great-grandson-in-law recorded."
 msgid_plural "%2$s has %1$d great-grandsons-in-law recorded."
@@ -3794,7 +3815,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d manžela pravnučky."
 msgstr[1] "%2$s má zaznamenány %1$d manžele pravnuček."
 msgstr[2] "%2$s má zaznamenáno %1$d manželů pravnuček."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:519
+#: src/Presentation/FamilyPartSummaryPresenter.php:520
 #, php-format
 msgid "%2$s has %1$d great-grandchild-in-law of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d great-grandchildren-in-law of diverse or unknown sex recorded."
@@ -3802,7 +3823,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d partnera pravnoučat neurčeného nebo n
 msgstr[1] "%2$s má zaznamenány %1$d partnery pravnoučat neurčeného nebo neznámého pohlaví."
 msgstr[2] "%2$s má zaznamenáno %1$d partnerů pravnoučat neurčeného nebo neznámého pohlaví."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:520
+#: src/Presentation/FamilyPartSummaryPresenter.php:521
 #, php-format
 msgid "%2$s has %1$d great-grandson-in-law and"
 msgid_plural "%2$s has %1$d great-grandsons-in-law and"
@@ -3810,7 +3831,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d manžela pravnučky a"
 msgstr[1] "%2$s má zaznamenány %1$d manžele pravnuček a"
 msgstr[2] "%2$s má zaznamenáno %1$d manželů pravnuček a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:521
+#: src/Presentation/FamilyPartSummaryPresenter.php:522
 #, php-format
 msgid "%2$s has %1$d great-granddaughter-in-law and"
 msgid_plural "%2$s has %1$d great-granddaughters-in-law and"
@@ -3818,7 +3839,7 @@ msgstr[0] "%2$s má zaznamenánu %1$d manželku pravnuka a"
 msgstr[1] "%2$s má zaznamenány %1$d manželky pravnuků a"
 msgstr[2] "%2$s má zaznamenáno %1$d manželek pravnuků a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:522
+#: src/Presentation/FamilyPartSummaryPresenter.php:523
 #, php-format
 msgid "%2$s has %1$d great-grandson-in-law,"
 msgid_plural "%2$s has %1$d great-grandsons-in-law,"
@@ -3826,7 +3847,7 @@ msgstr[0] "%2$s má zaznamenaného %1$d manžela pravnučky,"
 msgstr[1] "%2$s má zaznamenány %1$d manžele pravnuček,"
 msgstr[2] "%2$s má zaznamenáno %1$d manželů pravnuček,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:523
+#: src/Presentation/FamilyPartSummaryPresenter.php:524
 #, php-format
 msgid "%d great-granddaughter-in-law, and"
 msgid_plural "%d great-granddaughters-in-law, and"
@@ -3834,7 +3855,7 @@ msgstr[0] "%d manželku pravnuka a"
 msgstr[1] "%d manželky pravnuků a"
 msgstr[2] "%d manželek pravnuků a"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:524
+#: src/Presentation/FamilyPartSummaryPresenter.php:525
 #, php-format
 msgid "%d great-granddaughter-in-law recorded (%d in total)."
 msgid_plural "%d great-granddaughters-in-law recorded (%d in total)."
@@ -3842,7 +3863,7 @@ msgstr[0] "%d manželku pravnuka (celkem %d)."
 msgstr[1] "%d manželky pravnuků (celkem %d)."
 msgstr[2] "%d manželek pravnuků (celkem %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:525
+#: src/Presentation/FamilyPartSummaryPresenter.php:526
 #, php-format
 msgid "%d great-grandchild-in-law of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d great-grandchildren-in-law of diverse or unknown sex recorded (%d in total)."

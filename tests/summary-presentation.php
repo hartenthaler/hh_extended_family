@@ -64,7 +64,7 @@ $summary->familyRoleLoops = new FamilyRoleLoopSummary([new FamilyRoleLoop([], 1,
 $filter->efp->partner_chains = (object) ['counts' => (object) ['allCount' => 3]];
 $summary->summaryMessageEmptyBlocks = ['parents', 'children'];
 $sentences = implode(' ', $text->sentences($model, $filter, 3));
-$check(str_contains($sentences, 'additional members of the partner chains are not counted'),
+$check(str_contains($sentences, 'additional members of the partner network are not counted'),
     'Excluded partner chains are explained');
 $check(str_contains($sentences, 'One family role loop was detected'), 'Loop count uses the singular sentence');
 $check(str_contains($sentences, 'Ancestor implex:') && str_contains($sentences, 'Descendant implex:'),

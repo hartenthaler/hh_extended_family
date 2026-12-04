@@ -16,14 +16,14 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Nephews_and_nieces;
 
         <div class="hh_extended_family_box hh-extended-family-partner-chains">
             <?php if (!$extfam_obj->config->countPartnerChainsToTotal): ?>
-                <p class="small text-muted mb-2"><?= I18N::translate('(additional members of the partner chains are not counted)') ?></p>
+                <p class="small text-muted mb-2"><?= I18N::translate('(additional members of the partner network are not counted)') ?></p>
             <?php endif ?>
             <?php $chainNumber = 1; ?>
             <?php foreach ($filterObj->efp->$propName->chains->displayChains as $chain) : ?>
                 <?php if ($chainNumber > 1): ?>
                     <hr>
                 <?php endif ?>
-                <div class="hh-extended-family-partner-chain" role="list" aria-label="<?= e(I18N::translate('partner chains')) ?>">
+                <div class="hh-extended-family-partner-chain" role="list" aria-label="<?= e(I18N::translate('partner network')) ?>">
                     <?php $individualNumber = 1; ?>
                     <?php foreach ($chain as $indi) : ?>
                         <?php if ($individualNumber > 1): ?>

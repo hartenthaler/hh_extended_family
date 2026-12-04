@@ -65,7 +65,7 @@ final class SummaryTextPresenter
             $extfam_obj->proband->niceName->name
         ), '.');
         if ($showPartnerChainsNotCounted) {
-            $summarySentence .= ' ' . I18N::translate('(additional members of the partner chains are not counted)');
+            $summarySentence .= ' ' . I18N::translate('(additional members of the partner network are not counted)');
         }
         $summarySentences[] = $summarySentence . '.';
 

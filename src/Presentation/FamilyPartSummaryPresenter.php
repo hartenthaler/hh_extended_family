@@ -150,51 +150,52 @@ class FamilyPartSummaryPresenter
     private function partnerChainSummaryLines(object $extfam_obj, object $familyPart, string $filterOption, FamilyPartCounts $counts, string $summaryName): array
     {
         $probandSex = $extfam_obj->proband->indi->sex();
+        $probandSex = $probandSex instanceof \BackedEnum ? $probandSex->value : $probandSex;
         $lines = [];
 
         if ($counts->femaleCount === $counts->allCount) {
-            $lines[] = I18N::plural('%d female partner in this partner chain recorded', '%d female partners in this partner chain recorded', $counts->femaleCount, $counts->femaleCount)
+            $lines[] = I18N::plural('%d female person in this partner network recorded', '%d female persons in this partner network recorded', $counts->femaleCount, $counts->femaleCount)
                 . ($probandSex === 'F' ? ' (' . I18N::translate('including %s', $summaryName) . ')' : '')
                 . '.';
         } elseif ($counts->maleCount === $counts->allCount) {
-            $lines[] = I18N::plural('%d male partner in this partner chain recorded', '%d male partners in this partner chain recorded', $counts->maleCount, $counts->maleCount)
+            $lines[] = I18N::plural('%d male person in this partner network recorded', '%d male persons in this partner network recorded', $counts->maleCount, $counts->maleCount)
                 . ($probandSex === 'M' ? ' (' . I18N::translate('including %s', $summaryName) . ')' : '')
                 . '.';
         } elseif ($counts->otherSexCount === $counts->allCount) {
-            $lines[] = I18N::plural('%d partner of diverse or unknown sex in this partner chain recorded', '%d partners of diverse or unknown sex in this partner chain recorded', $counts->otherSexCount, $counts->otherSexCount)
+            $lines[] = I18N::plural('%d person of diverse or unknown sex in this partner network recorded', '%d persons of diverse or unknown sex in this partner network recorded', $counts->otherSexCount, $counts->otherSexCount)
                 . ($probandSex !== 'M' && $probandSex !== 'F' ? ' (' . I18N::translate('including %s', $summaryName) . ')' : '')
                 . '.';
         } elseif ($counts->otherSexCount === 0) {
-            $lines[] = I18N::plural('%2$s has %1$d male partner and', '%2$s has %1$d male partners and', $counts->maleCount, $counts->maleCount, $summaryName)
+            $lines[] = I18N::plural('%2$s has %1$d male person and', '%2$s has %1$d male persons and', $counts->maleCount, $counts->maleCount, $summaryName)
                 . ' '
-                . I18N::plural('%1$d female partner in this partner chain recorded (%2$d in total', '%1$d female partners in this partner chain recorded (%2$d in total', $counts->femaleCount, $counts->femaleCount, $counts->allCount)
+                . I18N::plural('%1$d female person in this partner network recorded (%2$d in total', '%1$d female persons in this partner network recorded (%2$d in total', $counts->femaleCount, $counts->femaleCount, $counts->allCount)
                 . ($probandSex === 'M' || $probandSex === 'F' ? ', ' . I18N::translate('including %s', $summaryName) . ')' : ')')
                 . '.';
         } elseif ($counts->femaleCount === 0) {
-            $lines[] = I18N::plural('%2$s has %1$d male partner and', '%2$s has %1$d male partners and', $counts->maleCount, $counts->maleCount, $summaryName)
+            $lines[] = I18N::plural('%2$s has %1$d male person and', '%2$s has %1$d male persons and', $counts->maleCount, $counts->maleCount, $summaryName)
                 . ' '
-                . I18N::plural('%1$d partner of diverse or unknown sex in this partner chain recorded (%2$d in total', '%1$d partners of diverse or unknown sex in this partner chain recorded (%2$d in total', $counts->otherSexCount, $counts->otherSexCount, $counts->allCount)
+                . I18N::plural('%1$d person of diverse or unknown sex in this partner network recorded (%2$d in total', '%1$d persons of diverse or unknown sex in this partner network recorded (%2$d in total', $counts->otherSexCount, $counts->otherSexCount, $counts->allCount)
                 . ($probandSex !== 'F' ? ', ' . I18N::translate('including %s', $summaryName) . ')' : ')')
                 . '.';
         } elseif ($counts->maleCount === 0) {
-            $lines[] = I18N::plural('%2$s has %1$d female partner and', '%2$s has %1$d female partners and', $counts->femaleCount, $counts->femaleCount, $summaryName)
+            $lines[] = I18N::plural('%2$s has %1$d female person and', '%2$s has %1$d female persons and', $counts->femaleCount, $counts->femaleCount, $summaryName)
                 . ' '
-                . I18N::plural('%1$d partner of diverse or unknown sex in this partner chain recorded (%2$d in total', '%1$d partners of diverse or unknown sex in this partner chain recorded (%2$d in total', $counts->otherSexCount, $counts->otherSexCount, $counts->allCount)
+                . I18N::plural('%1$d person of diverse or unknown sex in this partner network recorded (%2$d in total', '%1$d persons of diverse or unknown sex in this partner network recorded (%2$d in total', $counts->otherSexCount, $counts->otherSexCount, $counts->allCount)
                 . ($probandSex !== 'M' ? ', ' . I18N::translate('including %s', $summaryName) . ')' : ')')
                 . '.';
         } else {
-            $lines[] = I18N::plural('%2$s has %1$d male partner and', '%2$s has %1$d male partners and', $counts->maleCount, $counts->maleCount, $summaryName)
+            $lines[] = I18N::plural('%2$s has %1$d male person and', '%2$s has %1$d male persons and', $counts->maleCount, $counts->maleCount, $summaryName)
                 . ' '
-                . I18N::plural('%d female partner, and', '%d female partners, and', $counts->femaleCount, $counts->femaleCount)
+                . I18N::plural('%d female person, and', '%d female persons, and', $counts->femaleCount, $counts->femaleCount)
                 . ' '
-                . I18N::plural('%1$d partner of diverse or unknown sex in this partner chain recorded (%2$d in total, including %3$s).', '%1$d partners of diverse or unknown sex in this partner chain recorded (%2$d in total, including %3$s).', $counts->otherSexCount, $counts->otherSexCount, $counts->allCount, $summaryName);
+                . I18N::plural('%1$d person of diverse or unknown sex in this partner network recorded (%2$d in total, including %3$s).', '%1$d persons of diverse or unknown sex in this partner network recorded (%2$d in total, including %3$s).', $counts->otherSexCount, $counts->otherSexCount, $counts->allCount, $summaryName);
         }
 
         if ($familyPart->chains->chainsCount > 1) {
-            $line = I18N::translate('There are %d branches in the partner chain.', $familyPart->chains->chainsCount, $familyPart->chains->chainsCount) . ' ';
+            $line = I18N::translate('There are %d branches in the partner network.', $familyPart->chains->chainsCount, $familyPart->chains->chainsCount) . ' ';
             $line .= $filterOption === 'all'
-                ? I18N::translate('The longest branch in the partner chain to %2$s consists of %1$d partners (including %3$s).', $familyPart->chains->longestChainCount, $familyPart->chains->mostDistantPartner->fullname(), $summaryName)
-                : I18N::translate('The longest branch in the partner chain consists of %1$d partners (including %2$s).', $familyPart->chains->longestChainCount, $summaryName);
+                ? I18N::translate('The longest branch in the partner network to %2$s consists of %1$d persons (including %3$s).', $familyPart->chains->longestChainCount, $familyPart->chains->mostDistantPartner->fullname(), $summaryName)
+                : I18N::translate('The longest branch in the partner network consists of %1$d persons (including %2$s).', $familyPart->chains->longestChainCount, $summaryName);
             $lines[] = $line;
         }
 

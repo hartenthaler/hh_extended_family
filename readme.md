@@ -45,7 +45,7 @@ A German module description is available in the [webtrees manual at genealogy.ne
 <a name="Scope"></a>
 ## 🔎 Scope
 
-The **Extended family** tab presents a person's wider family network, covering biological and social relationships, adoptive and foster families, stepfamilies, in-laws, former partnerships, partner chains, godparents, and witnesses.
+The **Extended family** tab presents a person's wider family network, covering biological and social relationships, adoptive and foster families, stepfamilies, in-laws, former partnerships, partner networks, godparents, and witnesses.
 
 An extensive summary brings together family counts, statistical tables, relationship distances, and visual overviews across generations.
 
@@ -66,7 +66,7 @@ The special family part for godparents, witnesses, and other linked persons is g
 * ex-partners of parents: generation +1 (possible overlap with stepparents)
 * parents-in-law: generation +1
 * co-parents-in-law: generation 0
-* partners and partner chains: generation 0
+* partners and partner networks: generation 0
 * siblings: generation 0
 * siblings-in-law: generation 0
 * co-siblings-in-law: generation 0
@@ -109,7 +109,7 @@ The module supports
 * optional summary counts
 * optional summary statistics for selected direct-line generations, including ancestor/descendant rows, biological counts, generation length, lifespan, oldest persons, and detected ancestor/descendant implex
 * a generation timeline in the summary statistics, with gray overall birth/death ranges and blue median ranges; enabled by default and switchable by the administrator
-* optional handling of partner chains
+* optional handling of partner networks
 * optional family part for former partners of biological, step, and social/adoptive parents; the relationship chronology is checked against the proband's birth or the beginning of the parent role
 * optional family part for godparents, witnesses, and other linked persons from `ASSO`, `_ASSO`, and configured proprietary event tags
 * sortable columns in the godparents and witnesses table
@@ -148,7 +148,7 @@ Administrators define the available features and default presentation. The most 
 * whether empty family parts are hidden or shown
 * whether summary counts are displayed
 * whether extended summary statistics are displayed
-* whether partner chains count toward totals
+* whether partner networks count toward totals
 * whether the compact or enriched design is used
 * which thumbnail size is used in the enriched design
 * whether labels, SOSA numbers, and relationship parameters are displayed
@@ -196,7 +196,7 @@ If the clippings cart action is enabled, users can copy the currently selected f
 <a name="Architecture"></a>
 ## 🧭 Architecture
 
-Person-level relationship distances use the [WikiTree Degree concept](https://www.wikitree.com/wiki/Help:Degrees): parents, children, partners, and siblings are each one Degree away. Optional gold-colored Degree labels show each person's shortcut-free paths in a tooltip. The summary can additionally show Degree shells from Degree 0 (the proband) onward, with linked people grouped by path. This Degree table is placed directly below the direct-line table and both captions are visually separated from the following content. These display options do not change which people belong to the extended family. If additional partner-chain people are configured not to count as members, their Degree labels remain visible in the partner chains but they are excluded from the Degree shells, loop detection, and clippings-cart export. Technical details are documented in `docs/architecture.md`.
+Person-level relationship distances use the [WikiTree Degree concept](https://www.wikitree.com/wiki/Help:Degrees): parents, children, partners, and siblings are each one Degree away. Optional gold-colored Degree labels show each person's shortcut-free paths in a tooltip. The summary can additionally show Degree shells from Degree 0 (the proband) onward, with linked people grouped by path. This Degree table is placed directly below the direct-line table and both captions are visually separated from the following content. These display options do not change which people belong to the extended family. If additional partner-network people are configured not to count as members, their Degree labels remain visible in the partner networks but they are excluded from the Degree shells, loop detection, and clippings-cart export. Technical details are documented in `docs/architecture.md`.
 
 The module is implemented as a webtrees custom tab module.
 The calculation logic is separated from the presentation layer: `ExtendedFamilyTabModule` integrates with webtrees, `ExtendedFamily` builds the computed family view, and family-part classes under `src/Factory/ExtendedFamilyParts/` derive the individual relationship groups.
@@ -214,9 +214,9 @@ Enriched design with photo, birth information, and death information
 
 <p align="center"><img src="docs/images/screenshot_full.png" alt="Screenshot of enriched extended family tab" align="center" width="85%"></p>
 
-Partner chain view
+Partner network view
 
-<p align="center"><img src="docs/images/screenshot_partner_chain.png" alt="Screenshot showing chain of partners" align="center" width="85%"></p>
+<p align="center"><img src="docs/images/screenshot_partner_chain.png" alt="Screenshot showing partner network" align="center" width="85%"></p>
 
 Control panel settings
 

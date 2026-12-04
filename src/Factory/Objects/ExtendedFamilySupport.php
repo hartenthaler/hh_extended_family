@@ -310,7 +310,7 @@ class ExtendedFamilySupport
             'ex_partners_of_parents' => 2,
             'children_in_law'        => 2,
             'siblings_in_law'        => 2,
-            'partner_chains'         => 2,    // this is used for the admin selection of family parts only, not for the members in a partner chain
+            'partner_chains'         => 2,    // this is used for the admin selection of family parts only, not for the members in a partner network
             'great_grandparents'     => 3,
             'grandaunts_uncles'     => 3,
             'great_grandchildren'    => 3,
@@ -1131,7 +1131,7 @@ class ExtendedFamilySupport
             'parents_in_law'          => I18N::translate('Parents-in-law'),
             'co_parents_in_law'       => I18N::translate('Co-parents-in-law'),
             'partners'                => I18N::translate('Partners'),
-            'partner_chains'          => I18N::translate('Partner chains'),
+            'partner_chains'          => I18N::translate('Partner network'),
             'godparents_witnesses'    => I18N::translate('Godparents and witnesses'),
             'siblings'                => I18N::translate('Siblings'),
             'siblings_in_law'         => I18N::translate('Siblings-in-law'),
@@ -1171,7 +1171,7 @@ class ExtendedFamilySupport
             'parents_in_law'          => I18N::translateContext('Family part name in sentence', 'parents-in-law'),
             'co_parents_in_law'       => I18N::translateContext('Family part name in sentence', 'co-parents-in-law'),
             'partners'                => I18N::translateContext('Family part name in sentence', 'partners'),
-            'partner_chains'          => I18N::translateContext('Family part name in sentence', 'partner chains'),
+            'partner_chains'          => I18N::translateContext('Family part name in sentence', 'partner networks'),
             'godparents_witnesses'    => I18N::translateContext('Family part name in sentence', 'godparents and witnesses'),
             'siblings'                => I18N::translateContext('Family part name in sentence', 'siblings'),
             'siblings_in_law'         => I18N::translateContext('Family part name in sentence', 'siblings-in-law'),
