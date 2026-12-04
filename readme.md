@@ -12,8 +12,6 @@
 This [webtrees](https://www.webtrees.net) custom module adds an **Extended family** tab to the individual page.
 It shows the core and extended family of a selected person and lets site administrators decide which relationship groups are visible, in which order they are shown, and how much detail is displayed.
 
-Family headings describe the documented relationship status, its course, and visible shared-child assignments for each family connection. Missing marriage or child records do not imply an unmarried or childless couple. The agreed rules, case matrix, and privacy requirements are documented in [Relationship status](docs/relationship-status.md) (German).
-
 <a name="Contents"></a>
 ## 📚 Contents
 
@@ -21,8 +19,8 @@ This Readme contains the following main sections
 
 * [Purpose](#Purpose)
 * [Scope](#Scope)
-* [Main features](#Features)
 * [Family parts](#Family)
+* [Main features](#Features)
 * [Configuration](#Configuration)
 * [Architecture](#Architecture)
 * [Screenshots](#Screenshots)
@@ -47,58 +45,11 @@ A German module description is available in the [webtrees manual at genealogy.ne
 <a name="Scope"></a>
 ## 🔎 Scope
 
-The module adds one individual-page tab named **Extended family**.
-It does not create new GEDCOM records and it does not store relationship data in a separate database table.
-Instead, it derives the shown family groups from the existing webtrees data.
+The **Extended family** tab presents a person's wider family network, covering biological and social relationships, adoptive and foster families, stepfamilies, in-laws, former partnerships, partner chains, godparents, and witnesses.
 
-The tab can show direct relatives, in-laws, relatives by marriage, partner chains, and descendant groups.
-For parent-child links, GEDCOM `FAMC/PEDI` values are used where available, so biological, adoptive, foster, Rada, and step relationships can be kept separate in the affected family parts.
-Users can optionally filter the visible relatives by
+An extensive summary brings together family counts, statistical tables, relationship distances, and visual overviews across generations.
 
-* sex or gender category
-* living or deceased status
-
-Administrators can decide whether these filter controls are shown to regular users.
-
-<a name="Features"></a>
-## 💡 Main features
-
-The module supports
-
-* configurable family parts and display order
-* separate administrator control for family parts available to users and family parts rendered by default
-* optional per-individual user selection of family parts in the tab
-* compact and enriched layouts
-* optional thumbnail, birth, and death information with configurable thumbnail size
-* optional labels with generation shift and coefficient of relationship
-* optional labels for special situations, such as adopted child, foster child, triplet, stillborn, infant death, challenged linkage, Levirate, and Sororate
-* optional SOSA labels for the proband and biological ancestors
-* relationship grouping that distinguishes biological, social, and step relationships where the underlying GEDCOM data provides this information
-* optional summary counts
-* optional summary statistics for selected direct-line generations, including ancestor/descendant rows, biological counts, generation length, lifespan, oldest persons, and detected ancestor/descendant implex
-* a generation timeline in the summary statistics, with gray overall birth/death ranges and blue median ranges; enabled by default and switchable by the administrator
-* optional handling of partner chains
-* optional family part for former partners of biological, step, and social/adoptive parents; the relationship chronology is checked against the proband's birth or the beginning of the parent role
-* optional family part for godparents, witnesses, and other linked persons from `ASSO`, `_ASSO`, and configured proprietary event tags
-* optional print/PDF button that opens a print-optimized view for the currently selected filter
-* optional "copy to clippings cart" action with support for huhwt-cce or the module's internal fallback action
-* optional mouseover information for each shown person's relationship path to the proband
-* configurable tab loading, either on first click by Ajax or directly with the individual page
-* configurable handling of empty family parts
-* full or shortened display name of the proband
-* configurable place-name format in event boxes, including full place names, city-only display, and city plus ISO country code
-* optional display of the latest occupation and residence for each person, and marriage date/place for partners
-* configurable event-place sources: GEDCOM `PLAC`, the shared-place hierarchy at the event date, and the current shared-place hierarchy
-
-Special labels are derived from GEDCOM patterns such as
-
-* `1 BIRT / 2 _ASSO @I123@ / 3 RELA triplet`
-* `1 ASSO @I123@ / 2 RELA triplet`
-* `1 BIRT / 2 AGE STILLBORN`
-* `1 DEAT / 2 AGE INFANT`
-* `1 FAMC @F123@ / 2 STAT CHALLENGED`
-
-The labels `Levirate` and `Sororate` are derived from the computed family context when partners of the same person are same-sex siblings.
+Administrators can configure the scope, order, appearance, and level of detail. Within the enabled options, users can adapt the family parts and filters for the person they are viewing.
 
 <a name="Family"></a>
 ## 👥 Family parts
@@ -139,14 +90,59 @@ The initial list is `_GODP`, `_WITN`, `_WITNESS`, `_SPON`, and `_SPONSOR`.
 It has its own counters, including sex/gender counts, but its entries are not included in the total number of extended-family members.
 The generation and relationship-coefficient badges are not shown for this family part because linked people can belong to any generation.
 
+<a name="Features"></a>
+## 💡 Main features
+
+Family headings describe the documented relationship status, its course, and visible shared-child assignments for each family connection. Missing marriage or child records do not imply an unmarried or childless couple. The agreed rules, case matrix, and privacy requirements are documented in [Relationship status](docs/relationship-status.md) (German).
+
+The module supports
+
+* configurable family parts and display order
+* separate administrator control for family parts available to users and family parts rendered by default
+* optional per-individual user selection of family parts in the tab
+* compact and enriched layouts
+* optional thumbnail, birth, and death information with configurable thumbnail size
+* optional labels with generation shift and coefficient of relationship
+* optional labels for special situations, such as adopted child, foster child, triplet, stillborn, infant death, challenged linkage, Levirate, and Sororate
+* optional SOSA labels for the proband and biological ancestors
+* relationship grouping that distinguishes biological, social, and step relationships where the underlying GEDCOM data provides this information
+* optional summary counts
+* optional summary statistics for selected direct-line generations, including ancestor/descendant rows, biological counts, generation length, lifespan, oldest persons, and detected ancestor/descendant implex
+* a generation timeline in the summary statistics, with gray overall birth/death ranges and blue median ranges; enabled by default and switchable by the administrator
+* optional handling of partner chains
+* optional family part for former partners of biological, step, and social/adoptive parents; the relationship chronology is checked against the proband's birth or the beginning of the parent role
+* optional family part for godparents, witnesses, and other linked persons from `ASSO`, `_ASSO`, and configured proprietary event tags
+* sortable columns in the godparents and witnesses table
+* optional print/PDF button that opens a print-optimized view for the currently selected filter
+* optional "copy to clippings cart" action with support for huhwt-cce or the module's internal fallback action
+* optional mouseover information for each shown person's relationship path to the proband
+* configurable tab loading, either on first click by Ajax or directly with the individual page
+* configurable handling of empty family parts
+* full or shortened display name of the proband
+* configurable place-name format in event boxes, including full place names, city-only display, and city plus ISO country code
+* optional display of the latest occupation and residence for each person, and marriage date/place for partners
+* configurable event-place sources: GEDCOM `PLAC`, the shared-place hierarchy at the event date, and the current shared-place hierarchy
+
+Special labels are derived from GEDCOM patterns such as
+
+* `1 BIRT / 2 _ASSO @I123@ / 3 RELA triplet`
+* `1 ASSO @I123@ / 2 RELA triplet`
+* `1 BIRT / 2 AGE STILLBORN`
+* `1 DEAT / 2 AGE INFANT`
+* `1 FAMC @F123@ / 2 STAT CHALLENGED`
+
+The labels `Levirate` and `Sororate` are derived from the computed family context when partners of the same person are same-sex siblings.
+
 <a name="Configuration"></a>
 ## ⚙️ Configuration
 
+### Administrator settings
+
 Administrators can configure the module in the webtrees control panel under the individual-page tab modules.
 
-The most important settings are
+Administrators define the available features and default presentation. The most important settings are
 
-* which family parts are shown
+* which family parts users may select and which are shown by default
 * the order of the family parts
 * whether user filter options are available
 * whether empty family parts are hidden or shown
@@ -171,22 +167,31 @@ For family parts, administrators configure two related choices:
 * **available to users**: the family parts that can be selected in the tab
 * **shown by default**: the family parts that are rendered when no user-specific selection is active
 
+By default, the Extended family tab is loaded later when the user opens it.
+This keeps the initial individual page request faster, but the user waits for the extended-family calculation when opening the tab.
+Administrators can disable this behavior if they prefer the tab content to be calculated immediately with the individual page.
+
+If the clippings cart button is enabled and
+[huhwt-cce](https://github.com/huhwt/huhwt-cce) is available, administrators can choose between the recommended huhwt-cce action and the internal Extended Family action.
+If huhwt-cce is not available, the module uses its internal action and shows a warning in the control panel.
+
+### User choices in the tab
+
+Users can adapt the displayed family for the current individual, within the options enabled by the administrator:
+
+* select which of the available family parts are shown
+* filter relatives by sex/gender category and living/deceased status, when the filter controls are enabled
+* reset the family-part selection to the administrator's defaults
+
 The per-individual family-part selector in the tab stores the selection only in the current webtrees session.
 This means a user can temporarily choose different family parts for one individual without changing module defaults.
 If the administrator later changes the default selection, an already active user-specific selection remains active until the user resets it to the default or the session ends.
 Family parts that are no longer available to users cannot be shown through an older user-specific selection.
 
-By default, the Extended family tab is loaded later when the user opens it.
-This keeps the initial individual page request faster, but the user waits for the extended-family calculation when opening the tab.
-Administrators can disable this behavior if they prefer the tab content to be calculated immediately with the individual page.
-
 If the Print/PDF button is enabled, users can open a print-optimized page for the currently selected filter variant.
 The browser's print dialog can then be used to print the report or save it as a PDF.
 
-If the clippings cart button is enabled and
-[huhwt-cce](https://github.com/huhwt/huhwt-cce) is available, administrators can choose between the recommended huhwt-cce action and the internal Extended Family action.
-If huhwt-cce is not available, the module uses its internal action and shows a warning in the control panel.
-The internal action copies the currently selected filter variant to the standard webtrees clippings cart.
+If the clippings cart action is enabled, users can copy the currently selected filter variant to the cart for further processing. The internal action uses the standard webtrees clippings cart.
 
 <a name="Architecture"></a>
 ## 🧭 Architecture

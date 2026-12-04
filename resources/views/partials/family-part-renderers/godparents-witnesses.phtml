@@ -3,6 +3,7 @@
 use Fisharebest\Webtrees\Family;
 use Fisharebest\Webtrees\I18N;
 use Fisharebest\Webtrees\Individual;
+use Fisharebest\Webtrees\View;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\AssociatedPersonEntry;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
 
@@ -17,13 +18,24 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
         <?php foreach ($filterObj->efp->$propName->groups as $group): ?>
             <div class="hh_extended_family_box hh-extended-family-associated-persons">
                 <h4><?= ExtendedFamilySupport::translateGroupName($group->groupName); ?>&nbsp;(<?= count($group->entries) ?>)</h4>
-                <table class="table table-sm">
+                <table
+                    class="table table-sm hh-extended-family-association-table"
+                    data-auto-width="false"
+                    data-order='[]'
+                    data-ordering="true"
+                    data-column-defs='[{"targets":"_all","type":"html","orderable":true,
+                        "orderSequence":["asc","desc"]}]'
+                    data-paging="false"
+                    data-searching="false"
+                    data-info="false"
+                    data-state-save="false"
+                >
                     <thead>
                         <tr>
-                            <th><?= I18N::translate('Person or name') ?></th>
-                            <th><?= I18N::translate('Role') ?></th>
-                            <th><?= I18N::translate('Event') ?></th>
-                            <th><?= I18N::translate('Linked with') ?></th>
+                            <th scope="col"><?= I18N::translate('Person or name') ?></th>
+                            <th scope="col"><?= I18N::translate('Role') ?></th>
+                            <th scope="col"><?= I18N::translate('Event') ?></th>
+                            <th scope="col"><?= I18N::translate('Linked with') ?></th>
                         </tr>
                     </thead>
                     <tbody>
@@ -57,3 +69,13 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
                 </table>
             </div>
         <?php endforeach ?>
+
+<?php View::pushunique('javascript') ?>
+<script>
+  document.querySelectorAll('.hh-extended-family-association-table').forEach((table) => {
+      if (!DataTable.isDataTable(table)) {
+          new DataTable(table);
+      }
+  });
+</script>
+<?php View::endpushunique() ?>

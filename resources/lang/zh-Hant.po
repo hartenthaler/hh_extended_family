@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-04 01:36+0100\n"
+"POT-Creation-Date: 2026-12-04 10:56+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Hermann Hartenthaler <hermann@hartenthaler.de>\n"
 "Language-Team: \n"
@@ -84,19 +84,19 @@ msgstr "血緣相關系數：%。1f"
 msgid "no blood relationship"
 msgstr "沒有血緣關系"
 
-#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:23
+#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:35
 msgid "Person or name"
 msgstr ""
 
-#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:24
+#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:36
 msgid "Role"
 msgstr ""
 
-#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:25
+#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:37
 msgid "Event"
 msgstr ""
 
-#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:26
+#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:38
 msgid "Linked with"
 msgstr ""
 
