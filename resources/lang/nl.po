@@ -849,7 +849,7 @@ msgstr "Verhuurder"
 #: src/Associations/AssociationLabels.php:48
 msgctxt "Association role"
 msgid "Godmother confirmation"
-msgstr ""
+msgstr "Bevestiging peetmoeder"
 
 #: src/Calculation/FamilyRoleLoopDetector.php:129
 msgid "spouse of"
