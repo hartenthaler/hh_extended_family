@@ -17,7 +17,7 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\MoreI18N;
 ?>
 <?= view('modals/header', ['title' => I18N::translate('Family details')]) ?>
 <div class="modal-body">
-    <p class="hh-extended-family-events-family"><?= ExtendedFamilySupport::recordName($family) ?></p>
+    <p class="hh-extended-family-events-family"><?= ExtendedFamilySupport::recordLink($family) ?></p>
     <h4><?= I18N::translate('Family events') ?></h4>
     <?php if ($events === []): ?>
         <p><?= MoreI18N::xlate('No records to display') ?></p>
@@ -66,6 +66,5 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\MoreI18N;
             </table>
         </div>
     <?php endif ?>
-    <p><?= ExtendedFamilySupport::recordLink($family) ?></p>
 </div>
 <?= view('modals/footer-close') ?>

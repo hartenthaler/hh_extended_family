@@ -170,6 +170,12 @@ $eventRequest = (new ServerRequest('GET', '/module'))
     ->withAttribute('user', new GuestUser())->withAttribute('tree', $tree)
     ->withQueryParams(['proband' => 'IPUBLIC', 'xref' => 'F317']);
 $rendered = (string) $eventsModule->getFamilyEventsAction($eventRequest)->getBody();
+$familyLink = Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport::recordLink($familyEvents);
+$familyName = Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport::recordName($familyEvents);
+$check(substr_count($rendered, $familyName) === 1 && substr_count($rendered, $familyLink) === 1,
+    'Dialog identifies the family once and retains its privacy-safe family-page link');
+$check(str_contains($rendered, 'class="hh-extended-family-events-family">' . $familyLink),
+    'The single family reference is linked at the top');
 $check(str_contains($rendered, 'First city') && str_contains($rendered, 'Third city'),
     'Dialog renders dates and places for both marriages');
 $check(str_contains($rendered, '1990') && str_contains($rendered, '2005'), 'Dates use the core renderer');
