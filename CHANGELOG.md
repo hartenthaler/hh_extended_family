@@ -7,6 +7,8 @@ User-visible translation updates must be mentioned in both the changelog and the
 
 ## After the latest release / Nach dem letzten Release
 
+## 2.2.6.18 - 2026-12-05
+
 - Recognize DNA segment Markdown tables with German headers and additional RSID/SNP columns.
 - Translate religious marriage types in family details using the webtrees terminology, including generic family events.
 - List every equally long longest branch in the partner-network summary instead of selecting only the first endpoint.

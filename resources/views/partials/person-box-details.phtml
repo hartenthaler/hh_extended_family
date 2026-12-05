@@ -18,12 +18,12 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\DnaSupportBadge;
         <?= ExtendedFamilySupport::personVitalEventsSummary($indi, $extfam_obj->config->placeDisplay, $extfam_obj->config->useBaptismAsBirthFallback, $extfam_obj->config->baptismFallbackPriority) ?>
     </span>
 <?php endif ?>
-<?php include __DIR__ . '/degree-label.phtml'; ?>
-<?= BloodRelationshipBadge::render($indi, $extfam_obj, $propName ?? '') ?>
-<?= DnaSupportBadge::render($indi, $extfam_obj, $module ?? '', $propName ?? '') ?>
 <?php if (!$extfam_obj->config->useCompactDesign): ?>
     <?php include __DIR__ . '/person-additional-details.phtml'; ?>
 <?php endif ?>
+<?php include __DIR__ . '/degree-label.phtml'; ?>
+<?= BloodRelationshipBadge::render($indi, $extfam_obj, $propName ?? '') ?>
+<?= DnaSupportBadge::render($indi, $extfam_obj, $module ?? '', $propName ?? '') ?>
 <?php if ($extfam_obj->config->showLabels && $entry->labels): ?>
     <?php foreach ($entry->labels as $label): ?>
         <span class="hh_extended_family_label_box"><?= $label ?></span>&nbsp;
