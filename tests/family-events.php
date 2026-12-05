@@ -82,6 +82,18 @@ GEDCOM, null, $tree);
 $otherEvents = $records['F318'] = new PrivacyFamily('F318',
     "0 @F318@ FAM\n1 HUSB @IPUBLIC@\n1 MARR\n2 DATE 1960\n2 PLAC Other family city", null, $tree);
 $selector = new FamilyEventsPresenter();
+$formatFamily = $records['F320'] = new PrivacyFamily('F320',
+    "0 @F320@ FAM\n1 HUSB @IPUBLIC@\n1 EVEN\n2 TYPE RELIGIOUS\n2 DATE 1980\n"
+    . "2 PLAC Berlin, Brandenburg, Germany\n1 MARR\n2 TYPE RELI\n2 DATE 1981\n"
+    . "1 MARR RELIGIOUS\n2 DATE 1982\n1 EVEN\n2 TYPE Unusual celebration\n2 DATE 1983",
+    null, $tree);
+$formatEvents = $selector->events($formatFamily);
+foreach (array_slice($formatEvents, 0, 3) as $event) {
+    $check($selector->eventLabel($event) === 'Religious marriage',
+        'Religious marriage types use the core translation, including generic events and RELI');
+}
+$check($selector->eventLabel($formatEvents[3]) === 'Unusual celebration',
+    'Unknown custom family event types retain their own label');
 $events = $selector->events($familyEvents);
 $check(count($events) === 6, 'All visible family events retained; metadata, links and notes excluded');
 $check(count(array_filter($events, static fn ($event): bool => $event->tag() === 'FAM:MARR')) === 2,
@@ -170,6 +182,29 @@ $eventRequest = (new ServerRequest('GET', '/module'))
     ->withAttribute('user', new GuestUser())->withAttribute('tree', $tree)
     ->withQueryParams(['proband' => 'IPUBLIC', 'xref' => 'F317']);
 $rendered = (string) $eventsModule->getFamilyEventsAction($eventRequest)->getBody();
+$formatRequest = $eventRequest->withQueryParams(['proband' => 'IPUBLIC', 'xref' => 'F320']);
+$formatted = (string) $eventsModule->getFamilyEventsAction($formatRequest)->getBody();
+$check(str_contains($formatted, 'Berlin, Brandenburg, Germany')
+    && str_contains($formatted, 'Religious marriage'), 'Dialog renders full places and translated religious marriages');
+$eventsModule->setPreference('place_format', '5');
+$formatted = (string) $eventsModule->getFamilyEventsAction($formatRequest)->getBody();
+$check(str_contains($formatted, 'Berlin') && !str_contains($formatted, 'Brandenburg')
+    && !str_contains($formatted, 'Germany'), 'Saved city-only preference abbreviates event places in the dialog');
+$eventsModule->setPreference('place_format', '10');
+$formatted = (string) $eventsModule->getFamilyEventsAction($formatRequest)->getBody();
+$check(str_contains($formatted, 'Berlin, Germany') && !str_contains($formatted, 'Brandenburg'),
+    'Saved city-and-country preference abbreviates event places in the dialog');
+$eventsModule->setPreference('place_format', '0');
+Registry::cache()->array()->forget('all-modules');
+Registry::cache()->array()->remember('all-modules', static fn () => new $moduleCollection([
+    new Fisharebest\Webtrees\Module\LanguageEnglishUnitedStates(),
+    new Fisharebest\Webtrees\Module\LanguageGerman(),
+]));
+Fisharebest\Webtrees\I18N::init('de');
+$german = (string) $eventsModule->getFamilyEventsAction($formatRequest)->getBody();
+$check(substr_count($german, '<th scope="row">Kirchliche Trauung</th>') === 3,
+    'Religious marriage uses the German core translation in the actual dialog');
+Fisharebest\Webtrees\I18N::init('en-US');
 $familyLink = Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport::recordLink($familyEvents);
 $familyName = Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport::recordName($familyEvents);
 $check(substr_count($rendered, $familyName) === 1 && substr_count($rendered, $familyLink) === 1,

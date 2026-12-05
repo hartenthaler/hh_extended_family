@@ -5,7 +5,9 @@ declare(strict_types=1);
 namespace Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation;
 
 use Fisharebest\Webtrees\I18N;
+use Fisharebest\Webtrees\Individual;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\FamilyPartCounts;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
 
 /**
  * Prepares translated family-part summary lines for the view layer.
@@ -193,13 +195,30 @@ class FamilyPartSummaryPresenter
 
         if ($familyPart->chains->chainsCount > 1) {
             $line = I18N::translate('There are %d branches in the partner network.', $familyPart->chains->chainsCount, $familyPart->chains->chainsCount) . ' ';
-            $line .= $filterOption === 'all'
-                ? I18N::translate('The longest branch in the partner network to %2$s consists of %1$d persons (including %3$s).', $familyPart->chains->longestChainCount, $familyPart->chains->mostDistantPartner->fullname(), $summaryName)
-                : I18N::translate('The longest branch in the partner network consists of %1$d persons (including %2$s).', $familyPart->chains->longestChainCount, $summaryName);
+            $line .= $this->longestPartnerBranches($familyPart->chains, $filterOption, $summaryName);
             $lines[] = $line;
         }
 
         return $lines;
+    }
+
+    private function longestPartnerBranches(object $chains, string $filter, string $name): string
+    {
+        $paths = $chains->longestChains ?? [];
+        if (count($paths) > 1) {
+            $names = array_map(static fn (array $path): string => $path[array_key_last($path)]->getFullName(), $paths);
+            $endpointNames = method_exists(I18N::class, 'listAnd') ? I18N::listAnd($names) : implode(', ', $names);
+            return $filter === 'all'
+                ? I18N::translate('The longest branches in the partner network to %2$s each consist of %1$d persons (including %3$s).', $chains->longestChainCount, $endpointNames, $name)
+                : I18N::translate('The longest branches in the partner network each consist of %1$d persons (including %2$s).', $chains->longestChainCount, $name);
+        }
+        $endpointName = $paths !== [] ? $paths[0][array_key_last($paths[0])]->getFullName()
+            : ($chains->mostDistantPartner instanceof Individual
+                ? ExtendedFamilySupport::individualName($chains->mostDistantPartner)
+                : $chains->mostDistantPartner->fullName());
+        return $filter === 'all'
+            ? I18N::translate('The longest branch in the partner network to %2$s consists of %1$d persons (including %3$s).', $chains->longestChainCount, $endpointName, $name)
+            : I18N::translate('The longest branch in the partner network consists of %1$d persons (including %2$s).', $chains->longestChainCount, $name);
     }
 
     /**

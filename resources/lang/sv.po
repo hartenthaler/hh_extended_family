@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-05 20:32+0100\n"
+"POT-Creation-Date: 2026-12-05 21:23+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Hermann Hartenthaler <hermann@hartenthaler.de>\n"
 "Language-Team: \n"
@@ -25,47 +25,47 @@ msgstr ""
 msgid "The brightness describes qualitative support, not a probability or proof of identity. Alternative paths and related matches are not independent confirmations."
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:16
+#: resources/views/modals/dna-support.phtml:17
 msgid "Light: a documented autosomal match supports a possible genealogical path."
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:17
+#: resources/views/modals/dna-support.phtml:18
 msgid "Medium: the person occurs on every found path for a match, at most three steps from either endpoint."
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:18
+#: resources/views/modals/dna-support.phtml:19
 msgid "Dark: at least two such match groups, without a known common ancestor within two generations of their endpoints."
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:22
+#: resources/views/modals/dna-support.phtml:32
 msgid "The search is incomplete. To keep the page responsive, it stops at the following boundaries:"
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:28
+#: resources/views/modals/dna-support.phtml:38
 msgid "The connections found so far are shown below. Additional matches or ancestry paths may be missing."
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:33
+#: resources/views/modals/dna-support.phtml:43
 #, php-format
 msgid "Autosomal match with %s"
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:34
+#: resources/views/modals/dna-support.phtml:44
 #, php-format
 msgid "%s alternative genealogical paths found; %s include this person."
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:42
+#: resources/views/modals/dna-support.phtml:52
 #, php-format
 msgid "Common ancestor: %s"
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:44
+#: resources/views/modals/dna-support.phtml:54
 #, php-format
 msgid "Steps from the proband: %1$s; steps from the match person: %2$s."
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:52
+#: resources/views/modals/dna-support.phtml:62
 msgid "At most 64 paths are listed in this dialog."
 msgstr ""
 
@@ -1065,23 +1065,23 @@ msgstr ""
 msgid "The extended family has been copied to the clippings cart. New entries: %s"
 msgstr ""
 
-#: src/Factory/ExtendedFamilyParts/Partner_chains.php:303
+#: src/Factory/ExtendedFamilyParts/Partner_chains.php:277
 msgid "a dead person"
 msgstr ""
 
-#: src/Factory/ExtendedFamilyParts/Partner_chains.php:304
+#: src/Factory/ExtendedFamilyParts/Partner_chains.php:278
 msgid "a living person"
 msgstr ""
 
-#: src/Factory/ExtendedFamilyParts/Partner_chains.php:305
+#: src/Factory/ExtendedFamilyParts/Partner_chains.php:279
 msgid "not a male person"
 msgstr ""
 
-#: src/Factory/ExtendedFamilyParts/Partner_chains.php:306
+#: src/Factory/ExtendedFamilyParts/Partner_chains.php:280
 msgid "not a female person"
 msgstr ""
 
-#: src/Factory/ExtendedFamilyParts/Partner_chains.php:307
+#: src/Factory/ExtendedFamilyParts/Partner_chains.php:281
 msgid "not a person of diverse or unknown gender"
 msgstr ""
 
@@ -1579,11 +1579,12 @@ msgstr "Biologiska barn"
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
 #: src/Factory/Objects/ExtendedFamilySupport.php:1211
+#: src/Factory/Objects/ExtendedFamilySupport.php:1320
 msgid "Biological grandchildren"
 msgstr "Biologiska barnbarn"
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1212
-#: src/Factory/Objects/ExtendedFamilySupport.php:1330
+#: src/Factory/Objects/ExtendedFamilySupport.php:1331
 msgid "Biological great-grandchildren"
 msgstr "Biological great-grandchildren"
 
@@ -2169,7 +2170,7 @@ msgstr ""
 msgid "Godparents, witnesses, and other linked persons"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1320
+#: src/Factory/Objects/ExtendedFamilySupport.php:1321
 #, fuzzy
 #| msgid "Children of social grandchildren"
 msgid "Children of social children"
@@ -2177,7 +2178,7 @@ msgstr "Children of social grandchildren"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1321
+#: src/Factory/Objects/ExtendedFamilySupport.php:1322
 #, fuzzy
 #| msgid "Stepchildren of children"
 msgid "Social children of children"
@@ -2185,79 +2186,79 @@ msgstr "Barns styvbarn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1322
+#: src/Factory/Objects/ExtendedFamilySupport.php:1323
 msgid "Stepchildren of children"
 msgstr "Barns styvbarn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1323
+#: src/Factory/Objects/ExtendedFamilySupport.php:1324
 msgid "Children of stepchildren"
 msgstr "Styvbarns barn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1324
+#: src/Factory/Objects/ExtendedFamilySupport.php:1325
 msgid "Stepchildren of stepchildren"
 msgstr "styvbarns styvbarn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1325
+#: src/Factory/Objects/ExtendedFamilySupport.php:1326
 msgid "Partners of biological grandchildren"
 msgstr "Biologiska barnbarns partners"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1326
+#: src/Factory/Objects/ExtendedFamilySupport.php:1327
 msgid "Partners of social children of children"
 msgstr "Partners of social children of children"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1327
+#: src/Factory/Objects/ExtendedFamilySupport.php:1328
 msgid "Partners of stepchildren of children"
 msgstr "Barns styvbarns partners"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1328
+#: src/Factory/Objects/ExtendedFamilySupport.php:1329
 msgid "Partners of children of stepchildren"
 msgstr "Styvbarns barns partners"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1329
+#: src/Factory/Objects/ExtendedFamilySupport.php:1330
 msgid "Partners of stepchildren of stepchildren"
 msgstr "Styvbarns styvbarns partners"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1331
+#: src/Factory/Objects/ExtendedFamilySupport.php:1332
 msgid "Children of biological grandchildren"
 msgstr "Children of biological grandchildren"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1332
+#: src/Factory/Objects/ExtendedFamilySupport.php:1333
 #, fuzzy
 #| msgid "Stepchildren of children"
 msgid "Social children of grandchildren"
 msgstr "Barns styvbarn"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1333
+#: src/Factory/Objects/ExtendedFamilySupport.php:1334
 msgid "Children of social grandchildren"
 msgstr "Children of social grandchildren"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1334
+#: src/Factory/Objects/ExtendedFamilySupport.php:1335
 msgid "Children of stepgrandchildren"
 msgstr "Children of stepgrandchildren"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1335
+#: src/Factory/Objects/ExtendedFamilySupport.php:1336
 #, fuzzy
 #| msgid "Stepchildren of children"
 msgid "Stepchildren of grandchildren"
 msgstr "Barns styvbarn"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1336
+#: src/Factory/Objects/ExtendedFamilySupport.php:1337
 #, fuzzy
 #| msgid "Children of social grandchildren"
 msgid "Stepchildren of social grandchildren"
@@ -2265,7 +2266,7 @@ msgstr "Children of social grandchildren"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1337
+#: src/Factory/Objects/ExtendedFamilySupport.php:1338
 #, fuzzy
 #| msgid "Stepchildren of stepchildren"
 msgid "Stepchildren of stepgrandchildren"
@@ -2273,13 +2274,13 @@ msgstr "styvbarns styvbarn"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1338
+#: src/Factory/Objects/ExtendedFamilySupport.php:1339
 #, fuzzy
 #| msgid "Partners of biological grandchildren"
 msgid "Partners of biological great-grandchildren"
 msgstr "Biologiska barnbarns partners"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1339
+#: src/Factory/Objects/ExtendedFamilySupport.php:1340
 #, fuzzy
 #| msgid "Partners of social children of children"
 msgid "Partners of social children of grandchildren"
@@ -2287,7 +2288,7 @@ msgstr "Partners of social children of children"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1340
+#: src/Factory/Objects/ExtendedFamilySupport.php:1341
 #, fuzzy
 #| msgid "Partners of children of stepchildren"
 msgid "Partners of children of social grandchildren"
@@ -2295,7 +2296,7 @@ msgstr "Styvbarns barns partners"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1341
+#: src/Factory/Objects/ExtendedFamilySupport.php:1342
 #, fuzzy
 #| msgid "Partners of children of stepchildren"
 msgid "Partners of children of stepgrandchildren"
@@ -2303,7 +2304,7 @@ msgstr "Styvbarns barns partners"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1342
+#: src/Factory/Objects/ExtendedFamilySupport.php:1343
 #, fuzzy
 #| msgid "Partners of stepchildren of children"
 msgid "Partners of stepchildren of grandchildren"
@@ -2311,7 +2312,7 @@ msgstr "Barns styvbarns partners"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1343
+#: src/Factory/Objects/ExtendedFamilySupport.php:1344
 #, fuzzy
 #| msgid "Partners of stepchildren of children"
 msgid "Partners of stepchildren of social grandchildren"
@@ -2319,44 +2320,44 @@ msgstr "Barns styvbarns partners"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1344
+#: src/Factory/Objects/ExtendedFamilySupport.php:1345
 #, fuzzy
 #| msgid "Partners of stepchildren of stepchildren"
 msgid "Partners of stepchildren of stepgrandchildren"
 msgstr "Styvbarns styvbarns partners"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1362
+#: src/Factory/Objects/ExtendedFamilySupport.php:1363
 #, php-format
 msgctxt "Date range: year to today"
 msgid "The known dates range from %1$s to today."
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1363
+#: src/Factory/Objects/ExtendedFamilySupport.php:1364
 #, php-format
 msgctxt "Date range: date to today"
 msgid "The known dates range from %1$s to today."
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1364
+#: src/Factory/Objects/ExtendedFamilySupport.php:1365
 #, php-format
 msgctxt "Date range: year to year"
 msgid "The known dates range from %1$s to %2$s."
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1365
+#: src/Factory/Objects/ExtendedFamilySupport.php:1366
 #, php-format
 msgctxt "Date range: year to date"
 msgid "The known dates range from %1$s to %2$s."
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1366
+#: src/Factory/Objects/ExtendedFamilySupport.php:1367
 #, php-format
 msgctxt "Date range: date to year"
 msgid "The known dates range from %1$s to %2$s."
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1367
 #: src/Factory/Objects/ExtendedFamilySupport.php:1368
+#: src/Factory/Objects/ExtendedFamilySupport.php:1369
 #, php-format
 msgctxt "Date range: date to date"
 msgid "The known dates range from %1$s to %2$s."
@@ -2501,58 +2502,58 @@ msgstr ""
 msgid "Show family details"
 msgstr ""
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:37
+#: src/Presentation/FamilyPartSummaryPresenter.php:39
 #, php-format
 msgid "For %s, one ex-partner of a parent is recorded."
 msgstr ""
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:38
+#: src/Presentation/FamilyPartSummaryPresenter.php:40
 #, php-format
 msgid "For %s, %d ex-partners of parents are recorded."
 msgstr ""
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:110
-#: src/Presentation/FamilyPartSummaryPresenter.php:347
+#: src/Presentation/FamilyPartSummaryPresenter.php:112
+#: src/Presentation/FamilyPartSummaryPresenter.php:366
 #, php-format
 msgid "%s has one female partner recorded."
 msgstr "%s har en kvinnlig partner inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:114
-#: src/Presentation/FamilyPartSummaryPresenter.php:348
+#: src/Presentation/FamilyPartSummaryPresenter.php:116
+#: src/Presentation/FamilyPartSummaryPresenter.php:367
 #, php-format
 msgid "%s has one male partner recorded."
 msgstr "%s har en manlig partner inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:117
-#: src/Presentation/FamilyPartSummaryPresenter.php:349
+#: src/Presentation/FamilyPartSummaryPresenter.php:119
+#: src/Presentation/FamilyPartSummaryPresenter.php:368
 #, php-format
 msgid "%s has one partner of diverse or unknown sex recorded."
 msgstr "%s har en partner av okänt kön inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:126
-#: src/Presentation/FamilyPartSummaryPresenter.php:354
+#: src/Presentation/FamilyPartSummaryPresenter.php:128
+#: src/Presentation/FamilyPartSummaryPresenter.php:373
 #, php-format
 msgid "%2$s has %1$d female partner and"
 msgid_plural "%2$s has %1$d female partners and"
 msgstr[0] "%2$s har %1$d kvinnlig partner och"
 msgstr[1] "%2$s har %1$d kvinnliga partners och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:128
+#: src/Presentation/FamilyPartSummaryPresenter.php:130
 #, php-format
 msgid "%d male partner of female partners recorded (%d in total)."
 msgid_plural "%d male partners of female partners recorded (%d in total)."
 msgstr[0] "%d manlig partner till kvinnliga partners inlagd (totalt %d)."
 msgstr[1] "%d manliga partners till kvinnliga partners inlagda (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:134
-#: src/Presentation/FamilyPartSummaryPresenter.php:353
+#: src/Presentation/FamilyPartSummaryPresenter.php:136
+#: src/Presentation/FamilyPartSummaryPresenter.php:372
 #, php-format
 msgid "%2$s has %1$d male partner and"
 msgid_plural "%2$s has %1$d male partners and"
 msgstr[0] "%2$s har %1$d manlig partner och"
 msgstr[1] "%2$s har %1$d manliga partners och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:136
+#: src/Presentation/FamilyPartSummaryPresenter.php:138
 #, php-format
 msgid "%d female partner of male partners recorded (%d in total)."
 msgid_plural "%d female partners of male partners recorded (%d in total)."
@@ -2561,139 +2562,149 @@ msgstr[1] "%d kvinnliga partners till manliga partners inlagda (totalt %d)."
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Presentation/FamilyPartSummaryPresenter.php:141
+#: src/Presentation/FamilyPartSummaryPresenter.php:143
 #, php-format
 msgid "%2$s has %1$d partner and"
 msgid_plural "%2$s has %1$d partners and"
 msgstr[0] "%2$s har %1$d partner och"
 msgstr[1] "%2$s har %1$d partners och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:143
+#: src/Presentation/FamilyPartSummaryPresenter.php:145
 #, php-format
 msgid "%1$d partner of partners recorded (%2$d in total)."
 msgid_plural "%1$d partners of partners recorded (%2$d in total)."
 msgstr[0] "%1$d partner till partners registrerad (%2$d totalt)."
 msgstr[1] "%1$d partners till partners registrerade (%2$d totalt)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:157
+#: src/Presentation/FamilyPartSummaryPresenter.php:159
 #, php-format
 msgid "%d female person in this partner network recorded"
 msgid_plural "%d female persons in this partner network recorded"
 msgstr[0] "%d kvinnlig person registrerad i detta partnernätverk"
 msgstr[1] "%d kvinnliga personer registrerade i detta partnernätverk"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:158
-#: src/Presentation/FamilyPartSummaryPresenter.php:162
-#: src/Presentation/FamilyPartSummaryPresenter.php:166
-#: src/Presentation/FamilyPartSummaryPresenter.php:172
-#: src/Presentation/FamilyPartSummaryPresenter.php:178
-#: src/Presentation/FamilyPartSummaryPresenter.php:184
+#: src/Presentation/FamilyPartSummaryPresenter.php:160
+#: src/Presentation/FamilyPartSummaryPresenter.php:164
+#: src/Presentation/FamilyPartSummaryPresenter.php:168
+#: src/Presentation/FamilyPartSummaryPresenter.php:174
+#: src/Presentation/FamilyPartSummaryPresenter.php:180
+#: src/Presentation/FamilyPartSummaryPresenter.php:186
 #, php-format
 msgid "including %s"
 msgstr "inklusive %s"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:161
+#: src/Presentation/FamilyPartSummaryPresenter.php:163
 #, php-format
 msgid "%d male person in this partner network recorded"
 msgid_plural "%d male persons in this partner network recorded"
 msgstr[0] "%d manlig person registrerad i detta partnernätverk"
 msgstr[1] "%d manliga personer registrerade i detta partnernätverk"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:165
+#: src/Presentation/FamilyPartSummaryPresenter.php:167
 #, php-format
 msgid "%d person of diverse or unknown sex in this partner network recorded"
 msgid_plural "%d persons of diverse or unknown sex in this partner network recorded"
 msgstr[0] "%d person av annat eller okänt kön registrerad i detta partnernätverk"
 msgstr[1] "%d personer av annat eller okänt kön registrerade i detta partnernätverk"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:169
-#: src/Presentation/FamilyPartSummaryPresenter.php:175
-#: src/Presentation/FamilyPartSummaryPresenter.php:187
+#: src/Presentation/FamilyPartSummaryPresenter.php:171
+#: src/Presentation/FamilyPartSummaryPresenter.php:177
+#: src/Presentation/FamilyPartSummaryPresenter.php:189
 #, php-format
 msgid "%2$s has %1$d male person and"
 msgid_plural "%2$s has %1$d male persons and"
 msgstr[0] "%2$s har %1$d manlig person och"
 msgstr[1] "%2$s har %1$d manliga personer och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:171
+#: src/Presentation/FamilyPartSummaryPresenter.php:173
 #, php-format
 msgid "%1$d female person in this partner network recorded (%2$d in total"
 msgid_plural "%1$d female persons in this partner network recorded (%2$d in total"
 msgstr[0] "%1$d kvinnlig person finns inlagd i detta partnernätverk (totalt %2$d"
 msgstr[1] "%1$d kvinnliga personer finns inlagda i detta partnernätverk (totalt %2$d"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:177
-#: src/Presentation/FamilyPartSummaryPresenter.php:183
+#: src/Presentation/FamilyPartSummaryPresenter.php:179
+#: src/Presentation/FamilyPartSummaryPresenter.php:185
 #, php-format
 msgid "%1$d person of diverse or unknown sex in this partner network recorded (%2$d in total"
 msgid_plural "%1$d persons of diverse or unknown sex in this partner network recorded (%2$d in total"
 msgstr[0] "%1$d person av annat eller okänt kön registrerad i detta partnernätverk (%2$d totalt"
 msgstr[1] "%1$d personer av annat eller okänt kön registrerade i detta partnernätverk (%2$d totalt"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:181
+#: src/Presentation/FamilyPartSummaryPresenter.php:183
 #, php-format
 msgid "%2$s has %1$d female person and"
 msgid_plural "%2$s has %1$d female persons and"
 msgstr[0] "%2$s har %1$d kvinnlig person och"
 msgstr[1] "%2$s har %1$d kvinnliga personer och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:189
+#: src/Presentation/FamilyPartSummaryPresenter.php:191
 #, php-format
 msgid "%d female person, and"
 msgid_plural "%d female persons, and"
 msgstr[0] "%d kvinnlig person och"
 msgstr[1] "%d kvinnliga personer och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:191
+#: src/Presentation/FamilyPartSummaryPresenter.php:193
 #, php-format
 msgid "%1$d person of diverse or unknown sex in this partner network recorded (%2$d in total, including %3$s)."
 msgid_plural "%1$d persons of diverse or unknown sex in this partner network recorded (%2$d in total, including %3$s)."
 msgstr[0] "%1$d person av okänt kön finns inlagd i detta partnernätverk (totalt %2$d, inkl. %3$s)."
 msgstr[1] "%1$d personer av okänt kön finns inlagda i detta partnernätverk (totalt %2$d, inkl. %3$s)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:195
+#: src/Presentation/FamilyPartSummaryPresenter.php:197
 #, php-format
 msgid "There are %d branches in the partner network."
 msgstr "Det finns %d grenar i partnernätverket."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:197
+#: src/Presentation/FamilyPartSummaryPresenter.php:212
+#, php-format
+msgid "The longest branches in the partner network to %2$s each consist of %1$d persons (including %3$s)."
+msgstr "De längsta grenarna i partnernätverket till %2$s består var och en av %1$d personer (inklusive %3$s)."
+
+#: src/Presentation/FamilyPartSummaryPresenter.php:213
+#, php-format
+msgid "The longest branches in the partner network each consist of %1$d persons (including %2$s)."
+msgstr "De längsta grenarna i partnernätverket består var och en av %1$d personer (inklusive %2$s)."
+
+#: src/Presentation/FamilyPartSummaryPresenter.php:220
 #, php-format
 msgid "The longest branch in the partner network to %2$s consists of %1$d persons (including %3$s)."
 msgstr "Den längsta grenen i partnernätverket med %2$s består av %1$d personer (inkl. %3$s)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:198
+#: src/Presentation/FamilyPartSummaryPresenter.php:221
 #, php-format
 msgid "The longest branch in the partner network consists of %1$d persons (including %2$s)."
 msgstr "Den längsta grenen i partnernätverket består av %1$d personer (inkl. %2$s)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:211
+#: src/Presentation/FamilyPartSummaryPresenter.php:230
 #, php-format
 msgid "The extended family of %s has one godparent, witness, or other linked person recorded."
 msgstr ""
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:216
+#: src/Presentation/FamilyPartSummaryPresenter.php:235
 #, php-format
 msgid "The extended family of %2$s has %1$d godparent, witness, or other linked person recorded."
 msgid_plural "The extended family of %2$s has %1$d godparents, witnesses, or other linked persons recorded."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:235
+#: src/Presentation/FamilyPartSummaryPresenter.php:254
 #, php-format
 msgid "%s has one great-grandmother recorded."
 msgstr "%s har en gammelfar- eller gammelmorförälder inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:236
+#: src/Presentation/FamilyPartSummaryPresenter.php:255
 #, php-format
 msgid "%s has one great-grandfather recorded."
 msgstr "%s har en gammelfar- eller gammelmorförälder inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:237
+#: src/Presentation/FamilyPartSummaryPresenter.php:256
 #, php-format
 msgid "%s has one great-grandparent of diverse or unknown sex recorded."
 msgstr "%s har en gammelfar- eller gammelmorförälder. Kön okänt."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:238
+#: src/Presentation/FamilyPartSummaryPresenter.php:257
 #, php-format
 msgid "%2$s has %1$d great-grandmother recorded."
 msgid_plural "%2$s has %1$d great-grandmothers recorded."
@@ -2701,1379 +2712,1379 @@ msgstr[0] "%2$s har %1$d gammelfar- eller gammelmorförälder inlagd."
 msgstr[1] "%2$s har %1$d gammelfar- eller gammelmorföräldrar inlagda."
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Presentation/FamilyPartSummaryPresenter.php:239
+#: src/Presentation/FamilyPartSummaryPresenter.php:258
 #, php-format
 msgid "%2$s has %1$d great-grandfather recorded."
 msgid_plural "%2$s has %1$d great-grandfathers recorded."
 msgstr[0] "%2$s har %1$d gammelfar- eller gammelmorförälder inlagd."
 msgstr[1] "%2$s har %1$d gammelfar- eller gammelmorföräldrar inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:240
+#: src/Presentation/FamilyPartSummaryPresenter.php:259
 #, php-format
 msgid "%2$s has %1$d great-grandparent of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d great-grandparents of diverse or unknown sex recorded."
 msgstr[0] "%2$s har %1$d gammelfar- eller gammelmorförälder inlagd. Kön okänt."
 msgstr[1] "%2$s har %1$d gammelfar- eller gammelmorföräldrar inlagda. Kön okänt."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:241
+#: src/Presentation/FamilyPartSummaryPresenter.php:260
 #, php-format
 msgid "%2$s has %1$d great-grandfather and"
 msgid_plural "%2$s has %1$d great-grandfathers and"
 msgstr[0] "%2$s har %1$d gammelfar- eller gammelmorförälder inlagd och"
 msgstr[1] "%2$s har %1$d gammelfar- eller gammelmorföräldrar inlagda och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:242
+#: src/Presentation/FamilyPartSummaryPresenter.php:261
 #, php-format
 msgid "%2$s has %1$d great-grandmother and"
 msgid_plural "%2$s has %1$d great-grandmothers and"
 msgstr[0] "%2$s har %1$d gammelfar- eller gammelmorförälder inlagd och"
 msgstr[1] "%2$s har %1$d gammelfar- eller gammelmorföräldrar inlagda och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:243
+#: src/Presentation/FamilyPartSummaryPresenter.php:262
 #, php-format
 msgid "%2$s has %1$d great-grandfather,"
 msgid_plural "%2$s has %1$d great-grandfathers,"
 msgstr[0] "%2$s har %1$d gammelfar- eller gammelmorförälder,"
 msgstr[1] "%2$s har %1$d gammelfar- eller gammelmorföräldrar,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:244
+#: src/Presentation/FamilyPartSummaryPresenter.php:263
 #, php-format
 msgid "%d great-grandmother, and"
 msgid_plural "%d great-grandmothers, and"
 msgstr[0] "%d gammelfar- eller gammelmorförälder, och"
 msgstr[1] "%d gammelfar- eller gammelmorföräldrar, och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:245
+#: src/Presentation/FamilyPartSummaryPresenter.php:264
 #, php-format
 msgid "%d great-grandmother recorded (%d in total)."
 msgid_plural "%d great-grandmothers recorded (%d in total)."
 msgstr[0] "%d gammelfar- eller gammelmorförälder inlagd (totalt %d)."
 msgstr[1] "%d gammelfar- eller gammelmorföräldrar inlagda (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:246
+#: src/Presentation/FamilyPartSummaryPresenter.php:265
 #, php-format
 msgid "%d great-grandparent of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d great-grandparents of diverse or unknown sex recorded (%d in total)."
 msgstr[0] "%d gammelfar- eller gammelmorförälder inlagd. Kön okänt. (totalt %d)."
 msgstr[1] "%d gammelfar- eller gammelmorföräldrar inlagda. Kön okänt. (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:249
+#: src/Presentation/FamilyPartSummaryPresenter.php:268
 #, php-format
 msgid "%s has one grandmother recorded."
 msgstr "%s har en farmor eller mormor inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:250
+#: src/Presentation/FamilyPartSummaryPresenter.php:269
 #, php-format
 msgid "%s has one grandfather recorded."
 msgstr "%s har en farfar eller morfar inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:251
+#: src/Presentation/FamilyPartSummaryPresenter.php:270
 #, php-format
 msgid "%s has one grandparent of diverse or unknown sex recorded."
 msgstr "%s har en far- eller morföräldrer av okänt kön inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:252
+#: src/Presentation/FamilyPartSummaryPresenter.php:271
 #, php-format
 msgid "%2$s has %1$d grandmother recorded."
 msgid_plural "%2$s has %1$d grandmothers recorded."
 msgstr[0] "%2$s har %1$d farmor eller mormor inlagd."
 msgstr[1] "%2$s har %1$d farmor eller mormor inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:253
+#: src/Presentation/FamilyPartSummaryPresenter.php:272
 #, php-format
 msgid "%2$s has %1$d grandfather recorded."
 msgid_plural "%2$s has %1$d grandfathers recorded."
 msgstr[0] "%2$s har %1$d farfar eller morfar inlagd."
 msgstr[1] "%2$s har %1$d farfar eller morfar inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:254
+#: src/Presentation/FamilyPartSummaryPresenter.php:273
 #, php-format
 msgid "%2$s has %1$d grandparent of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d grandparents of diverse or unknown sex recorded."
 msgstr[0] "%2$s har %1$d far- eller morförälder inlagd. Kön okänt."
 msgstr[1] "%2$s har %1$d far- eller morföräldrar inlagda. Kön okänt."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:255
+#: src/Presentation/FamilyPartSummaryPresenter.php:274
 #, php-format
 msgid "%2$s has %1$d grandfather and"
 msgid_plural "%2$s has %1$d grandfathers and"
 msgstr[0] "%2$s har %1$d farfar eller morfar och"
 msgstr[1] "%2$s har %1$d farfädrar eller morfädrar och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:256
+#: src/Presentation/FamilyPartSummaryPresenter.php:275
 #, php-format
 msgid "%2$s has %1$d grandmother and"
 msgid_plural "%2$s has %1$d grandmothers and"
 msgstr[0] "%2$s har %1$d farmor eller mormor och"
 msgstr[1] "%2$s har %1$d farmödrar eller mormödrar och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:257
+#: src/Presentation/FamilyPartSummaryPresenter.php:276
 #, php-format
 msgid "%2$s has %1$d grandfather,"
 msgid_plural "%2$s has %1$d grandfathers,"
 msgstr[0] "%2$s har %1$d farfar eller morfar,"
 msgstr[1] "%2$s har %1$d farfädrar eller morfädrar,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:258
+#: src/Presentation/FamilyPartSummaryPresenter.php:277
 #, php-format
 msgid "%d grandmother, and"
 msgid_plural "%d grandmothers, and"
 msgstr[0] "%d farmor eller mormor och"
 msgstr[1] "%d farmödrar eller mormödrar och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:259
+#: src/Presentation/FamilyPartSummaryPresenter.php:278
 #, php-format
 msgid "%d grandmother recorded (%d in total)."
 msgid_plural "%d grandmothers recorded (%d in total)."
 msgstr[0] "%d farmor eller mormor inlagd (totalt %d)."
 msgstr[1] "%d farmödrar eller mormödrar inlagda (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:260
+#: src/Presentation/FamilyPartSummaryPresenter.php:279
 #, php-format
 msgid "%d grandparent of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d grandparents of diverse or unknown sex recorded (%d in total)."
 msgstr[0] "%d far- eller morförälder. Kön okänt. (totalt %d)."
 msgstr[1] "%d far- eller morföräldrar. Kön okänt. (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:263
+#: src/Presentation/FamilyPartSummaryPresenter.php:282
 #, php-format
 msgid "%s has one grandaunt recorded."
 msgstr ""
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:264
+#: src/Presentation/FamilyPartSummaryPresenter.php:283
 #, php-format
 msgid "%s has one granduncle recorded."
 msgstr ""
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:265
+#: src/Presentation/FamilyPartSummaryPresenter.php:284
 #, php-format
 msgid "%s has one grandaunt or granduncle of diverse or unknown sex recorded."
 msgstr ""
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:266
+#: src/Presentation/FamilyPartSummaryPresenter.php:285
 #, php-format
 msgid "%2$s has %1$d grandaunt recorded."
 msgid_plural "%2$s has %1$d grandaunts recorded."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:267
+#: src/Presentation/FamilyPartSummaryPresenter.php:286
 #, php-format
 msgid "%2$s has %1$d granduncle recorded."
 msgid_plural "%2$s has %1$d granduncles recorded."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:268
+#: src/Presentation/FamilyPartSummaryPresenter.php:287
 #, php-format
 msgid "%2$s has %1$d grandaunt or granduncle of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d grandaunts or granduncles of diverse or unknown sex recorded."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:269
+#: src/Presentation/FamilyPartSummaryPresenter.php:288
 #, php-format
 msgid "%2$s has %1$d granduncle and"
 msgid_plural "%2$s has %1$d granduncles and"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:270
+#: src/Presentation/FamilyPartSummaryPresenter.php:289
 #, php-format
 msgid "%2$s has %1$d grandaunt and"
 msgid_plural "%2$s has %1$d grandaunts and"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:271
+#: src/Presentation/FamilyPartSummaryPresenter.php:290
 #, php-format
 msgid "%2$s has %1$d granduncle,"
 msgid_plural "%2$s has %1$d granduncles,"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:272
+#: src/Presentation/FamilyPartSummaryPresenter.php:291
 #, php-format
 msgid "%d grandaunt, and"
 msgid_plural "%d grandaunts, and"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:273
+#: src/Presentation/FamilyPartSummaryPresenter.php:292
 #, php-format
 msgid "%d grandaunt recorded (%d in total)."
 msgid_plural "%d grandaunts recorded (%d in total)."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:274
+#: src/Presentation/FamilyPartSummaryPresenter.php:293
 #, php-format
 msgid "%d grandaunt or granduncle of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d grandaunts or granduncles of diverse or unknown sex recorded (%d in total)."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:277
+#: src/Presentation/FamilyPartSummaryPresenter.php:296
 #, php-format
 msgid "%s has one aunt recorded."
 msgstr "%s har en faster/moster inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:278
+#: src/Presentation/FamilyPartSummaryPresenter.php:297
 #, php-format
 msgid "%s has one uncle recorded."
 msgstr "%s har en farbror/morbror inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:279
+#: src/Presentation/FamilyPartSummaryPresenter.php:298
 #, php-format
 msgid "%s has one uncle or aunt of diverse or unknown sex recorded."
 msgstr "%s har ett syskon till förälder inlagd. Kön okänt."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:280
+#: src/Presentation/FamilyPartSummaryPresenter.php:299
 #, php-format
 msgid "%2$s has %1$d aunt recorded."
 msgid_plural "%2$s has %1$d aunts recorded."
 msgstr[0] "%2$s har %1$d inlagd faster/moster."
 msgstr[1] "%2$s har %1$d inlagda fastrar/mostrar."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:281
+#: src/Presentation/FamilyPartSummaryPresenter.php:300
 #, php-format
 msgid "%2$s has %1$d uncle recorded."
 msgid_plural "%2$s has %1$d uncles recorded."
 msgstr[0] "%2$s har %1$d inlagd farbror/morbror."
 msgstr[1] "%2$s har %1$d inlagda farbröder/morbröder."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:282
+#: src/Presentation/FamilyPartSummaryPresenter.php:301
 #, php-format
 msgid "%2$s has %1$d uncle or aunt of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d uncles or aunts of diverse or unknown sex recorded."
 msgstr[0] "%2$s har %1$d inlagt syskon till förälder. Kön okänt."
 msgstr[1] "%2$s har %1$d inlagda syskon till förälder. Kön okänt."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:283
+#: src/Presentation/FamilyPartSummaryPresenter.php:302
 #, php-format
 msgid "%2$s has %1$d uncle and"
 msgid_plural "%2$s has %1$d uncles and"
 msgstr[0] "%2$s har %1$d farbror/morbror och"
 msgstr[1] "%2$s har %1$d farbröder/morbröder och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:284
+#: src/Presentation/FamilyPartSummaryPresenter.php:303
 #, php-format
 msgid "%2$s has %1$d aunt and"
 msgid_plural "%2$s has %1$d aunts and"
 msgstr[0] "%2$s har %1$d faster/moster och"
 msgstr[1] "%2$s har %1$d fastrar/mostrar och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:285
+#: src/Presentation/FamilyPartSummaryPresenter.php:304
 #, php-format
 msgid "%2$s has %1$d uncle,"
 msgid_plural "%2$s has %1$d uncles,"
 msgstr[0] "%2$s har %1$d farbror/morbror,"
 msgstr[1] "%2$s har %1$d farbrödrar/morbrödrar,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:286
+#: src/Presentation/FamilyPartSummaryPresenter.php:305
 #, php-format
 msgid "%d aunt, and"
 msgid_plural "%d aunts, and"
 msgstr[0] "%d faster/moster, och"
 msgstr[1] "%d fastrar/mostrar, och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:287
+#: src/Presentation/FamilyPartSummaryPresenter.php:306
 #, php-format
 msgid "%d aunt recorded (%d in total)."
 msgid_plural "%d aunts recorded (%d in total)."
 msgstr[0] "%d faster/moster inlagd (totalt %d)."
 msgstr[1] "%d fastrar/mostrar inlagda (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:288
+#: src/Presentation/FamilyPartSummaryPresenter.php:307
 #, php-format
 msgid "%d uncle or aunt of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d uncles or aunts of diverse or unknown sex recorded (%d in total)."
 msgstr[0] "%d syskon till förälder. Kön okänt. (totalt %d)."
 msgstr[1] "%d syskon till förälder (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:291
+#: src/Presentation/FamilyPartSummaryPresenter.php:310
 #, php-format
 msgid "%s has one aunt by marriage recorded."
 msgstr "%s har en ingift faster/moster inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:292
+#: src/Presentation/FamilyPartSummaryPresenter.php:311
 #, php-format
 msgid "%s has one uncle by marriage recorded."
 msgstr "%s har en ingift farbror/morbror inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:293
+#: src/Presentation/FamilyPartSummaryPresenter.php:312
 #, php-format
 msgid "%s has one uncle or aunt by marriage of diverse or unknown sex recorded."
 msgstr "%s har ett ingift syskon till förälder inlagt. Kön okänt."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:294
+#: src/Presentation/FamilyPartSummaryPresenter.php:313
 #, php-format
 msgid "%2$s has %1$d aunt by marriage recorded."
 msgid_plural "%2$s has %1$d aunts by marriage recorded."
 msgstr[0] "%2$s har %1$d ingift faster/moster inlagd."
 msgstr[1] "%2$s har %1$d ingifta fastrar/mostrar inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:295
+#: src/Presentation/FamilyPartSummaryPresenter.php:314
 #, php-format
 msgid "%2$s has %1$d uncle by marriage recorded."
 msgid_plural "%2$s has %1$d uncles by marriage recorded."
 msgstr[0] "%2$s har %1$d ingift farbror/morbror inlagd."
 msgstr[1] "%2$s har %1$d ingifta farbrödrar/morbrödrar inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:296
+#: src/Presentation/FamilyPartSummaryPresenter.php:315
 #, php-format
 msgid "%2$s has %1$d uncle or aunt by marriage of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d uncles or aunts by marriage of diverse or unknown sex recorded."
 msgstr[0] "%2$s har %1$d ingift syskon till förälder inlagt. Kön okänt."
 msgstr[1] "%2$s har %1$d ingifta syskon till föräldrar inlagda. Kön okänt."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:297
+#: src/Presentation/FamilyPartSummaryPresenter.php:316
 #, php-format
 msgid "%2$s has %1$d uncle by marriage and"
 msgid_plural "%2$s has %1$d uncles by marriage and"
 msgstr[0] "%2$s har %1$d ingift farbror/morbror och"
 msgstr[1] "%2$s har %1$d ingifta farbrödrar/morbrödrar och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:298
+#: src/Presentation/FamilyPartSummaryPresenter.php:317
 #, php-format
 msgid "%2$s has %1$d aunt by marriage and"
 msgid_plural "%2$s has %1$d aunts by marriage and"
 msgstr[0] "%2$s har %1$d ingift faster/moster och"
 msgstr[1] "%2$s har %1$d ingifta fastrar/mostrar och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:299
+#: src/Presentation/FamilyPartSummaryPresenter.php:318
 #, php-format
 msgid "%2$s has %1$d uncle by marriage,"
 msgid_plural "%2$s has %1$d uncles by marriage,"
 msgstr[0] "%2$s har %1$d ingift farbror/morbror,"
 msgstr[1] "%2$s har %1$d ingifta farbröder/morbröder,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:300
+#: src/Presentation/FamilyPartSummaryPresenter.php:319
 #, php-format
 msgid "%d aunt by marriage, and"
 msgid_plural "%d aunts by marriage, and"
 msgstr[0] "%d ingift faster/moster och"
 msgstr[1] "%d ingifta fastrar/mostrar och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:301
+#: src/Presentation/FamilyPartSummaryPresenter.php:320
 #, php-format
 msgid "%d aunt by marriage recorded (%d in total)."
 msgid_plural "%d aunts by marriage recorded (%d in total)."
 msgstr[0] "%d ingift faster/moster inlagd (totalt %d)."
 msgstr[1] "%d ingifta fastrar/mostrar inlagda (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:302
+#: src/Presentation/FamilyPartSummaryPresenter.php:321
 #, php-format
 msgid "%d uncle or aunt by marriage of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d uncles or aunts by marriage of diverse or unknown sex recorded (%d in total)."
 msgstr[0] "%d ingift syskon till förälder inlagd. Kön okänt. (totalt %d)."
 msgstr[1] "%d ingifta syskon till föräldrar inlagda. Kön okänt. (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:305
+#: src/Presentation/FamilyPartSummaryPresenter.php:324
 #, php-format
 msgid "%s has one mother recorded."
 msgstr "%s har en mamma inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:306
+#: src/Presentation/FamilyPartSummaryPresenter.php:325
 #, php-format
 msgid "%s has one father recorded."
 msgstr "%s har en pappa inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:307
+#: src/Presentation/FamilyPartSummaryPresenter.php:326
 #, php-format
 msgid "%s has one parent of diverse or unknown sex recorded."
 msgstr "%s har en förälder med okänt kön inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:308
+#: src/Presentation/FamilyPartSummaryPresenter.php:327
 #, php-format
 msgid "%2$s has %1$d mother recorded."
 msgid_plural "%2$s has %1$d mothers recorded."
 msgstr[0] "%2$s har %1$d mamma inlagd."
 msgstr[1] "%2$s har %1$d mammor inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:309
+#: src/Presentation/FamilyPartSummaryPresenter.php:328
 #, php-format
 msgid "%2$s has %1$d father recorded."
 msgid_plural "%2$s has %1$d fathers recorded."
 msgstr[0] "%2$s har %1$d pappa inlagd."
 msgstr[1] "%2$s har %1$d pappor inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:310
+#: src/Presentation/FamilyPartSummaryPresenter.php:329
 #, php-format
 msgid "%2$s has %1$d parent of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d parents of diverse or unknown sex recorded."
 msgstr[0] "%2$s har %1$d förälder av okänt kön inlagd."
 msgstr[1] "%2$s har %1$d föräldrar av okänt kön inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:311
+#: src/Presentation/FamilyPartSummaryPresenter.php:330
 #, php-format
 msgid "%2$s has %1$d father and"
 msgid_plural "%2$s has %1$d fathers and"
 msgstr[0] "%2$s har %1$d pappa och"
 msgstr[1] "%2$s har %1$d pappor och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:312
+#: src/Presentation/FamilyPartSummaryPresenter.php:331
 #, php-format
 msgid "%2$s has %1$d mother and"
 msgid_plural "%2$s has %1$d mothers and"
 msgstr[0] "%2$s har %1$d mamma och"
 msgstr[1] "%2$s har %1$d mammor och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:313
+#: src/Presentation/FamilyPartSummaryPresenter.php:332
 #, php-format
 msgid "%2$s has %1$d father,"
 msgid_plural "%2$s has %1$d fathers,"
 msgstr[0] "%2$s har %1$d pappa,"
 msgstr[1] "%2$s har %1$d pappor,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:314
+#: src/Presentation/FamilyPartSummaryPresenter.php:333
 #, php-format
 msgid "%d mother, and"
 msgid_plural "%d mothers, and"
 msgstr[0] "%d mamma och"
 msgstr[1] "%d mammor och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:315
+#: src/Presentation/FamilyPartSummaryPresenter.php:334
 #, php-format
 msgid "%d mother recorded (%d in total)."
 msgid_plural "%d mothers recorded (%d in total)."
 msgstr[0] "%d mamma inlagd (totalt %d)."
 msgstr[1] "%d mammor inlagda (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:316
+#: src/Presentation/FamilyPartSummaryPresenter.php:335
 #, php-format
 msgid "%d parent of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d parents of diverse or unknown sex recorded (%d in total)."
 msgstr[0] "%d förälder av okänt kön inlagd (totalt %d)."
 msgstr[1] "%d föräldrar av okänt kön inlagda (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:319
+#: src/Presentation/FamilyPartSummaryPresenter.php:338
 #, php-format
 msgid "%s has one mother-in-law recorded."
 msgstr "%s har en svärmor inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:320
+#: src/Presentation/FamilyPartSummaryPresenter.php:339
 #, php-format
 msgid "%s has one father-in-law recorded."
 msgstr "%s har en svärfar inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:321
+#: src/Presentation/FamilyPartSummaryPresenter.php:340
 #, php-format
 msgid "%s has one parent-in-law of diverse or unknown sex recorded."
 msgstr "%s har en svärförälder av okänt kön inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:322
+#: src/Presentation/FamilyPartSummaryPresenter.php:341
 #, php-format
 msgid "%2$s has %1$d mother-in-law recorded."
 msgid_plural "%2$s has %1$d mothers-in-law recorded."
 msgstr[0] "%2$s har %1$d svärmor inlagd."
 msgstr[1] "%2$s har %1$d svärmödrar inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:323
+#: src/Presentation/FamilyPartSummaryPresenter.php:342
 #, php-format
 msgid "%2$s has %1$d father-in-law recorded."
 msgid_plural "%2$s has %1$d fathers-in-law recorded."
 msgstr[0] "%2$s har %1$d svärfar inlagd."
 msgstr[1] "%2$s har %1$d svärfäder inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:324
+#: src/Presentation/FamilyPartSummaryPresenter.php:343
 #, php-format
 msgid "%2$s has %1$d parent-in-law of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d parents-in-law of diverse or unknown sex recorded."
 msgstr[0] "%2$s har %1$d svärförälder av okänt kön inlagd."
 msgstr[1] "%2$s har %1$d svärföräldrar av okänt kön inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:325
+#: src/Presentation/FamilyPartSummaryPresenter.php:344
 #, php-format
 msgid "%2$s has %1$d father-in-law and"
 msgid_plural "%2$s has %1$d fathers-in-law and"
 msgstr[0] "%2$s har %1$d svärfar och"
 msgstr[1] "%2$s har %1$d svärfäder och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:326
+#: src/Presentation/FamilyPartSummaryPresenter.php:345
 #, php-format
 msgid "%2$s has %1$d mother-in-law and"
 msgid_plural "%2$s has %1$d mothers-in-law and"
 msgstr[0] "%2$s har %1$d svärmor och"
 msgstr[1] "%2$s har %1$d svärmödrar och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:327
+#: src/Presentation/FamilyPartSummaryPresenter.php:346
 #, php-format
 msgid "%2$s has %1$d father-in-law,"
 msgid_plural "%2$s has %1$d fathers-in-law,"
 msgstr[0] "%2$s har %1$d svärfar,"
 msgstr[1] "%2$s har %1$d svärfäder,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:328
+#: src/Presentation/FamilyPartSummaryPresenter.php:347
 #, php-format
 msgid "%d mother-in-law, and"
 msgid_plural "%d mothers-in-law, and"
 msgstr[0] "%d svärmor och"
 msgstr[1] "%d svärmödrar och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:329
+#: src/Presentation/FamilyPartSummaryPresenter.php:348
 #, php-format
 msgid "%d mother-in-law recorded (%d in total)."
 msgid_plural "%d mothers-in-law recorded (%d in total)."
 msgstr[0] "%d svärmor inlagd (totalt %d)."
 msgstr[1] "%d svärmödrar inlagda (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:330
+#: src/Presentation/FamilyPartSummaryPresenter.php:349
 #, php-format
 msgid "%d parent-in-law of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d parents-in-law of diverse or unknown sex recorded (%d in total)."
 msgstr[0] "%d svärförälder av okänt kön inlagd (totalt %d)."
 msgstr[1] "%d svärföräldrar av okänt kön inlagda (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:333
+#: src/Presentation/FamilyPartSummaryPresenter.php:352
 #, php-format
 msgid "%s has one co-mother-in-law recorded."
 msgstr "%s har en svärmor till barn inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:334
+#: src/Presentation/FamilyPartSummaryPresenter.php:353
 #, php-format
 msgid "%s has one co-father-in-law recorded."
 msgstr "%s har en svärfar till barn inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:335
+#: src/Presentation/FamilyPartSummaryPresenter.php:354
 #, php-format
 msgid "%s has one co-parent-in-law of diverse or unknown sex recorded."
 msgstr "%s har en svärförälder till barn inlagd. Kön okänt."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:336
+#: src/Presentation/FamilyPartSummaryPresenter.php:355
 #, php-format
 msgid "%2$s has %1$d co-mother-in-law recorded."
 msgid_plural "%2$s has %1$d co-mothers-in-law recorded."
 msgstr[0] "%2$s har %1$d svärmor till barn inlagd."
 msgstr[1] "%2$s har %1$d svärmödrar till barn inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:337
+#: src/Presentation/FamilyPartSummaryPresenter.php:356
 #, php-format
 msgid "%2$s has %1$d co-father-in-law recorded."
 msgid_plural "%2$s has %1$d co-fathers-in-law recorded."
 msgstr[0] "%2$s har %1$d svärfar till barn inlagd."
 msgstr[1] "%2$s har %1$d svärfäder till barn inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:338
+#: src/Presentation/FamilyPartSummaryPresenter.php:357
 #, php-format
 msgid "%2$s has %1$d co-parent-in-law of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d co-parents-in-law of diverse or unknown sex recorded."
 msgstr[0] "%2$s har %1$d svärförälder till barn inlagd. Kön okänt."
 msgstr[1] "%2$s har %1$d svärföräldrar till barn inlagda. Kön okänt."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:339
+#: src/Presentation/FamilyPartSummaryPresenter.php:358
 #, php-format
 msgid "%2$s has %1$d co-father-in-law and"
 msgid_plural "%2$s has %1$d co-fathers-in-law and"
 msgstr[0] "%2$s har %1$d svärfar till barn och"
 msgstr[1] "%2$s har  %1$d svärfäder till barn och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:340
+#: src/Presentation/FamilyPartSummaryPresenter.php:359
 #, php-format
 msgid "%2$s has %1$d co-mother-in-law and"
 msgid_plural "%2$s has %1$d co-mothers-in-law and"
 msgstr[0] "%2$s har %1$d svärmor till barn och"
 msgstr[1] "%2$s har %1$d svärmödrar till barn och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:341
+#: src/Presentation/FamilyPartSummaryPresenter.php:360
 #, php-format
 msgid "%2$s has %1$d co-father-in-law,"
 msgid_plural "%2$s has %1$d co-fathers-in-law,"
 msgstr[0] "%2$s har %1$d svärfar till barn,"
 msgstr[1] "%2$s har %1$d svärfäder till barn,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:342
+#: src/Presentation/FamilyPartSummaryPresenter.php:361
 #, php-format
 msgid "%d co-mother-in-law, and"
 msgid_plural "%d co-mothers-in-law, and"
 msgstr[0] "%d svärmor till barn, och"
 msgstr[1] "%d svärmödrar till barn och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:343
+#: src/Presentation/FamilyPartSummaryPresenter.php:362
 #, php-format
 msgid "%d co-mother-in-law recorded (%d in total)."
 msgid_plural "%d co-mothers-in-law recorded (%d in total)."
 msgstr[0] "%d svärmor till barn (totalt %d)."
 msgstr[1] "%d svärmödrar till barn (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:344
+#: src/Presentation/FamilyPartSummaryPresenter.php:363
 #, php-format
 msgid "%d co-parent-in-law of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d co-parents-in-law of diverse or unknown sex recorded (%d in total)."
 msgstr[0] "%d svärförälder till barn. Kön okänt. (totalt %d)."
 msgstr[1] "%d svärföräldrar till barn. Kön okänt. (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:350
+#: src/Presentation/FamilyPartSummaryPresenter.php:369
 #, php-format
 msgid "%2$s has %1$d female partner recorded."
 msgid_plural "%2$s has %1$d female partners recorded."
 msgstr[0] "%2$s har %1$d kvinnlig partner inlagd."
 msgstr[1] "%2$s har %1$d kvinnliga partners inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:351
+#: src/Presentation/FamilyPartSummaryPresenter.php:370
 #, php-format
 msgid "%2$s has %1$d male partner recorded."
 msgid_plural "%2$s has %1$d male partners recorded."
 msgstr[0] "%2$s har %1$d manlig partner inlagd."
 msgstr[1] "%2$s har %1$d manliga partners inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:352
+#: src/Presentation/FamilyPartSummaryPresenter.php:371
 #, php-format
 msgid "%2$s has %1$d partner of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d partners of diverse or unknown sex recorded."
 msgstr[0] "%2$s har %1$d partner av okänt kön inlagd."
 msgstr[1] "%2$s har %1$d partners av okänt kön inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:355
+#: src/Presentation/FamilyPartSummaryPresenter.php:374
 #, php-format
 msgid "%2$s has %1$d male partner,"
 msgid_plural "%2$s has %1$d male partners,"
 msgstr[0] "%2$s har %1$d manlig partner och,"
 msgstr[1] "%2$s har %1$d manliga partners och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:356
+#: src/Presentation/FamilyPartSummaryPresenter.php:375
 #, php-format
 msgid "%d female partner, and"
 msgid_plural "%d female partners, and"
 msgstr[0] "%d kvinnlig partner och"
 msgstr[1] "%d kvinnliga partners och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:357
+#: src/Presentation/FamilyPartSummaryPresenter.php:376
 #, php-format
 msgid "%d female partner recorded (%d in total)."
 msgid_plural "%d female partners recorded (%d in total)."
 msgstr[0] "%d kvinnlig partner inlagd (totalt %d)."
 msgstr[1] "%d kvinnliga partners inlagda (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:358
+#: src/Presentation/FamilyPartSummaryPresenter.php:377
 #, php-format
 msgid "%d partner of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d partners of diverse or unknown sex recorded (%d in total)."
 msgstr[0] "%d partner av annat eller okänt kön registrerad (%d totalt)."
 msgstr[1] "%d partners av annat eller okänt kön registrerade (%d totalt)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:361
+#: src/Presentation/FamilyPartSummaryPresenter.php:380
 #, php-format
 msgid "%s has one sister recorded."
 msgstr "%s har en syster inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:362
+#: src/Presentation/FamilyPartSummaryPresenter.php:381
 #, php-format
 msgid "%s has one brother recorded."
 msgstr "%s har en bror inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:363
+#: src/Presentation/FamilyPartSummaryPresenter.php:382
 #, php-format
 msgid "%s has one sibling of diverse or unknown sex recorded."
 msgstr "%s har ett syskon av okänt kön inlagt."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:364
+#: src/Presentation/FamilyPartSummaryPresenter.php:383
 #, php-format
 msgid "%2$s has %1$d sister recorded."
 msgid_plural "%2$s has %1$d sisters recorded."
 msgstr[0] "%2$s har %1$d syster inlagd."
 msgstr[1] "%2$s har %1$d systrar inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:365
+#: src/Presentation/FamilyPartSummaryPresenter.php:384
 #, php-format
 msgid "%2$s has %1$d brother recorded."
 msgid_plural "%2$s has %1$d brothers recorded."
 msgstr[0] "%2$s har %1$d bror inlagd."
 msgstr[1] "%2$s har %1$d bröder inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:366
+#: src/Presentation/FamilyPartSummaryPresenter.php:385
 #, php-format
 msgid "%2$s has %1$d sibling of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d siblings of diverse or unknown sex recorded."
 msgstr[0] "%2$s har %1$d syskon av okänt kön inlagd."
 msgstr[1] "%2$s har %1$d syskon av okänt kön inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:367
+#: src/Presentation/FamilyPartSummaryPresenter.php:386
 #, php-format
 msgid "%2$s has %1$d brother and"
 msgid_plural "%2$s has %1$d brothers and"
 msgstr[0] "%2$s har %1$d bror och"
 msgstr[1] "%2$s har %1$d bröder och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:368
+#: src/Presentation/FamilyPartSummaryPresenter.php:387
 #, php-format
 msgid "%2$s has %1$d sister and"
 msgid_plural "%2$s has %1$d sisters and"
 msgstr[0] "%2$s har %1$d syster och"
 msgstr[1] "%2$s har %1$d systrar och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:369
+#: src/Presentation/FamilyPartSummaryPresenter.php:388
 #, php-format
 msgid "%2$s has %1$d brother,"
 msgid_plural "%2$s has %1$d brothers,"
 msgstr[0] "%2$s har %1$d bror,"
 msgstr[1] "%2$s har %1$d bröder,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:370
+#: src/Presentation/FamilyPartSummaryPresenter.php:389
 #, php-format
 msgid "%d sister, and"
 msgid_plural "%d sisters, and"
 msgstr[0] "%d syster, och"
 msgstr[1] "%d systrar, och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:371
+#: src/Presentation/FamilyPartSummaryPresenter.php:390
 #, php-format
 msgid "%d sister recorded (%d in total)."
 msgid_plural "%d sisters recorded (%d in total)."
 msgstr[0] "%d syster inlagd (totalt %d)."
 msgstr[1] "%d systrar inlagda (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:372
+#: src/Presentation/FamilyPartSummaryPresenter.php:391
 #, php-format
 msgid "%d sibling of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d siblings of diverse or unknown sex recorded (%d in total)."
 msgstr[0] "%d syskon av okänt kön inlagd (totalt %d)."
 msgstr[1] "%d syskon av okänt kön inlagda (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:375
+#: src/Presentation/FamilyPartSummaryPresenter.php:394
 #, php-format
 msgid "%s has one sister-in-law recorded."
 msgstr "%s har en svägerska inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:376
+#: src/Presentation/FamilyPartSummaryPresenter.php:395
 #, php-format
 msgid "%s has one brother-in-law recorded."
 msgstr "%s har en svåger inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:377
+#: src/Presentation/FamilyPartSummaryPresenter.php:396
 #, php-format
 msgid "%s has one sibling-in-law of diverse or unknown sex recorded."
 msgstr "%s har ett svärsyskon av okänt kön inlagt."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:378
+#: src/Presentation/FamilyPartSummaryPresenter.php:397
 #, php-format
 msgid "%2$s has %1$d sister-in-law recorded."
 msgid_plural "%2$s has %1$d sisters-in-law recorded."
 msgstr[0] "%2$s har %1$d svägerska inlagd."
 msgstr[1] "%2$s har %1$d svägerskor inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:379
+#: src/Presentation/FamilyPartSummaryPresenter.php:398
 #, php-format
 msgid "%2$s has %1$d brother-in-law recorded."
 msgid_plural "%2$s has %1$d brothers-in-law recorded."
 msgstr[0] "%2$s har %1$d svåger inlagd."
 msgstr[1] "%2$s har %1$d svågrar inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:380
+#: src/Presentation/FamilyPartSummaryPresenter.php:399
 #, php-format
 msgid "%2$s has %1$d sibling-in-law of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d siblings-in-law of diverse or unknown sex recorded."
 msgstr[0] "%2$s har %1$d svärsyskon av okänt kön inlagt."
 msgstr[1] "%2$s har %1$d svärsyskon av okänt kön inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:381
+#: src/Presentation/FamilyPartSummaryPresenter.php:400
 #, php-format
 msgid "%2$s has %1$d brother-in-law and"
 msgid_plural "%2$s has %1$d brothers-in-law and"
 msgstr[0] "%2$s har %1$d svåger och"
 msgstr[1] "%2$s har %1$d svågrar och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:382
+#: src/Presentation/FamilyPartSummaryPresenter.php:401
 #, php-format
 msgid "%2$s has %1$d sister-in-law and"
 msgid_plural "%2$s has %1$d sisters-in-law and"
 msgstr[0] "%2$s har %1$d svägerska och"
 msgstr[1] "%2$s har %1$d svägerskor och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:383
+#: src/Presentation/FamilyPartSummaryPresenter.php:402
 #, php-format
 msgid "%2$s has %1$d brother-in-law,"
 msgid_plural "%2$s has %1$d brothers-in-law,"
 msgstr[0] "%2$s har %1$d svåger,"
 msgstr[1] "%2$s har %1$d svågrar,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:384
+#: src/Presentation/FamilyPartSummaryPresenter.php:403
 #, php-format
 msgid "%d sister-in-law, and"
 msgid_plural "%d sisters-in-law, and"
 msgstr[0] "%d svägerska, och"
 msgstr[1] "%d svägerskor, och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:385
+#: src/Presentation/FamilyPartSummaryPresenter.php:404
 #, php-format
 msgid "%d sister-in-law recorded (%d in total)."
 msgid_plural "%d sisters-in-law recorded (%d in total)."
 msgstr[0] "%d svägerska inlagd (totalt %d)."
 msgstr[1] "%d svägerskor inlagda (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:386
+#: src/Presentation/FamilyPartSummaryPresenter.php:405
 #, php-format
 msgid "%d sibling-in-law of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d siblings-in-law of diverse or unknown sex recorded (%d in total)."
 msgstr[0] "%d svärsyskon av okänt kön inlagd (totalt %d)."
 msgstr[1] "%d svärsyskon av okänt kön inlagda (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:389
+#: src/Presentation/FamilyPartSummaryPresenter.php:408
 #, php-format
 msgid "%s has one co-sister-in-law recorded."
 msgstr "%s har en syster till svärsyskon inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:390
+#: src/Presentation/FamilyPartSummaryPresenter.php:409
 #, php-format
 msgid "%s has one co-brother-in-law recorded."
 msgstr "%s har en bror till svärsyskon inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:391
+#: src/Presentation/FamilyPartSummaryPresenter.php:410
 #, php-format
 msgid "%s has one co-sibling-in-law of diverse or unknown sex recorded."
 msgstr "%s har ett syskon till svärsyskon inlagt. Kön okänt."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:392
+#: src/Presentation/FamilyPartSummaryPresenter.php:411
 #, php-format
 msgid "%2$s has %1$d co-sister-in-law recorded."
 msgid_plural "%2$s has %1$d co-sisters-in-law recorded."
 msgstr[0] "%2$s har %1$d syster till svärsyskon inlagd."
 msgstr[1] "%2$s har %1$d systrar till svärsyskon inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:393
+#: src/Presentation/FamilyPartSummaryPresenter.php:412
 #, php-format
 msgid "%2$s has %1$d co-brother-in-law recorded."
 msgid_plural "%2$s has %1$d co-brothers-in-law recorded."
 msgstr[0] "%2$s har %1$d bror till svärsyskon inlagd."
 msgstr[1] "%2$s har %1$d bröder till svärsyskon inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:394
+#: src/Presentation/FamilyPartSummaryPresenter.php:413
 #, php-format
 msgid "%2$s has %1$d co-sibling-in-law of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d co-siblings-in-law of diverse or unknown sex recorded."
 msgstr[0] "%2$s har %1$d syskon till svärsyskon inlagd. Kön okänt."
 msgstr[1] "%2$s har %1$d syskon till svärsyskon inlagda. Kön okänt."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:395
+#: src/Presentation/FamilyPartSummaryPresenter.php:414
 #, php-format
 msgid "%2$s has %1$d co-brother-in-law and"
 msgid_plural "%2$s has %1$d co-brothers-in-law and"
 msgstr[0] "%2$s har %1$d bror till svärsyskon och"
 msgstr[1] "%2$s har %1$d bröder till svärsyskon och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:396
+#: src/Presentation/FamilyPartSummaryPresenter.php:415
 #, php-format
 msgid "%2$s has %1$d co-sister-in-law and"
 msgid_plural "%2$s has %1$d co-sisters-in-law and"
 msgstr[0] "%2$s har %1$d syster till svärsyskon och"
 msgstr[1] "%2$s har %1$d systrar till svärsyskon och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:397
+#: src/Presentation/FamilyPartSummaryPresenter.php:416
 #, php-format
 msgid "%2$s has %1$d co-brother-in-law,"
 msgid_plural "%2$s has %1$d co-brothers-in-law,"
 msgstr[0] "%2$s har %1$d bror till svärsyskon,"
 msgstr[1] "%2$s har %1$d bröder till svärsyskon,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:398
+#: src/Presentation/FamilyPartSummaryPresenter.php:417
 #, php-format
 msgid "%d co-sister-in-law, and"
 msgid_plural "%d co-sisters-in-law, and"
 msgstr[0] "%d syster till svärsyskon, och"
 msgstr[1] "%d systrar till svärsyskon, och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:399
+#: src/Presentation/FamilyPartSummaryPresenter.php:418
 #, php-format
 msgid "%d co-sister-in-law recorded (%d in total)."
 msgid_plural "%d co-sisters-in-law recorded (%d in total)."
 msgstr[0] "%d syster till svärsyskon inlagd (totalt %d)."
 msgstr[1] "%d systrar till svärsyskon inlagda (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:400
+#: src/Presentation/FamilyPartSummaryPresenter.php:419
 #, php-format
 msgid "%d co-sibling-in-law of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d co-siblings-in-law of diverse or unknown sex recorded (%d in total)."
 msgstr[0] "%d syskon till svärsyskon inlagd. Kön okänt. (totalt %d)."
 msgstr[1] "%d syskon till svärsyskon inlagda. Kön okänt. (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:403
+#: src/Presentation/FamilyPartSummaryPresenter.php:422
 #, php-format
 msgid "%s has one female first cousin recorded."
 msgstr "%s har en kvinnlig kusin inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:404
+#: src/Presentation/FamilyPartSummaryPresenter.php:423
 #, php-format
 msgid "%s has one male first cousin recorded."
 msgstr "%s har en manlig kusin inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:405
+#: src/Presentation/FamilyPartSummaryPresenter.php:424
 #, php-format
 msgid "%s has one first cousin of diverse or unknown sex recorded."
 msgstr "%s har en kusin av okänt kön inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:406
+#: src/Presentation/FamilyPartSummaryPresenter.php:425
 #, php-format
 msgid "%2$s has %1$d female first cousin recorded."
 msgid_plural "%2$s has %1$d female first cousins recorded."
 msgstr[0] "%2$s har %1$d kvinnlig kusin inlagd."
 msgstr[1] "%2$s har %1$d kvinnliga kusiner inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:407
+#: src/Presentation/FamilyPartSummaryPresenter.php:426
 #, php-format
 msgid "%2$s has %1$d male first cousin recorded."
 msgid_plural "%2$s has %1$d male first cousins recorded."
 msgstr[0] "%2$s har %1$d manlig kusin inlagd."
 msgstr[1] "%2$s har %1$d manliga kusiner inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:408
+#: src/Presentation/FamilyPartSummaryPresenter.php:427
 #, php-format
 msgid "%2$s has %1$d first cousin of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d first cousins of diverse or unknown sex recorded."
 msgstr[0] "%2$s har %1$d kusin av okänt kön inlagd."
 msgstr[1] "%2$s har %1$d kusiner av okönt kön inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:409
+#: src/Presentation/FamilyPartSummaryPresenter.php:428
 #, php-format
 msgid "%2$s has %1$d male first cousin and"
 msgid_plural "%2$s has %1$d male first cousins and"
 msgstr[0] "%2$s har %1$d manlig kusin och"
 msgstr[1] "%2$s har %1$d manliga kusiner och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:410
+#: src/Presentation/FamilyPartSummaryPresenter.php:429
 #, php-format
 msgid "%2$s has %1$d female first cousin and"
 msgid_plural "%2$s has %1$d female first cousins and"
 msgstr[0] "%2$s har %1$d kvinnlig kusin och"
 msgstr[1] "%2$s har %1$d kvinnliga kusiner och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:411
+#: src/Presentation/FamilyPartSummaryPresenter.php:430
 #, php-format
 msgid "%2$s has %1$d male first cousin,"
 msgid_plural "%2$s has %1$d male first cousins,"
 msgstr[0] "%2$s har %1$d manlig kusin,"
 msgstr[1] "%2$s har %1$d manliga kusiner,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:412
+#: src/Presentation/FamilyPartSummaryPresenter.php:431
 #, php-format
 msgid "%d female first cousin, and"
 msgid_plural "%d female first cousins, and"
 msgstr[0] "%d kvinnlig kusin, och"
 msgstr[1] "%d kvinnliga kusiner, och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:413
+#: src/Presentation/FamilyPartSummaryPresenter.php:432
 #, php-format
 msgid "%d female first cousin recorded (%d in total)."
 msgid_plural "%d female first cousins recorded (%d in total)."
 msgstr[0] "%d kvinnlig kusin inlagd (totalt %d)."
 msgstr[1] "%d kvinnliga kusiner inlagda (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:414
+#: src/Presentation/FamilyPartSummaryPresenter.php:433
 #, php-format
 msgid "%d first cousin of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d first cousins of diverse or unknown sex recorded (%d in total)."
 msgstr[0] "%d kusin av okänt kön inlagd (totalt %d)."
 msgstr[1] "%d kusiner av okänt kön inlagda (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:417
+#: src/Presentation/FamilyPartSummaryPresenter.php:436
 #, php-format
 msgid "%s has one niece recorded."
 msgstr "%s har en brors- eller systerdotter inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:418
+#: src/Presentation/FamilyPartSummaryPresenter.php:437
 #, php-format
 msgid "%s has one nephew recorded."
 msgstr "%s har en bror- eller systerson inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:419
+#: src/Presentation/FamilyPartSummaryPresenter.php:438
 #, php-format
 msgid "%s has one nephew or niece of diverse or unknown sex recorded."
 msgstr "%s har en brors- eller systerdotter av okänt kön inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:420
+#: src/Presentation/FamilyPartSummaryPresenter.php:439
 #, php-format
 msgid "%2$s has %1$d niece recorded."
 msgid_plural "%2$s has %1$d nieces recorded."
 msgstr[0] "%2$s har %1$d brors-/systerdotter inlagd."
 msgstr[1] "%2$s har %1$d brors-/systerdöttrar inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:421
+#: src/Presentation/FamilyPartSummaryPresenter.php:440
 #, php-format
 msgid "%2$s has %1$d nephew recorded."
 msgid_plural "%2$s has %1$d nephews recorded."
 msgstr[0] "%2$s har %1$d brors-/systerson inlagd."
 msgstr[1] "%2$s har %1$d bror-/systersöner inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:422
+#: src/Presentation/FamilyPartSummaryPresenter.php:441
 #, php-format
 msgid "%2$s has %1$d nephew or niece of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d nephews or nieces of diverse or unknown sex recorded."
 msgstr[0] "%2$s har %1$d bror-/systerson eller brors-/systerdotter inlagd. Kön okänt."
 msgstr[1] "%2$s har %1$d brors-/systersöner eller brors-/systerdöttrar inlagda. Kön okänt."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:423
+#: src/Presentation/FamilyPartSummaryPresenter.php:442
 #, php-format
 msgid "%2$s has %1$d nephew and"
 msgid_plural "%2$s has %1$d nephews and"
 msgstr[0] "%2$s har %1$d bror-/systerson och"
 msgstr[1] "%2$s har %1$d bror-/systersöner och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:424
+#: src/Presentation/FamilyPartSummaryPresenter.php:443
 #, php-format
 msgid "%2$s has %1$d niece and"
 msgid_plural "%2$s has %1$d nieces and"
 msgstr[0] "%2$s har %1$d brors-/systerdotter och"
 msgstr[1] "%2$s har %1$d brors-/systerdöttrar och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:425
+#: src/Presentation/FamilyPartSummaryPresenter.php:444
 #, php-format
 msgid "%2$s has %1$d nephew,"
 msgid_plural "%2$s has %1$d nephews,"
 msgstr[0] "%2$s har %1$d bror-/systerson,"
 msgstr[1] "%2$s har %1$d bror-/systersöner,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:426
+#: src/Presentation/FamilyPartSummaryPresenter.php:445
 #, php-format
 msgid "%d niece, and"
 msgid_plural "%d nieces, and"
 msgstr[0] "%d brors-/systerdotter, och"
 msgstr[1] "%d brors-/systerdöttrar, och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:427
+#: src/Presentation/FamilyPartSummaryPresenter.php:446
 #, php-format
 msgid "%d niece recorded (%d in total)."
 msgid_plural "%d nieces recorded (%d in total)."
 msgstr[0] "%d brors-/systerdotter inlagd (totalt %d)."
 msgstr[1] "%d brors-/systerdöttrar inlagda (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:428
+#: src/Presentation/FamilyPartSummaryPresenter.php:447
 #, php-format
 msgid "%d nephew or niece of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d nephews or nieces of diverse or unknown sex recorded (%d in total)."
 msgstr[0] "%d barn till syskon inlagd. Kön okänt. (totalt %d)."
 msgstr[1] "%d barn till syskon inlagda. Kön okänt. (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:431
+#: src/Presentation/FamilyPartSummaryPresenter.php:450
 #, php-format
 msgid "%s has one grandniece recorded."
 msgstr ""
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:432
+#: src/Presentation/FamilyPartSummaryPresenter.php:451
 #, php-format
 msgid "%s has one grandnephew recorded."
 msgstr ""
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:433
+#: src/Presentation/FamilyPartSummaryPresenter.php:452
 #, php-format
 msgid "%s has one grandnephew or grandniece of diverse or unknown sex recorded."
 msgstr ""
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:434
+#: src/Presentation/FamilyPartSummaryPresenter.php:453
 #, php-format
 msgid "%2$s has %1$d grandniece recorded."
 msgid_plural "%2$s has %1$d grandnieces recorded."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:435
+#: src/Presentation/FamilyPartSummaryPresenter.php:454
 #, php-format
 msgid "%2$s has %1$d grandnephew recorded."
 msgid_plural "%2$s has %1$d grandnephews recorded."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:436
+#: src/Presentation/FamilyPartSummaryPresenter.php:455
 #, php-format
 msgid "%2$s has %1$d grandnephew or grandniece of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d grandnephews or grandnieces of diverse or unknown sex recorded."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:437
+#: src/Presentation/FamilyPartSummaryPresenter.php:456
 #, php-format
 msgid "%2$s has %1$d grandnephew and"
 msgid_plural "%2$s has %1$d grandnephews and"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:438
+#: src/Presentation/FamilyPartSummaryPresenter.php:457
 #, php-format
 msgid "%2$s has %1$d grandniece and"
 msgid_plural "%2$s has %1$d grandnieces and"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:439
+#: src/Presentation/FamilyPartSummaryPresenter.php:458
 #, php-format
 msgid "%2$s has %1$d grandnephew,"
 msgid_plural "%2$s has %1$d grandnephews,"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:440
+#: src/Presentation/FamilyPartSummaryPresenter.php:459
 #, php-format
 msgid "%d grandniece, and"
 msgid_plural "%d grandnieces, and"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:441
+#: src/Presentation/FamilyPartSummaryPresenter.php:460
 #, php-format
 msgid "%d grandniece recorded (%d in total)."
 msgid_plural "%d grandnieces recorded (%d in total)."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:442
+#: src/Presentation/FamilyPartSummaryPresenter.php:461
 #, php-format
 msgid "%d grandnephew or grandniece of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d grandnephews or grandnieces of diverse or unknown sex recorded (%d in total)."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:445
+#: src/Presentation/FamilyPartSummaryPresenter.php:464
 #, php-format
 msgid "%s has one daughter recorded."
 msgstr "%s har en dotter inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:446
+#: src/Presentation/FamilyPartSummaryPresenter.php:465
 #, php-format
 msgid "%s has one son recorded."
 msgstr "%s har en son inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:447
+#: src/Presentation/FamilyPartSummaryPresenter.php:466
 #, php-format
 msgid "%s has one child of diverse or unknown sex recorded."
 msgstr "%s har ett barn av okänt kön inlagt."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:448
+#: src/Presentation/FamilyPartSummaryPresenter.php:467
 #, php-format
 msgid "%2$s has %1$d daughter recorded."
 msgid_plural "%2$s has %1$d daughters recorded."
 msgstr[0] "%2$s har %1$d dotter inlagd."
 msgstr[1] "%2$s har %1$d döttrar inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:449
+#: src/Presentation/FamilyPartSummaryPresenter.php:468
 #, php-format
 msgid "%2$s has %1$d son recorded."
 msgid_plural "%2$s has %1$d sons recorded."
 msgstr[0] "%2$s har %1$d son inlagd."
 msgstr[1] "%2$s har %1$d söner inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:450
+#: src/Presentation/FamilyPartSummaryPresenter.php:469
 #, php-format
 msgid "%2$s has %1$d child of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d children of diverse or unknown sex recorded."
 msgstr[0] "%2$s har %1$d barn av okänt kön inlagt."
 msgstr[1] "%2$s har %1$d barn av okänt kön inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:451
+#: src/Presentation/FamilyPartSummaryPresenter.php:470
 #, php-format
 msgid "%2$s has %1$d son and"
 msgid_plural "%2$s has %1$d sons and"
 msgstr[0] "%2$s har %1$d son och"
 msgstr[1] "%2$s har %1$d söner och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:452
+#: src/Presentation/FamilyPartSummaryPresenter.php:471
 #, php-format
 msgid "%2$s has %1$d daughter and"
 msgid_plural "%2$s has %1$d daughters and"
 msgstr[0] "%2$s har %1$d dotter och"
 msgstr[1] "%2$s har %1$d döttrar och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:453
+#: src/Presentation/FamilyPartSummaryPresenter.php:472
 #, php-format
 msgid "%2$s has %1$d son,"
 msgid_plural "%2$s has %1$d sons,"
 msgstr[0] "%2$s har %1$d son,"
 msgstr[1] "%2$s har %1$d söner,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:454
+#: src/Presentation/FamilyPartSummaryPresenter.php:473
 #, php-format
 msgid "%d daughter, and"
 msgid_plural "%d daughters, and"
 msgstr[0] "%d dotter, och"
 msgstr[1] "%d döttrar, och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:455
+#: src/Presentation/FamilyPartSummaryPresenter.php:474
 #, php-format
 msgid "%d daughter recorded (%d in total)."
 msgid_plural "%d daughters recorded (%d in total)."
 msgstr[0] "%d dotter inlagd (totalt %d)."
 msgstr[1] "%d döttrar inlagda (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:456
+#: src/Presentation/FamilyPartSummaryPresenter.php:475
 #, php-format
 msgid "%d child of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d children of diverse or unknown sex recorded (%d in total)."
 msgstr[0] "%d barn av okänt kön inlagt (totalt %d)."
 msgstr[1] "%d barn av okänt kön inlagda (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:459
+#: src/Presentation/FamilyPartSummaryPresenter.php:478
 #, php-format
 msgid "%s has one daughter-in-law recorded."
 msgstr "%s har en svärdotter inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:460
+#: src/Presentation/FamilyPartSummaryPresenter.php:479
 #, php-format
 msgid "%s has one son-in-law recorded."
 msgstr "%s har en svärson inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:461
+#: src/Presentation/FamilyPartSummaryPresenter.php:480
 #, php-format
 msgid "%s has one child-in-law of diverse or unknown sex recorded."
 msgstr "%s har ett svärbarn av okänt kön inlagt."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:462
+#: src/Presentation/FamilyPartSummaryPresenter.php:481
 #, php-format
 msgid "%2$s has %1$d daughter-in-law recorded."
 msgid_plural "%2$s has %1$d daughters-in-law recorded."
 msgstr[0] "%2$s har %1$d svärdotter inlagd."
 msgstr[1] "%2$s har %1$d svärdöttrar inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:463
+#: src/Presentation/FamilyPartSummaryPresenter.php:482
 #, php-format
 msgid "%2$s has %1$d son-in-law recorded."
 msgid_plural "%2$s has %1$d sons-in-law recorded."
 msgstr[0] "%2$s har %1$d svärson inlagd."
 msgstr[1] "%2$s har %1$d svärsöner inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:464
+#: src/Presentation/FamilyPartSummaryPresenter.php:483
 #, fuzzy, php-format
 msgid "%2$s has %1$d child-in-law of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d children-in-law of diverse or unknown sex recorded."
 msgstr[0] "%2$s har %1$d svärbarnbarn av okänt kön inlagt."
 msgstr[1] "%2$s har %1$d svärbarnbarn av okänt kön inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:465
+#: src/Presentation/FamilyPartSummaryPresenter.php:484
 #, php-format
 msgid "%2$s has %1$d son-in-law and"
 msgid_plural "%2$s has %1$d sons-in-law and"
 msgstr[0] "%2$s har %1$d svärson och"
 msgstr[1] "%2$s har %1$d svärsöner och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:466
+#: src/Presentation/FamilyPartSummaryPresenter.php:485
 #, php-format
 msgid "%2$s has %1$d daughter-in-law and"
 msgid_plural "%2$s has %1$d daughters-in-law and"
 msgstr[0] "%2$s har %1$d svärdotter och"
 msgstr[1] "%2$s har %1$d svärdöttrar och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:467
+#: src/Presentation/FamilyPartSummaryPresenter.php:486
 #, php-format
 msgid "%2$s has %1$d son-in-law,"
 msgid_plural "%2$s has %1$d sons-in-law,"
 msgstr[0] "%2$s har %1$d svärson,"
 msgstr[1] "%2$s har %1$d svärsöner,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:468
+#: src/Presentation/FamilyPartSummaryPresenter.php:487
 #, php-format
 msgid "%d daughter-in-law, and"
 msgid_plural "%d daughters-in-law, and"
 msgstr[0] "%d svärdotter, och"
 msgstr[1] "%d svärdöttrar, och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:469
+#: src/Presentation/FamilyPartSummaryPresenter.php:488
 #, php-format
 msgid "%d daughter-in-law recorded (%d in total)."
 msgid_plural "%d daughters-in-law recorded (%d in total)."
 msgstr[0] "%d svärdotter inlagd (totalt %d)."
 msgstr[1] "%d svärdöttrar inlagda (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:470
+#: src/Presentation/FamilyPartSummaryPresenter.php:489
 #, php-format
 msgid "%d child-in-law of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d children-in-law of diverse or unknown sex recorded (%d in total)."
 msgstr[0] "%d svärbarn av okänt kön inlagt (totalt %d)."
 msgstr[1] "%d svärbarn av okänt kön inlagda (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:473
+#: src/Presentation/FamilyPartSummaryPresenter.php:492
 #, php-format
 msgid "%s has one granddaughter recorded."
 msgstr "%s har ett flick-barnbarn inlagt."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:474
+#: src/Presentation/FamilyPartSummaryPresenter.php:493
 #, php-format
 msgid "%s has one grandson recorded."
 msgstr "%s har ett pojk-barnbarn inlagt."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:475
+#: src/Presentation/FamilyPartSummaryPresenter.php:494
 #, php-format
 msgid "%s has one grandchild of diverse or unknown sex recorded."
 msgstr "%s har ett barnbarn av okänt kön inlagt."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:476
+#: src/Presentation/FamilyPartSummaryPresenter.php:495
 #, php-format
 msgid "%2$s has %1$d granddaughter recorded."
 msgid_plural "%2$s has %1$d granddaughters recorded."
 msgstr[0] "%2$s har %1$d flick-barnbarn inlagt."
 msgstr[1] "%2$s har %1$d flick-barnbarn inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:477
+#: src/Presentation/FamilyPartSummaryPresenter.php:496
 #, php-format
 msgid "%2$s has %1$d grandson recorded."
 msgid_plural "%2$s has %1$d grandsons recorded."
 msgstr[0] "%2$s har %1$d pojk-barnbarn inlagt."
 msgstr[1] "%2$s har %1$d pojk-barnbarn inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:478
+#: src/Presentation/FamilyPartSummaryPresenter.php:497
 #, php-format
 msgid "%2$s has %1$d grandchild of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d grandchildren of diverse or unknown sex recorded."
 msgstr[0] "%2$s har %1$d barnbarn av okänt kön inlagt."
 msgstr[1] "%2$s har %1$d barnbarn av okänt kön inlagt."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:479
+#: src/Presentation/FamilyPartSummaryPresenter.php:498
 #, php-format
 msgid "%2$s has %1$d grandson and"
 msgid_plural "%2$s has %1$d grandsons and"
 msgstr[0] "%2$s har %1$d pojk-barnbarn och"
 msgstr[1] "%2$s har %1$d pojk-barnbarn och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:480
+#: src/Presentation/FamilyPartSummaryPresenter.php:499
 #, php-format
 msgid "%2$s has %1$d granddaughter and"
 msgid_plural "%2$s has %1$d granddaughters and"
 msgstr[0] "%2$s har %1$d flick-barnbarn och"
 msgstr[1] "%2$s har %1$d flick-barnbarn och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:481
+#: src/Presentation/FamilyPartSummaryPresenter.php:500
 #, php-format
 msgid "%2$s has %1$d grandson,"
 msgid_plural "%2$s has %1$d grandsons,"
 msgstr[0] "%2$s har %1$d pojk-barnbarn,"
 msgstr[1] "%2$s har %1$d pojk-barnbarn,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:482
+#: src/Presentation/FamilyPartSummaryPresenter.php:501
 #, php-format
 msgid "%d granddaughter, and"
 msgid_plural "%d granddaughters, and"
 msgstr[0] "%d flick-barnbarn, och"
 msgstr[1] "%d flick-barnbarn, och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:483
+#: src/Presentation/FamilyPartSummaryPresenter.php:502
 #, php-format
 msgid "%d granddaughter recorded (%d in total)."
 msgid_plural "%d granddaughters recorded (%d in total)."
 msgstr[0] "%d flick-barnbarn inlagt (totalt %d)."
 msgstr[1] "%d flick-barnbarn inlagda (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:484
+#: src/Presentation/FamilyPartSummaryPresenter.php:503
 #, php-format
 msgid "%d grandchild of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d grandchildren of diverse or unknown sex recorded (%d in total)."
 msgstr[0] "%d barnbarn av okänt kön inlagt (totalt %d)."
 msgstr[1] "%d barnbarn av okänt kön inlagda (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:487
+#: src/Presentation/FamilyPartSummaryPresenter.php:506
 #, fuzzy, php-format
 #| msgid "%s has one great-grandfather recorded."
 msgid "%s has one great-granddaughter recorded."
 msgstr "%s har en gammelfar- eller gammelmorförälder inlagd."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:488
+#: src/Presentation/FamilyPartSummaryPresenter.php:507
 #, fuzzy, php-format
 #| msgid "%s has one grandson recorded."
 msgid "%s has one great-grandson recorded."
 msgstr "%s har ett pojk-barnbarn inlagt."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:489
+#: src/Presentation/FamilyPartSummaryPresenter.php:508
 #, fuzzy, php-format
 #| msgid "%s has one grandchild of diverse or unknown sex recorded."
 msgid "%s has one great-grandchild of diverse or unknown sex recorded."
 msgstr "%s har ett barnbarn av okänt kön inlagt."
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Presentation/FamilyPartSummaryPresenter.php:490
+#: src/Presentation/FamilyPartSummaryPresenter.php:509
 #, fuzzy, php-format
 #| msgid "%2$s has %1$d great-grandfather recorded."
 #| msgid_plural "%2$s has %1$d great-grandfathers recorded."
@@ -4082,7 +4093,7 @@ msgid_plural "%2$s has %1$d great-granddaughters recorded."
 msgstr[0] "%2$s har %1$d gammelfar- eller gammelmorförälder inlagd."
 msgstr[1] "%2$s har %1$d gammelfar- eller gammelmorföräldrar inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:491
+#: src/Presentation/FamilyPartSummaryPresenter.php:510
 #, fuzzy, php-format
 #| msgid "%2$s has %1$d grandson recorded."
 #| msgid_plural "%2$s has %1$d grandsons recorded."
@@ -4091,7 +4102,7 @@ msgid_plural "%2$s has %1$d great-grandsons recorded."
 msgstr[0] "%2$s har %1$d pojk-barnbarn inlagt."
 msgstr[1] "%2$s har %1$d pojk-barnbarn inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:492
+#: src/Presentation/FamilyPartSummaryPresenter.php:511
 #, fuzzy, php-format
 #| msgid "%2$s has %1$d grandchild of diverse or unknown sex recorded."
 #| msgid_plural "%2$s has %1$d grandchildren of diverse or unknown sex recorded."
@@ -4100,7 +4111,7 @@ msgid_plural "%2$s has %1$d great-grandchildren of diverse or unknown sex record
 msgstr[0] "%2$s har %1$d barnbarn av okänt kön inlagt."
 msgstr[1] "%2$s har %1$d barnbarn av okänt kön inlagt."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:493
+#: src/Presentation/FamilyPartSummaryPresenter.php:512
 #, fuzzy, php-format
 #| msgid "%2$s has %1$d grandson and"
 #| msgid_plural "%2$s has %1$d grandsons and"
@@ -4109,7 +4120,7 @@ msgid_plural "%2$s has %1$d great-grandsons and"
 msgstr[0] "%2$s har %1$d pojk-barnbarn och"
 msgstr[1] "%2$s har %1$d pojk-barnbarn och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:494
+#: src/Presentation/FamilyPartSummaryPresenter.php:513
 #, fuzzy, php-format
 #| msgid "%2$s has %1$d great-grandfather and"
 #| msgid_plural "%2$s has %1$d great-grandfathers and"
@@ -4118,7 +4129,7 @@ msgid_plural "%2$s has %1$d great-granddaughters and"
 msgstr[0] "%2$s har %1$d gammelfar- eller gammelmorförälder inlagd och"
 msgstr[1] "%2$s har %1$d gammelfar- eller gammelmorföräldrar inlagda och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:495
+#: src/Presentation/FamilyPartSummaryPresenter.php:514
 #, fuzzy, php-format
 #| msgid "%2$s has %1$d grandson,"
 #| msgid_plural "%2$s has %1$d grandsons,"
@@ -4127,7 +4138,7 @@ msgid_plural "%2$s has %1$d great-grandsons,"
 msgstr[0] "%2$s har %1$d pojk-barnbarn,"
 msgstr[1] "%2$s har %1$d pojk-barnbarn,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:496
+#: src/Presentation/FamilyPartSummaryPresenter.php:515
 #, fuzzy, php-format
 #| msgid "%d granddaughter, and"
 #| msgid_plural "%d granddaughters, and"
@@ -4136,7 +4147,7 @@ msgid_plural "%d great-granddaughters, and"
 msgstr[0] "%d flick-barnbarn, och"
 msgstr[1] "%d flick-barnbarn, och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:497
+#: src/Presentation/FamilyPartSummaryPresenter.php:516
 #, fuzzy, php-format
 #| msgid "%d granddaughter recorded (%d in total)."
 #| msgid_plural "%d granddaughters recorded (%d in total)."
@@ -4145,7 +4156,7 @@ msgid_plural "%d great-granddaughters recorded (%d in total)."
 msgstr[0] "%d flick-barnbarn inlagt (totalt %d)."
 msgstr[1] "%d flick-barnbarn inlagda (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:498
+#: src/Presentation/FamilyPartSummaryPresenter.php:517
 #, fuzzy, php-format
 #| msgid "%d grandchild of diverse or unknown sex recorded (%d in total)."
 #| msgid_plural "%d grandchildren of diverse or unknown sex recorded (%d in total)."
@@ -4154,103 +4165,103 @@ msgid_plural "%d great-grandchildren of diverse or unknown sex recorded (%d in t
 msgstr[0] "%d barnbarn av okänt kön inlagt (totalt %d)."
 msgstr[1] "%d barnbarn av okänt kön inlagda (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:501
+#: src/Presentation/FamilyPartSummaryPresenter.php:520
 #, php-format
 msgid "%s has one granddaughter-in-law recorded."
 msgstr "%s har ett flick-svärbarnbarn inlagt."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:502
+#: src/Presentation/FamilyPartSummaryPresenter.php:521
 #, php-format
 msgid "%s has one grandson-in-law recorded."
 msgstr "%s har ett pojk-svärbarnbarn inlagt."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:503
+#: src/Presentation/FamilyPartSummaryPresenter.php:522
 #, php-format
 msgid "%s has one grandchild-in-law of diverse or unknown sex recorded."
 msgstr "%s har ett svärbarnbarn av okänt kön inlagt."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:504
+#: src/Presentation/FamilyPartSummaryPresenter.php:523
 #, php-format
 msgid "%2$s has %1$d granddaughter-in-law recorded."
 msgid_plural "%2$s has %1$d granddaughters-in-law recorded."
 msgstr[0] "%2$s har %1$d flick-svärbarnbarn inlagt."
 msgstr[1] "%2$s har %1$d flick-svärbarnbarn inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:505
+#: src/Presentation/FamilyPartSummaryPresenter.php:524
 #, php-format
 msgid "%2$s has %1$d grandson-in-law recorded."
 msgid_plural "%2$s has %1$d grandsons-in-law recorded."
 msgstr[0] "%2$s har %1$d pojk-svärbarnbarn inlagt."
 msgstr[1] "%2$s har %1$d pojk-svärbarnbarn inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:506
+#: src/Presentation/FamilyPartSummaryPresenter.php:525
 #, php-format
 msgid "%2$s has %1$d grandchild-in-law of diverse or unknown sex recorded."
 msgid_plural "%2$s has %1$d grandchildren-in-law of diverse or unknown sex recorded."
 msgstr[0] "%2$s har %1$d svärbarnbarn av okänt kön inlagt."
 msgstr[1] "%2$s har %1$d svärbarnbarn av okänt kön inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:507
+#: src/Presentation/FamilyPartSummaryPresenter.php:526
 #, php-format
 msgid "%2$s has %1$d grandson-in-law and"
 msgid_plural "%2$s has %1$d grandsons-in-law and"
 msgstr[0] "%2$s har %1$d pojk-svärbarnbarn och"
 msgstr[1] "%2$s har %1$d pojk-svärbarnbarn och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:508
+#: src/Presentation/FamilyPartSummaryPresenter.php:527
 #, php-format
 msgid "%2$s has %1$d granddaughter-in-law and"
 msgid_plural "%2$s has %1$d granddaughters-in-law and"
 msgstr[0] "%2$s har %1$d flick-svärbarnbarn och"
 msgstr[1] "%2$s har %1$d flick-svärbarnbarn och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:509
+#: src/Presentation/FamilyPartSummaryPresenter.php:528
 #, php-format
 msgid "%2$s has %1$d grandson-in-law,"
 msgid_plural "%2$s has %1$d grandsons-in-law,"
 msgstr[0] "%2$s har %1$d pojk-svärbarnbarn,"
 msgstr[1] "%2$s har %1$d pojk-svärbarnbarn,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:510
+#: src/Presentation/FamilyPartSummaryPresenter.php:529
 #, php-format
 msgid "%d granddaughter-in-law, and"
 msgid_plural "%d granddaughters-in-law, and"
 msgstr[0] "%d flick-svärbarnbarn, och"
 msgstr[1] "%d flick-svärbarnbarn, och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:511
+#: src/Presentation/FamilyPartSummaryPresenter.php:530
 #, php-format
 msgid "%d granddaughter-in-law recorded (%d in total)."
 msgid_plural "%d granddaughters-in-law recorded (%d in total)."
 msgstr[0] "%d flick-svärbarnbarn inlagt (totalt %d)."
 msgstr[1] "%d flick-svärbarnbarn inlagda (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:512
+#: src/Presentation/FamilyPartSummaryPresenter.php:531
 #, php-format
 msgid "%d grandchild-in-law of diverse or unknown sex recorded (%d in total)."
 msgid_plural "%d grandchildren-in-law of diverse or unknown sex recorded (%d in total)."
 msgstr[0] "%d svärbarnbarn av okänt kön inlagt (totalt %d)."
 msgstr[1] "%d svärbarnbarn av okänt kön inlagda (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:515
+#: src/Presentation/FamilyPartSummaryPresenter.php:534
 #, fuzzy, php-format
 #| msgid "%s has one granddaughter-in-law recorded."
 msgid "%s has one great-granddaughter-in-law recorded."
 msgstr "%s har ett flick-svärbarnbarn inlagt."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:516
+#: src/Presentation/FamilyPartSummaryPresenter.php:535
 #, fuzzy, php-format
 #| msgid "%s has one grandson-in-law recorded."
 msgid "%s has one great-grandson-in-law recorded."
 msgstr "%s har ett pojk-svärbarnbarn inlagt."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:517
+#: src/Presentation/FamilyPartSummaryPresenter.php:536
 #, fuzzy, php-format
 #| msgid "%s has one grandchild-in-law of diverse or unknown sex recorded."
 msgid "%s has one great-grandchild-in-law of diverse or unknown sex recorded."
 msgstr "%s har ett svärbarnbarn av okänt kön inlagt."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:518
+#: src/Presentation/FamilyPartSummaryPresenter.php:537
 #, fuzzy, php-format
 #| msgid "%2$s has %1$d granddaughter-in-law recorded."
 #| msgid_plural "%2$s has %1$d granddaughters-in-law recorded."
@@ -4259,7 +4270,7 @@ msgid_plural "%2$s has %1$d great-granddaughters-in-law recorded."
 msgstr[0] "%2$s har %1$d flick-svärbarnbarn inlagt."
 msgstr[1] "%2$s har %1$d flick-svärbarnbarn inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:519
+#: src/Presentation/FamilyPartSummaryPresenter.php:538
 #, fuzzy, php-format
 #| msgid "%2$s has %1$d grandson-in-law recorded."
 #| msgid_plural "%2$s has %1$d grandsons-in-law recorded."
@@ -4268,7 +4279,7 @@ msgid_plural "%2$s has %1$d great-grandsons-in-law recorded."
 msgstr[0] "%2$s har %1$d pojk-svärbarnbarn inlagt."
 msgstr[1] "%2$s har %1$d pojk-svärbarnbarn inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:520
+#: src/Presentation/FamilyPartSummaryPresenter.php:539
 #, fuzzy, php-format
 #| msgid "%2$s has %1$d grandchild-in-law of diverse or unknown sex recorded."
 #| msgid_plural "%2$s has %1$d grandchildren-in-law of diverse or unknown sex recorded."
@@ -4277,7 +4288,7 @@ msgid_plural "%2$s has %1$d great-grandchildren-in-law of diverse or unknown sex
 msgstr[0] "%2$s har %1$d svärbarnbarn av okänt kön inlagt."
 msgstr[1] "%2$s har %1$d svärbarnbarn av okänt kön inlagda."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:521
+#: src/Presentation/FamilyPartSummaryPresenter.php:540
 #, fuzzy, php-format
 #| msgid "%2$s has %1$d grandson-in-law and"
 #| msgid_plural "%2$s has %1$d grandsons-in-law and"
@@ -4286,7 +4297,7 @@ msgid_plural "%2$s has %1$d great-grandsons-in-law and"
 msgstr[0] "%2$s har %1$d pojk-svärbarnbarn och"
 msgstr[1] "%2$s har %1$d pojk-svärbarnbarn och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:522
+#: src/Presentation/FamilyPartSummaryPresenter.php:541
 #, fuzzy, php-format
 #| msgid "%2$s has %1$d granddaughter-in-law and"
 #| msgid_plural "%2$s has %1$d granddaughters-in-law and"
@@ -4295,7 +4306,7 @@ msgid_plural "%2$s has %1$d great-granddaughters-in-law and"
 msgstr[0] "%2$s har %1$d flick-svärbarnbarn och"
 msgstr[1] "%2$s har %1$d flick-svärbarnbarn och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:523
+#: src/Presentation/FamilyPartSummaryPresenter.php:542
 #, fuzzy, php-format
 #| msgid "%2$s has %1$d grandson-in-law,"
 #| msgid_plural "%2$s has %1$d grandsons-in-law,"
@@ -4304,7 +4315,7 @@ msgid_plural "%2$s has %1$d great-grandsons-in-law,"
 msgstr[0] "%2$s har %1$d pojk-svärbarnbarn,"
 msgstr[1] "%2$s har %1$d pojk-svärbarnbarn,"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:524
+#: src/Presentation/FamilyPartSummaryPresenter.php:543
 #, fuzzy, php-format
 #| msgid "%d granddaughter-in-law, and"
 #| msgid_plural "%d granddaughters-in-law, and"
@@ -4313,7 +4324,7 @@ msgid_plural "%d great-granddaughters-in-law, and"
 msgstr[0] "%d flick-svärbarnbarn, och"
 msgstr[1] "%d flick-svärbarnbarn, och"
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:525
+#: src/Presentation/FamilyPartSummaryPresenter.php:544
 #, fuzzy, php-format
 #| msgid "%d granddaughter-in-law recorded (%d in total)."
 #| msgid_plural "%d granddaughters-in-law recorded (%d in total)."
@@ -4322,7 +4333,7 @@ msgid_plural "%d great-granddaughters-in-law recorded (%d in total)."
 msgstr[0] "%d flick-svärbarnbarn inlagt (totalt %d)."
 msgstr[1] "%d flick-svärbarnbarn inlagda (totalt %d)."
 
-#: src/Presentation/FamilyPartSummaryPresenter.php:526
+#: src/Presentation/FamilyPartSummaryPresenter.php:545
 #, fuzzy, php-format
 #| msgid "%d grandchild-in-law of diverse or unknown sex recorded (%d in total)."
 #| msgid_plural "%d grandchildren-in-law of diverse or unknown sex recorded (%d in total)."

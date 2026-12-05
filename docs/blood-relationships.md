@@ -61,6 +61,9 @@ multiple ancestry in its current rules. Extended Family reads the GEDCOM itself;
 dna4webtrees does not have to be installed. The reader accepts positive numeric
 DNA Match facts with a linked individual, and ASSO/RELA DNA entries with positive
 autosomal segment rows (chromosomes 1–22) in CSV, TSV, or GenWiki Markdown notes.
+German and English table headers identify chromosome, start, end and cM/size
+columns, so intervening RSID columns and trailing SNP counts are supported.
+Tables without headers retain the chromosome/start/end/cM column order.
 Visible shared NOTE records are supported as well as inline notes. X-only
 segments, generic DNA mentions, and haplogroup entries do not establish an
 autosomal match. Matches need not be recorded in both directions. Repeated kits,

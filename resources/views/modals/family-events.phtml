@@ -31,7 +31,7 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\MoreI18N;
                 <tbody>
                 <?php foreach ($events as $event): ?>
                     <tr>
-                        <th scope="row"><?= $event->label() ?></th>
+                        <th scope="row"><?= $presenter->eventLabel($event) ?></th>
                         <td><?= ExtendedFamilySupport::eventDetailsSummary($event, $placeDisplay) ?></td>
                     </tr>
                 <?php endforeach ?>

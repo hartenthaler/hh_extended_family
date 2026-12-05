@@ -1317,6 +1317,7 @@ class ExtendedFamilySupport
             Grandnephews_nieces::GROUP_GRANDNEPHEW_NIECES_CHILD_SIBLING_PARTNER => I18N::translate('Children of nephews and nieces from the partners\' sibling line'),
             Grandnephews_nieces::GROUP_GRANDNEPHEW_NIECES_SOCIAL_CHILD_SIBLING_PARTNER => I18N::translate('Social children of nephews and nieces from the partners\' sibling line'),
             Godparents_witnesses::GROUP_LINKED_PERSONS          => I18N::translate('Godparents, witnesses, and other linked persons'),
+            Grandchildren::GROUP_GRANDCHILDREN_BIO               => I18N::translate('Biological grandchildren'),
             Grandchildren::GROUP_GRANDCHILDREN_CHILD_SOCIAL      => I18N::translate('Children of social children'),
             Grandchildren::GROUP_GRANDCHILDREN_SOCIAL_CHILD      => I18N::translate('Social children of children'),
             Grandchildren::GROUP_GRANDCHILDREN_STEP_CHILD        => I18N::translate('Stepchildren of children'),

@@ -130,18 +130,58 @@ final class AutosomalMatchReader
     private function hasAutosomalSegment(string $gedcom): bool
     {
         // CSV/TSV or GenWiki Markdown rows in an inline NOTE; never interpret an arbitrary DNA mention.
+        $columns = [0, 1, 2, 3];
         foreach (explode("\n", $gedcom) as $line) {
             $line = preg_replace('/^\d+ (?:NOTE|CONT) ?/', '', $line);
-            $cells = preg_split('/[,;\t|]/', trim($line, " |\t"));
-            if (count($cells) >= 4 && ctype_digit(trim($cells[0]))
-                && (int) $cells[0] >= 1 && (int) $cells[0] <= 22
-                && is_numeric(trim($cells[1])) && is_numeric(trim($cells[2]))
-                && (float) $cells[2] > (float) $cells[1]
-                && preg_match('/^\s*\d+(?:\.\d+)?(?:\s*cM)?\s*$/i', $cells[3])
-                && (float) $cells[3] > 0) {
+            $delimiter = str_contains($line, '|') ? '|'
+                : (str_contains($line, "\t") ? "\t" : (str_contains($line, ';') ? ';' : ','));
+            $cells = array_map('trim', explode($delimiter, trim($line, " |\t\r")));
+            $header = $this->segmentColumns($cells);
+            if ($header !== null) {
+                $columns = $header;
+                continue;
+            }
+            if (count($columns) === 4 && $this->isAutosomalSegment($cells, $columns)) {
                 return true;
             }
         }
         return false;
+    }
+
+    /** @return list<int>|null Null for data rows; an empty list for an incomplete table header. */
+    private function segmentColumns(array $cells): ?array
+    {
+        $header = array_map(static fn (string $cell): string =>
+            (string) preg_replace('/[\s_()\-]+/u', '', mb_strtolower($cell)), $cells);
+        $aliases = [
+            ['chromosome', 'chromosom', 'chr'],
+            ['start', 'startposition', 'anfangsposition'],
+            ['end', 'endposition'],
+            ['cm', 'size', 'sizecm', 'größe', 'größecm', 'centimorgans'],
+        ];
+        $columns = [];
+        foreach ($aliases as $names) {
+            foreach ($header as $index => $name) {
+                if (in_array($name, $names, true)) {
+                    $columns[] = $index;
+                    break;
+                }
+            }
+        }
+        if (array_intersect($header, $aliases[0]) === []) {
+            return null;
+        }
+        return count($columns) === 4 ? $columns : [];
+    }
+
+    /** @param list<int> $columns Chromosome, start, end and cM column indexes. */
+    private function isAutosomalSegment(array $cells, array $columns): bool
+    {
+        [$chromosome, $start, $end, $cm] = array_map(static fn (int $index): string =>
+            $cells[$index] ?? '', $columns);
+        $cm = str_replace(',', '.', $cm);
+        return ctype_digit($chromosome) && (int) $chromosome >= 1 && (int) $chromosome <= 22
+            && is_numeric($start) && is_numeric($end) && (float) $end > (float) $start
+            && preg_match('/^\d+(?:\.\d+)?(?:\s*cM)?$/i', $cm) === 1 && (float) $cm > 0;
     }
 }

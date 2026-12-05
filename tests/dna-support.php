@@ -58,6 +58,54 @@ $reader = new AutosomalMatchReader();
 $check($reader->hasTest($ego), 'A recorded autosomal match documents testing without an EVEN test record');
 $check(count($reader->matches($ego)) === 2, 'Outgoing/incoming duplicates count once per match person');
 $check(count($reader->matches($m2)) === 1, 'An incoming-only match is found');
+$distantAncestor = $person('IDDISTANTROOT', '1 NAME Distant ancestor /DNA/');
+$distantEndpoints = [];
+$distantFather = null;
+foreach (['PROBAND' => 6, 'MATCH' => 7] as $branch => $depth) {
+    $parentXref = $distantAncestor->xref();
+    for ($generation = $depth - 1; $generation >= 0; --$generation) {
+        $xref = 'IDDISTANT' . $branch . $generation;
+        $familyXref = 'FDDISTANT' . $branch . $generation;
+        $dna = $branch === 'MATCH' && $generation === 0
+            ? "\n1 ASSO @IDDISTANTPROBAND0@\n2 RELA DNA\n2 NOTE ### Gemeinsame DNA"
+                . "\n3 CONT |Chromosom |Anfangsposition |Endposition |Anfangs-RSID |End RSID |Größe |SNPs|"
+                . "\n3 CONT |:-----------------:|------------------:|-------------:|---------------:|"
+                . "----------:|--------------:|----:|"
+                . "\n3 CONT |11|32805169|72657722|rs198264|rs6592502|30.7|17280"
+            : '';
+        $child = $person($xref, "1 NAME $branch $generation /DNA/\n1 FAMC @$familyXref@" . $dna);
+        $dnaFamily($familyXref, [$parentXref], [$xref]);
+        if ($branch === 'MATCH' && $generation === 1) {
+            $distantFather = $child;
+        }
+        $parentXref = $xref;
+    }
+    $distantEndpoints[$branch] = $child;
+}
+$distantMatch = $distantEndpoints['MATCH'];
+$insert->execute([$distantMatch->xref(), $tree->id(), $distantMatch->gedcom()]);
+$distantSupport = (new DnaSupport($distantEndpoints['PROBAND']))->forPerson($distantFather);
+$check($distantSupport !== null && $distantSupport['level'] === 1
+    && count($distantSupport['rows'][0]['paths'][0]) === 14,
+    'An incoming ASSO/Markdown match with a fifth cousin once removed supports the match father at light level');
+$markdown = "1 ASSO @IDEGO@\n2 RELA DNA\n2 NOTE ### Gemeinsame DNA"
+    . "\n3 CONT |Chromosom |Anfangsposition |Endposition |Anfangs-RSID |End RSID |Größe |SNPs|"
+    . "\n3 CONT |:---:|---:|---:|---:|---:|---:|---:|"
+    . "\n3 CONT |11|32805169|72657722|rs198264|rs6592502|30.7|17280";
+foreach ([
+    'RSID columns before cM' => [$markdown, true],
+    'decimal comma in Markdown' => [str_replace('30.7', '30,7', $markdown), true],
+    'X-only Markdown' => [str_replace('|11|', '|X|', $markdown), false],
+    'zero cM despite positive SNP count' => [str_replace('30.7', '0', $markdown), false],
+    'reversed segment' => [str_replace('72657722', '100', $markdown), false],
+    'missing cM header' => [str_replace('Größe', 'Unknown', $markdown), false],
+    'private Markdown evidence' => [$markdown . "\n2 RESN confidential", false],
+    'reordered English header' => ["1 ASSO @IDEGO@\n2 RELA DNA\n2 NOTE |cM|End|Chromosome|Start|"
+        . "\n3 CONT |30.7|72657722|11|32805169|", true],
+] as $case => [$facts, $expected]) {
+    $sample = $person('IDFORMAT', "1 NAME Format /DNA/\n" . $facts);
+    $check($reader->hasTest($sample) === $expected, 'Segment format: ' . $case);
+}
 $support = new DnaSupport($ego);
 $check($support->eligible(), 'Member with visible autosomal evidence is eligible');
 $check((new DnaSupport($m1))->forPerson($ancestor) !== null,
@@ -74,7 +122,9 @@ $ym = $person('IDY', "1 NAME Y /DNA/\n1 EVEN Y-DNA\n2 TYPE DNA Test\n1 FACT R-U1
 $check(!$reader->hasTest($ym), 'Y-DNA and a haplogroup are not autosomal tests');
 $x = $person('IDX', "1 NAME X /DNA/\n1 ASSO @IDEGO@\n2 RELA DNA\n2 NOTE Chromosome,Start,End,cM\n3 CONT X,100,1000000,80");
 $check(!$reader->hasTest($x), 'An X-only segment is not autosomal evidence');
-$note = $records['NDNA'] = new PrivacyNote('NDNA', "0 @NDNA@ NOTE Chromosome,Start,End,cM\n1 CONT 2,100,100000,20", null, $tree);
+$note = $records['NDNA'] = new PrivacyNote('NDNA',
+    "0 @NDNA@ NOTE ### Gemeinsame DNA\n1 CONT |Chromosom|Anfangsposition|Endposition|Anfangs-RSID|End RSID|Größe|SNPs|"
+    . "\n1 CONT |11|32805169|72657722|rs198264|rs6592502|30.7|17280", null, $tree);
 $shared = $person('IDNOTE', "1 NAME Shared note /DNA/\n1 ASSO @IDEGO@\n2 RELA DNA\n2 NOTE @NDNA@");
 $check($reader->hasTest($shared), 'ASSO supports a visible linked NOTE as well as an inline NOTE');
 $note->visible = false;

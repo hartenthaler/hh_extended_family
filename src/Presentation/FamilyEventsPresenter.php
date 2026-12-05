@@ -12,6 +12,22 @@ use Fisharebest\Webtrees\Registry;
 /** Select family events through webtrees visibility and ordering rules. */
 final class FamilyEventsPresenter
 {
+    /** Translate religious marriage types also used on generic family events. */
+    public function eventLabel(Fact $event): string
+    {
+        $type = $event->attribute('TYPE');
+        if ($event->tag() === 'FAM:MARR' && $type === '') {
+            $type = $event->value();
+        }
+        if (in_array($event->tag(), ['FAM:MARR', 'FAM:EVEN'], true)) {
+            $marriageType = Registry::elementFactory()->make('FAM:MARR:TYPE');
+            if ($marriageType->canonical($type) === 'RELIGIOUS') {
+                return $marriageType->value($type, $event->record()->tree());
+            }
+        }
+        return $event->label();
+    }
+
     /** @return array<int,Fact> */
     public function events(Family $family): array
     {

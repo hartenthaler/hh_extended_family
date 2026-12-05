@@ -579,3 +579,9 @@ Changes in this area should be tested with simple couples, multiple partnerships
 The association processing services used by the godparents and witnesses family part are documented in [associations.md](associations.md).
 
 The displayed **partner network** includes the proband and people connected through successive partnerships. Network totals and branch lengths count people, rather than the proband's direct partners. Branches remain paths through the same graph; the wording change does not alter graph traversal, counting, or the stored `partner_chains` family-part identifier. References to the external clippings-cart module's “add partner chains for an individual” command retain that command's actual label.
+
+The summary retains every displayed path tied for the maximum length in
+`chains->longestChains`, including ties within a shared initial branch. It lists
+all their endpoints using privacy-safe display names. Filtered summaries keep
+the plural wording but omit endpoint names. `mostDistantPartner` remains the
+first endpoint for compatibility; the summary no longer relies on it to find ties.

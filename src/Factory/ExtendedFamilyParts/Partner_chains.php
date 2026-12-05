@@ -28,6 +28,7 @@ namespace Hartenthaler\Webtrees\Module\ExtendedFamily;
 
 use Fisharebest\Webtrees\I18N;
 use Fisharebest\Webtrees\Individual;
+use Fisharebest\Webtrees\Registry;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Support\WebtreesCompatibility;
 
 // string functions
@@ -59,6 +60,7 @@ class Partner_chains extends ExtendedFamilyPart
      *          ->displayChains[]       array (of chains for proband)
      *          ->chainsCount           int (number of chains for proband)
      *          ->longestChainCount     int (length of the longest chain for proband)
+     *          ->longestChains[]       array (all displayed chains of that length)
      *          ->mostDistantPartner    Individual (individual at the end or the longest chain for proband)
      *                                             (first one of them if there are more than one longest chains)
      */
@@ -213,47 +215,19 @@ class Partner_chains extends ExtendedFamilyPart
      */
     private function addCountersToFamilyPartObjectPartnerChains()
     {
-        $this->efpObject->chains->chainsCount = count($this->efpObject->chains->displayChains);
-        $i = 1;
-        $longestChainCount = 0;
-        $longestChainNode = new PartnerChainNode($this->getProband());
-        $max = 0;
-        $mostDistantNode = new PartnerChainNode($this->getProband());
-        foreach ($this->efpObject->chains->node->getChains() as $node) {
-            $this->countLongestChainRecursive($node, $i, $longestChainCount, $longestChainNode);
-            if ($longestChainCount > $max) {
-                $max = $longestChainCount;
-                $mostDistantNode = $longestChainNode;
-            }
-        }
-        $this->efpObject->chains->longestChainCount = $max + 1;
-        $this->efpObject->chains->mostDistantPartner = $mostDistantNode->getIndividual();
-        if ($this->efpObject->chains->longestChainCount <= 2 && count($this->efpObject->chains->node->getChains()) <= 1) {                // normal marriage is no partner chain
+        $chains = $this->efpObject->chains;
+        $chains->chainsCount = count($chains->displayChains);
+        $chains->longestChainCount = max(array_map('count', $chains->displayChains) ?: [1]);
+        $chains->longestChains = array_values(array_filter($chains->displayChains,
+            static fn (array $path): bool => count($path) === $chains->longestChainCount));
+        $firstPath = $chains->longestChains[0] ?? [];
+        $endpoint = $firstPath === [] ? null : $firstPath[array_key_last($firstPath)];
+        // Retain the former single-endpoint field for consumers of the result model.
+        $chains->mostDistantPartner = $endpoint === null ? $this->getProband()
+            : Registry::individualFactory()->make($endpoint->getXref(), $this->getProband()->tree());
+        if ($chains->longestChainCount <= 2 && count($chains->node->getChains()) <= 1) {
             $this->setFamilyPartCounts($this->efpObject, new FamilyPartCounts());
         }
-    }
-
-    /**
-     * count the longest chain in partner chains
-     *
-     * @param PartnerChainNode $node partner chain node
-     * @param int $i recursion counter (modified by function)
-     * @param int $lengthChain counter for longest chain (modified by function)
-     * @param PartnerChainNode $longestChainNode node with most distant partner (modified by function)
-     */
-    private function countLongestChainRecursive(PartnerChainNode $node, int &$i, int &$lengthChain, PartnerChainNode &$longestChainNode)
-    {
-        if ($node->getIndividual() instanceof Individual) {
-            if ($i > $lengthChain) {
-                $lengthChain = $i;
-                $longestChainNode = $node;
-            }
-            $i++;
-            foreach ($node->getChains() as $nextNode) {
-                $this->countLongestChainRecursive($nextNode, $i, $lengthChain, $longestChainNode);
-            }
-        }
-        $i--;
     }
 
     /**

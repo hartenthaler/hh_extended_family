@@ -136,6 +136,24 @@ if (Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport::translate
 }
 echo "3 exact partner-network examples passed\n";
 
+foreach ($languageCodes as $language) {
+    I18N::init($language);
+    $networkPart->chains->longestChains = [
+        [new Hartenthaler\Webtrees\Module\ExtendedFamily\PartnerChainPerson('5', true, 'END_A', '', 'IEND_A')],
+        [new Hartenthaler\Webtrees\Module\ExtendedFamily\PartnerChainPerson('5', true, 'END_B', '', 'IEND_B')],
+    ];
+    $networkFilter->efp->partner_chains = $networkPart;
+    $text = implode(' ', $presenter->summaryLines($extfam, $networkFilter, 'all', 'partner_chains', 'Jean'));
+    if (!str_contains($text, 'END_A') || !str_contains($text, 'END_B') || preg_match($english, $text)) {
+        throw new RuntimeException('Tied partner-network branches are missing or untranslated in ' . $language);
+    }
+    $text = implode(' ', $presenter->summaryLines($extfam, $networkFilter, 'only_F', 'partner_chains', 'Jean'));
+    if (str_contains($text, 'END_A') || str_contains($text, 'END_B') || preg_match($english, $text)) {
+        throw new RuntimeException('Filtered tied-branch summary is untranslated or exposes names in ' . $language);
+    }
+}
+echo "30 translated tied-branch summary checks passed\n";
+
 // Exact user-reported case, including a partner of partners.
 I18N::init('de');
 $proband->gender = 'M';
@@ -159,6 +177,23 @@ foreach (['Biological parents' => 'Biologische Eltern', 'Biological children' =>
     }
 }
 echo "2 German group-heading checks passed\n";
+
+// Every module language must translate the actual grandchildren group, not just its coefficient comment.
+foreach ($languageCodes as $language) {
+    I18N::init($language);
+    $translated = I18N::translate('Biological grandchildren');
+    $heading = Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport::translateGroupName(
+        Hartenthaler\Webtrees\Module\ExtendedFamily\Grandchildren::GROUP_GRANDCHILDREN_BIO
+    );
+    if ($translated === '' || $translated === 'Biological grandchildren' || $heading !== $translated
+        || html_entity_decode($heading, ENT_QUOTES | ENT_HTML5, 'UTF-8') !== $heading) {
+        throw new RuntimeException('Untranslated or invalid biological-grandchildren heading in ' . $language);
+    }
+    if ($language === 'de' && $heading !== 'Biologische Enkelkinder') {
+        throw new RuntimeException('Unexpected German biological-grandchildren heading: ' . $heading);
+    }
+}
+echo count($languageCodes) . " biological-grandchildren group-heading checks passed\n";
 
 // Module state labels must never replace webtrees event terminology globally.
 foreach (['de' => 'Heirat', 'sk' => 'Sobáš'] as $language => $eventLabel) {

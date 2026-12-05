@@ -6,7 +6,10 @@ loaded only when requested and always refer to that particular family record.
 
 The dialog shows the family's visible events, including repeated marriages and
 divorces, custom events, and events without dates. Dates and places use the
-module's existing place display settings. Record-maintenance information is not
+module's existing place display settings, including the administrator's PLAC
+abbreviation preference. Religious marriage types (RELIGIOUS or RELI), including
+those attached to generic family events, use the webtrees marriage translation.
+Record-maintenance information is not
 a family event. The family reference appears once, at the top, linking to the
 full family page.
 

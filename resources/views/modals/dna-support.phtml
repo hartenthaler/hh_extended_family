@@ -13,9 +13,19 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\DnaSearchLimits;
     <p><strong><?= DnaSupportBadge::levelName($report['level']) ?></strong></p>
     <p><?= I18N::translate('The brightness describes qualitative support, not a probability or proof of identity. Alternative paths and related matches are not independent confirmations.') ?></p>
     <ul>
-        <li><?= I18N::translate('Light: a documented autosomal match supports a possible genealogical path.') ?></li>
-        <li><?= I18N::translate('Medium: the person occurs on every found path for a match, at most three steps from either endpoint.') ?></li>
-        <li><?= I18N::translate('Dark: at least two such match groups, without a known common ancestor within two generations of their endpoints.') ?></li>
+        <?php foreach ([
+            1 => I18N::translate('Light: a documented autosomal match supports a possible genealogical path.'),
+            2 => I18N::translate('Medium: the person occurs on every found path for a match, at most three steps from either endpoint.'),
+            3 => I18N::translate('Dark: at least two such match groups, without a known common ancestor within two generations of their endpoints.'),
+        ] as $level => $description): ?>
+            <li>
+                <?php if ($report['level'] === $level): ?>
+                    <strong><?= $description ?></strong>
+                <?php else: ?>
+                    <?= $description ?>
+                <?php endif ?>
+            </li>
+        <?php endforeach ?>
     </ul>
     <?php if ($report['limited']): ?>
         <div class="alert alert-info">

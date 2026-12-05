@@ -7,7 +7,13 @@ User-visible translation updates must be mentioned in both the changelog and the
 
 ## After the latest release / Nach dem letzten Release
 
-- Add configurable person-level labels for biological relationships established from available genealogical records, including exceptions to generalized family-part headings. Tree members can also inspect DNA-supported connections through graded helix icons and a dialog explaining documented autosomal matches and genealogical paths. Reads GEDCOM data without requiring dna4webtrees; access checks and bounded analysis apply throughout (#165). Individual coefficients are tracked separately in #352.
+- Recognize DNA segment Markdown tables with German headers and additional RSID/SNP columns.
+- Translate religious marriage types in family details using the webtrees terminology, including generic family events.
+- List every equally long longest branch in the partner-network summary instead of selecting only the first endpoint.
+
+- Translate the biological-grandchildren group heading in every supported language; correct the Catalan, Hindi, and Vietnamese entries.
+
+- Add configurable person-level labels for biological relationships established from available genealogical records, including exceptions to generalized family-part headings. Tree members can also inspect DNA-supported connections through graded helix icons and a dialog explaining documented autosomal matches and genealogical paths, with the current support level highlighted in bold. Reads GEDCOM data without requiring dna4webtrees; access checks and bounded analysis apply throughout (#165). Individual coefficients are tracked separately in #352.
 
 - Complete and review the French translation, including relationship statuses, generation timeline, and association roles; correct French plural rules and format placeholders; thanks to Fa10175 (#349).
 
