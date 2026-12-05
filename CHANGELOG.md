@@ -10,6 +10,7 @@ User-visible translation updates must be mentioned in both the changelog and the
 - Complete and review the French translation, including relationship statuses, generation timeline, and association roles; correct French plural rules and format placeholders; thanks to Fa10175 (#349).
 
 - Complete the Dutch translation for the Godmother Confirmation association role; thanks to TheDutchJewel (#348).
+- Add an optional information dialog beside family references with the family's visible events, dates, places, and children. Children's dates follow the existing birth/baptism settings; webtrees privacy rules apply throughout. Enabled by default and configurable by administrators (#317).
 
 - Rename the displayed partner chains to partner network and describe network totals and branch lengths as counts of persons, avoiding the implication that all members are direct partners of the proband. Update the related labels, settings, documentation, and translation catalogs; thanks to TheDutchJewel for the wording suggestion (#347).
 

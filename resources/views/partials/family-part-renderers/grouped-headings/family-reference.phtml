@@ -4,6 +4,7 @@ use Fisharebest\Webtrees\Family;
 use Fisharebest\Webtrees\I18N;
 use Fisharebest\Webtrees\Individual;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\FamilyHeadingLink;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\MoreI18N;
 
 /**
@@ -26,19 +27,19 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\MoreI18N;
                             <?php $familyStatus = ExtendedFamilySupport::translateFamilyStatus($entry->familyStatus) ?>
                             <?php if ($family->canShow()): ?>
                                 <?php if (str_starts_with($group->groupName, 'Biological grandparents of ') || $group->groupName == 'Parents of stepparents' || $group->groupName == 'Partners of siblings'): ?>
-                                    <?php $linkParents = (ExtendedFamilySupport::recordLink($family)) ?>
+                                    <?php $linkParents = (FamilyHeadingLink::render($family, $extfam_obj ?? null, $module ?? '')) ?>
                                     <?php $linkReferencePerson = $referencePerson instanceof Individual ? (ExtendedFamilySupport::recordLink($referencePerson)) : '' ?>
                                     <h5><?= I18N::translate('%1$s %2$s connected with %3$s', $familyStatus . ':', $linkParents, $linkReferencePerson) ?></h5>
                                 <?php elseif (str_starts_with($group->groupName, 'Social parents of biological')): ?>
-                                    <?php $linkParents = (ExtendedFamilySupport::recordLink($family)) ?>
+                                    <?php $linkParents = (FamilyHeadingLink::render($family, $extfam_obj ?? null, $module ?? '')) ?>
                                     <?php $linkReferencePerson = $referencePerson instanceof Individual ? (ExtendedFamilySupport::recordLink($referencePerson)) : '' ?>
                                     <h5><?= I18N::translate('%1$s %2$s connected with %3$s as social parents', $familyStatus . ':', $linkParents, $linkReferencePerson) ?></h5>
                                 <?php elseif (str_starts_with($group->groupName, 'Stepparents of biological') || str_starts_with($group->groupName, 'Stepparents of social parent of') || str_starts_with($group->groupName, 'Stepparents of stepparent of')): ?>
-                                    <?php $linkParents = (ExtendedFamilySupport::recordLink($family)) ?>
+                                    <?php $linkParents = (FamilyHeadingLink::render($family, $extfam_obj ?? null, $module ?? '')) ?>
                                     <?php $linkReferencePerson = $referencePerson instanceof Individual ? (ExtendedFamilySupport::recordLink($referencePerson)) : '' ?>
                                     <h5><?= I18N::translate('%1$s %2$s connected with %3$s as stepparents', $familyStatus . ':', $linkParents, $linkReferencePerson) ?></h5>
                                 <?php elseif (str_starts_with($group->groupName, 'Parents of stepparent of') || str_starts_with($group->groupName, 'Parents of social parent of')): ?>
-                                    <?php $linkParents = (ExtendedFamilySupport::recordLink($family)) ?>
+                                    <?php $linkParents = (FamilyHeadingLink::render($family, $extfam_obj ?? null, $module ?? '')) ?>
                                     <?php $linkReferencePerson = $referencePerson instanceof Individual ? (ExtendedFamilySupport::recordLink($referencePerson)) : '' ?>
                                     <?php if ($propName == 'great_grandparents'): ?>
                                         <h5><?= I18N::translate('%1$s %2$s connected with %3$s', $familyStatus . ':', $linkParents, $linkReferencePerson) ?></h5>
@@ -50,7 +51,7 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\MoreI18N;
                                         <h5><?= I18N::translate('%1$s %2$s, parents of stepparent %3$s', $familyStatus . ':', $linkParents, $linkReferencePerson) ?></h5>
                                     <?php endif ?>
                                 <?php elseif ($group->groupName == 'Grandparents of stepparent' || $group->groupName == 'Grandparents of social parent'): ?>
-                                    <?php $linkParents = (ExtendedFamilySupport::recordLink($family)) ?>
+                                    <?php $linkParents = (FamilyHeadingLink::render($family, $extfam_obj ?? null, $module ?? '')) ?>
                                     <?php $linkReferencePerson = $referencePerson instanceof Individual ? (ExtendedFamilySupport::recordLink($referencePerson)) : '' ?>
                                     <?php if ($propName == 'great_grandparents'): ?>
                                         <h5><?= I18N::translate('%1$s %2$s connected with %3$s as grandparents', $familyStatus . ':', $linkParents, $linkReferencePerson) ?></h5>
@@ -79,10 +80,10 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\MoreI18N;
                                             default => I18N::translate('Parent'),
                                         } ?>
                                     <?php $linkReferenceParent = $referencePerson instanceof Individual ? ExtendedFamilySupport::individualLink($referencePerson) : ($propName == 'grandaunts_uncles' ? I18N::translate('Grandparent') : I18N::translate('Parent')) ?>
-                                    <?php $linkParents = (ExtendedFamilySupport::recordLink($family)) ?>
+                                    <?php $linkParents = (FamilyHeadingLink::render($family, $extfam_obj ?? null, $module ?? '')) ?>
                                     <h5><?= I18N::translate('%1$s of %2$s %3$s, %4$s %5$s', $siblingLabel, $referenceParentLabel, $linkReferenceParent, $familyStatus . ':', $linkParents) ?></h5>
                                 <?php else: ?>
-                                    <h5><?= $familyStatus ?>:&nbsp;<?= ExtendedFamilySupport::recordLink($family) ?></h5>
+                                    <h5><?= $familyStatus ?>:&nbsp;<?= FamilyHeadingLink::render($family, $extfam_obj ?? null, $module ?? '') ?></h5>
                                 <?php endif ?>
                             <?php else: ?>
                                 <?php if ($propName == 'ex_partners_of_parents'): ?>

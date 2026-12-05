@@ -1,0 +1,71 @@
+<?php
+
+use Fisharebest\Webtrees\Family;
+use Fisharebest\Webtrees\I18N;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\MoreI18N;
+
+/**
+ * @var Family $family
+ * @var array<Fisharebest\Webtrees\Fact> $events
+ * @var array<Fisharebest\Webtrees\Individual> $children
+ * @var Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\FamilyEventsPresenter $presenter
+ * @var bool $useBaptismFallback
+ * @var string $baptismPriority
+ * @var Hartenthaler\Webtrees\Module\ExtendedFamily\PlaceDisplayConfig $placeDisplay
+ */
+?>
+<?= view('modals/header', ['title' => I18N::translate('Family details')]) ?>
+<div class="modal-body">
+    <p class="hh-extended-family-events-family"><?= ExtendedFamilySupport::recordName($family) ?></p>
+    <h4><?= I18N::translate('Family events') ?></h4>
+    <?php if ($events === []): ?>
+        <p><?= MoreI18N::xlate('No records to display') ?></p>
+    <?php else: ?>
+        <div class="table-responsive">
+            <table class="table table-sm hh-extended-family-events">
+                <thead><tr>
+                    <th scope="col"><?= I18N::translate('Event') ?></th>
+                    <th scope="col"><?= MoreI18N::xlate('Details') ?></th>
+                </tr></thead>
+                <tbody>
+                <?php foreach ($events as $event): ?>
+                    <tr>
+                        <th scope="row"><?= $event->label() ?></th>
+                        <td><?= ExtendedFamilySupport::eventDetailsSummary($event, $placeDisplay) ?></td>
+                    </tr>
+                <?php endforeach ?>
+                </tbody>
+            </table>
+        </div>
+    <?php endif ?>
+    <h4><?= I18N::translate('Children') ?></h4>
+    <?php if ($children === []): ?>
+        <p><?= MoreI18N::xlate('No records to display') ?></p>
+    <?php else: ?>
+        <div class="table-responsive">
+            <table class="table table-sm hh-extended-family-events-children">
+                <thead><tr>
+                    <th scope="col"><?= I18N::translate('Person or name') ?></th>
+                    <th scope="col"><?= MoreI18N::xlate('Date') ?></th>
+                </tr></thead>
+                <tbody>
+                <?php foreach ($children as $child): ?>
+                    <?php $childDate = $presenter->childDate($child, $useBaptismFallback, $baptismPriority) ?>
+                    <tr>
+                        <td><?= ExtendedFamilySupport::individualLink($child) ?></td>
+                        <td>
+                            <?php if ($childDate['label'] !== ''): ?>
+                                <?= $childDate['label'] ?>:
+                            <?php endif ?>
+                            <?= $childDate['date'] ?>
+                        </td>
+                    </tr>
+                <?php endforeach ?>
+                </tbody>
+            </table>
+        </div>
+    <?php endif ?>
+    <p><?= ExtendedFamilySupport::recordLink($family) ?></p>
+</div>
+<?= view('modals/footer-close') ?>

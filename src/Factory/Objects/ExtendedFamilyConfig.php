@@ -48,6 +48,7 @@ class ExtendedFamilyConfig
         public bool $familyPartSelectionActive = false,
         public array $selectedFamilyParts = [],
         public bool $showGenerationTimeline = true,
+        public bool $showFamilyEvents = true,
     ) {
     }
 }

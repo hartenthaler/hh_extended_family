@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-04 16:04+0100\n"
+"POT-Creation-Date: 2026-12-05 13:53+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Pedro Flores\n"
 "Language-Team: \n"
@@ -15,6 +15,30 @@ msgstr ""
 "X-Poedit-Basepath: ../..\n"
 "X-Poedit-KeywordsList: translate;noop;plural:1,2;translateContext:1c,2\n"
 "X-Poedit-SearchPath-0: .\n"
+
+#: resources/views/modals/family-events.phtml:18
+msgid "Family details"
+msgstr ""
+
+#: resources/views/modals/family-events.phtml:21
+msgid "Family events"
+msgstr ""
+
+#: resources/views/modals/family-events.phtml:28
+#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:37
+msgid "Event"
+msgstr "Evento"
+
+#: resources/views/modals/family-events.phtml:42
+#: src/Factory/Objects/ExtendedFamilySupport.php:1142
+#: src/Presentation/SummaryValueFormatter.php:44
+msgid "Children"
+msgstr "Hijos e Hijas"
+
+#: resources/views/modals/family-events.phtml:49
+#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:35
+msgid "Person or name"
+msgstr "Persona o nombre"
 
 #: resources/views/partials/clippings-cart-button.phtml:61
 msgid "copy all members of the extended family to the clippings cart"
@@ -83,191 +107,183 @@ msgstr "coeficiente de relación %.1f"
 msgid "no blood relationship"
 msgstr "sin relación de consanguinidad"
 
-#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:35
-msgid "Person or name"
-msgstr "Persona o nombre"
-
 #: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:36
 msgid "Role"
 msgstr "Rol"
-
-#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:37
-msgid "Event"
-msgstr "Evento"
 
 #: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:38
 msgid "Linked with"
 msgstr "Vinculado con"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/child-family.phtml:30
-#: resources/views/partials/family-part-renderers/grouped-headings/child-family.phtml:36
+#: resources/views/partials/family-part-renderers/grouped-headings/child-family.phtml:31
+#: resources/views/partials/family-part-renderers/grouped-headings/child-family.phtml:37
 #, php-format
 msgid "connected with %s"
 msgstr "en relación con %s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:37
+#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:38
 msgid "Social child"
 msgstr "Hijo/a social"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:39
+#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:40
 msgid "Stepson"
 msgstr "Hijastro"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:40
+#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:41
 msgid "Stepdaughter"
 msgstr "Hijastra"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:41
+#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:42
 msgid "Stepchild"
 msgstr "Hijastro/a"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:29
-#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:36
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:31
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:44
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:92
+#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:30
+#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:37
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:32
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:45
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:93
 #, php-format
 msgid "%1$s %2$s connected with %3$s"
 msgstr "%1$s %2$s en relación con %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:31
-#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:38
+#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:32
+#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:39
 #, php-format
 msgid "Partners of %s"
 msgstr "Cónyuge de %s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:35
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:36
 #, php-format
 msgid "%1$s %2$s connected with %3$s as social parents"
 msgstr "%1$s %2$s en relación con %3$s como padres sociales"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:39
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:40
 #, php-format
 msgid "%1$s %2$s connected with %3$s as stepparents"
 msgstr "%1$s %2$s en relación con %3$s como padrastros"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:46
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:47
 #, php-format
 msgid "%1$s %2$s, parents of stepfather %3$s"
 msgstr "%1$s %2$s, padres del padrastro %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:48
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:49
 #, php-format
 msgid "%1$s %2$s, parents of stepmother %3$s"
 msgstr "%1$s %2$s, padres de la madrastra %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:50
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:51
 #, php-format
 msgid "%1$s %2$s, parents of stepparent %3$s"
 msgstr "%1$s %2$s, padres del padrastro o madrastra %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:56
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:57
 #, php-format
 msgid "%1$s %2$s connected with %3$s as grandparents"
 msgstr "%1$s %2$s en relación con %3$s como abuelos"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:58
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:59
 #, php-format
 msgid "%1$s %2$s, grandparents of stepfather %3$s"
 msgstr "%1$s %2$s, abuelos del padrastro %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:60
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:61
 #, php-format
 msgid "%1$s %2$s, grandparents of stepmother %3$s"
 msgstr "%1$s %2$s, abuelos de la madrastra %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:62
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:63
 #, php-format
 msgid "%1$s %2$s, grandparents of stepparent %3$s"
 msgstr "%1$s %2$s, abuelos del padrastro o madrastra %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:66
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:90
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:67
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:91
 #, php-format
 msgid "Ex-partner of %s"
 msgstr "Expareja de %s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:69
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:95
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:70
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:96
 #: src/Factory/Objects/ExtendedFamilySupport.php:1291
 msgid "Full siblings"
 msgstr "Hermanos de padre y madre"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:69
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:95
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:70
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:96
 #: src/Factory/Objects/ExtendedFamilySupport.php:1292
 msgid "Half siblings"
 msgstr "Medios hermanos"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:72
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:98
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:73
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:99
 msgid "Grandfather"
 msgstr "Abuelo"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:73
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:99
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:74
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:100
 msgid "Grandmother"
 msgstr "Abuela"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:74
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:81
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:100
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:107
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:75
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:82
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:101
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:108
 msgid "Grandparent"
 msgstr "Abuelo/a"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:79
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:81
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:89
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:105
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:107
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:80
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:82
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:90
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:106
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:108
 msgid "Parent"
 msgstr "Padre/madre"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:83
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:108
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:84
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:109
 #, php-format
 msgid "%1$s of %2$s %3$s, %4$s %5$s"
 msgstr "%1$s de %3$s (%2$s), %4$s %5$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/nephews-and-nieces.phtml:32
+#: resources/views/partials/family-part-renderers/grouped-headings/nephews-and-nieces.phtml:33
 #, php-format
 msgid "%1$s %2$s, %3$s with %4$s"
 msgstr "%1$s %2$s, %3$s con %4$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/nephews-and-nieces.phtml:40
+#: resources/views/partials/family-part-renderers/grouped-headings/nephews-and-nieces.phtml:41
 #, php-format
 msgid "%1$s %2$s of partner %3$s, %4$s with %5$s"
 msgstr "%1$s %2$s del cónyuge %3$s, %4$s con %5$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/partners.phtml:20
+#: resources/views/partials/family-part-renderers/grouped-headings/partners.phtml:21
 #, php-format
 msgid "%1$s of %2$s"
 msgstr "%1$s de %2$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:45
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:46
 #, php-format
 msgid "Brother %1$s of partner %2$s"
 msgstr "Hermano %1$s del cónyuge %2$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:47
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:48
 #, php-format
 msgid "Sister %1$s of partner %2$s"
 msgstr "Hermana %1$s del cónyuge %2$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:49
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:50
 #, php-format
 msgid "Sibling %1$s of partner %2$s"
 msgstr "Hermano/a %1$s del cónyuge %2$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:54
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:67
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:55
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:68
 #, php-format
 msgid "Sibling of partner %s"
 msgstr ""
 
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:58
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:70
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:59
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:71
 #, php-format
 msgid "Partner of sibling-in-law %s"
 msgstr ""
@@ -391,15 +407,15 @@ msgstr "Imprimir/PDF"
 msgid "No family available"
 msgstr "No hay familia disponible"
 
-#: resources/views/settings.phtml:59 src/ExtendedFamilyTabModule.php:276
+#: resources/views/settings.phtml:59 src/ExtendedFamilyTabModule.php:278
 msgid "small"
 msgstr "pequeño"
 
-#: resources/views/settings.phtml:60 src/ExtendedFamilyTabModule.php:277
+#: resources/views/settings.phtml:60 src/ExtendedFamilyTabModule.php:279
 msgid "medium"
 msgstr "mediano"
 
-#: resources/views/settings.phtml:61 src/ExtendedFamilyTabModule.php:278
+#: resources/views/settings.phtml:61 src/ExtendedFamilyTabModule.php:280
 msgid "large"
 msgstr "grande"
 
@@ -471,7 +487,7 @@ msgstr "¿Mostrar estadísticas en el resumen?"
 msgid "The summary statistics contain additional information about living and deceased members, gender distribution, and the known date range."
 msgstr "Las estadísticas del resumen contienen información adicional sobre los miembros vivos y fallecidos, la distribución por sexo y el intervalo de fechas conocido."
 
-#: resources/views/settings.phtml:213 resources/views/settings.phtml:276
+#: resources/views/settings.phtml:213 resources/views/settings.phtml:291
 msgid "This option only has an effect if the summary block is shown."
 msgstr "Esta opción solo tiene efecto si se muestra el bloque de resumen."
 
@@ -491,340 +507,348 @@ msgstr ""
 msgid "The generation timeline is shown with the summary statistics. Enabled by default."
 msgstr ""
 
-#: resources/views/settings.phtml:242
+#: resources/views/settings.phtml:245
+msgid "Show family details in family headings"
+msgstr ""
+
+#: resources/views/settings.phtml:251
+msgid "Click the information icon next to a family to view its events and children."
+msgstr ""
+
+#: resources/views/settings.phtml:257
 msgid "Which columns should be shown in the direct-line summary table?"
 msgstr "¿Qué columnas se deben mostrar en la tabla resumen de la línea directa?"
 
-#: resources/views/settings.phtml:244
+#: resources/views/settings.phtml:259
 msgid "The generation column is always shown. All other columns can be selected by the administrator."
 msgstr "La columna de generación se muestra siempre. El administrador puede seleccionar todas las demás columnas."
 
-#: resources/views/settings.phtml:247
+#: resources/views/settings.phtml:262
 msgid "The direct-line summary table cannot be shown while the summary block or the summary statistics are disabled."
 msgstr "La tabla resumen de la línea directa no se puede mostrar mientras el bloque de resumen o las estadísticas del resumen estén desactivados."
 
-#: resources/views/settings.phtml:252
+#: resources/views/settings.phtml:267
 msgid "Summary table columns"
 msgstr "Columnas de la tabla resumen"
 
-#: resources/views/settings.phtml:274
+#: resources/views/settings.phtml:289
 msgid "Should a Degree table be shown?"
 msgstr "¿Mostrar una tabla de grados?"
 
-#: resources/views/settings.phtml:275
+#: resources/views/settings.phtml:290
 msgid "The Degree table lists the number of persons at each distance and provides a list of linked persons."
 msgstr "La tabla de grados indica el número de personas a cada distancia y ofrece una lista de personas enlazadas."
 
-#: resources/views/settings.phtml:278
+#: resources/views/settings.phtml:293
 msgid "The Degree table cannot be shown while the summary block is disabled."
 msgstr "La tabla de grados no se puede mostrar mientras el bloque de resumen esté desactivado."
 
-#: resources/views/settings.phtml:282
+#: resources/views/settings.phtml:297
 msgid "Show Degree table"
 msgstr "Mostrar tabla de grados"
 
-#: resources/views/settings.phtml:289
+#: resources/views/settings.phtml:304
 msgid "How should empty parts of extended family be presented?"
 msgstr "¿Cómo quieres que se muestren los bloques vacíos en la pestaña \"Familia extendida\"?"
 
-#: resources/views/settings.phtml:291
+#: resources/views/settings.phtml:306
 msgid "The option to collect messages about empty family parts at the summary block only has an effect if the summary block is shown."
 msgstr "La opción de reunir los avisos sobre bloques vacíos en el bloque de resumen solo tiene efecto si se muestra el bloque de resumen."
 
-#: resources/views/settings.phtml:294
+#: resources/views/settings.phtml:309
 msgid "Empty family parts cannot be collected at the summary block while the summary block is disabled."
 msgstr "Los bloques vacíos no se pueden reunir en el bloque de resumen mientras este esté desactivado."
 
-#: resources/views/settings.phtml:300
+#: resources/views/settings.phtml:315
 msgid "Show empty block"
 msgstr "Mostrar bloques sin información"
 
-#: resources/views/settings.phtml:303
+#: resources/views/settings.phtml:318
 msgid "never"
 msgstr "No mostrar los bloques sin información"
 
-#: resources/views/settings.phtml:303
+#: resources/views/settings.phtml:318
 msgid "no, but collect messages about empty blocks at the summary block"
 msgstr "No mostrar bloques sin información, pero reunir los avisos de bloques vacíos en el bloque de resumen"
 
-#: resources/views/settings.phtml:303
+#: resources/views/settings.phtml:318
 msgid "yes, always at standard location"
 msgstr "Sí, mostrar bloques sin información en su posición estándar"
 
-#: resources/views/settings.phtml:308
+#: resources/views/settings.phtml:323
 msgid "Count the members of the partner network as members of the extended family?"
 msgstr "¿Contar los miembros de las redes de parejas como miembros de la familia extendida?"
 
-#: resources/views/settings.phtml:310
+#: resources/views/settings.phtml:325
 msgid "If you select \"no\", then the additional members in the partner network will not be counted to the total number of individuals in the extended family."
 msgstr "Si seleccionas \"no\", los miembros adicionales de las redes de parejas no se contarán en el número total de personas de la familia extendida."
 
-#: resources/views/settings.phtml:311
+#: resources/views/settings.phtml:326
 msgid "And these persons and families will be not selected when a user decides to copy the extended family to the clippings cart."
 msgstr "Además, estas personas y familias no se seleccionarán cuando un usuario decida copiar la familia extendida al carro de recortes."
 
-#: resources/views/settings.phtml:312
+#: resources/views/settings.phtml:327
 msgid "But even in this case, you can copy these persons and families to the clippings cart by using a special menu topic of the custom module \"enhanced clippings cart\": \"add partner chains for an individual\"."
 msgstr "Aun así, puedes copiar estas personas y familias al carro de recortes mediante una opción de menú especial del módulo personalizado \"enhanced clippings cart\": \"add partner chains for an individual\"."
 
-#: resources/views/settings.phtml:313
+#: resources/views/settings.phtml:328
 msgid "This is only relevant if you have chosen in the above table, that the partner network should be shown as a part of the extended family."
 msgstr "Esto solo es relevante si en la tabla anterior has elegido que las redes de parejas se muestren como parte de la familia extendida."
 
-#: resources/views/settings.phtml:319
+#: resources/views/settings.phtml:334
 msgid "Include them"
 msgstr "Incluirlos"
 
-#: resources/views/settings.phtml:327
+#: resources/views/settings.phtml:342
 msgid "Which additional information should be shown?"
 msgstr "¿Qué información adicional se debe mostrar?"
 
-#: resources/views/settings.phtml:328
+#: resources/views/settings.phtml:343
 msgid "Birth and death are always shown. The options below control additional information."
 msgstr "El nacimiento y la defunción se muestran siempre. Las opciones siguientes controlan la información adicional."
 
-#: resources/views/settings.phtml:330
+#: resources/views/settings.phtml:345
 msgid "Show last occupation"
 msgstr "Mostrar la última ocupación"
 
-#: resources/views/settings.phtml:331
+#: resources/views/settings.phtml:346
 msgid "Show last residence"
 msgstr "Mostrar la última residencia"
 
-#: resources/views/settings.phtml:332
+#: resources/views/settings.phtml:347
 msgid "Use a baptismal date as a fallback for a missing birth date"
 msgstr "Usar la fecha de bautismo si falta la fecha de nacimiento"
 
-#: resources/views/settings.phtml:345
+#: resources/views/settings.phtml:360
 msgid "Preferred baptismal event"
 msgstr "Evento de bautismo preferido"
 
-#: resources/views/settings.phtml:348
+#: resources/views/settings.phtml:363
 msgid "Christening (CHR)"
 msgstr "Bautizo (CHR)"
 
-#: resources/views/settings.phtml:349
+#: resources/views/settings.phtml:364
 msgid "Baptism (BAPM)"
 msgstr "Bautismo (BAPM)"
 
-#: resources/views/settings.phtml:351
+#: resources/views/settings.phtml:366
 msgid "If both events are available, this event is used first as the birth-date fallback."
 msgstr "Si existen ambos eventos, se usa primero este para sustituir la fecha de nacimiento."
 
-#: resources/views/settings.phtml:356
+#: resources/views/settings.phtml:371
 msgid "Which place information should be shown in event boxes?"
 msgstr "¿Qué información de lugar se debe mostrar en los recuadros de eventos?"
 
-#: resources/views/settings.phtml:357
+#: resources/views/settings.phtml:372
 msgid "You can show the place from the GEDCOM PLAC tag, the shared-place (_LOC) hierarchy at the event date, the current shared-place hierarchy, or any combination of these sources. PLAC place names can be shown in full or abbreviated form."
 msgstr "Puedes mostrar el lugar de la etiqueta GEDCOM PLAC, la jerarquía del lugar compartido (_LOC) en la fecha del evento, la jerarquía actual del lugar compartido o cualquier combinación de estas fuentes. Los nombres de lugar PLAC se pueden mostrar completos o abreviados."
 
-#: resources/views/settings.phtml:362
+#: resources/views/settings.phtml:377
 msgid "PLAC place format"
 msgstr "Formato del lugar PLAC"
 
-#: resources/views/settings.phtml:370
+#: resources/views/settings.phtml:385
 msgid "Place information sources"
 msgstr "Fuentes de la información de lugar"
 
-#: resources/views/settings.phtml:372
+#: resources/views/settings.phtml:387
 msgid "PLAC information"
 msgstr "Información PLAC"
 
-#: resources/views/settings.phtml:373
+#: resources/views/settings.phtml:388
 msgid "_LOC hierarchy at the event date"
 msgstr "Jerarquía _LOC en la fecha del evento"
 
-#: resources/views/settings.phtml:374
+#: resources/views/settings.phtml:389
 msgid "Current _LOC hierarchy"
 msgstr "Jerarquía _LOC actual"
 
-#: resources/views/settings.phtml:383
+#: resources/views/settings.phtml:398
 msgid "Show name of proband as short name or as full name?"
 msgstr "¿Debe mostrarse una forma abreviada o el nombre completo de la persona?"
 
-#: resources/views/settings.phtml:384
+#: resources/views/settings.phtml:399
 msgid "The short name is based on the probands Rufname or nickname. If these are not available, the first of the given names is used, if one is given. Otherwise the last name is used."
 msgstr "El nombre corto se basa en los apodos. Si estos no están disponibles, se utiliza el primero de los nombres de pila, si se da alguno. De lo contrario, se utiliza el apellido."
 
-#: resources/views/settings.phtml:389
+#: resources/views/settings.phtml:404
 msgid "Show short name"
 msgstr "Mostrar nombre corto"
 
-#: resources/views/settings.phtml:397
+#: resources/views/settings.phtml:412
 msgid "Show parameters of extended family part?"
 msgstr "¿Mostrar parámetros de la familia ampliada?"
 
-#: resources/views/settings.phtml:398
+#: resources/views/settings.phtml:413
 msgid "Display of additional information for each part of the extended family, such as the generation shift and the coefficient of relationship, which is a measure of the degree of consanguinity."
 msgstr "Visualización de información adicional para cada miembro de la familia ampliada, así como el movimiento generacional y el coeficiente de parentesco medido con grado de consanguinidad."
 
-#: resources/views/settings.phtml:403
+#: resources/views/settings.phtml:418
 msgid "Show parameters"
 msgstr "Mostrar parámetros"
 
-#: resources/views/settings.phtml:411
+#: resources/views/settings.phtml:426
 msgid "Use the compact design?"
 msgstr "¿Usar el diseño compacto?"
 
-#: resources/views/settings.phtml:412
+#: resources/views/settings.phtml:427
 msgid "The compact design only shows the name and life span for each person. The enriched design also shows a photo (if this is activated for this tree) as well as birth and death information and optional additional information."
 msgstr "El diseño compacto solo muestra el nombre, fecha de nacimiento y fecha de la muerte de cada persona. El diseño enriquecido también muestra una foto (si está activada para este árbol) así como información sobre el nacimiento y la muerte e información adicional opcional."
 
-#: resources/views/settings.phtml:417
+#: resources/views/settings.phtml:432
 msgid "Use the compact design"
 msgstr "Usar el diseño compacto"
 
-#: resources/views/settings.phtml:425
+#: resources/views/settings.phtml:440
 msgid "Which thumbnail size should be used in the enriched design?"
 msgstr "¿Qué tamaño de miniatura se debe usar en el diseño enriquecido?"
 
-#: resources/views/settings.phtml:426
+#: resources/views/settings.phtml:441
 msgid "This setting affects the photo or silhouette size in the enriched design. The compact design does not show thumbnails."
 msgstr "Este ajuste afecta al tamaño de la foto o de la silueta en el diseño enriquecido. El diseño compacto no muestra miniaturas."
 
-#: resources/views/settings.phtml:431
+#: resources/views/settings.phtml:446
 msgid "Thumbnail size"
 msgstr "Tamaño de la miniatura"
 
-#: resources/views/settings.phtml:439
+#: resources/views/settings.phtml:454
 msgid "How should step-parent relationships be interpreted?"
 msgstr "¿Cómo se deben interpretar las relaciones con padrastros y madrastras?"
 
-#: resources/views/settings.phtml:440
+#: resources/views/settings.phtml:455
 msgid "The strict concept treats a parent's earlier partner as no step-parent of children from a later partnership. The relaxed concept keeps the previous symmetrical patchwork interpretation."
 msgstr "El concepto estricto no considera a la pareja anterior de un progenitor como padrastro o madrastra de los hijos de una relación posterior. El concepto flexible mantiene la interpretación simétrica anterior de las familias reconstituidas."
 
-#: resources/views/settings.phtml:445
+#: resources/views/settings.phtml:460
 msgid "Step-parent concept"
 msgstr "Concepto de padrastro/madrastra"
 
-#: resources/views/settings.phtml:448
+#: resources/views/settings.phtml:463
 msgid "relaxed / symmetrical"
 msgstr "flexible / simétrico"
 
-#: resources/views/settings.phtml:448
+#: resources/views/settings.phtml:463
 msgid "strict / sequential"
 msgstr "estricto / secuencial"
 
-#: resources/views/settings.phtml:453
+#: resources/views/settings.phtml:468
 msgid "Labels"
 msgstr "Etiquetas"
 
-#: resources/views/settings.phtml:454
+#: resources/views/settings.phtml:469
 msgid "Labels (or stickers) are used for example for adopted persons or foster children."
 msgstr "Las etiquetas se utilizan, por ejemplo, para personas adoptadas o niños de acogida."
 
-#: resources/views/settings.phtml:455
+#: resources/views/settings.phtml:470
 msgid "Show labels in special situations?"
 msgstr "¿Mostrar etiquetas en situaciones especiales?"
 
-#: resources/views/settings.phtml:460
+#: resources/views/settings.phtml:475
 msgid "Show labels"
 msgstr "Mostrar etiquetas"
 
-#: resources/views/settings.phtml:468
+#: resources/views/settings.phtml:483
 msgid "Show SOSA numbers for the proband and biological ancestors?"
 msgstr "¿Mostrar los números SOSA de la persona de referencia y de sus antepasados biológicos?"
 
-#: resources/views/settings.phtml:469
+#: resources/views/settings.phtml:484
 msgid "SOSA numbers are shown as separate labels for the proband and biological ancestors in the direct line."
 msgstr "Los números SOSA se muestran como etiquetas aparte para la persona de referencia y sus antepasados biológicos de la línea directa."
 
-#: resources/views/settings.phtml:474
+#: resources/views/settings.phtml:489
 msgid "Show SOSA numbers"
 msgstr "Mostrar números SOSA"
 
-#: resources/views/settings.phtml:482
+#: resources/views/settings.phtml:497
 msgid "Should Degree labels be shown?"
 msgstr "¿Mostrar etiquetas de grado?"
 
-#: resources/views/settings.phtml:483
+#: resources/views/settings.phtml:498
 msgid "Degree follows the WikiTree definition and counts parent, child, partner, and sibling relationships as one step."
 msgstr "El grado sigue la definición de WikiTree y cuenta cada relación de padre o madre, hijo, pareja y hermano como un paso."
 
-#: resources/views/settings.phtml:486
+#: resources/views/settings.phtml:501
 msgid "Show Degree labels"
 msgstr "Mostrar etiquetas de grado"
 
-#: resources/views/settings.phtml:493
+#: resources/views/settings.phtml:508
 msgid "Show relationship to the proband as mouse-over text?"
 msgstr "¿Mostrar el parentesco con la persona de referencia como texto emergente?"
 
-#: resources/views/settings.phtml:494
+#: resources/views/settings.phtml:509
 msgid "This shows the relationship of a person to the proband when the mouse pointer is over the name."
 msgstr "Muestra el parentesco de una persona con la persona de referencia al pasar el puntero del ratón sobre el nombre."
 
-#: resources/views/settings.phtml:496 src/ExtendedFamilyTabModule.php:976
+#: resources/views/settings.phtml:511 src/ExtendedFamilyTabModule.php:986
 msgid "Vesta relationship names are not available. Mouse-over text for relationships to the proband will not be shown."
 msgstr "Los nombres de parentesco de Vesta no están disponibles. No se mostrará el texto emergente con el parentesco respecto a la persona de referencia."
 
-#: resources/views/settings.phtml:502
+#: resources/views/settings.phtml:517
 msgid "Show relationship"
 msgstr "Mostrar parentesco"
 
-#: resources/views/settings.phtml:510
+#: resources/views/settings.phtml:525
 msgid "Buttons"
 msgstr "Botones"
 
-#: resources/views/settings.phtml:512
+#: resources/views/settings.phtml:527
 msgid "Show options to filter the results?"
 msgstr "¿Mostrar opciones para filtrar los resultados?"
 
-#: resources/views/settings.phtml:513
+#: resources/views/settings.phtml:528
 msgid "This allows a user to filter the members of the extended family by gender and if they are alive or dead."
 msgstr "Permite a los usuarios filtrar los miembros de la familia extendida por sexo y según estén vivos o fallecidos."
 
-#: resources/views/settings.phtml:518
+#: resources/views/settings.phtml:533
 msgid "Show filter options"
 msgstr "Mostrar los filtros"
 
-#: resources/views/settings.phtml:526
+#: resources/views/settings.phtml:541
 msgid "Show a button \"Print/PDF\"?"
 msgstr "¿Mostrar un botón \"Imprimir/PDF\"?"
 
-#: resources/views/settings.phtml:527
+#: resources/views/settings.phtml:542
 msgid "This allows a user to open a print-optimized view and save it as a PDF file from the browser print dialog."
 msgstr "Permite a los usuarios abrir una vista optimizada para imprimir y guardarla como archivo PDF desde el cuadro de diálogo de impresión del navegador."
 
-#: resources/views/settings.phtml:532 resources/views/settings.phtml:551
+#: resources/views/settings.phtml:547 resources/views/settings.phtml:566
 msgid "Show button"
 msgstr "Mostrar botón"
 
-#: resources/views/settings.phtml:540
+#: resources/views/settings.phtml:555
 msgid "Show a button \"Copy to clippings cart\"?"
 msgstr "¿Mostrar un botón \"Copiar al carro de recortes\"?"
 
-#: resources/views/settings.phtml:541
+#: resources/views/settings.phtml:556
 msgid "This allows a user to copy all members of the extended family to the clippings cart."
 msgstr "Permite a los usuarios copiar todos los miembros de la familia extendida al carro de recortes."
 
-#: resources/views/settings.phtml:544 src/ExtendedFamilyTabModule.php:966
+#: resources/views/settings.phtml:559 src/ExtendedFamilyTabModule.php:976
 msgid "The custom module “huhwt-cce” is not available. The button “Copy to clippings cart” will use the internal Extended Family action."
 msgstr "El módulo personalizado “huhwt-cce” no está disponible. El botón “Copiar al carro de recortes” usará la acción interna de Familia extendida."
 
-#: resources/views/settings.phtml:563
+#: resources/views/settings.phtml:578
 msgid "Clippings cart action"
 msgstr "Acción del carro de recortes"
 
-#: resources/views/settings.phtml:566 src/ExtendedFamilyTabModule.php:986
-#: src/ExtendedFamilyTabModule.php:1190
+#: resources/views/settings.phtml:581 src/ExtendedFamilyTabModule.php:996
+#: src/ExtendedFamilyTabModule.php:1223
 msgid "Extended family"
 msgstr "Familia extendida"
 
-#: resources/views/settings.phtml:566
+#: resources/views/settings.phtml:581
 msgid "huhwt-cce (recommended)"
 msgstr "huhwt-cce (recomendado)"
 
-#: resources/views/settings.phtml:574
+#: resources/views/settings.phtml:589
 msgid "When should the extended family tab be loaded?"
 msgstr "¿Cuándo se debe cargar la pestaña de familia extendida?"
 
-#: resources/views/settings.phtml:575
+#: resources/views/settings.phtml:590
 msgid "Choose whether the extended family tab content is calculated immediately while the individual page opens or later by Ajax when the user opens the tab. Loading it immediately can lead to generally longer page load times."
 msgstr "Elige si el contenido de la pestaña de familia extendida se calcula inmediatamente al abrir la página de la persona o más tarde mediante Ajax, cuando el usuario abre la pestaña. Cargarlo inmediatamente puede alargar en general el tiempo de carga de la página."
 
-#: resources/views/settings.phtml:580
+#: resources/views/settings.phtml:595
 msgid "Load later"
 msgstr "Cargar más tarde"
 
@@ -863,69 +887,69 @@ msgstr "padre/madre de"
 msgid "child of"
 msgstr "hijo/a de"
 
-#: src/ExtendedFamilyTabModule.php:645
+#: src/ExtendedFamilyTabModule.php:655
 #: src/Presentation/LineageTablePresenter.php:56
 msgid "Relation"
 msgstr "Parentesco"
 
-#: src/ExtendedFamilyTabModule.php:646
+#: src/ExtendedFamilyTabModule.php:656
 #: src/Presentation/LineageTablePresenter.php:60
 msgid "Total profiles"
 msgstr "Total de perfiles"
 
-#: src/ExtendedFamilyTabModule.php:647
+#: src/ExtendedFamilyTabModule.php:657
 #: src/Presentation/LineageTablePresenter.php:64
 msgid "Living / deceased"
 msgstr "Vivos / fallecidos"
 
-#: src/ExtendedFamilyTabModule.php:648
+#: src/ExtendedFamilyTabModule.php:658
 #: src/Presentation/LineageTablePresenter.php:68
 msgid "Biological"
 msgstr "Biológicos"
 
-#: src/ExtendedFamilyTabModule.php:649
+#: src/ExtendedFamilyTabModule.php:659
 #: src/Presentation/LineageTablePresenter.php:72
 msgid "Earliest / latest birth year"
 msgstr "Año de nacimiento más antiguo / más reciente"
 
-#: src/ExtendedFamilyTabModule.php:650
+#: src/ExtendedFamilyTabModule.php:660
 #: src/Presentation/LineageTablePresenter.php:78
 msgid "Average birth year"
 msgstr "Año medio de nacimiento"
 
-#: src/ExtendedFamilyTabModule.php:651
+#: src/ExtendedFamilyTabModule.php:661
 #: src/Presentation/LineageTablePresenter.php:83
 msgid "Average marriage age"
 msgstr "Edad media al casarse"
 
-#: src/ExtendedFamilyTabModule.php:652
+#: src/ExtendedFamilyTabModule.php:662
 #: src/Presentation/LineageTablePresenter.php:88
 msgid "Generation length"
 msgstr "Intervalo generacional"
 
-#: src/ExtendedFamilyTabModule.php:653
+#: src/ExtendedFamilyTabModule.php:663
 #: src/Presentation/LineageTablePresenter.php:93
 msgid "Average lifespan"
 msgstr "Longevidad media"
 
-#: src/ExtendedFamilyTabModule.php:654
+#: src/ExtendedFamilyTabModule.php:664
 #: src/Presentation/LineageTablePresenter.php:98
 msgid "Average children"
 msgstr "Media de hijos"
 
-#: src/ExtendedFamilyTabModule.php:996
+#: src/ExtendedFamilyTabModule.php:1006
 msgid "A tab showing the extended family of an individual."
 msgstr "Esta pestaña muestra todos los vínculos familiares de una persona."
 
-#: src/ExtendedFamilyTabModule.php:1143 src/ExtendedFamilyTabModule.php:1236
+#: src/ExtendedFamilyTabModule.php:1153 src/ExtendedFamilyTabModule.php:1269
 msgid "The selected individual could not be found."
 msgstr "No se ha encontrado la persona seleccionada."
 
-#: src/ExtendedFamilyTabModule.php:1229
+#: src/ExtendedFamilyTabModule.php:1262
 msgid "The selected tree could not be found."
 msgstr "No se ha encontrado el árbol seleccionado."
 
-#: src/ExtendedFamilyTabModule.php:1263
+#: src/ExtendedFamilyTabModule.php:1296
 #, php-format
 msgid "The extended family has been copied to the clippings cart. New entries: %s"
 msgstr "La familia extendida se ha copiado al carro de recortes. Entradas nuevas: %s"
@@ -1139,11 +1163,6 @@ msgstr "Sobrinos y Sobrinas"
 #: src/Factory/Objects/ExtendedFamilySupport.php:1141
 msgid "Grandnephews and Grandnieces"
 msgstr "Sobrinos nietos y Sobrinas nietas"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1142
-#: src/Presentation/SummaryValueFormatter.php:44
-msgid "Children"
-msgstr "Hijos e Hijas"
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1143
 msgid "Children-in-law"
@@ -1882,6 +1901,10 @@ msgstr "Sr."
 #: src/Factory/Objects/ProbandName.php:204
 msgid "Mrs."
 msgstr "Sra."
+
+#: src/Presentation/FamilyHeadingLink.php:34
+msgid "Show family details"
+msgstr ""
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:37
 #, php-format

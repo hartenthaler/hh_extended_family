@@ -95,6 +95,8 @@ The generation and relationship-coefficient badges are not shown for this family
 
 Family headings describe the documented relationship status, its course, and visible shared-child assignments for each family connection. Missing marriage or child records do not imply an unmarried or childless couple. The agreed rules, case matrix, and privacy requirements are documented in [Relationship status](docs/relationship-status.md) (German).
 
+An information icon beside a family reference opens its visible events and children in a dialog, including event dates and places and children's birth dates. The existing baptism fallback setting also applies to the children's dates. See [Family details](docs/family-details.md).
+
 The module supports
 
 * configurable family parts and display order
@@ -120,7 +122,7 @@ The module supports
 * configurable handling of empty family parts
 * full or shortened display name of the proband
 * configurable place-name format in event boxes, including full place names, city-only display, and city plus ISO country code
-* optional display of the latest occupation and residence for each person, and marriage date/place for partners
+* optional display of the latest occupation and residence for each person
 * configurable event-place sources: GEDCOM `PLAC`, the shared-place hierarchy at the event date, and the current shared-place hierarchy
 
 Special labels are derived from GEDCOM patterns such as
@@ -155,7 +157,8 @@ Administrators define the available features and default presentation. The most 
 * whether relationship-path mouseover information is available for shown people
 * whether a dated CHR/BAPM event is used as a colored fallback when a birth date is missing, and which event has priority
 * how place names are displayed in event boxes
-* whether latest occupation, latest residence, and marriage date/place are displayed
+* whether latest occupation and latest residence are displayed
+* whether family headings offer a dialog with family events and children (enabled by default)
 * which `PLAC`/`_LOC` place sources and hierarchy format are used in event boxes
 * whether the Print/PDF button is available
 * whether the Extended family tab is loaded immediately with the individual page or later when it is opened

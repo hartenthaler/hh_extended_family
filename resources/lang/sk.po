@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-04 16:04+0100\n"
+"POT-Creation-Date: 2026-12-05 13:53+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Ladislav Rosival <lacoros@gmail.com>\n"
 "Language-Team: \n"
@@ -12,6 +12,31 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n>=2 && n<=4 ? 1 : 2);\n"
 "X-Generator: Poedit 3.9\n"
+
+#: resources/views/modals/family-events.phtml:18
+msgid "Family details"
+msgstr ""
+
+#: resources/views/modals/family-events.phtml:21
+msgid "Family events"
+msgstr ""
+
+#: resources/views/modals/family-events.phtml:28
+#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:37
+msgid "Event"
+msgstr "Udalosť"
+
+# Migrated from ExtendedFamilyTranslations.php.old
+#: resources/views/modals/family-events.phtml:42
+#: src/Factory/Objects/ExtendedFamilySupport.php:1142
+#: src/Presentation/SummaryValueFormatter.php:44
+msgid "Children"
+msgstr "Deti"
+
+#: resources/views/modals/family-events.phtml:49
+#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:35
+msgid "Person or name"
+msgstr "Osoba alebo meno"
 
 #: resources/views/partials/clippings-cart-button.phtml:61
 msgid "copy all members of the extended family to the clippings cart"
@@ -80,192 +105,184 @@ msgstr "koeficient príbuznosti: %.1f"
 msgid "no blood relationship"
 msgstr "žiadna pokrvná príbuznosť"
 
-#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:35
-msgid "Person or name"
-msgstr "Osoba alebo meno"
-
 #: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:36
 msgid "Role"
 msgstr "Postavenie"
-
-#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:37
-msgid "Event"
-msgstr "Udalosť"
 
 #: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:38
 msgid "Linked with"
 msgstr "Spojený/á s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/child-family.phtml:30
-#: resources/views/partials/family-part-renderers/grouped-headings/child-family.phtml:36
+#: resources/views/partials/family-part-renderers/grouped-headings/child-family.phtml:31
+#: resources/views/partials/family-part-renderers/grouped-headings/child-family.phtml:37
 #, php-format
 msgid "connected with %s"
 msgstr "prepojený s %s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:37
+#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:38
 msgid "Social child"
 msgstr "Sociálne dieťa"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:39
+#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:40
 msgid "Stepson"
 msgstr "Nevlastný syn"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:40
+#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:41
 msgid "Stepdaughter"
 msgstr "Nevlastná dcéra"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:41
+#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:42
 msgid "Stepchild"
 msgstr "Nevlastné dieťa"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:29
-#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:36
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:31
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:44
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:92
+#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:30
+#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:37
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:32
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:45
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:93
 #, php-format
 msgid "%1$s %2$s connected with %3$s"
 msgstr "%1$s %2$s prepojený s %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:31
-#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:38
+#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:32
+#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:39
 #, php-format
 msgid "Partners of %s"
 msgstr "Partneri osoby %s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:35
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:36
 #, php-format
 msgid "%1$s %2$s connected with %3$s as social parents"
 msgstr "%1$s %2$s prepojený s %3$s ako sociálni rodičia"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:39
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:40
 #, php-format
 msgid "%1$s %2$s connected with %3$s as stepparents"
 msgstr "%1$s %2$s prepojený s %3$s ako nevlastní rodičia"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:46
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:47
 #, php-format
 msgid "%1$s %2$s, parents of stepfather %3$s"
 msgstr "%1$s %2$s, rodičia nevlastného otca %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:48
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:49
 #, php-format
 msgid "%1$s %2$s, parents of stepmother %3$s"
 msgstr "%1$s %2$s, rodičia nevlastnej matky %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:50
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:51
 #, php-format
 msgid "%1$s %2$s, parents of stepparent %3$s"
 msgstr "%1$s %2$s, rodičia nevlastných rodičov %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:56
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:57
 #, php-format
 msgid "%1$s %2$s connected with %3$s as grandparents"
 msgstr "%1$s %2$s prepojený s %3$s ako starí rodičia"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:58
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:59
 #, php-format
 msgid "%1$s %2$s, grandparents of stepfather %3$s"
 msgstr "%1$s %2$s, starí rodičia nevlastného otca %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:60
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:61
 #, php-format
 msgid "%1$s %2$s, grandparents of stepmother %3$s"
 msgstr "%1$s %2$s, starí rodičia nevlastnej matky %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:62
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:63
 #, php-format
 msgid "%1$s %2$s, grandparents of stepparent %3$s"
 msgstr "%1$s %2$s, starí rodičia nevlastného rodiča %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:66
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:90
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:67
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:91
 #, php-format
 msgid "Ex-partner of %s"
 msgstr ""
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:69
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:95
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:70
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:96
 #: src/Factory/Objects/ExtendedFamilySupport.php:1291
 msgid "Full siblings"
 msgstr "Súrodenci"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:69
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:95
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:70
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:96
 #: src/Factory/Objects/ExtendedFamilySupport.php:1292
 msgid "Half siblings"
 msgstr "Poloviční súrodenci"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:72
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:98
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:73
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:99
 msgid "Grandfather"
 msgstr "Starý otec"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:73
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:99
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:74
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:100
 msgid "Grandmother"
 msgstr "Stará matka"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:74
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:81
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:100
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:107
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:75
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:82
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:101
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:108
 msgid "Grandparent"
 msgstr "Starý rodič"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:79
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:81
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:89
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:105
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:107
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:80
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:82
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:90
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:106
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:108
 msgid "Parent"
 msgstr "Rodič"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:83
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:108
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:84
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:109
 #, php-format
 msgid "%1$s of %2$s %3$s, %4$s %5$s"
 msgstr "%1$s osoby %2$s %3$s, %4$s %5$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/nephews-and-nieces.phtml:32
+#: resources/views/partials/family-part-renderers/grouped-headings/nephews-and-nieces.phtml:33
 #, php-format
 msgid "%1$s %2$s, %3$s with %4$s"
 msgstr "%1$s %2$s, %3$s s osobou %4$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/nephews-and-nieces.phtml:40
+#: resources/views/partials/family-part-renderers/grouped-headings/nephews-and-nieces.phtml:41
 #, php-format
 msgid "%1$s %2$s of partner %3$s, %4$s with %5$s"
 msgstr "%1$s %2$s partnera %3$s, %4$s s osobou %5$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/partners.phtml:20
+#: resources/views/partials/family-part-renderers/grouped-headings/partners.phtml:21
 #, php-format
 msgid "%1$s of %2$s"
 msgstr "%1$s osoby %2$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:45
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:46
 #, php-format
 msgid "Brother %1$s of partner %2$s"
 msgstr "Brat %1$s partnera %2$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:47
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:48
 #, php-format
 msgid "Sister %1$s of partner %2$s"
 msgstr "Sestra %1$s partnera %2$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:49
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:50
 #, php-format
 msgid "Sibling %1$s of partner %2$s"
 msgstr "Súrodenec %1$s partnera %2$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:54
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:67
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:55
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:68
 #, php-format
 msgid "Sibling of partner %s"
 msgstr ""
 
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:58
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:70
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:59
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:71
 #, php-format
 msgid "Partner of sibling-in-law %s"
 msgstr ""
@@ -389,15 +406,15 @@ msgstr "Tlač/PDF"
 msgid "No family available"
 msgstr "Nenašla sa žiadna rodina"
 
-#: resources/views/settings.phtml:59 src/ExtendedFamilyTabModule.php:276
+#: resources/views/settings.phtml:59 src/ExtendedFamilyTabModule.php:278
 msgid "small"
 msgstr "malý"
 
-#: resources/views/settings.phtml:60 src/ExtendedFamilyTabModule.php:277
+#: resources/views/settings.phtml:60 src/ExtendedFamilyTabModule.php:279
 msgid "medium"
 msgstr "stredný"
 
-#: resources/views/settings.phtml:61 src/ExtendedFamilyTabModule.php:278
+#: resources/views/settings.phtml:61 src/ExtendedFamilyTabModule.php:280
 msgid "large"
 msgstr "veľký"
 
@@ -469,7 +486,7 @@ msgstr "Má sa zobraziť súhrnná štatistika?"
 msgid "The summary statistics contain additional information about living and deceased members, gender distribution, and the known date range."
 msgstr "Štatistický súhrn obsahuje dodatočné informácie o žijúcich a zosnulých členoch, rozdelení podľa pohlavia a rozsah známeho časového obdobia."
 
-#: resources/views/settings.phtml:213 resources/views/settings.phtml:276
+#: resources/views/settings.phtml:213 resources/views/settings.phtml:291
 msgid "This option only has an effect if the summary block is shown."
 msgstr "Táto voľba má vplyv len keď je zobrazený súhrnný blok."
 
@@ -489,341 +506,349 @@ msgstr ""
 msgid "The generation timeline is shown with the summary statistics. Enabled by default."
 msgstr ""
 
-#: resources/views/settings.phtml:242
+#: resources/views/settings.phtml:245
+msgid "Show family details in family headings"
+msgstr ""
+
+#: resources/views/settings.phtml:251
+msgid "Click the information icon next to a family to view its events and children."
+msgstr ""
+
+#: resources/views/settings.phtml:257
 msgid "Which columns should be shown in the direct-line summary table?"
 msgstr "Ktoré stĺpce sa majú zobrazi v sumárnej tabuľke priamej línie?"
 
-#: resources/views/settings.phtml:244
+#: resources/views/settings.phtml:259
 msgid "The generation column is always shown. All other columns can be selected by the administrator."
 msgstr "Stĺpec generácia sa zobrazí vždy. Administrátor môže rozhodnúť o zobrazení všetkých ostatných stĺpcov."
 
-#: resources/views/settings.phtml:247
+#: resources/views/settings.phtml:262
 msgid "The direct-line summary table cannot be shown while the summary block or the summary statistics are disabled."
 msgstr "Sumárna tabuľka priamej línie sa nemôže zobraziť, pokiaľ je zakázané zobrazenie sumárneho blok alebo súhrnnej štatistiky."
 
-#: resources/views/settings.phtml:252
+#: resources/views/settings.phtml:267
 msgid "Summary table columns"
 msgstr "Stĺpce sumárnej tabuľky"
 
-#: resources/views/settings.phtml:274
+#: resources/views/settings.phtml:289
 msgid "Should a Degree table be shown?"
 msgstr "Má sa ukázať tabuľka stupňov príbuzenstva?"
 
-#: resources/views/settings.phtml:275
+#: resources/views/settings.phtml:290
 msgid "The Degree table lists the number of persons at each distance and provides a list of linked persons."
 msgstr "Tabuľka stupňov príbuzenstva zobrazuje počet osôb v každej vzdialenosti a poskytuje zoznam prepojených osôb."
 
-#: resources/views/settings.phtml:278
+#: resources/views/settings.phtml:293
 msgid "The Degree table cannot be shown while the summary block is disabled."
 msgstr ""
 
-#: resources/views/settings.phtml:282
+#: resources/views/settings.phtml:297
 msgid "Show Degree table"
 msgstr "Ukázať tabuľku stupňov príbuzenstva"
 
-#: resources/views/settings.phtml:289
+#: resources/views/settings.phtml:304
 msgid "How should empty parts of extended family be presented?"
 msgstr "Ako zobraziť prázdne bloky?"
 
-#: resources/views/settings.phtml:291
+#: resources/views/settings.phtml:306
 msgid "The option to collect messages about empty family parts at the summary block only has an effect if the summary block is shown."
 msgstr "Voľba zobrazenia prázdnych blokov v sumárnom bloku je možná, len pokiaľ je zvolené zobrazenie sumárneho bloku."
 
-#: resources/views/settings.phtml:294
+#: resources/views/settings.phtml:309
 msgid "Empty family parts cannot be collected at the summary block while the summary block is disabled."
 msgstr "Prázdne bloky sa môžu zbierať do súhrnu len pokiaľ je zvolené zobrazenie sumárneho bloku."
 
-#: resources/views/settings.phtml:300
+#: resources/views/settings.phtml:315
 msgid "Show empty block"
 msgstr "Zobraziť prázdne bloky"
 
-#: resources/views/settings.phtml:303
+#: resources/views/settings.phtml:318
 msgid "never"
 msgstr "nikdy"
 
-#: resources/views/settings.phtml:303
+#: resources/views/settings.phtml:318
 msgid "no, but collect messages about empty blocks at the summary block"
 msgstr "nie, ale zobraz správy o prázdnych blokoch v sumárnom bloku"
 
-#: resources/views/settings.phtml:303
+#: resources/views/settings.phtml:318
 msgid "yes, always at standard location"
 msgstr "áno, vždy na bežnom mieste"
 
-#: resources/views/settings.phtml:308
+#: resources/views/settings.phtml:323
 msgid "Count the members of the partner network as members of the extended family?"
 msgstr "Započítať členov siete partnerských vzťahov medzi členov širšej rodiny?"
 
-#: resources/views/settings.phtml:310
+#: resources/views/settings.phtml:325
 msgid "If you select \"no\", then the additional members in the partner network will not be counted to the total number of individuals in the extended family."
 msgstr "Ak zvolíte \"nie\", tak dodatoční členovia v sieti partnerských vzťahov nebudú započítaní do celkového počtu členov širšej rodiny."
 
-#: resources/views/settings.phtml:311
+#: resources/views/settings.phtml:326
 msgid "And these persons and families will be not selected when a user decides to copy the extended family to the clippings cart."
 msgstr "Tieto osoby nebudú vybrané, keď sa užívateľ rozhodne kopírovať širšiu rodinu do schránky výstrižkov."
 
-#: resources/views/settings.phtml:312
+#: resources/views/settings.phtml:327
 msgid "But even in this case, you can copy these persons and families to the clippings cart by using a special menu topic of the custom module \"enhanced clippings cart\": \"add partner chains for an individual\"."
 msgstr "Aj v takomto prípade môžete kopírovať tieto osoby a rodiny do schránky výstrižkov použitím špeciálneho bodu menu v užívateľskom module \"enhanced clippings cart\": \"add partner chains for an individual\"."
 
-#: resources/views/settings.phtml:313
+#: resources/views/settings.phtml:328
 msgid "This is only relevant if you have chosen in the above table, that the partner network should be shown as a part of the extended family."
 msgstr "Toto je relevantné len v prípade, ak ste vyššie zvolili možnosť, že sieť partnerských vzťahov má byť zobrazená ako časť širšej rodiny."
 
-#: resources/views/settings.phtml:319
+#: resources/views/settings.phtml:334
 msgid "Include them"
 msgstr "Zahrnúť ich"
 
-#: resources/views/settings.phtml:327
+#: resources/views/settings.phtml:342
 msgid "Which additional information should be shown?"
 msgstr ""
 
-#: resources/views/settings.phtml:328
+#: resources/views/settings.phtml:343
 msgid "Birth and death are always shown. The options below control additional information."
 msgstr ""
 
-#: resources/views/settings.phtml:330
+#: resources/views/settings.phtml:345
 msgid "Show last occupation"
 msgstr ""
 
-#: resources/views/settings.phtml:331
+#: resources/views/settings.phtml:346
 msgid "Show last residence"
 msgstr ""
 
-#: resources/views/settings.phtml:332
+#: resources/views/settings.phtml:347
 msgid "Use a baptismal date as a fallback for a missing birth date"
 msgstr ""
 
-#: resources/views/settings.phtml:345
+#: resources/views/settings.phtml:360
 msgid "Preferred baptismal event"
 msgstr ""
 
-#: resources/views/settings.phtml:348
+#: resources/views/settings.phtml:363
 msgid "Christening (CHR)"
 msgstr ""
 
-#: resources/views/settings.phtml:349
+#: resources/views/settings.phtml:364
 msgid "Baptism (BAPM)"
 msgstr ""
 
-#: resources/views/settings.phtml:351
+#: resources/views/settings.phtml:366
 msgid "If both events are available, this event is used first as the birth-date fallback."
 msgstr ""
 
-#: resources/views/settings.phtml:356
+#: resources/views/settings.phtml:371
 msgid "Which place information should be shown in event boxes?"
 msgstr ""
 
-#: resources/views/settings.phtml:357
+#: resources/views/settings.phtml:372
 msgid "You can show the place from the GEDCOM PLAC tag, the shared-place (_LOC) hierarchy at the event date, the current shared-place hierarchy, or any combination of these sources. PLAC place names can be shown in full or abbreviated form."
 msgstr ""
 
-#: resources/views/settings.phtml:362
+#: resources/views/settings.phtml:377
 msgid "PLAC place format"
 msgstr ""
 
-#: resources/views/settings.phtml:370
+#: resources/views/settings.phtml:385
 msgid "Place information sources"
 msgstr ""
 
-#: resources/views/settings.phtml:372
+#: resources/views/settings.phtml:387
 msgid "PLAC information"
 msgstr ""
 
-#: resources/views/settings.phtml:373
+#: resources/views/settings.phtml:388
 msgid "_LOC hierarchy at the event date"
 msgstr ""
 
-#: resources/views/settings.phtml:374
+#: resources/views/settings.phtml:389
 msgid "Current _LOC hierarchy"
 msgstr ""
 
-#: resources/views/settings.phtml:383
+#: resources/views/settings.phtml:398
 msgid "Show name of proband as short name or as full name?"
 msgstr "Zobraziť skrátené alebo plné meno probanda?"
 
-#: resources/views/settings.phtml:384
+#: resources/views/settings.phtml:399
 msgid "The short name is based on the probands Rufname or nickname. If these are not available, the first of the given names is used, if one is given. Otherwise the last name is used."
 msgstr "Skrátené meno je buď tzv. Rufname alebo prezývka. Ak tieto neexistujú, tak sa použije prvé krstné meno. Ak ani toto neexistuje, tak sa použije priezvisko."
 
-#: resources/views/settings.phtml:389
+#: resources/views/settings.phtml:404
 msgid "Show short name"
 msgstr "Zobraziť skrátené meno"
 
-#: resources/views/settings.phtml:397
+#: resources/views/settings.phtml:412
 msgid "Show parameters of extended family part?"
 msgstr "Zobraziť parametre pre časti širšej rodiny?"
 
-#: resources/views/settings.phtml:398
+#: resources/views/settings.phtml:413
 msgid "Display of additional information for each part of the extended family, such as the generation shift and the coefficient of relationship, which is a measure of the degree of consanguinity."
 msgstr "Zobraziť dodatočné informácie pre každú časť širšej rodiny, napr. posun generácie a koeficient vzťahu, ktorý je meradlom stupňa pokrvnej príbuznosti."
 
-#: resources/views/settings.phtml:403
+#: resources/views/settings.phtml:418
 msgid "Show parameters"
 msgstr "Zobraziť parametre"
 
-#: resources/views/settings.phtml:411
+#: resources/views/settings.phtml:426
 msgid "Use the compact design?"
 msgstr "Použiť kompaktný dizajn?"
 
-#: resources/views/settings.phtml:412
+#: resources/views/settings.phtml:427
 msgid "The compact design only shows the name and life span for each person. The enriched design also shows a photo (if this is activated for this tree) as well as birth and death information and optional additional information."
 msgstr ""
 
-#: resources/views/settings.phtml:417
+#: resources/views/settings.phtml:432
 msgid "Use the compact design"
 msgstr "Použiť kompaktný dizajn"
 
-#: resources/views/settings.phtml:425
+#: resources/views/settings.phtml:440
 msgid "Which thumbnail size should be used in the enriched design?"
 msgstr "Aká veľkosť náhľadu obrázku sa má použiť v rozšírenom dizajne?"
 
-#: resources/views/settings.phtml:426
+#: resources/views/settings.phtml:441
 msgid "This setting affects the photo or silhouette size in the enriched design. The compact design does not show thumbnails."
 msgstr "Toto nastavenie má vplyv na veľkosť fotky, alebo siluety v rozšírenom dizajne. Kompaktný dizajn nezobrazuje obrázky."
 
-#: resources/views/settings.phtml:431
+#: resources/views/settings.phtml:446
 msgid "Thumbnail size"
 msgstr "Veľkosť náhľadu obrázku"
 
-#: resources/views/settings.phtml:439
+#: resources/views/settings.phtml:454
 msgid "How should step-parent relationships be interpreted?"
 msgstr "Ako sa má interpretovať vzťah k nevlastným rodičom?"
 
-#: resources/views/settings.phtml:440
+#: resources/views/settings.phtml:455
 msgid "The strict concept treats a parent's earlier partner as no step-parent of children from a later partnership. The relaxed concept keeps the previous symmetrical patchwork interpretation."
 msgstr "Striktný koncept nepovažuje predchádzajúcich partnerov rodiča za nevlastného rodiča pre deti z neskoršieho zväzku. Voľnejší koncept zachováva predošlú symetrickú patchworkvú interpretáciu."
 
-#: resources/views/settings.phtml:445
+#: resources/views/settings.phtml:460
 msgid "Step-parent concept"
 msgstr "Koncept nevlastného rodiča"
 
-#: resources/views/settings.phtml:448
+#: resources/views/settings.phtml:463
 msgid "relaxed / symmetrical"
 msgstr "voľnejší / symetrický"
 
-#: resources/views/settings.phtml:448
+#: resources/views/settings.phtml:463
 msgid "strict / sequential"
 msgstr "striktný / sekvenčný"
 
-#: resources/views/settings.phtml:453
+#: resources/views/settings.phtml:468
 msgid "Labels"
 msgstr ""
 
-#: resources/views/settings.phtml:454
+#: resources/views/settings.phtml:469
 msgid "Labels (or stickers) are used for example for adopted persons or foster children."
 msgstr "Štítky sa použijú napr. pre adoptívne deti alebo deti zverené do opatery."
 
-#: resources/views/settings.phtml:455
+#: resources/views/settings.phtml:470
 msgid "Show labels in special situations?"
 msgstr "Zobraziť štítky pri špecifických situáciách?"
 
-#: resources/views/settings.phtml:460
+#: resources/views/settings.phtml:475
 msgid "Show labels"
 msgstr "Zobraziť štítky"
 
-#: resources/views/settings.phtml:468
+#: resources/views/settings.phtml:483
 msgid "Show SOSA numbers for the proband and biological ancestors?"
 msgstr "Zobraziť SOSA čísla pre probanda a jeho biologických predkov?"
 
-#: resources/views/settings.phtml:469
+#: resources/views/settings.phtml:484
 msgid "SOSA numbers are shown as separate labels for the proband and biological ancestors in the direct line."
 msgstr "SOSA čísla sa zobrazia ako samostatné štítky pre probanda a jeho biologických predkov v priamej línii."
 
-#: resources/views/settings.phtml:474
+#: resources/views/settings.phtml:489
 msgid "Show SOSA numbers"
 msgstr "Zobraziť SOSA čísla"
 
-#: resources/views/settings.phtml:482
+#: resources/views/settings.phtml:497
 msgid "Should Degree labels be shown?"
 msgstr "Majú sa zobrazovať štítky stupňov príbuzenstva?"
 
-#: resources/views/settings.phtml:483
+#: resources/views/settings.phtml:498
 msgid "Degree follows the WikiTree definition and counts parent, child, partner, and sibling relationships as one step."
 msgstr "Stupne príbuzenstva sa počítajú podľa definície WikiTree. Vzťahy rodiča, dieťaťa, partnera a súrodenca sa počítajú ako jeden krok."
 
-#: resources/views/settings.phtml:486
+#: resources/views/settings.phtml:501
 msgid "Show Degree labels"
 msgstr "Zobraziť štítky stupňov príbuzenstva"
 
-#: resources/views/settings.phtml:493
+#: resources/views/settings.phtml:508
 msgid "Show relationship to the proband as mouse-over text?"
 msgstr "Zobraziť vzťah k probandovi ako text po nastavení myši?"
 
-#: resources/views/settings.phtml:494
+#: resources/views/settings.phtml:509
 msgid "This shows the relationship of a person to the proband when the mouse pointer is over the name."
 msgstr "Táto voľba zobrazí vzťah k pobandovi keď sa presunie myš nad meno."
 
-#: resources/views/settings.phtml:496 src/ExtendedFamilyTabModule.php:976
+#: resources/views/settings.phtml:511 src/ExtendedFamilyTabModule.php:986
 msgid "Vesta relationship names are not available. Mouse-over text for relationships to the proband will not be shown."
 msgstr "Názvy vzťahov z modulov Vesty nie sú k dispozícii. Po nastavení myši na osobu sa nezobrazí text so vzťahom k probandovi."
 
-#: resources/views/settings.phtml:502
+#: resources/views/settings.phtml:517
 msgid "Show relationship"
 msgstr "Zobraziť vzťah"
 
-#: resources/views/settings.phtml:510
+#: resources/views/settings.phtml:525
 msgid "Buttons"
 msgstr ""
 
-#: resources/views/settings.phtml:512
+#: resources/views/settings.phtml:527
 msgid "Show options to filter the results?"
 msgstr "Zobraziť možnosti na filtrovanie výsledkov?"
 
-#: resources/views/settings.phtml:513
+#: resources/views/settings.phtml:528
 msgid "This allows a user to filter the members of the extended family by gender and if they are alive or dead."
 msgstr "Toto umožňuje filtrovať členov širšej rodiny podľa pohlavia a podľa toho či sú nažive alebo mŕtvi."
 
-#: resources/views/settings.phtml:518
+#: resources/views/settings.phtml:533
 msgid "Show filter options"
 msgstr "Zobraziť voľby filtra"
 
-#: resources/views/settings.phtml:526
+#: resources/views/settings.phtml:541
 msgid "Show a button \"Print/PDF\"?"
 msgstr "Zobraziť tlačidlo \"Tlač/PDF\"?"
 
-#: resources/views/settings.phtml:527
+#: resources/views/settings.phtml:542
 msgid "This allows a user to open a print-optimized view and save it as a PDF file from the browser print dialog."
 msgstr "Táto voľba umožní užívateľovi otvoriť stránku optimalizovanú na tlač a uložiť ako pdf súbor z tlačového dialógu prehliadača."
 
-#: resources/views/settings.phtml:532 resources/views/settings.phtml:551
+#: resources/views/settings.phtml:547 resources/views/settings.phtml:566
 msgid "Show button"
 msgstr "Zobraziť tlačidlo"
 
-#: resources/views/settings.phtml:540
+#: resources/views/settings.phtml:555
 msgid "Show a button \"Copy to clippings cart\"?"
 msgstr "Zobraziť tlačidlo \"Kopírovať do schránky výstrižkov\"?"
 
-#: resources/views/settings.phtml:541
+#: resources/views/settings.phtml:556
 msgid "This allows a user to copy all members of the extended family to the clippings cart."
 msgstr "Týmto sa umožňuje užívateľovi skopírovať všetkých členov širšej rodiny do schránky výstrižkov."
 
-#: resources/views/settings.phtml:544 src/ExtendedFamilyTabModule.php:966
+#: resources/views/settings.phtml:559 src/ExtendedFamilyTabModule.php:976
 msgid "The custom module “huhwt-cce” is not available. The button “Copy to clippings cart” will use the internal Extended Family action."
 msgstr "Užívateľský modul “huhwt-cce” nie je prístupný. Tlačidlo \"kopírovať do schránky výstrižkov\" použije internú akciu modulu širšia rodina."
 
-#: resources/views/settings.phtml:563
+#: resources/views/settings.phtml:578
 msgid "Clippings cart action"
 msgstr "Akcia schránky výstrižkov"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: resources/views/settings.phtml:566 src/ExtendedFamilyTabModule.php:986
-#: src/ExtendedFamilyTabModule.php:1190
+#: resources/views/settings.phtml:581 src/ExtendedFamilyTabModule.php:996
+#: src/ExtendedFamilyTabModule.php:1223
 msgid "Extended family"
 msgstr "Širšia rodina"
 
-#: resources/views/settings.phtml:566
+#: resources/views/settings.phtml:581
 msgid "huhwt-cce (recommended)"
 msgstr "huhwt-cce (doporučené)"
 
-#: resources/views/settings.phtml:574
+#: resources/views/settings.phtml:589
 msgid "When should the extended family tab be loaded?"
 msgstr "Kedy sa má načítať záložka Širšia rodina?"
 
-#: resources/views/settings.phtml:575
+#: resources/views/settings.phtml:590
 msgid "Choose whether the extended family tab content is calculated immediately while the individual page opens or later by Ajax when the user opens the tab. Loading it immediately can lead to generally longer page load times."
 msgstr ""
 
-#: resources/views/settings.phtml:580
+#: resources/views/settings.phtml:595
 msgid "Load later"
 msgstr "Načítať neskôr"
 
@@ -862,70 +887,70 @@ msgstr "rodič osoby"
 msgid "child of"
 msgstr "dieťa osoby"
 
-#: src/ExtendedFamilyTabModule.php:645
+#: src/ExtendedFamilyTabModule.php:655
 #: src/Presentation/LineageTablePresenter.php:56
 msgid "Relation"
 msgstr "Vzťah"
 
-#: src/ExtendedFamilyTabModule.php:646
+#: src/ExtendedFamilyTabModule.php:656
 #: src/Presentation/LineageTablePresenter.php:60
 msgid "Total profiles"
 msgstr "Spolu profilov"
 
-#: src/ExtendedFamilyTabModule.php:647
+#: src/ExtendedFamilyTabModule.php:657
 #: src/Presentation/LineageTablePresenter.php:64
 msgid "Living / deceased"
 msgstr "Žijúci / zosnulí"
 
-#: src/ExtendedFamilyTabModule.php:648
+#: src/ExtendedFamilyTabModule.php:658
 #: src/Presentation/LineageTablePresenter.php:68
 msgid "Biological"
 msgstr "Biologickí"
 
-#: src/ExtendedFamilyTabModule.php:649
+#: src/ExtendedFamilyTabModule.php:659
 #: src/Presentation/LineageTablePresenter.php:72
 msgid "Earliest / latest birth year"
 msgstr "Najskorší / najneskorší rok narodenia"
 
-#: src/ExtendedFamilyTabModule.php:650
+#: src/ExtendedFamilyTabModule.php:660
 #: src/Presentation/LineageTablePresenter.php:78
 msgid "Average birth year"
 msgstr "Priemerný rok narodenia"
 
-#: src/ExtendedFamilyTabModule.php:651
+#: src/ExtendedFamilyTabModule.php:661
 #: src/Presentation/LineageTablePresenter.php:83
 msgid "Average marriage age"
 msgstr "Priemerný vek pri sobáši"
 
-#: src/ExtendedFamilyTabModule.php:652
+#: src/ExtendedFamilyTabModule.php:662
 #: src/Presentation/LineageTablePresenter.php:88
 msgid "Generation length"
 msgstr "Dĺžka generácie"
 
-#: src/ExtendedFamilyTabModule.php:653
+#: src/ExtendedFamilyTabModule.php:663
 #: src/Presentation/LineageTablePresenter.php:93
 msgid "Average lifespan"
 msgstr "Priemerný vek"
 
-#: src/ExtendedFamilyTabModule.php:654
+#: src/ExtendedFamilyTabModule.php:664
 #: src/Presentation/LineageTablePresenter.php:98
 msgid "Average children"
 msgstr "Priemerný počet detí"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/ExtendedFamilyTabModule.php:996
+#: src/ExtendedFamilyTabModule.php:1006
 msgid "A tab showing the extended family of an individual."
 msgstr "Záložka širšej rodiny danej osoby."
 
-#: src/ExtendedFamilyTabModule.php:1143 src/ExtendedFamilyTabModule.php:1236
+#: src/ExtendedFamilyTabModule.php:1153 src/ExtendedFamilyTabModule.php:1269
 msgid "The selected individual could not be found."
 msgstr "Zvolená osoba sa nenašla."
 
-#: src/ExtendedFamilyTabModule.php:1229
+#: src/ExtendedFamilyTabModule.php:1262
 msgid "The selected tree could not be found."
 msgstr "Zvolený rodokmeň sa nenašiel."
 
-#: src/ExtendedFamilyTabModule.php:1263
+#: src/ExtendedFamilyTabModule.php:1296
 #, php-format
 msgid "The extended family has been copied to the clippings cart. New entries: %s"
 msgstr "Širšia rodina sa skopírovala do schránky výstrižkov. Nové záznamy: %s"
@@ -1148,12 +1173,6 @@ msgstr "Synovci a netere"
 #: src/Factory/Objects/ExtendedFamilySupport.php:1141
 msgid "Grandnephews and Grandnieces"
 msgstr "Prasynovci a pranetere"
-
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1142
-#: src/Presentation/SummaryValueFormatter.php:44
-msgid "Children"
-msgstr "Deti"
 
 # Migrated from ExtendedFamilyTranslations.php.old
 #: src/Factory/Objects/ExtendedFamilySupport.php:1143
@@ -1944,6 +1963,10 @@ msgstr "Pán"
 #: src/Factory/Objects/ProbandName.php:204
 msgid "Mrs."
 msgstr "Pani"
+
+#: src/Presentation/FamilyHeadingLink.php:34
+msgid "Show family details"
+msgstr ""
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:37
 #, php-format

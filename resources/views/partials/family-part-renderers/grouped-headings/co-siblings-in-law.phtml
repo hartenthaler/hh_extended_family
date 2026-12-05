@@ -4,6 +4,7 @@ use Fisharebest\Webtrees\Family;
 use Fisharebest\Webtrees\I18N;
 use Fisharebest\Webtrees\Individual;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\FamilyHeadingLink;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Grandchildren;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Nephews_and_nieces;
 
@@ -24,18 +25,18 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Nephews_and_nieces;
                             <?php if ($referencePerson->canShow()): ?>
                                 <?php $linkReferencePerson = (ExtendedFamilySupport::recordLink($referencePerson)) ?>
                                 <?php if ($group->groupName == 'Siblings of siblings-in-law'): ?>
-                                    <?php $linkFamily = ExtendedFamilySupport::recordLink($family) ?>
+                                    <?php $linkFamily = FamilyHeadingLink::render($family, $extfam_obj ?? null, $module ?? '') ?>
                                     <?php $familyStatus = ExtendedFamilySupport::translateFamilyStatus($entry->familyStatus) ?>
                                     <h5><?= I18N::translate('%1$s %2$s connected with %3$s', $familyStatus . ':', $linkFamily, $linkReferencePerson) ?></h5>
                                 <?php else: ?>
-                                    <h5><?= I18N::translate('Partners of %s', $linkReferencePerson) ?> — <?= ExtendedFamilySupport::translateFamilyStatus($entry->familyStatus) ?><?php if ($family instanceof Family): ?>:&nbsp;<?= ExtendedFamilySupport::recordLink($family) ?><?php endif ?></h5>
+                                    <h5><?= I18N::translate('Partners of %s', $linkReferencePerson) ?> — <?= ExtendedFamilySupport::translateFamilyStatus($entry->familyStatus) ?><?php if ($family instanceof Family): ?>:&nbsp;<?= FamilyHeadingLink::render($family, $extfam_obj ?? null, $module ?? '') ?><?php endif ?></h5>
                                 <?php endif ?>
                             <?php else: ?>
                                 <?php if ($group->groupName == 'Siblings of siblings-in-law'): ?>
                                     <?php $familyStatus = ExtendedFamilySupport::translateFamilyStatus($entry->familyStatus) ?>
-                                    <h5><?= I18N::translate('%1$s %2$s connected with %3$s', $familyStatus . ':', ExtendedFamilySupport::recordLink($family), ExtendedFamilySupport::recordName($referencePerson)) ?></h5>
+                                    <h5><?= I18N::translate('%1$s %2$s connected with %3$s', $familyStatus . ':', FamilyHeadingLink::render($family, $extfam_obj ?? null, $module ?? ''), ExtendedFamilySupport::recordName($referencePerson)) ?></h5>
                                 <?php else: ?>
-                                    <h5><?= I18N::translate('Partners of %s', ExtendedFamilySupport::recordName($referencePerson)) ?> — <?= ExtendedFamilySupport::translateFamilyStatus($entry->familyStatus) ?><?php if ($family instanceof Family): ?>:&nbsp;<?= ExtendedFamilySupport::recordLink($family) ?><?php endif ?></h5>
+                                    <h5><?= I18N::translate('Partners of %s', ExtendedFamilySupport::recordName($referencePerson)) ?> — <?= ExtendedFamilySupport::translateFamilyStatus($entry->familyStatus) ?><?php if ($family instanceof Family): ?>:&nbsp;<?= FamilyHeadingLink::render($family, $extfam_obj ?? null, $module ?? '') ?><?php endif ?></h5>
                                 <?php endif ?>
                             <?php endif ?>
                         <?php endif ?>

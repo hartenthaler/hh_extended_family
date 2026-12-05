@@ -53,6 +53,7 @@ use Fisharebest\Webtrees\Validator;
 use Fisharebest\Webtrees\View;
 use Fisharebest\Webtrees\Webtrees;
 use Fisharebest\Webtrees\Individual;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\FamilyEventsPresenter;
 use Fisharebest\Webtrees\FlashMessages;
 use Fisharebest\Webtrees\Module\AbstractModule;
 use Fisharebest\Webtrees\Module\ModuleTabTrait;
@@ -248,7 +249,8 @@ class ExtendedFamilyTabModule extends AbstractModule
             $thumbnailDimensions['height'],
             $selectionActive,
             $effectiveSelection,
-            $this->showGenerationTimeline()
+            $this->showGenerationTimeline(),
+            $this->showFamilyEvents()
         );
     }
 
@@ -309,6 +311,7 @@ class ExtendedFamilyTabModule extends AbstractModule
             'show_summary',
             'show_summary_statistics',
             'show_generation_timeline',
+            'show_family_events',
             'summary_lineage_cols',
             'count_partner_chains',
             'show_print_button',
@@ -335,6 +338,7 @@ class ExtendedFamilyTabModule extends AbstractModule
         }
         $response['show_sosa_numbers'] = $this->showSosaNumbers() ? '0' : '1';
         $response['show_generation_timeline'] = $this->showGenerationTimeline() ? '0' : '1';
+        $response['show_family_events'] = $this->showFamilyEvents() ? '0' : '1';
         $response['step_parent_concept'] = $this->stepParentConcept();
 
         $response['efps']           	   = $this->getShownFamilyParts();
@@ -430,6 +434,7 @@ class ExtendedFamilyTabModule extends AbstractModule
             'show_summary'            => Validator::parsedBody($request)->isInArray(['0', '1'])->string('show_summary', '0'),
             'show_summary_statistics' => Validator::parsedBody($request)->isInArray(['0', '1'])->string('show_summary_statistics', '0'),
             'show_generation_timeline' => Validator::parsedBody($request)->isInArray(['0', '1'])->string('show_generation_timeline', '0'),
+            'show_family_events' => Validator::parsedBody($request)->isInArray(['0', '1'])->string('show_family_events', '0'),
             'summary_lineage_cols'     => implode(',', $this->validatedSummaryLineageColumns($request)),
             'count_partner_chains'    => Validator::parsedBody($request)->isInArray(['0', '1'])->string('count_partner_chains', '0'),
             'show_print_button'       => Validator::parsedBody($request)->isInArray(['0', '1'])->string('show_print_button', '0'),
@@ -614,6 +619,11 @@ class ExtendedFamilyTabModule extends AbstractModule
     private function showSummaryStatistics(): bool
     {
         return ($this->getPreference('show_summary_statistics', '0') == '0');
+    }
+
+    private function showFamilyEvents(): bool
+    {
+        return $this->getPreference('show_family_events', '0') === '0';
     }
 
     private function showGenerationTimeline(): bool
@@ -1154,6 +1164,29 @@ class ExtendedFamilyTabModule extends AbstractModule
         }
 
         return redirect($return_url === '' ? $individual->url() . '#tab-' . $this->name() : $return_url);
+    }
+
+    /** Load only the requested family's currently visible events into the shared webtrees modal. */
+    public function getFamilyEventsAction(ServerRequestInterface $request): ResponseInterface
+    {
+        if (!$this->isEnabled() || !$this->showFamilyEvents()) {
+            WebtreesCompatibility::denyAccess();
+        }
+        $tree = Validator::attributes($request)->tree();
+        $probandXref = Validator::queryParams($request)->isXref()->string('proband');
+        $this->checkIndividualActionAccess(Registry::individualFactory()->make($probandXref, $tree), $request);
+        $xref = Validator::queryParams($request)->isXref()->string('xref');
+        $family = Auth::checkFamilyAccess(Registry::familyFactory()->make($xref, $tree));
+        $presenter = new FamilyEventsPresenter();
+        return response(view($this->name() . '::modals/family-events', [
+            'family' => $family,
+            'events' => $presenter->events($family),
+            'children' => $presenter->children($family),
+            'presenter' => $presenter,
+            'baptismPriority' => $this->baptismFallbackPriority(),
+            'useBaptismFallback' => $this->useBaptismAsBirthFallback(),
+            'placeDisplay' => $this->placeDisplayConfig(),
+        ]));
     }
 
     /**

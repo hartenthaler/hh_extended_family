@@ -4,6 +4,7 @@ use Fisharebest\Webtrees\Family;
 use Fisharebest\Webtrees\I18N;
 use Fisharebest\Webtrees\Individual;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\FamilyHeadingLink;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Grandchildren;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Nephews_and_nieces;
 
@@ -25,7 +26,7 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Nephews_and_nieces;
                             <?php if ($displayFamily->xref() != $prev_id || ($group->groupName == Grandchildren::GROUP_GRANDCHILDREN_STEP_CHILD && $connectedChildId != $prev_id1)): ?>
                                 <?php $prev_id = $displayFamily->xref(); $prev_id1 = $connectedChildId; $i = 1; ?>
                                 <?php if ($displayFamily->canShow()): ?>
-                                    <?php $linkFamily = ':&nbsp;' . ExtendedFamilySupport::recordLink($displayFamily) ?>
+                                    <?php $linkFamily = ':&nbsp;' . FamilyHeadingLink::render($displayFamily, $extfam_obj ?? null, $module ?? '') ?>
                                     <?php if ($group->groupName == Grandchildren::GROUP_GRANDCHILDREN_STEP_CHILD && $connectedChild instanceof Individual): ?>
                                         <h5><?= $familyStatus ?><?= $linkFamily ?><?= ', ' . I18N::translate('connected with %s', ExtendedFamilySupport::individualLink($connectedChild)) ?></h5>
                                     <?php else: ?>

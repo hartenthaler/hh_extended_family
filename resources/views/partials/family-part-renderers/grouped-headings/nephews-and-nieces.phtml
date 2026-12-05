@@ -4,6 +4,7 @@ use Fisharebest\Webtrees\Family;
 use Fisharebest\Webtrees\I18N;
 use Fisharebest\Webtrees\Individual;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\FamilyHeadingLink;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Grandchildren;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Nephews_and_nieces;
 
@@ -29,7 +30,7 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Nephews_and_nieces;
                                 <?php $linkReferencePerson = ExtendedFamilySupport::individualLink($referencePerson) ?>
                                 <?php $familyStatus = ExtendedFamilySupport::translateFamilyStatus($entry->familyStatus) ?>
                                 <?php $linkPartner = ExtendedFamilySupport::partnerInFamilyLink($family, $referencePerson) ?>
-                                <h5><?= I18N::translate('%1$s %2$s, %3$s with %4$s', $siblingLabel, $linkReferencePerson, $familyStatus . ':&nbsp;' . ExtendedFamilySupport::recordLink($family), $linkPartner) ?></h5>
+                                <h5><?= I18N::translate('%1$s %2$s, %3$s with %4$s', $siblingLabel, $linkReferencePerson, $familyStatus . ':&nbsp;' . FamilyHeadingLink::render($family, $extfam_obj ?? null, $module ?? ''), $linkPartner) ?></h5>
                             <?php elseif ($group->groupName == Nephews_and_nieces::GROUP_NEPHEW_NIECES_CHILD_SIBLING_PARTNER && $referencePerson2 instanceof Individual): ?>
                                 <?php $prev_id2 = $referencePerson2->xref(); ?>
                                 <?php $siblingLabel = ExtendedFamilySupport::translateSiblingLabel($referencePerson2, $referencePerson) ?>
@@ -37,6 +38,6 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Nephews_and_nieces;
                                 <?php $linkReferencePerson2 = ExtendedFamilySupport::individualLink($referencePerson2) ?>
                                 <?php $familyStatus = ExtendedFamilySupport::translateFamilyStatus($entry->familyStatus) ?>
                                 <?php $linkPartner = ExtendedFamilySupport::partnerInFamilyLink($family, $referencePerson2) ?>
-                                <h5><?= I18N::translate('%1$s %2$s of partner %3$s, %4$s with %5$s', $siblingLabel, $linkReferencePerson2, $linkReferencePerson, $familyStatus . ':&nbsp;' . ExtendedFamilySupport::recordLink($family), $linkPartner) ?></h5>
+                                <h5><?= I18N::translate('%1$s %2$s of partner %3$s, %4$s with %5$s', $siblingLabel, $linkReferencePerson2, $linkReferencePerson, $familyStatus . ':&nbsp;' . FamilyHeadingLink::render($family, $extfam_obj ?? null, $module ?? ''), $linkPartner) ?></h5>
                             <?php endif ?>
                         <?php endif ?>
