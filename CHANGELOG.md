@@ -7,6 +7,8 @@ User-visible translation updates must be mentioned in both the changelog and the
 
 ## After the latest release / Nach dem letzten Release
 
+- Complete the Dutch translation for the Godmother Confirmation association role; thanks to TheDutchJewel (#348).
+
 - Rename the displayed partner chains to partner network and describe network totals and branch lengths as counts of persons, avoiding the implication that all members are direct partners of the proband. Update the related labels, settings, documentation, and translation catalogs; thanks to TheDutchJewel for the wording suggestion (#347).
 
 - Make all columns in the godparents and witnesses table sortable in both directions, with visible sort indicators and keyboard support (#346).
