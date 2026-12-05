@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hh_extended_family\n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-05 13:53+0100\n"
+"POT-Creation-Date: 2026-12-05 20:32+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Hermann Hartenthaler <hermann@hartenthaler.de>\n"
 "Language-Team: \n"
@@ -17,6 +17,59 @@ msgstr ""
 "X-Poedit-SourceCharset: UTF-8\n"
 "X-Poedit-SearchPath-0: .\n"
 
+#: resources/views/modals/dna-support.phtml:10
+#: src/Presentation/DnaSupportBadge.php:26
+msgid "DNA-supported connection"
+msgstr ""
+
+#: resources/views/modals/dna-support.phtml:14
+msgid "The brightness describes qualitative support, not a probability or proof of identity. Alternative paths and related matches are not independent confirmations."
+msgstr ""
+
+#: resources/views/modals/dna-support.phtml:16
+msgid "Light: a documented autosomal match supports a possible genealogical path."
+msgstr ""
+
+#: resources/views/modals/dna-support.phtml:17
+msgid "Medium: the person occurs on every found path for a match, at most three steps from either endpoint."
+msgstr ""
+
+#: resources/views/modals/dna-support.phtml:18
+msgid "Dark: at least two such match groups, without a known common ancestor within two generations of their endpoints."
+msgstr ""
+
+#: resources/views/modals/dna-support.phtml:22
+msgid "The search is incomplete. To keep the page responsive, it stops at the following boundaries:"
+msgstr ""
+
+#: resources/views/modals/dna-support.phtml:28
+msgid "The connections found so far are shown below. Additional matches or ancestry paths may be missing."
+msgstr ""
+
+#: resources/views/modals/dna-support.phtml:33
+#, php-format
+msgid "Autosomal match with %s"
+msgstr ""
+
+#: resources/views/modals/dna-support.phtml:34
+#, php-format
+msgid "%s alternative genealogical paths found; %s include this person."
+msgstr ""
+
+#: resources/views/modals/dna-support.phtml:42
+#, php-format
+msgid "Common ancestor: %s"
+msgstr ""
+
+#: resources/views/modals/dna-support.phtml:44
+#, php-format
+msgid "Steps from the proband: %1$s; steps from the match person: %2$s."
+msgstr ""
+
+#: resources/views/modals/dna-support.phtml:52
+msgid "At most 64 paths are listed in this dialog."
+msgstr ""
+
 #: resources/views/modals/family-events.phtml:18
 msgid "Family details"
 msgstr ""
@@ -26,7 +79,7 @@ msgid "Family events"
 msgstr ""
 
 #: resources/views/modals/family-events.phtml:28
-#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:37
+#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:39
 msgid "Event"
 msgstr ""
 
@@ -37,7 +90,7 @@ msgid "Children"
 msgstr ""
 
 #: resources/views/modals/family-events.phtml:49
-#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:35
+#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:37
 msgid "Person or name"
 msgstr ""
 
@@ -108,11 +161,11 @@ msgstr "संबंध गुणांक: %.1f"
 msgid "no blood relationship"
 msgstr "खून का रिश्ता नहीं"
 
-#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:36
+#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:38
 msgid "Role"
 msgstr ""
 
-#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:38
+#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:40
 msgid "Linked with"
 msgstr ""
 
@@ -388,8 +441,8 @@ msgstr "पीढ़ी"
 msgid "Degree shells"
 msgstr ""
 
-#: resources/views/partials/summary.phtml:63 resources/views/settings.phtml:109
-#: resources/views/settings.phtml:110
+#: resources/views/partials/summary.phtml:63 resources/views/settings.phtml:110
+#: resources/views/settings.phtml:111
 msgid "Degree"
 msgstr ""
 
@@ -417,455 +470,463 @@ msgstr ""
 msgid "No family available"
 msgstr ""
 
-#: resources/views/settings.phtml:59 src/ExtendedFamilyTabModule.php:278
+#: resources/views/settings.phtml:60 src/ExtendedFamilyTabModule.php:280
 msgid "small"
 msgstr ""
 
-#: resources/views/settings.phtml:60 src/ExtendedFamilyTabModule.php:279
+#: resources/views/settings.phtml:61 src/ExtendedFamilyTabModule.php:281
 msgid "medium"
 msgstr ""
 
-#: resources/views/settings.phtml:61 src/ExtendedFamilyTabModule.php:280
+#: resources/views/settings.phtml:62 src/ExtendedFamilyTabModule.php:282
 msgid "large"
 msgstr ""
 
-#: resources/views/settings.phtml:86
+#: resources/views/settings.phtml:87
 msgid "In which sequence should the parts of the extended family be shown?"
 msgstr "विस्तारित परिवार के भागों को किस क्रम में दिखाया जाना चाहिए?"
 
-#: resources/views/settings.phtml:88 resources/views/settings.phtml:89
+#: resources/views/settings.phtml:89 resources/views/settings.phtml:90
 msgid "Quick selection for family parts"
 msgstr ""
 
-#: resources/views/settings.phtml:92
+#: resources/views/settings.phtml:93
 msgid "Reset order to default"
 msgstr ""
 
-#: resources/views/settings.phtml:97
+#: resources/views/settings.phtml:98
 msgid "Enable all"
 msgstr ""
 
-#: resources/views/settings.phtml:100
+#: resources/views/settings.phtml:101
 msgid "Disable all"
 msgstr ""
 
-#: resources/views/settings.phtml:105
+#: resources/views/settings.phtml:106
 msgid "Disable all non-blood family parts"
 msgstr ""
 
-#: resources/views/settings.phtml:110
+#: resources/views/settings.phtml:111
 msgid "unlimited"
 msgstr ""
 
-#: resources/views/settings.phtml:112
+#: resources/views/settings.phtml:113
 msgid "Enable up to this degree"
 msgstr ""
 
-#: resources/views/settings.phtml:117
+#: resources/views/settings.phtml:118
 msgid "The quick selection changes only the checkboxes below. The order reset changes only the sequence below. The configuration is saved when you click \"save\"."
 msgstr ""
 
-#: resources/views/settings.phtml:124
+#: resources/views/settings.phtml:125
 msgid "Family part (generation relative to proband)"
 msgstr "परिवार का हिस्सा (generation relative to proband)"
 
-#: resources/views/settings.phtml:125 resources/views/settings.phtml:156
+#: resources/views/settings.phtml:126 resources/views/settings.phtml:157
 msgid "Available to users"
 msgstr ""
 
-#: resources/views/settings.phtml:126 resources/views/settings.phtml:174
+#: resources/views/settings.phtml:127 resources/views/settings.phtml:175
 msgid "Shown by default"
 msgstr ""
 
-#: resources/views/settings.phtml:196
+#: resources/views/settings.phtml:197
 msgid "Should a summary block be shown?"
 msgstr ""
 
-#: resources/views/settings.phtml:197
+#: resources/views/settings.phtml:198
 msgid "The summary contains information about the extended family in total."
 msgstr ""
 
-#: resources/views/settings.phtml:202
+#: resources/views/settings.phtml:203
 msgid "Show summary"
 msgstr ""
 
-#: resources/views/settings.phtml:210
+#: resources/views/settings.phtml:211
 msgid "Should summary statistics be shown?"
 msgstr ""
 
-#: resources/views/settings.phtml:211
+#: resources/views/settings.phtml:212
 msgid "The summary statistics contain additional information about living and deceased members, gender distribution, and the known date range."
 msgstr ""
 
-#: resources/views/settings.phtml:213 resources/views/settings.phtml:291
+#: resources/views/settings.phtml:214 resources/views/settings.phtml:292
 msgid "This option only has an effect if the summary block is shown."
 msgstr ""
 
-#: resources/views/settings.phtml:216
+#: resources/views/settings.phtml:217
 msgid "Summary statistics cannot be shown while the summary block is disabled."
 msgstr ""
 
-#: resources/views/settings.phtml:222
+#: resources/views/settings.phtml:223
 msgid "Show summary statistics"
 msgstr ""
 
-#: resources/views/settings.phtml:233
+#: resources/views/settings.phtml:234
 msgid "Show generation timeline"
 msgstr ""
 
-#: resources/views/settings.phtml:237
+#: resources/views/settings.phtml:238
 msgid "The generation timeline is shown with the summary statistics. Enabled by default."
 msgstr ""
 
-#: resources/views/settings.phtml:245
+#: resources/views/settings.phtml:246
 msgid "Show family details in family headings"
 msgstr ""
 
-#: resources/views/settings.phtml:251
+#: resources/views/settings.phtml:252
 msgid "Click the information icon next to a family to view its events and children."
 msgstr ""
 
-#: resources/views/settings.phtml:257
+#: resources/views/settings.phtml:258
 msgid "Which columns should be shown in the direct-line summary table?"
 msgstr ""
 
-#: resources/views/settings.phtml:259
+#: resources/views/settings.phtml:260
 msgid "The generation column is always shown. All other columns can be selected by the administrator."
 msgstr ""
 
-#: resources/views/settings.phtml:262
+#: resources/views/settings.phtml:263
 msgid "The direct-line summary table cannot be shown while the summary block or the summary statistics are disabled."
 msgstr ""
 
-#: resources/views/settings.phtml:267
+#: resources/views/settings.phtml:268
 msgid "Summary table columns"
 msgstr ""
 
-#: resources/views/settings.phtml:289
+#: resources/views/settings.phtml:290
 msgid "Should a Degree table be shown?"
 msgstr ""
 
-#: resources/views/settings.phtml:290
+#: resources/views/settings.phtml:291
 msgid "The Degree table lists the number of persons at each distance and provides a list of linked persons."
 msgstr ""
 
-#: resources/views/settings.phtml:293
+#: resources/views/settings.phtml:294
 msgid "The Degree table cannot be shown while the summary block is disabled."
 msgstr ""
 
-#: resources/views/settings.phtml:297
+#: resources/views/settings.phtml:298
 msgid "Show Degree table"
 msgstr ""
 
-#: resources/views/settings.phtml:304
+#: resources/views/settings.phtml:305
 msgid "How should empty parts of extended family be presented?"
 msgstr "विस्तारित परिवार के खाली हिस्सों को कैसे प्रस्तुत किया जाना चाहिए?"
 
-#: resources/views/settings.phtml:306
+#: resources/views/settings.phtml:307
 #, fuzzy
 msgid "The option to collect messages about empty family parts at the summary block only has an effect if the summary block is shown."
 msgstr "नहीं, लेकिन अंत में खाली ब्लॉकों के बारे में संदेश एकत्र करें"
 
-#: resources/views/settings.phtml:309
+#: resources/views/settings.phtml:310
 msgid "Empty family parts cannot be collected at the summary block while the summary block is disabled."
 msgstr ""
 
-#: resources/views/settings.phtml:315
+#: resources/views/settings.phtml:316
 msgid "Show empty block"
 msgstr "खाली ब्लॉक दिखाएं"
 
-#: resources/views/settings.phtml:318
+#: resources/views/settings.phtml:319
 msgid "never"
 msgstr "कभी नहीं"
 
-#: resources/views/settings.phtml:318
+#: resources/views/settings.phtml:319
 #, fuzzy
 msgid "no, but collect messages about empty blocks at the summary block"
 msgstr "नहीं, लेकिन अंत में खाली ब्लॉकों के बारे में संदेश एकत्र करें"
 
-#: resources/views/settings.phtml:318
+#: resources/views/settings.phtml:319
 msgid "yes, always at standard location"
 msgstr "हाँ, हमेशा मानक स्थान पर"
 
-#: resources/views/settings.phtml:323
+#: resources/views/settings.phtml:324
 msgid "Count the members of the partner network as members of the extended family?"
 msgstr ""
 
-#: resources/views/settings.phtml:325
+#: resources/views/settings.phtml:326
 msgid "If you select \"no\", then the additional members in the partner network will not be counted to the total number of individuals in the extended family."
 msgstr ""
 
-#: resources/views/settings.phtml:326
+#: resources/views/settings.phtml:327
 msgid "And these persons and families will be not selected when a user decides to copy the extended family to the clippings cart."
 msgstr ""
 
-#: resources/views/settings.phtml:327
+#: resources/views/settings.phtml:328
 msgid "But even in this case, you can copy these persons and families to the clippings cart by using a special menu topic of the custom module \"enhanced clippings cart\": \"add partner chains for an individual\"."
 msgstr ""
 
-#: resources/views/settings.phtml:328
+#: resources/views/settings.phtml:329
 msgid "This is only relevant if you have chosen in the above table, that the partner network should be shown as a part of the extended family."
 msgstr ""
 
-#: resources/views/settings.phtml:334
+#: resources/views/settings.phtml:335
 msgid "Include them"
 msgstr ""
 
-#: resources/views/settings.phtml:342
+#: resources/views/settings.phtml:343
 msgid "Which additional information should be shown?"
 msgstr ""
 
-#: resources/views/settings.phtml:343
+#: resources/views/settings.phtml:344
 msgid "Birth and death are always shown. The options below control additional information."
 msgstr ""
 
-#: resources/views/settings.phtml:345
+#: resources/views/settings.phtml:346
 msgid "Show last occupation"
 msgstr ""
 
-#: resources/views/settings.phtml:346
+#: resources/views/settings.phtml:347
 msgid "Show last residence"
 msgstr ""
 
-#: resources/views/settings.phtml:347
+#: resources/views/settings.phtml:348
 msgid "Use a baptismal date as a fallback for a missing birth date"
 msgstr ""
 
-#: resources/views/settings.phtml:360
+#: resources/views/settings.phtml:361
 msgid "Preferred baptismal event"
 msgstr ""
 
-#: resources/views/settings.phtml:363
+#: resources/views/settings.phtml:364
 msgid "Christening (CHR)"
 msgstr ""
 
-#: resources/views/settings.phtml:364
+#: resources/views/settings.phtml:365
 msgid "Baptism (BAPM)"
 msgstr ""
 
-#: resources/views/settings.phtml:366
+#: resources/views/settings.phtml:367
 msgid "If both events are available, this event is used first as the birth-date fallback."
 msgstr ""
 
-#: resources/views/settings.phtml:371
+#: resources/views/settings.phtml:372
 msgid "Which place information should be shown in event boxes?"
 msgstr ""
 
-#: resources/views/settings.phtml:372
+#: resources/views/settings.phtml:373
 msgid "You can show the place from the GEDCOM PLAC tag, the shared-place (_LOC) hierarchy at the event date, the current shared-place hierarchy, or any combination of these sources. PLAC place names can be shown in full or abbreviated form."
 msgstr ""
 
-#: resources/views/settings.phtml:377
+#: resources/views/settings.phtml:378
 msgid "PLAC place format"
 msgstr ""
 
-#: resources/views/settings.phtml:385
+#: resources/views/settings.phtml:386
 msgid "Place information sources"
 msgstr ""
 
-#: resources/views/settings.phtml:387
+#: resources/views/settings.phtml:388
 msgid "PLAC information"
 msgstr ""
 
-#: resources/views/settings.phtml:388
+#: resources/views/settings.phtml:389
 msgid "_LOC hierarchy at the event date"
 msgstr ""
 
-#: resources/views/settings.phtml:389
+#: resources/views/settings.phtml:390
 msgid "Current _LOC hierarchy"
 msgstr ""
 
-#: resources/views/settings.phtml:398
+#: resources/views/settings.phtml:399
 msgid "Show name of proband as short name or as full name?"
 msgstr "विषय का नाम संक्षिप्त नाम के रूप में या पूरे नाम के रूप में दिखाएं?"
 
-#: resources/views/settings.phtml:399
+#: resources/views/settings.phtml:400
 msgid "The short name is based on the probands Rufname or nickname. If these are not available, the first of the given names is used, if one is given. Otherwise the last name is used."
 msgstr "संक्षिप्त नाम रूफनाम या उपनाम की जांच पर आधारित है।  यदि ये उपलब्ध नहीं हैं, तो दिए गए नामों में से पहले का प्रयोग किया जाता है, यदि कोई दिया गया हो।  अन्यथा अंतिम नाम का उपयोग किया जाता है।"
 
-#: resources/views/settings.phtml:404
+#: resources/views/settings.phtml:405
 msgid "Show short name"
 msgstr "संक्षिप्त नाम दिखाएं"
 
-#: resources/views/settings.phtml:412
+#: resources/views/settings.phtml:413
 msgid "Show parameters of extended family part?"
 msgstr "विस्तारित पारिवारिक भाग के पैरामीटर दिखाएँ?"
 
-#: resources/views/settings.phtml:413
+#: resources/views/settings.phtml:414
 msgid "Display of additional information for each part of the extended family, such as the generation shift and the coefficient of relationship, which is a measure of the degree of consanguinity."
 msgstr "विस्तारित परिवार के प्रत्येक भाग के लिए अतिरिक्त जानकारी का प्रदर्शन, जैसे कि पीढ़ी का बदलाव और रिश्ते का गुणांक, जो कि समानता की डिग्री का एक उपाय है।"
 
-#: resources/views/settings.phtml:418
+#: resources/views/settings.phtml:419
 msgid "Show parameters"
 msgstr "पैरामीटर दिखाएं"
 
-#: resources/views/settings.phtml:426
+#: resources/views/settings.phtml:427
 msgid "Use the compact design?"
 msgstr "कॉम्पैक्ट डिज़ाइन का उपयोग करें?"
 
-#: resources/views/settings.phtml:427
+#: resources/views/settings.phtml:428
 msgid "The compact design only shows the name and life span for each person. The enriched design also shows a photo (if this is activated for this tree) as well as birth and death information and optional additional information."
 msgstr ""
 
-#: resources/views/settings.phtml:432
+#: resources/views/settings.phtml:433
 msgid "Use the compact design"
 msgstr "कॉम्पैक्ट डिज़ाइन का उपयोग करें"
 
-#: resources/views/settings.phtml:440
+#: resources/views/settings.phtml:441
 msgid "Which thumbnail size should be used in the enriched design?"
 msgstr ""
 
-#: resources/views/settings.phtml:441
+#: resources/views/settings.phtml:442
 msgid "This setting affects the photo or silhouette size in the enriched design. The compact design does not show thumbnails."
 msgstr ""
 
-#: resources/views/settings.phtml:446
+#: resources/views/settings.phtml:447
 msgid "Thumbnail size"
 msgstr ""
 
-#: resources/views/settings.phtml:454
+#: resources/views/settings.phtml:455
 msgid "How should step-parent relationships be interpreted?"
 msgstr ""
 
-#: resources/views/settings.phtml:455
+#: resources/views/settings.phtml:456
 msgid "The strict concept treats a parent's earlier partner as no step-parent of children from a later partnership. The relaxed concept keeps the previous symmetrical patchwork interpretation."
 msgstr ""
 
-#: resources/views/settings.phtml:460
+#: resources/views/settings.phtml:461
 msgid "Step-parent concept"
 msgstr ""
 
-#: resources/views/settings.phtml:463
+#: resources/views/settings.phtml:464
 msgid "relaxed / symmetrical"
 msgstr ""
 
-#: resources/views/settings.phtml:463
+#: resources/views/settings.phtml:464
 msgid "strict / sequential"
 msgstr ""
 
-#: resources/views/settings.phtml:468
+#: resources/views/settings.phtml:469
 msgid "Labels"
 msgstr ""
 
-#: resources/views/settings.phtml:469
+#: resources/views/settings.phtml:470
 msgid "Labels (or stickers) are used for example for adopted persons or foster children."
 msgstr "उदाहरण के लिए गोद लिए गए व्यक्तियों या पालक बच्चों के लिए लेबल (या स्टिकर) का उपयोग किया जाता है।"
 
-#: resources/views/settings.phtml:470
+#: resources/views/settings.phtml:471
 msgid "Show labels in special situations?"
 msgstr "विशेष परिस्थितियों में लेबल दिखाएं?"
 
-#: resources/views/settings.phtml:475
+#: resources/views/settings.phtml:476
 msgid "Show labels"
 msgstr "लेबल दिखाएं"
 
-#: resources/views/settings.phtml:483
-msgid "Show SOSA numbers for the proband and biological ancestors?"
+#: resources/views/settings.phtml:487
+msgid "Show established biological relationships"
 msgstr ""
 
-#: resources/views/settings.phtml:484
-msgid "SOSA numbers are shown as separate labels for the proband and biological ancestors in the direct line."
-msgstr ""
-
-#: resources/views/settings.phtml:489
-msgid "Show SOSA numbers"
-msgstr ""
-
-#: resources/views/settings.phtml:497
-msgid "Should Degree labels be shown?"
+#: resources/views/settings.phtml:493
+msgid "Mark positively established relationships with the proband, including exceptions to the family-part heading."
 msgstr ""
 
 #: resources/views/settings.phtml:498
+msgid "Show SOSA numbers for the proband and biological ancestors?"
+msgstr ""
+
+#: resources/views/settings.phtml:499
+msgid "SOSA numbers are shown as separate labels for the proband and biological ancestors in the direct line."
+msgstr ""
+
+#: resources/views/settings.phtml:504
+msgid "Show SOSA numbers"
+msgstr ""
+
+#: resources/views/settings.phtml:512
+msgid "Should Degree labels be shown?"
+msgstr ""
+
+#: resources/views/settings.phtml:513
 msgid "Degree follows the WikiTree definition and counts parent, child, partner, and sibling relationships as one step."
 msgstr ""
 
-#: resources/views/settings.phtml:501
+#: resources/views/settings.phtml:516
 msgid "Show Degree labels"
 msgstr ""
 
-#: resources/views/settings.phtml:508
+#: resources/views/settings.phtml:523
 msgid "Show relationship to the proband as mouse-over text?"
 msgstr ""
 
-#: resources/views/settings.phtml:509
+#: resources/views/settings.phtml:524
 msgid "This shows the relationship of a person to the proband when the mouse pointer is over the name."
 msgstr ""
 
-#: resources/views/settings.phtml:511 src/ExtendedFamilyTabModule.php:986
+#: resources/views/settings.phtml:526 src/ExtendedFamilyTabModule.php:997
 msgid "Vesta relationship names are not available. Mouse-over text for relationships to the proband will not be shown."
 msgstr ""
 
-#: resources/views/settings.phtml:517
+#: resources/views/settings.phtml:532
 #, fuzzy
 #| msgid "no blood relationship"
 msgid "Show relationship"
 msgstr "खून का रिश्ता नहीं"
 
-#: resources/views/settings.phtml:525
+#: resources/views/settings.phtml:540
 msgid "Buttons"
 msgstr ""
 
-#: resources/views/settings.phtml:527
+#: resources/views/settings.phtml:542
 msgid "Show options to filter the results?"
 msgstr "परिणामों को फ़िल्टर करने के लिए विकल्प दिखाएं?"
 
-#: resources/views/settings.phtml:528
+#: resources/views/settings.phtml:543
 msgid "This allows a user to filter the members of the extended family by gender and if they are alive or dead."
 msgstr ""
 
-#: resources/views/settings.phtml:533
+#: resources/views/settings.phtml:548
 msgid "Show filter options"
 msgstr "फ़िल्टर विकल्प दिखाएं"
 
-#: resources/views/settings.phtml:541
+#: resources/views/settings.phtml:556
 msgid "Show a button \"Print/PDF\"?"
 msgstr ""
 
-#: resources/views/settings.phtml:542
+#: resources/views/settings.phtml:557
 msgid "This allows a user to open a print-optimized view and save it as a PDF file from the browser print dialog."
 msgstr ""
 
-#: resources/views/settings.phtml:547 resources/views/settings.phtml:566
+#: resources/views/settings.phtml:562 resources/views/settings.phtml:581
 #, fuzzy
 msgid "Show button"
 msgstr "फ़िल्टर विकल्प दिखाएं"
 
-#: resources/views/settings.phtml:555
+#: resources/views/settings.phtml:570
 msgid "Show a button \"Copy to clippings cart\"?"
 msgstr ""
 
-#: resources/views/settings.phtml:556
+#: resources/views/settings.phtml:571
 msgid "This allows a user to copy all members of the extended family to the clippings cart."
 msgstr ""
 
-#: resources/views/settings.phtml:559 src/ExtendedFamilyTabModule.php:976
+#: resources/views/settings.phtml:574 src/ExtendedFamilyTabModule.php:987
 msgid "The custom module “huhwt-cce” is not available. The button “Copy to clippings cart” will use the internal Extended Family action."
 msgstr ""
 
-#: resources/views/settings.phtml:578
+#: resources/views/settings.phtml:593
 msgid "Clippings cart action"
 msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: resources/views/settings.phtml:581 src/ExtendedFamilyTabModule.php:996
-#: src/ExtendedFamilyTabModule.php:1223
+#: resources/views/settings.phtml:596 src/ExtendedFamilyTabModule.php:1007
+#: src/ExtendedFamilyTabModule.php:1264
 msgid "Extended family"
 msgstr "विस्तृत परिवार"
 
-#: resources/views/settings.phtml:581
+#: resources/views/settings.phtml:596
 msgid "huhwt-cce (recommended)"
 msgstr ""
 
-#: resources/views/settings.phtml:589
+#: resources/views/settings.phtml:604
 msgid "When should the extended family tab be loaded?"
 msgstr ""
 
-#: resources/views/settings.phtml:590
+#: resources/views/settings.phtml:605
 msgid "Choose whether the extended family tab content is calculated immediately while the individual page opens or later by Ajax when the user opens the tab. Loading it immediately can lead to generally longer page load times."
 msgstr ""
 
-#: resources/views/settings.phtml:595
+#: resources/views/settings.phtml:610
 msgid "Load later"
 msgstr ""
 
@@ -904,54 +965,54 @@ msgstr ""
 msgid "child of"
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:655
+#: src/ExtendedFamilyTabModule.php:666
 #: src/Presentation/LineageTablePresenter.php:56
 msgid "Relation"
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:656
+#: src/ExtendedFamilyTabModule.php:667
 #: src/Presentation/LineageTablePresenter.php:60
 msgid "Total profiles"
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:657
+#: src/ExtendedFamilyTabModule.php:668
 #: src/Presentation/LineageTablePresenter.php:64
 msgid "Living / deceased"
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:658
+#: src/ExtendedFamilyTabModule.php:669
 #: src/Presentation/LineageTablePresenter.php:68
 msgid "Biological"
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:659
+#: src/ExtendedFamilyTabModule.php:670
 #: src/Presentation/LineageTablePresenter.php:72
 msgid "Earliest / latest birth year"
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:660
+#: src/ExtendedFamilyTabModule.php:671
 #: src/Presentation/LineageTablePresenter.php:78
 msgid "Average birth year"
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:661
+#: src/ExtendedFamilyTabModule.php:672
 #: src/Presentation/LineageTablePresenter.php:83
 msgid "Average marriage age"
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:662
+#: src/ExtendedFamilyTabModule.php:673
 #: src/Presentation/LineageTablePresenter.php:88
 #, fuzzy
 #| msgid "generation %s"
 msgid "Generation length"
 msgstr "पीढ़ी की अवधि"
 
-#: src/ExtendedFamilyTabModule.php:663
+#: src/ExtendedFamilyTabModule.php:674
 #: src/Presentation/LineageTablePresenter.php:93
 msgid "Average lifespan"
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:664
+#: src/ExtendedFamilyTabModule.php:675
 #: src/Presentation/LineageTablePresenter.php:98
 #, fuzzy
 #| msgid "Children of stepgrandchildren"
@@ -960,19 +1021,19 @@ msgstr "Children of stepgrandchildren"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/ExtendedFamilyTabModule.php:1006
+#: src/ExtendedFamilyTabModule.php:1017
 msgid "A tab showing the extended family of an individual."
 msgstr "किसी व्यक्ति के विस्तृत परिवार को दर्शाने वाला टैब।"
 
-#: src/ExtendedFamilyTabModule.php:1153 src/ExtendedFamilyTabModule.php:1269
+#: src/ExtendedFamilyTabModule.php:1164 src/ExtendedFamilyTabModule.php:1310
 msgid "The selected individual could not be found."
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:1262
+#: src/ExtendedFamilyTabModule.php:1303
 msgid "The selected tree could not be found."
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:1296
+#: src/ExtendedFamilyTabModule.php:1337
 #, php-format
 msgid "The extended family has been copied to the clippings cart. New entries: %s"
 msgstr ""
@@ -2022,36 +2083,117 @@ msgstr ""
 msgid "City and 3 letter ISO country code"
 msgstr ""
 
-#: src/Factory/Objects/ProbandName.php:90
+#: src/Factory/Objects/ProbandName.php:91
 msgid "Him"
 msgstr ""
 
-#: src/Factory/Objects/ProbandName.php:92
+#: src/Factory/Objects/ProbandName.php:93
 msgid "Her"
 msgstr ""
 
-#: src/Factory/Objects/ProbandName.php:94
+#: src/Factory/Objects/ProbandName.php:95
 msgid "Him/her"
 msgstr ""
 
-#: src/Factory/Objects/ProbandName.php:182
+#: src/Factory/Objects/ProbandName.php:183
 msgid "He"
 msgstr ""
 
-#: src/Factory/Objects/ProbandName.php:184
+#: src/Factory/Objects/ProbandName.php:185
 msgid "She"
 msgstr ""
 
-#: src/Factory/Objects/ProbandName.php:186
+#: src/Factory/Objects/ProbandName.php:187
 msgid "He/she"
 msgstr ""
 
-#: src/Factory/Objects/ProbandName.php:203
+#: src/Factory/Objects/ProbandName.php:204
 msgid "Mr."
 msgstr ""
 
-#: src/Factory/Objects/ProbandName.php:204
+#: src/Factory/Objects/ProbandName.php:205
 msgid "Mrs."
+msgstr ""
+
+#: src/Presentation/BloodRelationshipBadge.php:24
+msgid "Biologically related — exception"
+msgstr ""
+
+#: src/Presentation/BloodRelationshipBadge.php:25
+msgid "Biologically related"
+msgstr ""
+
+#: src/Presentation/BloodRelationshipBadge.php:27
+msgid "Genealogical research establishes a biological relationship with the proband, contrary to the general family-part heading."
+msgstr ""
+
+#: src/Presentation/BloodRelationshipBadge.php:28
+msgid "A biological relationship with the proband is established by genealogical research."
+msgstr ""
+
+#: src/Presentation/DnaSearchLimits.php:18
+#, php-format
+msgid "The search covers at most %s generations of ancestors."
+msgstr ""
+
+#: src/Presentation/DnaSearchLimits.php:19
+#, php-format
+msgid "At most %s DNA match people are considered."
+msgstr ""
+
+#: src/Presentation/DnaSearchLimits.php:20
+#, php-format
+msgid "At most %s records are checked for incoming DNA matches."
+msgstr ""
+
+#: src/Presentation/DnaSearchLimits.php:21
+#, php-format
+msgid "Parent links are examined for at most %s people."
+msgstr ""
+
+#: src/Presentation/DnaSearchLimits.php:22
+#, php-format
+msgid "At most %s ancestry paths are examined."
+msgstr ""
+
+#: src/Presentation/DnaSearchLimits.php:23
+#, php-format
+msgid "At most %s paths to the same ancestor are followed per test person."
+msgstr ""
+
+#: src/Presentation/DnaSearchLimits.php:24
+#, php-format
+msgid "At most %s further ancestry paths are kept for examination."
+msgstr ""
+
+#: src/Presentation/DnaSearchLimits.php:25
+#, php-format
+msgid "At most %s connecting paths are evaluated in total."
+msgstr ""
+
+#: src/Presentation/DnaSearchLimits.php:26
+#, php-format
+msgid "At most %s connecting paths are evaluated per match."
+msgstr ""
+
+#: src/Presentation/DnaSearchLimits.php:27
+msgid "An ancestry path loops back to a person already on that path and cannot be followed further."
+msgstr ""
+
+#: src/Presentation/DnaSupportBadge.php:25
+msgid "DNA-supported connection — exception"
+msgstr ""
+
+#: src/Presentation/DnaSupportBadge.php:41
+msgid "Support from several distinct match groups"
+msgstr ""
+
+#: src/Presentation/DnaSupportBadge.php:42
+msgid "Close, consistently supported path"
+msgstr ""
+
+#: src/Presentation/DnaSupportBadge.php:43
+msgid "Possible path supported by a recorded match"
 msgstr ""
 
 #: src/Presentation/FamilyHeadingLink.php:34

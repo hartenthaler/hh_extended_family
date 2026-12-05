@@ -1,0 +1,55 @@
+<?php
+
+use Fisharebest\Webtrees\I18N;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\DnaSupportBadge;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\DnaSearchLimits;
+
+/** @var array $report */
+?>
+<?= view('modals/header', ['title' => I18N::translate('DNA-supported connection')]) ?>
+<div class="modal-body hh-dna-details">
+    <p><?= ExtendedFamilySupport::individualLink($proband) ?> → <?= ExtendedFamilySupport::individualLink($person) ?></p>
+    <p><strong><?= DnaSupportBadge::levelName($report['level']) ?></strong></p>
+    <p><?= I18N::translate('The brightness describes qualitative support, not a probability or proof of identity. Alternative paths and related matches are not independent confirmations.') ?></p>
+    <ul>
+        <li><?= I18N::translate('Light: a documented autosomal match supports a possible genealogical path.') ?></li>
+        <li><?= I18N::translate('Medium: the person occurs on every found path for a match, at most three steps from either endpoint.') ?></li>
+        <li><?= I18N::translate('Dark: at least two such match groups, without a known common ancestor within two generations of their endpoints.') ?></li>
+    </ul>
+    <?php if ($report['limited']): ?>
+        <div class="alert alert-info">
+            <p><?= I18N::translate('The search is incomplete. To keep the page responsive, it stops at the following boundaries:') ?></p>
+            <ul>
+                <?php foreach (DnaSearchLimits::descriptions($report['limits'] ?? []) as $description): ?>
+                    <li><?= e($description) ?></li>
+                <?php endforeach ?>
+            </ul>
+            <p class="mb-0"><?= I18N::translate('The connections found so far are shown below. Additional matches or ancestry paths may be missing.') ?></p>
+        </div>
+    <?php endif ?>
+    <?php $remainingPaths = 64 ?>
+    <?php foreach ($report['rows'] as $row): ?>
+        <h4><?= I18N::translate('Autosomal match with %s', ExtendedFamilySupport::individualLink($row['match'])) ?></h4>
+        <p><?= I18N::translate('%s alternative genealogical paths found; %s include this person.',
+            I18N::number($row['alternatives']), I18N::number(count($row['paths']))) ?></p>
+        <ol>
+            <?php foreach (array_slice($row['paths'], 0, $remainingPaths) as $index => $path): ?>
+                <?php --$remainingPaths ?>
+                <li>
+                    <?= implode(' → ', array_map(static fn ($p) => ExtendedFamilySupport::individualLink($p), $path)) ?>
+                    <p class="small text-muted">
+                        <?= I18N::translate('Common ancestor: %s',
+                            ExtendedFamilySupport::individualLink($row['ancestors'][$index])) ?><br>
+                        <?= I18N::translate('Steps from the proband: %1$s; steps from the match person: %2$s.',
+                            I18N::number($row['distances'][$index][0]), I18N::number($row['distances'][$index][1])) ?>
+                    </p>
+                </li>
+            <?php endforeach ?>
+        </ol>
+    <?php endforeach ?>
+    <?php if ($remainingPaths === 0): ?>
+        <p><?= I18N::translate('At most 64 paths are listed in this dialog.') ?></p>
+    <?php endif ?>
+</div>
+<?= view('modals/footer-close') ?>

@@ -592,6 +592,21 @@
     margin: 12mm;
 }
 
+.hh-blood-relationship {
+    border-inline-start: 0.3em solid #226644;
+}
+
+.hh-dna-support {
+    color: #003a52;
+    padding: 0.1em 0.3em;
+    vertical-align: middle;
+}
+.hh-dna-support[data-dna-level="1"] .hh-dna-helix { opacity: 0.65; }
+.hh-dna-support[data-dna-level="2"] .hh-dna-helix { opacity: 0.82; }
+.hh-dna-support[data-dna-level="3"] .hh-dna-helix { opacity: 1; }
+[data-bs-theme="dark"] .hh-dna-support { color: #b8e4ff; }
+.hh-dna-support:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+
 @media print {
     .wt-header-wrapper,
     .wt-footer,

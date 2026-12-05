@@ -25,9 +25,11 @@ namespace Hartenthaler\Webtrees\Module\ExtendedFamily;
 
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Calculation\CalculationFactory;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Calculation\BiologicalFamilyLinks;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Calculation\BloodRelationships;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Calculation\FamilyRecords;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Calculation\SosaLabels;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Calculation\SummaryBuilder;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Dna\DnaSupport;
 
 use Fisharebest\Webtrees\Family;
 use Fisharebest\Webtrees\Individual;
@@ -54,6 +56,8 @@ class ExtendedFamily
     private FamilyRecords $familyRecords;
     private SosaLabels $sosaLabels;
     private SummaryBuilder $summaryBuilder;
+    public ?BloodRelationships $bloodRelationships = null;
+    public ?DnaSupport $dnaSupport = null;
         
     /**
      * @var $filters                                        array<string,ExtendedFamilyFilterResult> (index is
@@ -112,6 +116,12 @@ class ExtendedFamily
     /** Assemble the services after constructing the proband context. */
     private function constructCalculators(): void
     {
+        if ($this->config->showBloodRelationships) {
+            $this->bloodRelationships = new BloodRelationships($this->proband->indi);
+            if (DnaSupport::permitted($this->proband->indi)) {
+                $this->dnaSupport = new DnaSupport($this->proband->indi);
+            }
+        }
         $this->familyRecords = new FamilyRecords($this->proband, $this->config);
         $this->sosaLabels = new SosaLabels(
             $this->proband,
@@ -186,6 +196,29 @@ class ExtendedFamily
     public function collectAllIndividuals(object $extendedFamily): Collection|ModernCollection
     {
         return $this->familyRecords->collectAllIndividuals($extendedFamily);
+    }
+
+    /** Includes displayed association and partner-network people even when excluded from summary totals. */
+    public function displaysIndividual(string $xref): bool
+    {
+        foreach ($this->filters as $filter) {
+            foreach ($filter->efp as $part) {
+                foreach ($part->collectionIndividuals ?? [] as $individual) {
+                    if ($individual->xref() === $xref) {
+                        return true;
+                    }
+                }
+                foreach ($part->groups ?? [] as $group) {
+                    foreach ($group->entries ?? [] as $entry) {
+                        $individual = $entry->individual ?? $entry->associatedIndividual ?? null;
+                        if ($individual instanceof Individual && $individual->xref() === $xref) {
+                            return true;
+                        }
+                    }
+                }
+            }
+        }
+        return false;
     }
 
     public function collectAllFamilies(object $extendedFamily): Collection|ModernCollection

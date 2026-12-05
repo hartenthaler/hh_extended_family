@@ -16,6 +16,7 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\PlaceAbbreviation;
  * @var int                     $show_empty_block
  * @var boolean                 $show_short_name
  * @var boolean                 $show_labels
+ * @var string                  $show_blood_relationships
  * @var boolean                 $show_sosa_numbers
  * @var boolean                 $show_relationship_to_proband
  * @var string                  $step_parent_concept
@@ -480,6 +481,20 @@ $coreYes = MoreI18N::xlate('yes');
             </div>
         </fieldset>
 
+        <fieldset class="form-group">
+            <div class="row">
+                <legend class="col-form-label col-sm-3">
+                    <?= I18N::translate('Show established biological relationships') ?>
+                </legend>
+                <div class="col-sm-9">
+                    <?= view('components/radios-inline', ['name' => 'show_blood_relationships',
+                        'options' => [$coreYes, $coreNo], 'selected' => (int) $show_blood_relationships]) ?>
+                    <p class="small text-muted">
+                        <?= I18N::translate('Mark positively established relationships with the proband, including exceptions to the family-part heading.') ?>
+                    </p>
+                </div>
+            </div>
+        </fieldset>
         <h4><?= I18N::translate('Show SOSA numbers for the proband and biological ancestors?') ?></h4>
         <p><?= I18N::translate('SOSA numbers are shown as separate labels for the proband and biological ancestors in the direct line.') ?></p>
         <!-- show SOSA numbers -->

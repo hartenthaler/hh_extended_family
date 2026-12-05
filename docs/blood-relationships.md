@@ -1,0 +1,164 @@
+# Individual biological-relationship evidence
+
+## Phase 1
+
+The administrator option **Show established biological relationships** adds a
+positive label to person boxes in compact and enriched views, including print,
+and to linked people in the godparents/witnesses table. It is enabled by default
+and independent of the existing special-label setting. Sex background colors,
+family grouping, membership, summary totals, and exports remain unchanged.
+
+A relationship is established from the available genealogical records when the
+person and proband have a common biological ancestor, or one descends directly
+from the other. The person themselves is included when testing ancestry, so
+direct ancestry is covered. A shared descendant does not establish a biological
+relationship between that descendant's parents.
+
+The result is based on the recorded genealogy, not an independent verification
+of its research sources. Missing PEDI means biological, following the module's
+existing convention. Explicit adoptive, foster, Rada, challenged, disproven,
+conflicting, and ambiguous assignments do not provide positive evidence.
+Parent-specific or adoption evidence that does not establish a biological link
+to the family conservatively stops that branch. No negative claim is made.
+
+Only available individuals, names, family records, and child/parent link facts
+can support a label. Protected parentage statements are not used to derive a
+positive result. A failed, incomplete, or limited search simply yields no label.
+
+Generalized block headings and their typical percentages remain unchanged. A
+positive finding in a family part generally described as non-blood-related is
+marked **Biologically related — exception**; its tooltip explains the difference.
+This is a person-level finding, regardless of which relationship caused the
+person to appear in that block. No percentages are calculated in phase 1.
+
+### DNA support: agreed scope
+
+The DNA variant displays a helix icon alongside the genealogical label. The
+maintainer has specified the following scope:
+
+- No DNA display without available autosomal test evidence for the proband. A
+  visible documented autosomal match also establishes that both endpoints were
+  tested, so ASSO/NOTE-only imports do not need a redundant EVEN test entry.
+- DNA display is restricted to members of the current tree and higher access
+  levels. An authenticated visitor is still a visitor. All underlying facts and
+  people must also be available under the ordinary webtrees access settings.
+- Evaluate only documented autosomal matches with the proband. A test entry in
+  two people is not sufficient. Matching people may be anywhere in the same tree,
+  outside the displayed extended family. Intersect the people on the relevant
+  biological paths with the displayed extended-family people before adding icons.
+- Use a double-helix icon with a few discrete brightness levels describing the
+  qualitative degree of support, not a numerical identification probability;
+  hover, keyboard focus, or click provides further information. Preserve readable
+  contrast and offer textual information in addition to brightness.
+
+The [dna4webtrees](https://github.com/thobgg/dna4webtrees) data conventions store tests as
+`EVEN / TYPE DNA Test` and matches as `ASSO / RELA DNA` with segment information,
+or `FACT / TYPE DNA Match / _ASSO`. Test entries, haplogroups, and match evidence
+are distinct. Its `DnaReader` reads both outgoing and incoming matches and its
+`Inheritance/Evidence` supports selected parent-child connections from matches;
+the latter explicitly distinguishes support from proof and rejects ambiguous
+multiple ancestry in its current rules. Extended Family reads the GEDCOM itself;
+dna4webtrees does not have to be installed. The reader accepts positive numeric
+DNA Match facts with a linked individual, and ASSO/RELA DNA entries with positive
+autosomal segment rows (chromosomes 1–22) in CSV, TSV, or GenWiki Markdown notes.
+Visible shared NOTE records are supported as well as inline notes. X-only
+segments, generic DNA mentions, and haplogroup entries do not establish an
+autosomal match. Matches need not be recorded in both directions. Repeated kits,
+duplicate facts and reciprocal records for the same endpoint count once.
+
+The maintainer approved these choices on 5 December 2026. Y-DNA, mtDNA,
+haplogroup-only entries, and potential connections between people without a
+documented match do not contribute to this first DNA implementation.
+
+Retain alternative valid biological paths through common
+ancestors, not arbitrary graph connections through partners or shared children.
+Do not treat several possible paths for one match as several independent matches.
+Duplicate imports, repeat tests, related match endpoints, and overlapping paths
+can be correlated. More paths alone must not automatically increase support or
+be added as probabilities of correct identification. An explicit DNA match does
+not itself establish which intermediate ancestors explain it.
+
+In the details, show the available match endpoints, evidence type, path and
+common ancestors, distance to each endpoint, distinct match count, alternative
+paths, and the reason for the displayed support level. Avoid numerical confidence
+percentages without a validated statistical model. Label the result as DNA
+support for a recorded genealogical connection, not proof of every person's
+identity. The user-facing term is **DNA-supported connection** (German:
+**DNA-gestützte Verbindung**). Hidden evidence must not affect icons, strengths,
+totals, or details. No percentage or calibrated statistical confidence is claimed.
+
+#### Brightness rules
+
+The three levels use helix opacity 0.65, 0.82, and 1; text and controls retain
+normal contrast. The accessible label and dialog name the level in words.
+
+1. **Light:** the person occurs on at least one valid path for a documented match.
+   This also applies when that match has alternative paths bypassing the person,
+   or the person is more than three parent-child steps from either endpoint.
+2. **Medium:** at least one match has the person on every found valid path and
+   every such occurrence is at most three steps from both endpoints.
+3. **Dark:** at least two match groups meet the medium rule. Match endpoints
+   sharing a known ancestor within two generations are grouped, transitively,
+   so close relatives do not raise the level merely by supplying several tests.
+
+Grouping is a conservative heuristic using available genealogy, not proof of
+statistical independence. Unrecorded pedigree collapse remains possible. Several
+paths for one match never count as several matches. When path enumeration is
+incomplete, only the light level is used. Missing paths or matches never imply
+that someone is unrelated. The algorithm does not validate cM ranges against a
+specific relationship or independently assess the quality of the reported match.
+
+`DnaSupport` analyses the same-tree match partners once per viewer/proband
+instance and reuses the result across boxes and filters. Only displayed people
+receive icons; match endpoints and connector people may be outside the displayed
+family. The detail action independently checks membership, module settings,
+record permissions and whether the requested person is displayed by the module.
+It loads the details only on demand. Print output uses descriptive text instead
+of an interactive icon. The shared label option controls both evidence variants.
+
+The following work limits bound CPU, database work and memory: at most 2,000
+incoming candidate records, 200 distinct matches, 12 ancestor generations, 4,000
+shared parent lookups, 20,000 ancestor paths, 16 paths per ancestor per endpoint,
+4,096 queued paths, 256 connections per match and 4,096 connections in total.
+The dialog lists at most 64 paths. Reaching a bound is reported as an incomplete
+analysis, never as evidence of unrelatedness. This is separate from the existing
+bounded yes/no genealogical-label search. Page-load impact must also be assessed
+on a running installation under #194.
+
+When a boundary is reached, the dialog names its type and configured value, for
+example the generation depth or number of matches. It explains that the found
+connections remain visible but further matches or ancestry paths may be missing.
+Only reached boundaries are listed, not counts or details of unavailable records.
+
+Run `php -d extension=pdo_sqlite tests/dna-support.php <webtrees-root> <fixture.json>`
+with SQLite enabled, then `node tests/dna-support.cjs <webtrees-root> <fixture.json>`
+with Playwright available. Tests exercise direct GEDCOM data without dna4webtrees,
+both supported core versions, membership and fact privacy, incoming and duplicate
+matches, alternative paths, related endpoints, out-of-family test people,
+brightness, keyboard/modal behavior, narrow screens and print.
+
+## Performance and validation
+
+`BloodRelationships` searches both ancestor graphs breadth-first. It reuses
+positive/absent-proof results and parent lookups across displayed occurrences
+and precomputed filters within one Extended Family instance. There is no global
+cache shared between viewers. Disabled labels do not create the search service.
+
+To bound work on very large or malformed pedigrees, searches use at most 128 new
+parent lookups and 2,048 node visits per person, and share a 1,000-parent-lookup
+budget per instance. A budget-exhausted result is not a statement of unrelatedness.
+No maximum genealogical generation is asserted as a complete ancestry search.
+
+Run `php tests/blood-relationships.php <webtrees-root>` against webtrees 2.2 and
+2.3. Tests use synthetic records and core fact-permission behavior. They cover
+direct and collateral links, half siblings, shared-descendant false positives,
+adoption/social and disputed links, privacy, cycles, bounds, exception labels,
+administrator visibility, and both box designs. Browser/page-load benchmarking
+against a running installation remains part of #194.
+
+## Phase 2
+
+Issue #352 tracks individual coefficients of relationship, including the formula,
+multiple ancestry paths, incomplete data, and performance. A pedigree-based
+coefficient must remain distinct from explicit DNA confirmation and measured
+DNA sharing.

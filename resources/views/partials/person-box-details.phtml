@@ -1,6 +1,8 @@
 <?php
 
 use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\BloodRelationshipBadge;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\DnaSupportBadge;
 
 /**
  * @var object $extfam_obj
@@ -17,6 +19,8 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
     </span>
 <?php endif ?>
 <?php include __DIR__ . '/degree-label.phtml'; ?>
+<?= BloodRelationshipBadge::render($indi, $extfam_obj, $propName ?? '') ?>
+<?= DnaSupportBadge::render($indi, $extfam_obj, $module ?? '', $propName ?? '') ?>
 <?php if (!$extfam_obj->config->useCompactDesign): ?>
     <?php include __DIR__ . '/person-additional-details.phtml'; ?>
 <?php endif ?>

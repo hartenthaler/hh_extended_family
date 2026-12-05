@@ -49,6 +49,7 @@ class ExtendedFamilyConfig
         public array $selectedFamilyParts = [],
         public bool $showGenerationTimeline = true,
         public bool $showFamilyEvents = true,
+        public bool $showBloodRelationships = true,
     ) {
     }
 }

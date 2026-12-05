@@ -25,6 +25,7 @@ namespace Hartenthaler\Webtrees\Module\ExtendedFamily;
 
 use Fisharebest\Webtrees\I18N;
 use Fisharebest\Webtrees\Individual;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Support\WebtreesCompatibility;
 
 use function count;
 use function explode;
@@ -129,7 +130,7 @@ class ProbandName
     private static function findRufname(Individual $individual): string
     {
         $rufname = '';
-        $nameFacts = $individual->facts(['NAME']);
+        $nameFacts = WebtreesCompatibility::collectionArray($individual->facts(['NAME']));
         if (count($nameFacts) > 0) {
             $rufname = $nameFacts[0]->attribute('_RUFNAME');            // check tag _RUFNAME in first NAME record
             if ($rufname == '') {                                       // there is no tag _RUFNAME, so search for '*'
@@ -159,7 +160,7 @@ class ProbandName
         string $nUnknown = ''
     ): string
     {
-        $nameFacts = $individual->facts(['NAME']);
+        $nameFacts = WebtreesCompatibility::collectionArray($individual->facts(['NAME']));
         if (count($nameFacts) > 0) {                // is there any NAME record?
             // search for nickname based on GEDCOM tag (sometimes a nickname is defined by a name enclosed in "")
             $nickname = $nameFacts[0]->attribute('NICK');

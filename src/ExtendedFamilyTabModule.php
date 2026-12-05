@@ -54,6 +54,7 @@ use Fisharebest\Webtrees\View;
 use Fisharebest\Webtrees\Webtrees;
 use Fisharebest\Webtrees\Individual;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\FamilyEventsPresenter;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Dna\DnaSupport;
 use Fisharebest\Webtrees\FlashMessages;
 use Fisharebest\Webtrees\Module\AbstractModule;
 use Fisharebest\Webtrees\Module\ModuleTabTrait;
@@ -250,7 +251,8 @@ class ExtendedFamilyTabModule extends AbstractModule
             $selectionActive,
             $effectiveSelection,
             $this->showGenerationTimeline(),
-            $this->showFamilyEvents()
+            $this->showFamilyEvents(),
+            $this->showBloodRelationships()
         );
     }
 
@@ -294,6 +296,7 @@ class ExtendedFamilyTabModule extends AbstractModule
             'show_empty_block',
             'show_short_name',
             'show_labels',
+            'show_blood_relationships',
             'show_sosa_numbers',
             'show_degree_labels',
             'show_degree_table',
@@ -339,6 +342,7 @@ class ExtendedFamilyTabModule extends AbstractModule
         $response['show_sosa_numbers'] = $this->showSosaNumbers() ? '0' : '1';
         $response['show_generation_timeline'] = $this->showGenerationTimeline() ? '0' : '1';
         $response['show_family_events'] = $this->showFamilyEvents() ? '0' : '1';
+        $response['show_blood_relationships'] = $this->showBloodRelationships() ? '0' : '1';
         $response['step_parent_concept'] = $this->stepParentConcept();
 
         $response['efps']           	   = $this->getShownFamilyParts();
@@ -417,6 +421,8 @@ class ExtendedFamilyTabModule extends AbstractModule
             'show_empty_block'        => Validator::parsedBody($request)->isInArray(['0', '1', '2'])->string('show_empty_block', '0'),
             'show_short_name'         => Validator::parsedBody($request)->isInArray(['0', '1'])->string('show_short_name', '0'),
             'show_labels'             => Validator::parsedBody($request)->isInArray(['0', '1'])->string('show_labels', '0'),
+            'show_blood_relationships' => Validator::parsedBody($request)->isInArray(['0', '1'])
+                ->string('show_blood_relationships', '0'),
             'show_sosa_numbers'       => Validator::parsedBody($request)->isInArray(['0', '1'])->string('show_sosa_numbers', '1'),
             'show_degree_labels'      => Validator::parsedBody($request)->isInArray(['0', '1'])->string('show_degree_labels', '0'),
             'show_degree_table'       => Validator::parsedBody($request)->isInArray(['0', '1'])->string('show_degree_table', '0'),
@@ -624,6 +630,11 @@ class ExtendedFamilyTabModule extends AbstractModule
     private function showFamilyEvents(): bool
     {
         return $this->getPreference('show_family_events', '0') === '0';
+    }
+
+    private function showBloodRelationships(): bool
+    {
+        return $this->getPreference('show_blood_relationships', '0') === '0';
     }
 
     private function showGenerationTimeline(): bool
@@ -1187,6 +1198,36 @@ class ExtendedFamilyTabModule extends AbstractModule
             'useBaptismFallback' => $this->useBaptismAsBirthFallback(),
             'placeDisplay' => $this->placeDisplayConfig(),
         ]));
+    }
+
+    /** Recheck permissions and membership before disclosing the evidence behind a DNA icon. */
+    public function getDnaSupportAction(ServerRequestInterface $request): ResponseInterface
+    {
+        $tree = Validator::attributes($request)->tree();
+        $probandXref = Validator::queryParams($request)->isXref()->string('proband');
+        $proband = $this->checkIndividualActionAccess(Registry::individualFactory()->make($probandXref, $tree), $request);
+        if (!DnaSupport::permitted($proband, Validator::attributes($request)->user())
+            || !$this->isEnabled() || !$this->showBloodRelationships()) {
+            WebtreesCompatibility::denyAccess();
+        }
+        $xref = Validator::queryParams($request)->isXref()->string('xref');
+        $person = Auth::checkIndividualAccess(Registry::individualFactory()->make($xref, $tree));
+        $support = new DnaSupport($proband);
+        if (!$support->eligible()) {
+            WebtreesCompatibility::denyAccess();
+        }
+        $config = $this->buildConfig($proband);
+        $config->filterOptions = ['all'];
+        $family = new ExtendedFamily($proband, $config);
+        if (!$family->displaysIndividual($xref)) {
+            WebtreesCompatibility::denyAccess();
+        }
+        $report = $support->forPerson($person);
+        if ($report === null) {
+            WebtreesCompatibility::denyAccess();
+        }
+        return response(view($this->name() . '::modals/dna-support',
+            ['person' => $person, 'proband' => $proband, 'report' => $report]));
     }
 
     /**

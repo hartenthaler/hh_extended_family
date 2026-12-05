@@ -231,7 +231,7 @@ try {
     $check($exception instanceof $deniedClass, 'Disabled feature cannot be opened through a saved URL');
 }
 $parameters = (new ReflectionClass(ExtendedFamilyConfig::class))->getConstructor()->getParameters();
-$last = $parameters[array_key_last($parameters)];
+$last = $parameters[32];
 $check($last->getName() === 'showFamilyEvents' && $last->getDefaultValue() === true,
     'Runtime preference is appended and enabled by default');
 if (isset($argv[2])) {

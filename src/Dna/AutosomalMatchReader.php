@@ -1,0 +1,147 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Hartenthaler\Webtrees\Module\ExtendedFamily\Dna;
+
+use Fisharebest\Webtrees\DB;
+use Fisharebest\Webtrees\Fact;
+use Fisharebest\Webtrees\Individual;
+use Fisharebest\Webtrees\Registry;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+
+/** Read the documented dna4webtrees/Gramps forms, without changing DNA records. */
+final class AutosomalMatchReader
+{
+    public bool $limited = false;
+    /** @var array<string,int> Configured search boundaries reached. */
+    public array $limits = [];
+
+    public function hasTest(Individual $person): bool
+    {
+        foreach ($person->facts(['EVEN', 'FACT', '_DNA']) as $fact) {
+            if ($fact->isPendingDeletion()) {
+                continue;
+            }
+            $type = strtolower(trim($fact->attribute('TYPE')));
+            $value = strtolower(trim($fact->value()));
+            if (($type === 'dna test' && $value === 'autosomal') || $type === 'autosomal') {
+                return true;
+            }
+        }
+        foreach ($person->facts(['ASSO', '_ASSO', 'FACT', 'EVEN']) as $fact) {
+            if ($this->matchXref($fact) !== null) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /** @return array<string,Individual> One match per person, regardless of record direction or duplicate kits. */
+    public function matches(Individual $proband): array
+    {
+        $this->limited = false;
+        $this->limits = [];
+        $matches = [];
+        $this->readMatches($proband, $proband, $matches);
+        $query = DB::query()->from('individuals');
+        // A coarse, bounded incoming-link search. Only permitted facts below supply evidence.
+        $pattern = '%@' . $proband->xref() . '@%';
+        $query = method_exists($query, 'whereEqual')
+            ? $query->whereEqual('i_file', $proband->tree()->id())->whereLike('i_gedcom', $pattern)
+                ->orderBy(DB::ascending('i_id'))
+            : $query->where('i_file', $proband->tree()->id())->where('i_gedcom', 'LIKE', $pattern)->orderBy('i_id');
+        $xrefs = $query->limit(2001)->pluck('i_id');
+        $count = 0;
+        foreach ($xrefs as $xref) {
+            if (++$count > 2000) {
+                $this->limited = true;
+                $this->limits['candidates'] = 2000;
+                break;
+            }
+            $person = Registry::individualFactory()->make((string) $xref, $proband->tree());
+            if ($person instanceof Individual && $person->xref() !== $proband->xref()) {
+                $this->readMatches($person, $proband, $matches);
+            }
+        }
+        ksort($matches);
+        if (count($matches) > 200) {
+            $this->limited = true;
+            $this->limits['matches'] = 200;
+            $matches = array_slice($matches, 0, 200, true);
+        }
+        return $matches;
+    }
+
+    private function readMatches(Individual $owner, Individual $proband, array &$matches): void
+    {
+        if (!$owner->canShow() || !ExtendedFamilySupport::canShowIndividualName($owner)) {
+            return;
+        }
+        foreach ($owner->facts(['FACT', 'EVEN', 'ASSO', '_ASSO']) as $fact) {
+            $xref = $this->matchXref($fact);
+            if ($xref === null || ($owner !== $proband && $xref !== $proband->xref())) {
+                continue;
+            }
+            $otherXref = $owner === $proband ? $xref : $owner->xref();
+            if (count($matches) >= 200 && !isset($matches[$otherXref])) {
+                $this->limited = true;
+                $this->limits['matches'] = 200;
+                continue;
+            }
+            $other = $owner === $proband ? Registry::individualFactory()->make($xref, $proband->tree()) : $owner;
+            if ($other instanceof Individual && $other->xref() !== $proband->xref()
+                && $other->canShow() && ExtendedFamilySupport::canShowIndividualName($other)) {
+                $matches[$other->xref()] = $other;
+            }
+        }
+    }
+
+    /** A DNA Match fact is autosomal in dna4webtrees; ASSO requires autosomal segment evidence. */
+    public function matchXref(Fact $fact): ?string
+    {
+        if ($fact->isPendingDeletion()) {
+            return null;
+        }
+        $type = strtolower(trim($fact->attribute('TYPE')));
+        $gedcom = $fact->gedcom();
+        if ($type === 'dna match' && preg_match('/^\d+(?:[.,]\d+)?(?: ?cM)?$/i', $fact->value())
+            && (float) str_replace(',', '.', $fact->value()) > 0) {
+            return preg_match('/\n2 _?ASSO @([^@\s]+)@(?:\n|$)/', $gedcom, $m) ? $m[1] : null;
+        }
+        if (in_array($fact->tag(), ['INDI:ASSO', 'INDI:_ASSO'], true)
+            && strtoupper(trim($fact->attribute('RELA'))) === 'DNA'
+            && $this->hasAutosomalSegment($this->withVisibleNote($fact))) {
+            return trim($fact->value(), '@');
+        }
+        return null;
+    }
+
+    private function withVisibleNote(Fact $fact): string
+    {
+        $gedcom = $fact->gedcom();
+        if (preg_match('/\n2 NOTE @([^@]+)@(?:\n|$)/', $gedcom, $match)) {
+            $note = Registry::noteFactory()->make($match[1], $fact->record()->tree());
+            return $note !== null && $note->canShow() ? $gedcom . "\n" . $note->getNote() : '';
+        }
+        return $gedcom;
+    }
+
+    private function hasAutosomalSegment(string $gedcom): bool
+    {
+        // CSV/TSV or GenWiki Markdown rows in an inline NOTE; never interpret an arbitrary DNA mention.
+        foreach (explode("\n", $gedcom) as $line) {
+            $line = preg_replace('/^\d+ (?:NOTE|CONT) ?/', '', $line);
+            $cells = preg_split('/[,;\t|]/', trim($line, " |\t"));
+            if (count($cells) >= 4 && ctype_digit(trim($cells[0]))
+                && (int) $cells[0] >= 1 && (int) $cells[0] <= 22
+                && is_numeric(trim($cells[1])) && is_numeric(trim($cells[2]))
+                && (float) $cells[2] > (float) $cells[1]
+                && preg_match('/^\s*\d+(?:\.\d+)?(?:\s*cM)?\s*$/i', $cells[3])
+                && (float) $cells[3] > 0) {
+                return true;
+            }
+        }
+        return false;
+    }
+}

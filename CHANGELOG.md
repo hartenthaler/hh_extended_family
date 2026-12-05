@@ -7,6 +7,8 @@ User-visible translation updates must be mentioned in both the changelog and the
 
 ## After the latest release / Nach dem letzten Release
 
+- Add configurable person-level labels for biological relationships established from available genealogical records, including exceptions to generalized family-part headings. Tree members can also inspect DNA-supported connections through graded helix icons and a dialog explaining documented autosomal matches and genealogical paths. Reads GEDCOM data without requiring dna4webtrees; access checks and bounded analysis apply throughout (#165). Individual coefficients are tracked separately in #352.
+
 - Complete and review the French translation, including relationship statuses, generation timeline, and association roles; correct French plural rules and format placeholders; thanks to Fa10175 (#349).
 
 - Complete the Dutch translation for the Godmother Confirmation association role; thanks to TheDutchJewel (#348).

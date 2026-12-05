@@ -1,0 +1,186 @@
+<?php
+
+declare(strict_types=1);
+
+// php -d extension=pdo_sqlite tests/dna-support.php <webtrees-root> [browser-fixture.json]
+require __DIR__ . '/family-events.php';
+
+use Fisharebest\Webtrees\Auth;
+use Fisharebest\Webtrees\Registry;
+use Fisharebest\Webtrees\Session;
+use Fisharebest\Webtrees\User;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Dna\AutosomalMatchReader;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Dna\AncestorPaths;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Dna\DnaSupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\DnaSupportBadge;
+
+class DnaFixtureUser extends User
+{
+    public function __construct() {}
+    public function id(): int { return 42; }
+    public function getPreference(string $setting_name, string $default = ''): string { return $default; }
+}
+$user = new DnaFixtureUser();
+Registry::cache()->array()->remember('user-42', static fn () => $user);
+Session::put('wt_user', 42);
+$tree->role = 'access';
+$check(!class_exists('Dna4Webtrees\\Dna\\DnaReader'), 'No dna4webtrees dependency is installed');
+$pdo->exec('CREATE TABLE individuals (i_id TEXT, i_file INTEGER, i_gedcom TEXT)');
+$dnaFamily = static function (string $xref, array $parents, array $children) use (&$records, $tree): void {
+    $gedcom = "0 @$xref@ FAM";
+    foreach ($parents as $index => $parent) {
+        $gedcom .= "\n1 " . ($index === 0 ? 'HUSB' : 'WIFE') . ' @' . $parent . '@';
+    }
+    foreach ($children as $child) {
+        $gedcom .= "\n1 CHIL @$child@";
+    }
+    $records[$xref] = new PrivacyFamily($xref, $gedcom, null, $tree);
+};
+$ancestor = $person('IDA', '1 NAME Ancestor /DNA/');
+$ego = $person('IDEGO', "1 NAME Proband /DNA/\n1 FAMC @FDA@\n1 FACT 200\n2 TYPE DNA Match\n2 _ASSO @IDM1@\n3 RELA DNA\n1 FACT 210\n2 TYPE DNA Match\n2 _ASSO @IDM2@\n3 RELA DNA");
+$b = $person('IDB', "1 NAME Branch B /DNA/\n1 FAMC @FDA@");
+$c = $person('IDC', "1 NAME Branch C /DNA/\n1 FAMC @FDB@");
+$m1 = $person('IDM1', "1 NAME Match One /DNA/\n1 FAMC @FDC@\n1 ASSO @IDEGO@\n2 RELA DNA\n2 NOTE Chromosome,Start,End,cM\n3 CONT 1,100,1000000,200");
+$d = $person('IDD', "1 NAME Branch D /DNA/\n1 FAMC @FDA@");
+$e = $person('IDE', "1 NAME Branch E /DNA/\n1 FAMC @FDD@");
+$m2 = $person('IDM2', "1 NAME Match Two /DNA/\n1 FAMC @FDE@");
+$dnaFamily('FDA', ['IDA'], ['IDEGO', 'IDB', 'IDD']);
+$dnaFamily('FDB', ['IDB'], ['IDC']);
+$dnaFamily('FDC', ['IDC'], ['IDM1']);
+$dnaFamily('FDD', ['IDD'], ['IDE']);
+$dnaFamily('FDE', ['IDE'], ['IDM2']);
+$insert = $pdo->prepare('INSERT INTO individuals VALUES (?, ?, ?)');
+foreach ([$ego, $m1, $m2] as $dnaPerson) {
+    $insert->execute([$dnaPerson->xref(), $tree->id(), $dnaPerson->gedcom()]);
+}
+$reader = new AutosomalMatchReader();
+$check($reader->hasTest($ego), 'A recorded autosomal match documents testing without an EVEN test record');
+$check(count($reader->matches($ego)) === 2, 'Outgoing/incoming duplicates count once per match person');
+$check(count($reader->matches($m2)) === 1, 'An incoming-only match is found');
+$support = new DnaSupport($ego);
+$check($support->eligible(), 'Member with visible autosomal evidence is eligible');
+$check((new DnaSupport($m1))->forPerson($ancestor) !== null,
+    'A proband with ASSO/NOTE only works without EVEN, FACT or dna4webtrees');
+$report = $support->forPerson($ancestor);
+$check($report !== null && $report['level'] === 3 && count($report['rows']) === 2,
+    'Two separated match groups support the common intermediate ancestor');
+$check($support->forPerson($b)['level'] === 2, 'A close mandatory path gives medium support');
+$check($support->forPerson($m1)['level'] === 1, 'Longer endpoint distance gives basic support');
+$unmatched = $person('IDNONE', "1 NAME Unmatched /DNA/\n1 EVEN Autosomal\n2 TYPE DNA Test");
+$check($support->forPerson($unmatched) === null, 'Test presence without a match creates no support');
+$check((new DnaSupport($unmatched))->forPerson($ancestor) === null, 'An isolated test supports no other people');
+$ym = $person('IDY', "1 NAME Y /DNA/\n1 EVEN Y-DNA\n2 TYPE DNA Test\n1 FACT R-U106\n2 TYPE Y-DNA Haplogroup");
+$check(!$reader->hasTest($ym), 'Y-DNA and a haplogroup are not autosomal tests');
+$x = $person('IDX', "1 NAME X /DNA/\n1 ASSO @IDEGO@\n2 RELA DNA\n2 NOTE Chromosome,Start,End,cM\n3 CONT X,100,1000000,80");
+$check(!$reader->hasTest($x), 'An X-only segment is not autosomal evidence');
+$note = $records['NDNA'] = new PrivacyNote('NDNA', "0 @NDNA@ NOTE Chromosome,Start,End,cM\n1 CONT 2,100,100000,20", null, $tree);
+$shared = $person('IDNOTE', "1 NAME Shared note /DNA/\n1 ASSO @IDEGO@\n2 RELA DNA\n2 NOTE @NDNA@");
+$check($reader->hasTest($shared), 'ASSO supports a visible linked NOTE as well as an inline NOTE');
+$note->visible = false;
+$check(!$reader->hasTest($shared), 'A restricted shared NOTE supplies no evidence');
+$note->visible = true;
+$tree->role = 'none';
+$check(!$support->eligible() && $support->forPerson($ancestor) === null, 'Visitor cannot reuse a member result');
+$check(!DnaSupport::permitted($ego, $user), 'A signed-in tree visitor is ineligible');
+$tree->role = 'access';
+$b->visible = false;
+$reduced = (new DnaSupport($ego))->forPerson($ancestor);
+$check(count($reduced['rows']) === 1 && $reduced['level'] === 2, 'Hidden intermediate people do not contribute strength');
+$b->visible = true;
+$m1->visible = false;
+$check(count((new DnaSupport($ego))->forPerson($ancestor)['rows']) === 1, 'A hidden match endpoint is excluded');
+$m1->visible = true;
+$protected = $person('IDPROT', "1 NAME Protected /DNA/\n1 FACT 200\n2 TYPE DNA Match\n2 _ASSO @IDM1@\n2 RESN confidential");
+$check(!$reader->hasTest($protected) && (new DnaSupport($protected))->forPerson($m1) === null,
+    'Protected match facts do not establish eligibility or support');
+$eventsModule->setPreference('show_family_events', '0');
+$eventsModule->setPreference('show_blood_relationships', '0');
+foreach (ExtendedFamilySupport::listFamilyParts() as $part) {
+    $eventsModule->setPreference('status-' . $part, $part === 'parents' ? 'on' : '0');
+}
+$eventsModule->setPreference('show_summary', '1');
+$eventsModule->setPreference('show_summary_statistics', '1');
+$model = $eventsModule->getExtendedFamily($ego);
+$check($model->displaysIndividual('IDA') && !$model->displaysIndividual('IDM1'),
+    'Match endpoints outside the displayed extended family remain outside membership');
+$icon = DnaSupportBadge::render($ancestor, $model, 'events-fixture');
+$check(str_contains($icon, '<svg') && str_contains($icon, 'data-dna-level="3"'), 'Real model renders the graded helix');
+$check(str_contains(DnaSupportBadge::render($ancestor, $model, 'events-fixture', 'partners'), 'exception'),
+    'DNA icon also explains exceptions to the generalized family-part heading');
+$req = $eventRequest->withAttribute('user', $user)->withQueryParams(['proband' => 'IDEGO', 'xref' => 'IDA']);
+$dialog = (string) $eventsModule->getDnaSupportAction($req)->getBody();
+$check(str_contains($dialog, 'Match One') && str_contains($dialog, 'Match Two') && str_contains($dialog, 'Branch B'),
+    'Dialog explains visible match endpoints and full paths outside the extended family');
+$check(str_contains($dialog, 'not a probability') && !str_contains($dialog, '%'), 'No probability is displayed');
+$m3 = $person('IDM3', "1 NAME Related match /DNA/\n1 FAMC @FDC@\n1 FACT 190\n2 TYPE DNA Match\n2 _ASSO @IDEGO@");
+$dnaFamily('FDC', ['IDC'], ['IDM1', 'IDM3']);
+$insert->execute([$m3->xref(), $tree->id(), $m3->gedcom()]);
+$relatedReport = (new DnaSupport($ego))->forPerson($c);
+$check(count($relatedReport['rows']) === 2 && $relatedReport['level'] === 2,
+    'Two sibling match endpoints form one support group and cannot produce level 3');
+$alt = $person('IDALT', "1 NAME Alternative /DNA/\n1 FAMC @FDA@\n1 FACT 180\n2 TYPE DNA Match\n2 _ASSO @IDM3@");
+$m3 = $person('IDM3', "1 NAME Related match /DNA/\n1 FAMC @FDC@\n1 FAMC @FDALT@");
+$dnaFamily('FDA', ['IDA'], ['IDEGO', 'IDB', 'IDD', 'IDALT']);
+$dnaFamily('FDALT', ['IDD'], ['IDM3']);
+$alternativeReport = (new DnaSupport($alt))->forPerson($b);
+$check($alternativeReport['level'] === 1 && count($alternativeReport['rows']) === 1
+    && $alternativeReport['rows'][0]['alternatives'] > count($alternativeReport['rows'][0]['paths']),
+    'Alternative ancestry paths for one match do not inflate support for a possible intermediate');
+$cycle = $person('IDCYCLE', "1 NAME Cycle /DNA/\n1 FAMC @FDCYCLE@");
+$dnaFamily('FDCYCLE', ['IDCYCLE'], ['IDCYCLE']);
+$paths = new AncestorPaths(maxDepth: 1);
+$paths->from($ego);
+$paths->from($m1);
+$check($paths->limited, 'Traversal depth is bounded and explicitly marked incomplete');
+$check(($paths->limits['depth'] ?? null) === 1, 'Report identifies the configured generation limit');
+$limitedHtml = $render('modals/dna-support.phtml', [
+    'proband' => $ego, 'person' => $ancestor,
+    'report' => [...$report, 'limited' => true, 'limits' => $paths->limits],
+]);
+$check(str_contains($limitedHtml, 'at most 1 generations') && str_contains($limitedHtml, 'may be missing'),
+    'Dialog explains the actual boundary and its effect');
+$messages = Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\DnaSearchLimits::descriptions([
+    'matches' => 200, 'connections_per_match' => 256,
+]);
+$check(count($messages) === 2 && str_contains($messages[0], '200') && str_contains($messages[1], '256'),
+    'Different reached limits remain distinguishable');
+$cyclicPaths = new AncestorPaths();
+$check(count($cyclicPaths->from($cycle)) === 1, 'An invalid cycle cannot expand indefinitely');
+$accessRow->access_level = 0;
+try {
+    $eventsModule->getDnaSupportAction($req);
+    throw new RuntimeException('Restricted module opened DNA details');
+} catch (Throwable $ex) {
+    $check($ex instanceof $deniedClass, 'DNA endpoint respects module access');
+}
+$accessRow->access_level = 2;
+foreach (['IDM1', 'IDNONE'] as $notDisplayed) {
+    try {
+        $eventsModule->getDnaSupportAction($req->withQueryParams(['proband' => 'IDEGO', 'xref' => $notDisplayed]));
+        throw new RuntimeException('Unexpected DNA details for a nonmember');
+    } catch (Throwable $ex) {
+        $check($ex instanceof $deniedClass, 'Only displayed-family people can open details');
+    }
+}
+$tree->role = 'none';
+try {
+    $eventsModule->getDnaSupportAction($req);
+    throw new RuntimeException('Visitor opened DNA details');
+} catch (Throwable $ex) {
+    $check($ex instanceof $deniedClass, 'Direct DNA endpoint denies visitors');
+}
+$tree->role = 'access';
+$eventsModule->setPreference('show_blood_relationships', '1');
+$check($eventsModule->getExtendedFamily($ego)->dnaSupport === null, 'Disabled setting prevents the analysis service');
+try {
+    $eventsModule->getDnaSupportAction($req);
+    throw new RuntimeException('Disabled feature opened DNA details');
+} catch (Throwable $ex) {
+    $check($ex instanceof $deniedClass, 'Direct endpoint respects the administrator setting');
+}
+if (isset($argv[2])) {
+    file_put_contents($argv[2], json_encode(['icon' => $icon, 'dialog' => $dialog, 'modal' => view('modals/ajax')],
+        JSON_THROW_ON_ERROR));
+}
+echo "$checks privacy, calculation, family-event and DNA-support checks passed\n";
