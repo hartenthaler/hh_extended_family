@@ -50,6 +50,7 @@ class ExtendedFamilyConfig
         public bool $showGenerationTimeline = true,
         public bool $showFamilyEvents = true,
         public bool $showBloodRelationships = true,
+        public bool $showDnaSupport = true,
     ) {
     }
 }

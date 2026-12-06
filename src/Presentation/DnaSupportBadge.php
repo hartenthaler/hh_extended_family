@@ -15,7 +15,7 @@ final class DnaSupportBadge
     ): string
     {
         $support = $context->dnaSupport ?? null;
-        if ($module === '' || !($context->config->showBloodRelationships ?? false)
+        if ($module === '' || !($context->config->showDnaSupport ?? false)
             || !$support instanceof DnaSupport || ($report = $support->forPerson($person)) === null) {
             return '';
         }

@@ -118,9 +118,9 @@ class ExtendedFamily
     {
         if ($this->config->showBloodRelationships) {
             $this->bloodRelationships = new BloodRelationships($this->proband->indi);
-            if (DnaSupport::permitted($this->proband->indi)) {
-                $this->dnaSupport = new DnaSupport($this->proband->indi);
-            }
+        }
+        if ($this->config->showDnaSupport && DnaSupport::permitted($this->proband->indi)) {
+            $this->dnaSupport = new DnaSupport($this->proband->indi);
         }
         $this->familyRecords = new FamilyRecords($this->proband, $this->config);
         $this->sosaLabels = new SosaLabels(

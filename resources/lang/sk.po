@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-05 21:39+0100\n"
+"POT-Creation-Date: 2026-12-06 01:37+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Ladislav Rosival <lacoros@gmail.com>\n"
 "Language-Team: \n"
@@ -13,56 +13,60 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n>=2 && n<=4 ? 1 : 2);\n"
 "X-Generator: Poedit 3.9\n"
 
-#: resources/views/modals/dna-support.phtml:10
+#: resources/views/modals/dna-support.phtml:11
 #: src/Presentation/DnaSupportBadge.php:26
 msgid "DNA-supported connection"
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:14
+#: resources/views/modals/dna-support.phtml:15
 msgid "The brightness describes qualitative support, not a probability or proof of identity. Alternative paths and related matches are not independent confirmations."
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:17
+#: resources/views/modals/dna-support.phtml:18
 msgid "Light: a documented autosomal match supports a possible genealogical path."
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:18
-msgid "Medium: the person occurs on every found path for a match, at most three steps from either endpoint."
+#: resources/views/modals/dna-support.phtml:19
+msgid "Medium: the person occurs on every found path for a match, at most three parent-child steps from at least one test person on each path."
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:19
+#: resources/views/modals/dna-support.phtml:20
 msgid "Dark: at least two such match groups, without a known common ancestor within two generations of their endpoints."
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:32
+#: resources/views/modals/dna-support.phtml:31
+msgid "For this person:"
+msgstr ""
+
+#: resources/views/modals/dna-support.phtml:37
 msgid "The search is incomplete. To keep the page responsive, it stops at the following boundaries:"
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:38
+#: resources/views/modals/dna-support.phtml:43
 msgid "The connections found so far are shown below. Additional matches or ancestry paths may be missing."
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:43
+#: resources/views/modals/dna-support.phtml:48
 #, php-format
 msgid "Autosomal match with %s"
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:44
+#: resources/views/modals/dna-support.phtml:49
 #, php-format
 msgid "%s alternative genealogical paths found; %s include this person."
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:52
+#: resources/views/modals/dna-support.phtml:57
 #, php-format
 msgid "Common ancestor: %s"
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:54
+#: resources/views/modals/dna-support.phtml:59
 #, php-format
 msgid "Steps from the proband: %1$s; steps from the match person: %2$s."
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:62
+#: resources/views/modals/dna-support.phtml:67
 msgid "At most 64 paths are listed in this dialog."
 msgstr ""
 
@@ -430,8 +434,8 @@ msgstr "Generácia"
 msgid "Degree shells"
 msgstr "Tabuľka širšej rodiny podľa stupňov príbuzenstva"
 
-#: resources/views/partials/summary.phtml:63 resources/views/settings.phtml:110
-#: resources/views/settings.phtml:111
+#: resources/views/partials/summary.phtml:63 resources/views/settings.phtml:111
+#: resources/views/settings.phtml:112
 msgid "Degree"
 msgstr "Stupeň"
 
@@ -459,104 +463,100 @@ msgstr "Tlač/PDF"
 msgid "No family available"
 msgstr "Nenašla sa žiadna rodina"
 
-#: resources/views/settings.phtml:60 src/ExtendedFamilyTabModule.php:280
+#: resources/views/settings.phtml:61 src/ExtendedFamilyTabModule.php:281
 msgid "small"
 msgstr "malý"
 
-#: resources/views/settings.phtml:61 src/ExtendedFamilyTabModule.php:281
+#: resources/views/settings.phtml:62 src/ExtendedFamilyTabModule.php:282
 msgid "medium"
 msgstr "stredný"
 
-#: resources/views/settings.phtml:62 src/ExtendedFamilyTabModule.php:282
+#: resources/views/settings.phtml:63 src/ExtendedFamilyTabModule.php:283
 msgid "large"
 msgstr "veľký"
 
-#: resources/views/settings.phtml:87
+#: resources/views/settings.phtml:88
 msgid "In which sequence should the parts of the extended family be shown?"
 msgstr "V akom poradí sa majú zobraziť časti širšej rodiny?"
 
-#: resources/views/settings.phtml:89 resources/views/settings.phtml:90
+#: resources/views/settings.phtml:90 resources/views/settings.phtml:91
 msgid "Quick selection for family parts"
 msgstr "Rýchla voľba pre časti rodiny"
 
-#: resources/views/settings.phtml:93
+#: resources/views/settings.phtml:94
 msgid "Reset order to default"
 msgstr "Nastaviť poradie na úvodné nastavenie"
 
-#: resources/views/settings.phtml:98
+#: resources/views/settings.phtml:99
 msgid "Enable all"
 msgstr "Povoliť všetky"
 
-#: resources/views/settings.phtml:101
+#: resources/views/settings.phtml:102
 msgid "Disable all"
 msgstr "Zakázať všetky"
 
-#: resources/views/settings.phtml:106
+#: resources/views/settings.phtml:107
 msgid "Disable all non-blood family parts"
 msgstr "Zrušiť všetky časti rodiny, ktoré nie sú pokrvné"
 
-#: resources/views/settings.phtml:111
+#: resources/views/settings.phtml:112
 msgid "unlimited"
 msgstr "bez obmedzenia"
 
-#: resources/views/settings.phtml:113
+#: resources/views/settings.phtml:114
 msgid "Enable up to this degree"
 msgstr "Povoliť po tento stupeň"
 
-#: resources/views/settings.phtml:118
+#: resources/views/settings.phtml:119
 msgid "The quick selection changes only the checkboxes below. The order reset changes only the sequence below. The configuration is saved when you click \"save\"."
 msgstr "Rýchla voľba zmení len checkboxy. Nastavenie poradia na úvodné zmení len zobrazenie. Konfigurácia sa uloží až keď kliknete na \"uložiť\"."
 
-#: resources/views/settings.phtml:125
+#: resources/views/settings.phtml:126
 msgid "Family part (generation relative to proband)"
 msgstr "Časť rodiny (generácie k probandovi)"
 
-#: resources/views/settings.phtml:126 resources/views/settings.phtml:157
+#: resources/views/settings.phtml:127 resources/views/settings.phtml:158
 msgid "Available to users"
 msgstr "Užívateľ si môže zvoli"
 
-#: resources/views/settings.phtml:127 resources/views/settings.phtml:175
+#: resources/views/settings.phtml:128 resources/views/settings.phtml:176
 msgid "Shown by default"
 msgstr "Prednastavené"
 
-#: resources/views/settings.phtml:197
+#: resources/views/settings.phtml:198
 msgid "Should a summary block be shown?"
 msgstr "Má sa zobraziť sumárny blok?"
 
-#: resources/views/settings.phtml:198
+#: resources/views/settings.phtml:199
 msgid "The summary contains information about the extended family in total."
 msgstr "Sumár obsahuje celkové informácie o širšej rodine."
 
-#: resources/views/settings.phtml:203
+#: resources/views/settings.phtml:204
 msgid "Show summary"
 msgstr "Zobraziť sumár"
 
-#: resources/views/settings.phtml:211
+#: resources/views/settings.phtml:212
 msgid "Should summary statistics be shown?"
 msgstr "Má sa zobraziť súhrnná štatistika?"
 
-#: resources/views/settings.phtml:212
+#: resources/views/settings.phtml:213
 msgid "The summary statistics contain additional information about living and deceased members, gender distribution, and the known date range."
 msgstr "Štatistický súhrn obsahuje dodatočné informácie o žijúcich a zosnulých členoch, rozdelení podľa pohlavia a rozsah známeho časového obdobia."
 
-#: resources/views/settings.phtml:214 resources/views/settings.phtml:292
+#: resources/views/settings.phtml:215 resources/views/settings.phtml:292
 msgid "This option only has an effect if the summary block is shown."
 msgstr "Táto voľba má vplyv len keď je zobrazený súhrnný blok."
 
-#: resources/views/settings.phtml:217
+#: resources/views/settings.phtml:218
 msgid "Summary statistics cannot be shown while the summary block is disabled."
 msgstr "Súhrnná štatistika sa nemôže zobraziť, pokiaľ nie je zobrazený súhrnný blok."
 
-#: resources/views/settings.phtml:223
+#: resources/views/settings.phtml:224
 msgid "Show summary statistics"
 msgstr "Zobraziť štatistický súhrn"
 
-#: resources/views/settings.phtml:234
+#: resources/views/settings.phtml:235
 msgid "Show generation timeline"
-msgstr ""
-
-#: resources/views/settings.phtml:238
-msgid "The generation timeline is shown with the summary statistics. Enabled by default."
 msgstr ""
 
 #: resources/views/settings.phtml:246
@@ -799,117 +799,129 @@ msgstr "Zobraziť štítky pri špecifických situáciách?"
 msgid "Show labels"
 msgstr "Zobraziť štítky"
 
-#: resources/views/settings.phtml:487
+#: resources/views/settings.phtml:481
+msgid "Examples: adoption, foster care, rada, levirate, sororate, twins, and other special family situations."
+msgstr ""
+
+#: resources/views/settings.phtml:490
 msgid "Show established biological relationships"
 msgstr ""
 
-#: resources/views/settings.phtml:493
+#: resources/views/settings.phtml:496
 msgid "Mark positively established relationships with the proband, including exceptions to the family-part heading."
 msgstr ""
 
-#: resources/views/settings.phtml:498
+#: resources/views/settings.phtml:504
+msgid "Show DNA-supported connections"
+msgstr ""
+
+#: resources/views/settings.phtml:510
+msgid "Show helix icons for connections supported by documented autosomal DNA matches. Visible only to tree members and higher access levels."
+msgstr ""
+
+#: resources/views/settings.phtml:515
 msgid "Show SOSA numbers for the proband and biological ancestors?"
 msgstr "Zobraziť SOSA čísla pre probanda a jeho biologických predkov?"
 
-#: resources/views/settings.phtml:499
+#: resources/views/settings.phtml:516
 msgid "SOSA numbers are shown as separate labels for the proband and biological ancestors in the direct line."
 msgstr "SOSA čísla sa zobrazia ako samostatné štítky pre probanda a jeho biologických predkov v priamej línii."
 
-#: resources/views/settings.phtml:504
+#: resources/views/settings.phtml:521
 msgid "Show SOSA numbers"
 msgstr "Zobraziť SOSA čísla"
 
-#: resources/views/settings.phtml:512
+#: resources/views/settings.phtml:529
 msgid "Should Degree labels be shown?"
 msgstr "Majú sa zobrazovať štítky stupňov príbuzenstva?"
 
-#: resources/views/settings.phtml:513
+#: resources/views/settings.phtml:530
 msgid "Degree follows the WikiTree definition and counts parent, child, partner, and sibling relationships as one step."
 msgstr "Stupne príbuzenstva sa počítajú podľa definície WikiTree. Vzťahy rodiča, dieťaťa, partnera a súrodenca sa počítajú ako jeden krok."
 
-#: resources/views/settings.phtml:516
+#: resources/views/settings.phtml:533
 msgid "Show Degree labels"
 msgstr "Zobraziť štítky stupňov príbuzenstva"
 
-#: resources/views/settings.phtml:523
+#: resources/views/settings.phtml:540
 msgid "Show relationship to the proband as mouse-over text?"
 msgstr "Zobraziť vzťah k probandovi ako text po nastavení myši?"
 
-#: resources/views/settings.phtml:524
+#: resources/views/settings.phtml:541
 msgid "This shows the relationship of a person to the proband when the mouse pointer is over the name."
 msgstr "Táto voľba zobrazí vzťah k pobandovi keď sa presunie myš nad meno."
 
-#: resources/views/settings.phtml:526 src/ExtendedFamilyTabModule.php:997
+#: resources/views/settings.phtml:543 src/ExtendedFamilyTabModule.php:1009
 msgid "Vesta relationship names are not available. Mouse-over text for relationships to the proband will not be shown."
 msgstr "Názvy vzťahov z modulov Vesty nie sú k dispozícii. Po nastavení myši na osobu sa nezobrazí text so vzťahom k probandovi."
 
-#: resources/views/settings.phtml:532
+#: resources/views/settings.phtml:549
 msgid "Show relationship"
 msgstr "Zobraziť vzťah"
 
-#: resources/views/settings.phtml:540
+#: resources/views/settings.phtml:557
 msgid "Buttons"
 msgstr ""
 
-#: resources/views/settings.phtml:542
+#: resources/views/settings.phtml:559
 msgid "Show options to filter the results?"
 msgstr "Zobraziť možnosti na filtrovanie výsledkov?"
 
-#: resources/views/settings.phtml:543
+#: resources/views/settings.phtml:560
 msgid "This allows a user to filter the members of the extended family by gender and if they are alive or dead."
 msgstr "Toto umožňuje filtrovať členov širšej rodiny podľa pohlavia a podľa toho či sú nažive alebo mŕtvi."
 
-#: resources/views/settings.phtml:548
+#: resources/views/settings.phtml:565
 msgid "Show filter options"
 msgstr "Zobraziť voľby filtra"
 
-#: resources/views/settings.phtml:556
+#: resources/views/settings.phtml:573
 msgid "Show a button \"Print/PDF\"?"
 msgstr "Zobraziť tlačidlo \"Tlač/PDF\"?"
 
-#: resources/views/settings.phtml:557
+#: resources/views/settings.phtml:574
 msgid "This allows a user to open a print-optimized view and save it as a PDF file from the browser print dialog."
 msgstr "Táto voľba umožní užívateľovi otvoriť stránku optimalizovanú na tlač a uložiť ako pdf súbor z tlačového dialógu prehliadača."
 
-#: resources/views/settings.phtml:562 resources/views/settings.phtml:581
+#: resources/views/settings.phtml:579 resources/views/settings.phtml:598
 msgid "Show button"
 msgstr "Zobraziť tlačidlo"
 
-#: resources/views/settings.phtml:570
+#: resources/views/settings.phtml:587
 msgid "Show a button \"Copy to clippings cart\"?"
 msgstr "Zobraziť tlačidlo \"Kopírovať do schránky výstrižkov\"?"
 
-#: resources/views/settings.phtml:571
+#: resources/views/settings.phtml:588
 msgid "This allows a user to copy all members of the extended family to the clippings cart."
 msgstr "Týmto sa umožňuje užívateľovi skopírovať všetkých členov širšej rodiny do schránky výstrižkov."
 
-#: resources/views/settings.phtml:574 src/ExtendedFamilyTabModule.php:987
+#: resources/views/settings.phtml:591 src/ExtendedFamilyTabModule.php:999
 msgid "The custom module “huhwt-cce” is not available. The button “Copy to clippings cart” will use the internal Extended Family action."
 msgstr "Užívateľský modul “huhwt-cce” nie je prístupný. Tlačidlo \"kopírovať do schránky výstrižkov\" použije internú akciu modulu širšia rodina."
 
-#: resources/views/settings.phtml:593
+#: resources/views/settings.phtml:610
 msgid "Clippings cart action"
 msgstr "Akcia schránky výstrižkov"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: resources/views/settings.phtml:596 src/ExtendedFamilyTabModule.php:1007
-#: src/ExtendedFamilyTabModule.php:1264
+#: resources/views/settings.phtml:613 src/ExtendedFamilyTabModule.php:1019
+#: src/ExtendedFamilyTabModule.php:1276
 msgid "Extended family"
 msgstr "Širšia rodina"
 
-#: resources/views/settings.phtml:596
+#: resources/views/settings.phtml:613
 msgid "huhwt-cce (recommended)"
 msgstr "huhwt-cce (doporučené)"
 
-#: resources/views/settings.phtml:604
+#: resources/views/settings.phtml:621
 msgid "When should the extended family tab be loaded?"
 msgstr "Kedy sa má načítať záložka Širšia rodina?"
 
-#: resources/views/settings.phtml:605
+#: resources/views/settings.phtml:622
 msgid "Choose whether the extended family tab content is calculated immediately while the individual page opens or later by Ajax when the user opens the tab. Loading it immediately can lead to generally longer page load times."
 msgstr ""
 
-#: resources/views/settings.phtml:610
+#: resources/views/settings.phtml:627
 msgid "Load later"
 msgstr "Načítať neskôr"
 
@@ -948,70 +960,70 @@ msgstr "rodič osoby"
 msgid "child of"
 msgstr "dieťa osoby"
 
-#: src/ExtendedFamilyTabModule.php:666
+#: src/ExtendedFamilyTabModule.php:678
 #: src/Presentation/LineageTablePresenter.php:56
 msgid "Relation"
 msgstr "Vzťah"
 
-#: src/ExtendedFamilyTabModule.php:667
+#: src/ExtendedFamilyTabModule.php:679
 #: src/Presentation/LineageTablePresenter.php:60
 msgid "Total profiles"
 msgstr "Spolu profilov"
 
-#: src/ExtendedFamilyTabModule.php:668
+#: src/ExtendedFamilyTabModule.php:680
 #: src/Presentation/LineageTablePresenter.php:64
 msgid "Living / deceased"
 msgstr "Žijúci / zosnulí"
 
-#: src/ExtendedFamilyTabModule.php:669
+#: src/ExtendedFamilyTabModule.php:681
 #: src/Presentation/LineageTablePresenter.php:68
 msgid "Biological"
 msgstr "Biologickí"
 
-#: src/ExtendedFamilyTabModule.php:670
+#: src/ExtendedFamilyTabModule.php:682
 #: src/Presentation/LineageTablePresenter.php:72
 msgid "Earliest / latest birth year"
 msgstr "Najskorší / najneskorší rok narodenia"
 
-#: src/ExtendedFamilyTabModule.php:671
+#: src/ExtendedFamilyTabModule.php:683
 #: src/Presentation/LineageTablePresenter.php:78
 msgid "Average birth year"
 msgstr "Priemerný rok narodenia"
 
-#: src/ExtendedFamilyTabModule.php:672
+#: src/ExtendedFamilyTabModule.php:684
 #: src/Presentation/LineageTablePresenter.php:83
 msgid "Average marriage age"
 msgstr "Priemerný vek pri sobáši"
 
-#: src/ExtendedFamilyTabModule.php:673
+#: src/ExtendedFamilyTabModule.php:685
 #: src/Presentation/LineageTablePresenter.php:88
 msgid "Generation length"
 msgstr "Dĺžka generácie"
 
-#: src/ExtendedFamilyTabModule.php:674
+#: src/ExtendedFamilyTabModule.php:686
 #: src/Presentation/LineageTablePresenter.php:93
 msgid "Average lifespan"
 msgstr "Priemerný vek"
 
-#: src/ExtendedFamilyTabModule.php:675
+#: src/ExtendedFamilyTabModule.php:687
 #: src/Presentation/LineageTablePresenter.php:98
 msgid "Average children"
 msgstr "Priemerný počet detí"
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/ExtendedFamilyTabModule.php:1017
+#: src/ExtendedFamilyTabModule.php:1029
 msgid "A tab showing the extended family of an individual."
 msgstr "Záložka širšej rodiny danej osoby."
 
-#: src/ExtendedFamilyTabModule.php:1164 src/ExtendedFamilyTabModule.php:1310
+#: src/ExtendedFamilyTabModule.php:1176 src/ExtendedFamilyTabModule.php:1322
 msgid "The selected individual could not be found."
 msgstr "Zvolená osoba sa nenašla."
 
-#: src/ExtendedFamilyTabModule.php:1303
+#: src/ExtendedFamilyTabModule.php:1315
 msgid "The selected tree could not be found."
 msgstr "Zvolený rodokmeň sa nenašiel."
 
-#: src/ExtendedFamilyTabModule.php:1337
+#: src/ExtendedFamilyTabModule.php:1349
 #, php-format
 msgid "The extended family has been copied to the clippings cart. New entries: %s"
 msgstr "Širšia rodina sa skopírovala do schránky výstrižkov. Nové záznamy: %s"
@@ -2105,6 +2117,35 @@ msgstr ""
 
 #: src/Presentation/DnaSupportBadge.php:43
 msgid "Possible path supported by a recorded match"
+msgstr ""
+
+#: src/Presentation/DnaSupportExplanation.php:16
+#, php-format
+msgid "Matches involving this person: %1$s. Qualifying matches: %2$s. Qualifying match groups: %3$s."
+msgstr ""
+
+#: src/Presentation/DnaSupportExplanation.php:22
+msgid "Dark: at least two qualifying match groups were found."
+msgstr ""
+
+#: src/Presentation/DnaSupportExplanation.php:23
+msgid "Medium: one qualifying match group was found. Closely related match persons are grouped together."
+msgstr ""
+
+#: src/Presentation/DnaSupportExplanation.php:25
+msgid "Light: the ancestry search is incomplete, so a higher level cannot be assigned."
+msgstr ""
+
+#: src/Presentation/DnaSupportExplanation.php:26
+msgid "Light: no match meets both the proximity and path criteria."
+msgstr ""
+
+#: src/Presentation/DnaSupportExplanation.php:29
+msgid "Some matches have alternative paths that bypass this person. These matches do not qualify for a higher level."
+msgstr ""
+
+#: src/Presentation/DnaSupportExplanation.php:32
+msgid "Some matches have paths on which this person is more than three parent-child steps from both test persons. These matches do not qualify for a higher level."
 msgstr ""
 
 #: src/Presentation/FamilyHeadingLink.php:34

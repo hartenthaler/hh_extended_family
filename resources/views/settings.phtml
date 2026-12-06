@@ -17,6 +17,7 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\PlaceAbbreviation;
  * @var boolean                 $show_short_name
  * @var boolean                 $show_labels
  * @var string                  $show_blood_relationships
+ * @var string                  $show_dna_support
  * @var boolean                 $show_sosa_numbers
  * @var boolean                 $show_relationship_to_proband
  * @var string                  $step_parent_concept
@@ -235,7 +236,6 @@ $coreYes = MoreI18N::xlate('yes');
                 </legend>
                 <div class="col-sm-9">
                     <?= view('components/radios-inline', ['name' => 'show_generation_timeline', 'options' => [$coreYes, $coreNo], 'selected' => (int)$show_generation_timeline]) ?>
-                    <p class="small text-muted"><?= I18N::translate('The generation timeline is shown with the summary statistics. Enabled by default.') ?></p>
                 </div>
             </div>
         </fieldset>
@@ -477,6 +477,9 @@ $coreYes = MoreI18N::xlate('yes');
                 </legend>
                 <div class="col-sm-9">
                     <?= view('components/radios-inline', ['name' => 'show_labels', 'options' => [$coreYes, $coreNo], 'selected' => (int)$show_labels]) ?>
+                    <p class="small text-muted">
+                        <?= I18N::translate('Examples: adoption, foster care, rada, levirate, sororate, twins, and other special family situations.') ?>
+                    </p>
                 </div>
             </div>
         </fieldset>
@@ -491,6 +494,20 @@ $coreYes = MoreI18N::xlate('yes');
                         'options' => [$coreYes, $coreNo], 'selected' => (int) $show_blood_relationships]) ?>
                     <p class="small text-muted">
                         <?= I18N::translate('Mark positively established relationships with the proband, including exceptions to the family-part heading.') ?>
+                    </p>
+                </div>
+            </div>
+        </fieldset>
+        <fieldset class="form-group">
+            <div class="row">
+                <legend class="col-form-label col-sm-3">
+                    <?= I18N::translate('Show DNA-supported connections') ?>
+                </legend>
+                <div class="col-sm-9">
+                    <?= view('components/radios-inline', ['name' => 'show_dna_support',
+                        'options' => [$coreYes, $coreNo], 'selected' => (int) $show_dna_support]) ?>
+                    <p class="small text-muted">
+                        <?= I18N::translate('Show helix icons for connections supported by documented autosomal DNA matches. Visible only to tree members and higher access levels.') ?>
                     </p>
                 </div>
             </div>

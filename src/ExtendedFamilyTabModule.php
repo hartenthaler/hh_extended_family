@@ -252,7 +252,8 @@ class ExtendedFamilyTabModule extends AbstractModule
             $effectiveSelection,
             $this->showGenerationTimeline(),
             $this->showFamilyEvents(),
-            $this->showBloodRelationships()
+            $this->showBloodRelationships(),
+            $this->showDnaSupport()
         );
     }
 
@@ -297,6 +298,7 @@ class ExtendedFamilyTabModule extends AbstractModule
             'show_short_name',
             'show_labels',
             'show_blood_relationships',
+            'show_dna_support',
             'show_sosa_numbers',
             'show_degree_labels',
             'show_degree_table',
@@ -343,6 +345,7 @@ class ExtendedFamilyTabModule extends AbstractModule
         $response['show_generation_timeline'] = $this->showGenerationTimeline() ? '0' : '1';
         $response['show_family_events'] = $this->showFamilyEvents() ? '0' : '1';
         $response['show_blood_relationships'] = $this->showBloodRelationships() ? '0' : '1';
+        $response['show_dna_support'] = $this->showDnaSupport() ? '0' : '1';
         $response['step_parent_concept'] = $this->stepParentConcept();
 
         $response['efps']           	   = $this->getShownFamilyParts();
@@ -423,6 +426,8 @@ class ExtendedFamilyTabModule extends AbstractModule
             'show_labels'             => Validator::parsedBody($request)->isInArray(['0', '1'])->string('show_labels', '0'),
             'show_blood_relationships' => Validator::parsedBody($request)->isInArray(['0', '1'])
                 ->string('show_blood_relationships', '0'),
+            'show_dna_support'        => Validator::parsedBody($request)->isInArray(['0', '1'])
+                ->string('show_dna_support', $this->showDnaSupport() ? '0' : '1'),
             'show_sosa_numbers'       => Validator::parsedBody($request)->isInArray(['0', '1'])->string('show_sosa_numbers', '1'),
             'show_degree_labels'      => Validator::parsedBody($request)->isInArray(['0', '1'])->string('show_degree_labels', '0'),
             'show_degree_table'       => Validator::parsedBody($request)->isInArray(['0', '1'])->string('show_degree_table', '0'),
@@ -635,6 +640,13 @@ class ExtendedFamilyTabModule extends AbstractModule
     private function showBloodRelationships(): bool
     {
         return $this->getPreference('show_blood_relationships', '0') === '0';
+    }
+
+    private function showDnaSupport(): bool
+    {
+        // Preserve the formerly shared setting until the administrator makes a separate choice.
+        return $this->getPreference('show_dna_support',
+            $this->getPreference('show_blood_relationships', '0')) === '0';
     }
 
     private function showGenerationTimeline(): bool
@@ -1207,7 +1219,7 @@ class ExtendedFamilyTabModule extends AbstractModule
         $probandXref = Validator::queryParams($request)->isXref()->string('proband');
         $proband = $this->checkIndividualActionAccess(Registry::individualFactory()->make($probandXref, $tree), $request);
         if (!DnaSupport::permitted($proband, Validator::attributes($request)->user())
-            || !$this->isEnabled() || !$this->showBloodRelationships()) {
+            || !$this->isEnabled() || !$this->showDnaSupport()) {
             WebtreesCompatibility::denyAccess();
         }
         $xref = Validator::queryParams($request)->isXref()->string('xref');
@@ -1578,27 +1590,29 @@ class ExtendedFamilyTabModule extends AbstractModule
 
         $translationClass = 'Fisharebest\\Webtrees\\I18N\\Translation';
 
-        if (class_exists($translationClass)) {
-            $filename = is_file($moFile) ? $moFile : null;
-
-            if ($filename !== null) {
-                $stream = fopen($filename, 'rb');
-
-                if ($stream !== false) {
-                    $translation = $translationClass::fromMoStream($stream);
-                    fclose($stream);
-
-                    return $translation->toArray();
+        try {
+            if (class_exists($translationClass)) {
+                if (is_file($moFile)) {
+                    $stream = fopen($moFile, 'rb');
+                    if ($stream !== false) {
+                        try {
+                            return $translationClass::fromMoStream($stream)->toArray();
+                        } finally {
+                            fclose($stream);
+                        }
+                    }
                 }
             }
-        }
 
-        $legacyTranslationClass = 'Fisharebest\\Localization\\Translation';
+            $legacyTranslationClass = 'Fisharebest\\Localization\\Translation';
 
-        if (class_exists($legacyTranslationClass)) {
-            if (is_file($moFile)) {
+            if (class_exists($legacyTranslationClass) && is_file($moFile)) {
                 return (new $legacyTranslationClass($moFile))->asArray();
             }
+        } catch (\Throwable) {
+            // An updater can temporarily truncate or replace the MO while webtrees loads modules.
+            // Keep the control panel available using core translations; retry on the next request.
+            return [];
         }
 
         return [];

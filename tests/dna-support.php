@@ -14,6 +14,7 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Dna\AncestorPaths;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Dna\DnaSupport;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\DnaSupportBadge;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\DnaSupportExplanation;
 
 class DnaFixtureUser extends User
 {
@@ -84,10 +85,63 @@ foreach (['PROBAND' => 6, 'MATCH' => 7] as $branch => $depth) {
 }
 $distantMatch = $distantEndpoints['MATCH'];
 $insert->execute([$distantMatch->xref(), $tree->id(), $distantMatch->gedcom()]);
-$distantSupport = (new DnaSupport($distantEndpoints['PROBAND']))->forPerson($distantFather);
-$check($distantSupport !== null && $distantSupport['level'] === 1
+$distantAnalysis = new DnaSupport($distantEndpoints['PROBAND']);
+$distantSupport = $distantAnalysis->forPerson($distantFather);
+$check($distantSupport !== null && $distantSupport['level'] === 2
     && count($distantSupport['rows'][0]['paths'][0]) === 14,
-    'An incoming ASSO/Markdown match with a fifth cousin once removed supports the match father at light level');
+    'Proximity to the match endpoint qualifies its father despite a distant proband');
+$distantRootReport = $distantAnalysis->forPerson($distantAncestor);
+$check($distantRootReport['level'] === 1 && $distantRootReport['assessment']['distantMatches'] === 1,
+    'A person distant from both test endpoints remains at light level');
+$rootExplanation = implode(' ', DnaSupportExplanation::paragraphs($distantRootReport['assessment']));
+$check(str_contains($rootExplanation, 'more than three parent-child steps from both test persons'),
+    'The explanation identifies distance from both endpoints as the reason for light');
+
+$maternalRoot = $person('IDMATROOT', '1 NAME Maternal ancestor /DNA/');
+$mother = $person('IDMOTHER', "1 NAME Mother /DNA/\n1 FAMC @FDMATROOT@");
+$father = $person('IDFATHER', '1 NAME Father /DNA/');
+$child = $person('IDCHILD', "1 NAME Child /DNA/\n1 FAMC @FDMATPARENTS@");
+$dnaFamily('FDMATROOT', [$maternalRoot->xref()], [$mother->xref()]);
+$dnaFamily('FDMATPARENTS', [$father->xref(), $mother->xref()], [$child->xref()]);
+foreach ([5, 6, 9, 12, 12] as $branch => $distance) {
+    $parentXref = $maternalRoot->xref();
+    for ($step = 1; $step < $distance; ++$step) {
+        $xref = 'IDMAT' . $branch . 'S' . $step;
+        $familyXref = 'FDMAT' . $branch . 'S' . $step;
+        $matchFact = $step === $distance - 1
+            ? "\n1 FACT 30\n2 TYPE DNA Match\n2 _ASSO @IDCHILD@" : '';
+        $match = $person($xref, "1 NAME Match $branch $step /DNA/\n1 FAMC @$familyXref@" . $matchFact);
+        $dnaFamily($familyXref, [$parentXref], [$xref]);
+        $parentXref = $xref;
+    }
+    $insert->execute([$match->xref(), $tree->id(), $match->gedcom()]);
+}
+$maternalSupport = new DnaSupport($child);
+$motherReport = $maternalSupport->forPerson($mother);
+$check($motherReport['level'] === 3 && $motherReport['assessment']['qualifiedMatches'] === 5
+    && $motherReport['assessment']['groups'] === 5,
+    'Mother one step from proband reaches dark with five distinct distant matches');
+$check(array_map(static fn ($row) => $row['distances'][0], $motherReport['rows'])
+    === [[1, 5], [1, 6], [1, 9], [1, 12], [1, 12]],
+    'Regression fixture retains the reported distances to the maternal matches');
+$check($maternalSupport->forPerson($father) === null, 'No paternal paths means no support for the father');
+$motherHtml = $render('modals/dna-support.phtml', [
+    'proband' => $child, 'person' => $mother, 'report' => $motherReport,
+]);
+$check(str_contains($motherHtml, 'Qualifying matches: 5. Qualifying match groups: 5.')
+    && str_contains($motherHtml, 'Dark: at least two qualifying match groups were found.'),
+    'The actual dialog explains why the mother reaches dark');
+$top = $person('IDLIMITTOP', '1 NAME Upper ancestor /DNA/');
+$middle = $person('IDLIMITMID', "1 NAME Middle ancestor /DNA/\n1 FAMC @FDLIMITTOP@");
+$limitEgo = $person('IDLIMITEGO', "1 NAME Limited proband /DNA/\n1 FAMC @FDLIMITMID@"
+    . "\n1 FACT 40\n2 TYPE DNA Match\n2 _ASSO @IDLIMITMATCH@");
+$limitMatch = $person('IDLIMITMATCH', "1 NAME Limited match /DNA/\n1 FAMC @FDLIMITMID@");
+$dnaFamily('FDLIMITTOP', [$top->xref()], [$middle->xref()]);
+$dnaFamily('FDLIMITMID', [$middle->xref()], [$limitEgo->xref(), $limitMatch->xref()]);
+$boundedReport = (new DnaSupport($limitEgo, paths: new AncestorPaths(maxDepth: 1)))->forPerson($middle);
+$check($boundedReport['level'] === 1 && $boundedReport['assessment']['incompletePaths']
+    && str_contains(implode(' ', DnaSupportExplanation::paragraphs($boundedReport['assessment'])),
+        'the ancestry search is incomplete'), 'Incomplete enumeration remains light and explains its actual reason');
 $markdown = "1 ASSO @IDEGO@\n2 RELA DNA\n2 NOTE ### Gemeinsame DNA"
     . "\n3 CONT |Chromosom |Anfangsposition |Endposition |Anfangs-RSID |End RSID |Größe |SNPs|"
     . "\n3 CONT |:---:|---:|---:|---:|---:|---:|---:|"
@@ -114,7 +168,7 @@ $report = $support->forPerson($ancestor);
 $check($report !== null && $report['level'] === 3 && count($report['rows']) === 2,
     'Two separated match groups support the common intermediate ancestor');
 $check($support->forPerson($b)['level'] === 2, 'A close mandatory path gives medium support');
-$check($support->forPerson($m1)['level'] === 1, 'Longer endpoint distance gives basic support');
+$check($support->forPerson($m1)['level'] === 2, 'The match endpoint itself meets the one-endpoint proximity criterion');
 $unmatched = $person('IDNONE', "1 NAME Unmatched /DNA/\n1 EVEN Autosomal\n2 TYPE DNA Test");
 $check($support->forPerson($unmatched) === null, 'Test presence without a match creates no support');
 $check((new DnaSupport($unmatched))->forPerson($ancestor) === null, 'An isolated test supports no other people');
@@ -169,6 +223,8 @@ $insert->execute([$m3->xref(), $tree->id(), $m3->gedcom()]);
 $relatedReport = (new DnaSupport($ego))->forPerson($c);
 $check(count($relatedReport['rows']) === 2 && $relatedReport['level'] === 2,
     'Two sibling match endpoints form one support group and cannot produce level 3');
+$check(str_contains(implode(' ', DnaSupportExplanation::paragraphs($relatedReport['assessment'])),
+    'Closely related match persons are grouped together.'), 'The medium explanation accounts for related matches');
 $alt = $person('IDALT', "1 NAME Alternative /DNA/\n1 FAMC @FDA@\n1 FACT 180\n2 TYPE DNA Match\n2 _ASSO @IDM3@");
 $m3 = $person('IDM3', "1 NAME Related match /DNA/\n1 FAMC @FDC@\n1 FAMC @FDALT@");
 $dnaFamily('FDA', ['IDA'], ['IDEGO', 'IDB', 'IDD', 'IDALT']);
@@ -177,6 +233,8 @@ $alternativeReport = (new DnaSupport($alt))->forPerson($b);
 $check($alternativeReport['level'] === 1 && count($alternativeReport['rows']) === 1
     && $alternativeReport['rows'][0]['alternatives'] > count($alternativeReport['rows'][0]['paths']),
     'Alternative ancestry paths for one match do not inflate support for a possible intermediate');
+$check(str_contains(implode(' ', DnaSupportExplanation::paragraphs($alternativeReport['assessment'])),
+    'alternative paths that bypass this person'), 'The light explanation identifies alternative bypass paths');
 $cycle = $person('IDCYCLE', "1 NAME Cycle /DNA/\n1 FAMC @FDCYCLE@");
 $dnaFamily('FDCYCLE', ['IDCYCLE'], ['IDCYCLE']);
 $paths = new AncestorPaths(maxDepth: 1);
@@ -222,13 +280,48 @@ try {
 }
 $tree->role = 'access';
 $eventsModule->setPreference('show_blood_relationships', '1');
-$check($eventsModule->getExtendedFamily($ego)->dnaSupport === null, 'Disabled setting prevents the analysis service');
+$check($eventsModule->getExtendedFamily($ego)->dnaSupport === null,
+    'Without a saved DNA option the old shared setting remains effective');
+$eventsModule->setPreference('show_dna_support', '0');
+$dnaOnly = $eventsModule->getExtendedFamily($ego);
+$check($dnaOnly->bloodRelationships === null && $dnaOnly->dnaSupport !== null,
+    'DNA support can be enabled independently of genealogical labels');
+$check(str_contains(DnaSupportBadge::render($ancestor, $dnaOnly, 'events-fixture'), '<svg'),
+    'DNA-only configuration renders the helix');
+$dnaOnlyDialog = (string) $eventsModule->getDnaSupportAction($req)->getBody();
+$check(str_contains($dnaOnlyDialog, 'Match One'), 'DNA-only configuration permits authorized detail requests');
+$eventsModule->setPreference('show_blood_relationships', '0');
+$eventsModule->setPreference('show_dna_support', '1');
+$genealogyOnly = $eventsModule->getExtendedFamily($ego);
+$check($genealogyOnly->bloodRelationships !== null && $genealogyOnly->dnaSupport === null,
+    'Genealogical labels remain enabled when DNA support is disabled');
+$check(DnaSupportBadge::render($ancestor, $genealogyOnly, 'events-fixture') === '',
+    'Disabled DNA option suppresses the helix');
+$validateSettings = new ReflectionMethod($eventsModule, 'validatedAdminParameters');
+foreach (['0', '1'] as $setting) {
+    $params = $validateSettings->invoke($eventsModule, $req->withParsedBody(['show_dna_support' => $setting]));
+    $check($params['show_dna_support'] === $setting, 'The settings form accepts the separate DNA choice: ' . $setting);
+}
 try {
     $eventsModule->getDnaSupportAction($req);
     throw new RuntimeException('Disabled feature opened DNA details');
 } catch (Throwable $ex) {
     $check($ex instanceof $deniedClass, 'Direct endpoint respects the administrator setting');
 }
+Registry::cache()->array()->forget('all-modules');
+Registry::cache()->array()->remember('all-modules', static fn () => new $moduleCollection([
+    $eventsModule, new Fisharebest\Webtrees\Module\LanguageEnglishUnitedStates(),
+    new Fisharebest\Webtrees\Module\LanguageGerman(),
+]));
+Fisharebest\Webtrees\I18N::init('de');
+$germanMother = $render('modals/dna-support.phtml', [
+    'proband' => $child, 'person' => $mother, 'report' => $motherReport,
+]);
+$check(str_contains($germanMother, 'Daraus gebildete Match-Gruppen: 5.')
+    && str_contains($germanMother, 'Dunkel: Mindestens zwei Match-Gruppen')
+    && str_contains($germanMother, 'mindestens einer der beiden Testpersonen'),
+    'German dialog translates both the new proximity rule and the actual assessment');
+Fisharebest\Webtrees\I18N::init('en-US');
 if (isset($argv[2])) {
     file_put_contents($argv[2], json_encode(['icon' => $icon, 'dialog' => $dialog, 'modal' => view('modals/ajax')],
         JSON_THROW_ON_ERROR));

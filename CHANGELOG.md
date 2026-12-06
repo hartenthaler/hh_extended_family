@@ -7,6 +7,12 @@ User-visible translation updates must be mentioned in both the changelog and the
 
 ## After the latest release / Nach dem letzten Release
 
+- Add a separate administrator option for DNA helix icons and explain the special-situation labels with examples.
+
+- Assess DNA support using proximity to at least one test person, allowing parents to benefit from distant matches; explain the actual match-group assessment in the details dialog.
+
+- Keep pages available when a module translation file is incomplete or unreadable during an update, using the normal translation fallback.
+
 ## 2.2.6.18 - 2026-12-05
 
 - Recognize DNA segment Markdown tables with German headers and additional RSID/SNP columns.

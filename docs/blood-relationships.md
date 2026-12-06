@@ -97,9 +97,12 @@ normal contrast. The accessible label and dialog name the level in words.
 
 1. **Light:** the person occurs on at least one valid path for a documented match.
    This also applies when that match has alternative paths bypassing the person,
-   or the person is more than three parent-child steps from either endpoint.
+   or the person is more than three parent-child steps from both endpoints on a path.
 2. **Medium:** at least one match has the person on every found valid path and
-   every such occurrence is at most three steps from both endpoints.
+   every such occurrence is at most three steps from at least one endpoint.
+   A parent of either test person can therefore qualify even when the other
+   test person is a distant relative. Only distance from both endpoints prevents
+   that path from meeting the proximity criterion.
 3. **Dark:** at least two match groups meet the medium rule. Match endpoints
    sharing a known ancestor within two generations are grouped, transitively,
    so close relatives do not raise the level merely by supplying several tests.
@@ -111,13 +114,20 @@ incomplete, only the light level is used. Missing paths or matches never imply
 that someone is unrelated. The algorithm does not validate cM ranges against a
 specific relationship or independently assess the quality of the reported match.
 
+The dialog explains the actual assessment with the number of matches involving
+the person, qualifying matches and qualifying groups. It states why the level
+applies and identifies alternative paths, distance from both endpoints, or an
+incomplete ancestry search where relevant. These counts use only visible evidence.
+
 `DnaSupport` analyses the same-tree match partners once per viewer/proband
 instance and reuses the result across boxes and filters. Only displayed people
 receive icons; match endpoints and connector people may be outside the displayed
 family. The detail action independently checks membership, module settings,
 record permissions and whether the requested person is displayed by the module.
 It loads the details only on demand. Print output uses descriptive text instead
-of an interactive icon. The shared label option controls both evidence variants.
+of an interactive icon. Administrators control the genealogical labels and DNA
+helix icons separately. Until a separate DNA preference is saved, the former
+shared label setting remains effective for DNA to preserve existing choices.
 
 The following work limits bound CPU, database work and memory: at most 2,000
 incoming candidate records, 200 distinct matches, 12 ancestor generations, 4,000

@@ -12,6 +12,8 @@
 This [webtrees](https://www.webtrees.net) custom module adds an **Extended family** tab to the individual page.
 It shows the core and extended family of a selected person and lets site administrators decide which relationship groups are visible, in which order they are shown, and how much detail is displayed.
 
+A German module description is available in the [webtrees manual at genealogy.net](https://wiki.genealogy.net/Webtrees_Handbuch/Anleitung_f%C3%BCr_Webmaster/Erweiterungsmodule/Gro%C3%9Ffamilie).
+
 <a name="Contents"></a>
 ## 📚 Contents
 
@@ -39,8 +41,6 @@ The standard webtrees individual page focuses on a person's direct family contex
 This module adds a broader relationship view that helps users understand the wider family network around a proband.
 
 It is based on the [Eskimo kinship system](https://en.wikipedia.org/wiki/Kinship_terminology), which distinguishes the nuclear family from collateral relatives such as uncles, aunts, cousins, nephews, and nieces.
-
-A German module description is available in the [webtrees manual at genealogy.net](https://wiki.genealogy.net/Webtrees_Handbuch/Anleitung_f%C3%BCr_Webmaster/Erweiterungsmodule/Gro%C3%9Ffamilie).
 
 <a name="Scope"></a>
 ## 🔎 Scope
@@ -157,6 +157,7 @@ Administrators define the available features and default presentation. The most 
 * which thumbnail size is used in the enriched design
 * whether labels, SOSA numbers, and relationship parameters are displayed
 * whether established biological relationships with the proband are marked on individual people
+* whether DNA-supported connections are shown with helix icons, independently of the genealogical labels
 * whether relationship-path mouseover information is available for shown people
 * whether a dated CHR/BAPM event is used as a colored fallback when a birth date is missing, and which event has priority
 * how place names are displayed in event boxes

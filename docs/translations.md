@@ -50,6 +50,9 @@ An optional first argument specifies the gettext binary directory, for example
 Do not distribute a changed PO with a stale MO. Both webtrees 2.2 and 2.3 load
 only MO files through this module. If a compiled catalog is absent, the module
 returns no translation overrides for that language; it never falls back to PO.
+If reading or parsing fails, for example while an updater replaces a catalog,
+the same fallback keeps the page available. The next request retries the file;
+the failure is not cached.
 
 The source list intentionally excludes tests, scripts, and archived catalogs.
 Keep source messages literal in translation calls, including both plural forms
@@ -70,7 +73,8 @@ the 2.2.6 dependency is version 1.17.0. The modern test uses the webtrees 2.3
 `I18N/Translation.php` and `Enums/ByteOrder.php` sources. No database or running
 webtrees instance is needed. The test extracts the production loader method
 into a temporary fixture and checks confirmed/fuzzy/empty entries, contexts,
-plurals, missing-MO behavior, aliases, and all real catalogs. Catalog hashes
+plurals, missing/corrupt/truncated MO files, recovery after replacement, aliases,
+and all real catalogs. Catalog hashes
 printed by both runs should match. These are loader checks, not browser tests.
 
 For partner and partner-chain summaries, also run:

@@ -4,6 +4,7 @@ use Fisharebest\Webtrees\I18N;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\DnaSupportBadge;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\DnaSearchLimits;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\DnaSupportExplanation;
 
 /** @var array $report */
 ?>
@@ -15,7 +16,7 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\DnaSearchLimits;
     <ul>
         <?php foreach ([
             1 => I18N::translate('Light: a documented autosomal match supports a possible genealogical path.'),
-            2 => I18N::translate('Medium: the person occurs on every found path for a match, at most three steps from either endpoint.'),
+            2 => I18N::translate('Medium: the person occurs on every found path for a match, at most three parent-child steps from at least one test person on each path.'),
             3 => I18N::translate('Dark: at least two such match groups, without a known common ancestor within two generations of their endpoints.'),
         ] as $level => $description): ?>
             <li>
@@ -27,6 +28,10 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\DnaSearchLimits;
             </li>
         <?php endforeach ?>
     </ul>
+    <p><?= I18N::translate('For this person:') ?></p>
+    <?php foreach (DnaSupportExplanation::paragraphs($report['assessment']) as $explanation): ?>
+        <p><?= e($explanation) ?></p>
+    <?php endforeach ?>
     <?php if ($report['limited']): ?>
         <div class="alert alert-info">
             <p><?= I18N::translate('The search is incomplete. To keep the page responsive, it stops at the following boundaries:') ?></p>

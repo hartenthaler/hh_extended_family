@@ -40,7 +40,7 @@ final class DnaSupport
         return $this->testAvailable ??= $this->reader->hasTest($this->proband) || $this->matches !== [];
     }
 
-    /** @return array{level:int,rows:array,limited:bool,limits:array<string,int>}|null */
+    /** @return array{level:int,assessment:array,rows:array,limited:bool,limits:array<string,int>}|null */
     public function forPerson(Individual $person): ?array
     {
         if ($person->tree()->id() !== $this->proband->tree()->id()
@@ -55,8 +55,9 @@ final class DnaSupport
         if ($rows === []) {
             return null;
         }
-        $level = $this->level($rows);
-        return ['level' => $level, 'rows' => $rows, 'limited' => $this->reader->limited || $this->paths->limited,
+        $assessment = $this->assessment($rows);
+        return ['level' => $assessment['level'], 'assessment' => $assessment, 'rows' => $rows,
+            'limited' => $this->reader->limited || $this->paths->limited,
             'limits' => $this->reader->limits + $this->paths->limits];
     }
 
@@ -81,22 +82,16 @@ final class DnaSupport
                     'match' => $match, 'paths' => $data['paths'], 'distances' => $data['distances'],
                     'ancestors' => $data['ancestors'],
                     'alternatives' => count($paths),
-                    'near' => max(array_map(static fn ($d) => max($d), $data['distances'])) <= 3,
+                    'near' => max(array_map(static fn ($d) => min($d), $data['distances'])) <= 3,
                     'ambiguous' => count($data['paths']) !== count($paths),
                 ];
             }
         }
     }
 
-    private function level(array $rows): int
+    private function assessment(array $rows): array
     {
-        if ($this->paths->limited) {
-            return 1;
-        }
         $qualified = array_filter($rows, static fn ($row) => $row['near'] && !$row['ambiguous']);
-        if ($qualified === []) {
-            return 1;
-        }
         $groups = [];
         foreach ($qualified as $row) {
             $nearAncestors = $this->nearAncestors($row['match']);
@@ -108,7 +103,15 @@ final class DnaSupport
             }
             $groups[] = $nearAncestors;
         }
-        return $this->paths->limited ? 1 : (count($groups) >= 2 ? 3 : 2);
+        return [
+            'level' => $this->paths->limited || $qualified === [] ? 1 : (count($groups) >= 2 ? 3 : 2),
+            'matches' => count($rows),
+            'qualifiedMatches' => count($qualified),
+            'groups' => count($groups),
+            'ambiguousMatches' => count(array_filter($rows, static fn ($row) => $row['ambiguous'])),
+            'distantMatches' => count(array_filter($rows, static fn ($row) => !$row['near'])),
+            'incompletePaths' => $this->paths->limited,
+        ];
     }
 
     private function commonAncestor(array $path): Individual

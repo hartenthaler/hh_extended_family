@@ -94,6 +94,23 @@ PO;
     $check(($translations["test context\x04confirmed"] ?? null) === 'sammanhang', 'Context retained');
     $check(($translations["%d person\x00%d people"] ?? null) === "%d person\x00%d personer", 'Plural forms retained');
     $check($module->customTranslations('unsupported') === [], 'Unsupported language returns no overrides');
+    $validMo = file_get_contents($temporary . '/resources/lang/sv.mo');
+    // webtrees converts PHP warnings (including unpack() on an incomplete MO) into exceptions.
+    set_error_handler(static function (int $severity, string $message, string $file, int $line): never {
+        throw new ErrorException($message, 0, $severity, $file, $line);
+    });
+    try {
+        foreach (['empty' => '', 'truncated header' => substr($validMo, 0, 8),
+            'truncated tables' => substr($validMo, 0, 28), 'invalid magic' => 'not a translation file'] as $case => $data) {
+            file_put_contents($temporary . '/resources/lang/sv.mo', $data);
+            $check($module->customTranslations('sv') === [], $case . ': invalid MO uses core fallback');
+        }
+        file_put_contents($temporary . '/resources/lang/sv.mo', $validMo);
+        $check(($module->customTranslations('sv')['confirmed'] ?? null) === 'bekräftad',
+            'A completed update restores translations without a cached failure');
+    } finally {
+        restore_error_handler();
+    }
     unlink($temporary . '/resources/lang/sv.mo');
     $check($module->customTranslations('sv') === [], 'Missing MO does not fall back to unsafe PO');
 

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-05 21:39+0100\n"
+"POT-Creation-Date: 2026-12-06 01:37+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Pedro Flores\n"
 "Language-Team: \n"
@@ -16,56 +16,60 @@ msgstr ""
 "X-Poedit-KeywordsList: translate;noop;plural:1,2;translateContext:1c,2\n"
 "X-Poedit-SearchPath-0: .\n"
 
-#: resources/views/modals/dna-support.phtml:10
+#: resources/views/modals/dna-support.phtml:11
 #: src/Presentation/DnaSupportBadge.php:26
 msgid "DNA-supported connection"
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:14
+#: resources/views/modals/dna-support.phtml:15
 msgid "The brightness describes qualitative support, not a probability or proof of identity. Alternative paths and related matches are not independent confirmations."
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:17
+#: resources/views/modals/dna-support.phtml:18
 msgid "Light: a documented autosomal match supports a possible genealogical path."
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:18
-msgid "Medium: the person occurs on every found path for a match, at most three steps from either endpoint."
+#: resources/views/modals/dna-support.phtml:19
+msgid "Medium: the person occurs on every found path for a match, at most three parent-child steps from at least one test person on each path."
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:19
+#: resources/views/modals/dna-support.phtml:20
 msgid "Dark: at least two such match groups, without a known common ancestor within two generations of their endpoints."
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:32
+#: resources/views/modals/dna-support.phtml:31
+msgid "For this person:"
+msgstr ""
+
+#: resources/views/modals/dna-support.phtml:37
 msgid "The search is incomplete. To keep the page responsive, it stops at the following boundaries:"
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:38
+#: resources/views/modals/dna-support.phtml:43
 msgid "The connections found so far are shown below. Additional matches or ancestry paths may be missing."
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:43
+#: resources/views/modals/dna-support.phtml:48
 #, php-format
 msgid "Autosomal match with %s"
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:44
+#: resources/views/modals/dna-support.phtml:49
 #, php-format
 msgid "%s alternative genealogical paths found; %s include this person."
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:52
+#: resources/views/modals/dna-support.phtml:57
 #, php-format
 msgid "Common ancestor: %s"
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:54
+#: resources/views/modals/dna-support.phtml:59
 #, php-format
 msgid "Steps from the proband: %1$s; steps from the match person: %2$s."
 msgstr ""
 
-#: resources/views/modals/dna-support.phtml:62
+#: resources/views/modals/dna-support.phtml:67
 msgid "At most 64 paths are listed in this dialog."
 msgstr ""
 
@@ -431,8 +435,8 @@ msgstr "Generación"
 msgid "Degree shells"
 msgstr "Capas de grado"
 
-#: resources/views/partials/summary.phtml:63 resources/views/settings.phtml:110
-#: resources/views/settings.phtml:111
+#: resources/views/partials/summary.phtml:63 resources/views/settings.phtml:111
+#: resources/views/settings.phtml:112
 msgid "Degree"
 msgstr "Grado"
 
@@ -460,104 +464,100 @@ msgstr "Imprimir/PDF"
 msgid "No family available"
 msgstr "No hay familia disponible"
 
-#: resources/views/settings.phtml:60 src/ExtendedFamilyTabModule.php:280
+#: resources/views/settings.phtml:61 src/ExtendedFamilyTabModule.php:281
 msgid "small"
 msgstr "pequeño"
 
-#: resources/views/settings.phtml:61 src/ExtendedFamilyTabModule.php:281
+#: resources/views/settings.phtml:62 src/ExtendedFamilyTabModule.php:282
 msgid "medium"
 msgstr "mediano"
 
-#: resources/views/settings.phtml:62 src/ExtendedFamilyTabModule.php:282
+#: resources/views/settings.phtml:63 src/ExtendedFamilyTabModule.php:283
 msgid "large"
 msgstr "grande"
 
-#: resources/views/settings.phtml:87
+#: resources/views/settings.phtml:88
 msgid "In which sequence should the parts of the extended family be shown?"
 msgstr "¿Qué bloques de la familia quieres que se muestren, y en qué orden, en la pestaña \"Familia extendida\"?"
 
-#: resources/views/settings.phtml:89 resources/views/settings.phtml:90
+#: resources/views/settings.phtml:90 resources/views/settings.phtml:91
 msgid "Quick selection for family parts"
 msgstr "Selección rápida de bloques de la familia"
 
-#: resources/views/settings.phtml:93
+#: resources/views/settings.phtml:94
 msgid "Reset order to default"
 msgstr "Restablecer el orden predeterminado"
 
-#: resources/views/settings.phtml:98
+#: resources/views/settings.phtml:99
 msgid "Enable all"
 msgstr "Activar todos"
 
-#: resources/views/settings.phtml:101
+#: resources/views/settings.phtml:102
 msgid "Disable all"
 msgstr "Desactivar todos"
 
-#: resources/views/settings.phtml:106
+#: resources/views/settings.phtml:107
 msgid "Disable all non-blood family parts"
 msgstr "Desactivar todos los bloques sin consanguinidad"
 
-#: resources/views/settings.phtml:111
+#: resources/views/settings.phtml:112
 msgid "unlimited"
 msgstr "ilimitado"
 
-#: resources/views/settings.phtml:113
+#: resources/views/settings.phtml:114
 msgid "Enable up to this degree"
 msgstr "Activar hasta este grado"
 
-#: resources/views/settings.phtml:118
+#: resources/views/settings.phtml:119
 msgid "The quick selection changes only the checkboxes below. The order reset changes only the sequence below. The configuration is saved when you click \"save\"."
 msgstr "La selección rápida solo cambia las casillas de abajo. Restablecer el orden solo cambia la secuencia de abajo. La configuración se guarda al hacer clic en \"guardar\"."
 
-#: resources/views/settings.phtml:125
+#: resources/views/settings.phtml:126
 msgid "Family part (generation relative to proband)"
 msgstr "Bloques de la familia (generación respecto a la persona de referencia)"
 
-#: resources/views/settings.phtml:126 resources/views/settings.phtml:157
+#: resources/views/settings.phtml:127 resources/views/settings.phtml:158
 msgid "Available to users"
 msgstr "Disponible para los usuarios"
 
-#: resources/views/settings.phtml:127 resources/views/settings.phtml:175
+#: resources/views/settings.phtml:128 resources/views/settings.phtml:176
 msgid "Shown by default"
 msgstr "Visible por defecto"
 
-#: resources/views/settings.phtml:197
+#: resources/views/settings.phtml:198
 msgid "Should a summary block be shown?"
 msgstr "¿Mostrar un bloque de resumen?"
 
-#: resources/views/settings.phtml:198
+#: resources/views/settings.phtml:199
 msgid "The summary contains information about the extended family in total."
 msgstr "El resumen contiene información sobre la familia extendida en su conjunto."
 
-#: resources/views/settings.phtml:203
+#: resources/views/settings.phtml:204
 msgid "Show summary"
 msgstr "Mostrar resumen"
 
-#: resources/views/settings.phtml:211
+#: resources/views/settings.phtml:212
 msgid "Should summary statistics be shown?"
 msgstr "¿Mostrar estadísticas en el resumen?"
 
-#: resources/views/settings.phtml:212
+#: resources/views/settings.phtml:213
 msgid "The summary statistics contain additional information about living and deceased members, gender distribution, and the known date range."
 msgstr "Las estadísticas del resumen contienen información adicional sobre los miembros vivos y fallecidos, la distribución por sexo y el intervalo de fechas conocido."
 
-#: resources/views/settings.phtml:214 resources/views/settings.phtml:292
+#: resources/views/settings.phtml:215 resources/views/settings.phtml:292
 msgid "This option only has an effect if the summary block is shown."
 msgstr "Esta opción solo tiene efecto si se muestra el bloque de resumen."
 
-#: resources/views/settings.phtml:217
+#: resources/views/settings.phtml:218
 msgid "Summary statistics cannot be shown while the summary block is disabled."
 msgstr "Las estadísticas del resumen no se pueden mostrar mientras el bloque de resumen esté desactivado."
 
-#: resources/views/settings.phtml:223
+#: resources/views/settings.phtml:224
 msgid "Show summary statistics"
 msgstr "Mostrar estadísticas del resumen"
 
-#: resources/views/settings.phtml:234
+#: resources/views/settings.phtml:235
 msgid "Show generation timeline"
-msgstr ""
-
-#: resources/views/settings.phtml:238
-msgid "The generation timeline is shown with the summary statistics. Enabled by default."
 msgstr ""
 
 #: resources/views/settings.phtml:246
@@ -800,116 +800,128 @@ msgstr "¿Mostrar etiquetas en situaciones especiales?"
 msgid "Show labels"
 msgstr "Mostrar etiquetas"
 
-#: resources/views/settings.phtml:487
+#: resources/views/settings.phtml:481
+msgid "Examples: adoption, foster care, rada, levirate, sororate, twins, and other special family situations."
+msgstr ""
+
+#: resources/views/settings.phtml:490
 msgid "Show established biological relationships"
 msgstr ""
 
-#: resources/views/settings.phtml:493
+#: resources/views/settings.phtml:496
 msgid "Mark positively established relationships with the proband, including exceptions to the family-part heading."
 msgstr ""
 
-#: resources/views/settings.phtml:498
+#: resources/views/settings.phtml:504
+msgid "Show DNA-supported connections"
+msgstr ""
+
+#: resources/views/settings.phtml:510
+msgid "Show helix icons for connections supported by documented autosomal DNA matches. Visible only to tree members and higher access levels."
+msgstr ""
+
+#: resources/views/settings.phtml:515
 msgid "Show SOSA numbers for the proband and biological ancestors?"
 msgstr "¿Mostrar los números SOSA de la persona de referencia y de sus antepasados biológicos?"
 
-#: resources/views/settings.phtml:499
+#: resources/views/settings.phtml:516
 msgid "SOSA numbers are shown as separate labels for the proband and biological ancestors in the direct line."
 msgstr "Los números SOSA se muestran como etiquetas aparte para la persona de referencia y sus antepasados biológicos de la línea directa."
 
-#: resources/views/settings.phtml:504
+#: resources/views/settings.phtml:521
 msgid "Show SOSA numbers"
 msgstr "Mostrar números SOSA"
 
-#: resources/views/settings.phtml:512
+#: resources/views/settings.phtml:529
 msgid "Should Degree labels be shown?"
 msgstr "¿Mostrar etiquetas de grado?"
 
-#: resources/views/settings.phtml:513
+#: resources/views/settings.phtml:530
 msgid "Degree follows the WikiTree definition and counts parent, child, partner, and sibling relationships as one step."
 msgstr "El grado sigue la definición de WikiTree y cuenta cada relación de padre o madre, hijo, pareja y hermano como un paso."
 
-#: resources/views/settings.phtml:516
+#: resources/views/settings.phtml:533
 msgid "Show Degree labels"
 msgstr "Mostrar etiquetas de grado"
 
-#: resources/views/settings.phtml:523
+#: resources/views/settings.phtml:540
 msgid "Show relationship to the proband as mouse-over text?"
 msgstr "¿Mostrar el parentesco con la persona de referencia como texto emergente?"
 
-#: resources/views/settings.phtml:524
+#: resources/views/settings.phtml:541
 msgid "This shows the relationship of a person to the proband when the mouse pointer is over the name."
 msgstr "Muestra el parentesco de una persona con la persona de referencia al pasar el puntero del ratón sobre el nombre."
 
-#: resources/views/settings.phtml:526 src/ExtendedFamilyTabModule.php:997
+#: resources/views/settings.phtml:543 src/ExtendedFamilyTabModule.php:1009
 msgid "Vesta relationship names are not available. Mouse-over text for relationships to the proband will not be shown."
 msgstr "Los nombres de parentesco de Vesta no están disponibles. No se mostrará el texto emergente con el parentesco respecto a la persona de referencia."
 
-#: resources/views/settings.phtml:532
+#: resources/views/settings.phtml:549
 msgid "Show relationship"
 msgstr "Mostrar parentesco"
 
-#: resources/views/settings.phtml:540
+#: resources/views/settings.phtml:557
 msgid "Buttons"
 msgstr "Botones"
 
-#: resources/views/settings.phtml:542
+#: resources/views/settings.phtml:559
 msgid "Show options to filter the results?"
 msgstr "¿Mostrar opciones para filtrar los resultados?"
 
-#: resources/views/settings.phtml:543
+#: resources/views/settings.phtml:560
 msgid "This allows a user to filter the members of the extended family by gender and if they are alive or dead."
 msgstr "Permite a los usuarios filtrar los miembros de la familia extendida por sexo y según estén vivos o fallecidos."
 
-#: resources/views/settings.phtml:548
+#: resources/views/settings.phtml:565
 msgid "Show filter options"
 msgstr "Mostrar los filtros"
 
-#: resources/views/settings.phtml:556
+#: resources/views/settings.phtml:573
 msgid "Show a button \"Print/PDF\"?"
 msgstr "¿Mostrar un botón \"Imprimir/PDF\"?"
 
-#: resources/views/settings.phtml:557
+#: resources/views/settings.phtml:574
 msgid "This allows a user to open a print-optimized view and save it as a PDF file from the browser print dialog."
 msgstr "Permite a los usuarios abrir una vista optimizada para imprimir y guardarla como archivo PDF desde el cuadro de diálogo de impresión del navegador."
 
-#: resources/views/settings.phtml:562 resources/views/settings.phtml:581
+#: resources/views/settings.phtml:579 resources/views/settings.phtml:598
 msgid "Show button"
 msgstr "Mostrar botón"
 
-#: resources/views/settings.phtml:570
+#: resources/views/settings.phtml:587
 msgid "Show a button \"Copy to clippings cart\"?"
 msgstr "¿Mostrar un botón \"Copiar al carro de recortes\"?"
 
-#: resources/views/settings.phtml:571
+#: resources/views/settings.phtml:588
 msgid "This allows a user to copy all members of the extended family to the clippings cart."
 msgstr "Permite a los usuarios copiar todos los miembros de la familia extendida al carro de recortes."
 
-#: resources/views/settings.phtml:574 src/ExtendedFamilyTabModule.php:987
+#: resources/views/settings.phtml:591 src/ExtendedFamilyTabModule.php:999
 msgid "The custom module “huhwt-cce” is not available. The button “Copy to clippings cart” will use the internal Extended Family action."
 msgstr "El módulo personalizado “huhwt-cce” no está disponible. El botón “Copiar al carro de recortes” usará la acción interna de Familia extendida."
 
-#: resources/views/settings.phtml:593
+#: resources/views/settings.phtml:610
 msgid "Clippings cart action"
 msgstr "Acción del carro de recortes"
 
-#: resources/views/settings.phtml:596 src/ExtendedFamilyTabModule.php:1007
-#: src/ExtendedFamilyTabModule.php:1264
+#: resources/views/settings.phtml:613 src/ExtendedFamilyTabModule.php:1019
+#: src/ExtendedFamilyTabModule.php:1276
 msgid "Extended family"
 msgstr "Familia extendida"
 
-#: resources/views/settings.phtml:596
+#: resources/views/settings.phtml:613
 msgid "huhwt-cce (recommended)"
 msgstr "huhwt-cce (recomendado)"
 
-#: resources/views/settings.phtml:604
+#: resources/views/settings.phtml:621
 msgid "When should the extended family tab be loaded?"
 msgstr "¿Cuándo se debe cargar la pestaña de familia extendida?"
 
-#: resources/views/settings.phtml:605
+#: resources/views/settings.phtml:622
 msgid "Choose whether the extended family tab content is calculated immediately while the individual page opens or later by Ajax when the user opens the tab. Loading it immediately can lead to generally longer page load times."
 msgstr "Elige si el contenido de la pestaña de familia extendida se calcula inmediatamente al abrir la página de la persona o más tarde mediante Ajax, cuando el usuario abre la pestaña. Cargarlo inmediatamente puede alargar en general el tiempo de carga de la página."
 
-#: resources/views/settings.phtml:610
+#: resources/views/settings.phtml:627
 msgid "Load later"
 msgstr "Cargar más tarde"
 
@@ -948,69 +960,69 @@ msgstr "padre/madre de"
 msgid "child of"
 msgstr "hijo/a de"
 
-#: src/ExtendedFamilyTabModule.php:666
+#: src/ExtendedFamilyTabModule.php:678
 #: src/Presentation/LineageTablePresenter.php:56
 msgid "Relation"
 msgstr "Parentesco"
 
-#: src/ExtendedFamilyTabModule.php:667
+#: src/ExtendedFamilyTabModule.php:679
 #: src/Presentation/LineageTablePresenter.php:60
 msgid "Total profiles"
 msgstr "Total de perfiles"
 
-#: src/ExtendedFamilyTabModule.php:668
+#: src/ExtendedFamilyTabModule.php:680
 #: src/Presentation/LineageTablePresenter.php:64
 msgid "Living / deceased"
 msgstr "Vivos / fallecidos"
 
-#: src/ExtendedFamilyTabModule.php:669
+#: src/ExtendedFamilyTabModule.php:681
 #: src/Presentation/LineageTablePresenter.php:68
 msgid "Biological"
 msgstr "Biológicos"
 
-#: src/ExtendedFamilyTabModule.php:670
+#: src/ExtendedFamilyTabModule.php:682
 #: src/Presentation/LineageTablePresenter.php:72
 msgid "Earliest / latest birth year"
 msgstr "Año de nacimiento más antiguo / más reciente"
 
-#: src/ExtendedFamilyTabModule.php:671
+#: src/ExtendedFamilyTabModule.php:683
 #: src/Presentation/LineageTablePresenter.php:78
 msgid "Average birth year"
 msgstr "Año medio de nacimiento"
 
-#: src/ExtendedFamilyTabModule.php:672
+#: src/ExtendedFamilyTabModule.php:684
 #: src/Presentation/LineageTablePresenter.php:83
 msgid "Average marriage age"
 msgstr "Edad media al casarse"
 
-#: src/ExtendedFamilyTabModule.php:673
+#: src/ExtendedFamilyTabModule.php:685
 #: src/Presentation/LineageTablePresenter.php:88
 msgid "Generation length"
 msgstr "Intervalo generacional"
 
-#: src/ExtendedFamilyTabModule.php:674
+#: src/ExtendedFamilyTabModule.php:686
 #: src/Presentation/LineageTablePresenter.php:93
 msgid "Average lifespan"
 msgstr "Longevidad media"
 
-#: src/ExtendedFamilyTabModule.php:675
+#: src/ExtendedFamilyTabModule.php:687
 #: src/Presentation/LineageTablePresenter.php:98
 msgid "Average children"
 msgstr "Media de hijos"
 
-#: src/ExtendedFamilyTabModule.php:1017
+#: src/ExtendedFamilyTabModule.php:1029
 msgid "A tab showing the extended family of an individual."
 msgstr "Esta pestaña muestra todos los vínculos familiares de una persona."
 
-#: src/ExtendedFamilyTabModule.php:1164 src/ExtendedFamilyTabModule.php:1310
+#: src/ExtendedFamilyTabModule.php:1176 src/ExtendedFamilyTabModule.php:1322
 msgid "The selected individual could not be found."
 msgstr "No se ha encontrado la persona seleccionada."
 
-#: src/ExtendedFamilyTabModule.php:1303
+#: src/ExtendedFamilyTabModule.php:1315
 msgid "The selected tree could not be found."
 msgstr "No se ha encontrado el árbol seleccionado."
 
-#: src/ExtendedFamilyTabModule.php:1337
+#: src/ExtendedFamilyTabModule.php:1349
 #, php-format
 msgid "The extended family has been copied to the clippings cart. New entries: %s"
 msgstr "La familia extendida se ha copiado al carro de recortes. Entradas nuevas: %s"
@@ -2043,6 +2055,35 @@ msgstr ""
 
 #: src/Presentation/DnaSupportBadge.php:43
 msgid "Possible path supported by a recorded match"
+msgstr ""
+
+#: src/Presentation/DnaSupportExplanation.php:16
+#, php-format
+msgid "Matches involving this person: %1$s. Qualifying matches: %2$s. Qualifying match groups: %3$s."
+msgstr ""
+
+#: src/Presentation/DnaSupportExplanation.php:22
+msgid "Dark: at least two qualifying match groups were found."
+msgstr ""
+
+#: src/Presentation/DnaSupportExplanation.php:23
+msgid "Medium: one qualifying match group was found. Closely related match persons are grouped together."
+msgstr ""
+
+#: src/Presentation/DnaSupportExplanation.php:25
+msgid "Light: the ancestry search is incomplete, so a higher level cannot be assigned."
+msgstr ""
+
+#: src/Presentation/DnaSupportExplanation.php:26
+msgid "Light: no match meets both the proximity and path criteria."
+msgstr ""
+
+#: src/Presentation/DnaSupportExplanation.php:29
+msgid "Some matches have alternative paths that bypass this person. These matches do not qualify for a higher level."
+msgstr ""
+
+#: src/Presentation/DnaSupportExplanation.php:32
+msgid "Some matches have paths on which this person is more than three parent-child steps from both test persons. These matches do not qualify for a higher level."
 msgstr ""
 
 #: src/Presentation/FamilyHeadingLink.php:34
