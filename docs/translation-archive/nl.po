@@ -4122,3 +4122,19 @@ msgstr "Voor %s is één ex-partner van een ouder vastgelegd."
 
 msgid "For %s, %d ex-partners of parents are recorded."
 msgstr "Voor %s zijn %d ex-partners van ouders vastgelegd."
+
+
+# Retained from Dutch PRs #353/#356 before source synchronization.
+#: resources/views/modals/dna-support.phtml:18
+msgid "Medium: the person occurs on every found path for a match, at most three steps from either endpoint."
+msgstr "Middel: de persoon komt voor op elk gevonden pad van een overeenkomst en bevindt zich hoogstens drie stappen van beide eindpunten."
+
+# Retained from Dutch PRs #353/#356 before source synchronization.
+#: src/Presentation/BloodRelationshipBadge.php:24
+msgid "Biologically related — exception"
+msgstr "Bloedverwant — uitzondering"
+
+# Retained from Dutch PRs #353/#356 before source synchronization.
+#: src/Presentation/BloodRelationshipBadge.php:27
+msgid "Genealogical research establishes a biological relationship with the proband, contrary to the general family-part heading."
+msgstr "Volgens genealogisch onderzoek bestaat er een bloedverwantschap met de proband, in afwijking van de algemene aanduiding van het familiedeel."

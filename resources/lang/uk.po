@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-06 01:37+0100\n"
+"POT-Creation-Date: 2026-12-07 15:10+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Hermann Hartenthaler <hermann@hartenthaler.de>\n"
 "Language-Team: \n"
@@ -2369,7 +2369,7 @@ msgid "Mrs."
 msgstr "Пані"
 
 #: src/Presentation/BloodRelationshipBadge.php:24
-msgid "Biologically related — exception"
+msgid "Also biologically related"
 msgstr ""
 
 #: src/Presentation/BloodRelationshipBadge.php:25
@@ -2377,7 +2377,7 @@ msgid "Biologically related"
 msgstr ""
 
 #: src/Presentation/BloodRelationshipBadge.php:27
-msgid "Genealogical research establishes a biological relationship with the proband, contrary to the general family-part heading."
+msgid "This person is also biologically related to the proband. This additional connection is based on the recorded family relationships."
 msgstr ""
 
 #: src/Presentation/BloodRelationshipBadge.php:28

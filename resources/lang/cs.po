@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Extended Family\n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-06 01:37+0100\n"
+"POT-Creation-Date: 2026-12-07 15:10+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Josef Prause <josef.prause@gmail.com>\n"
 "Language-Team: Josef Prause (josef.prause@gmail.com)\n"
@@ -1978,7 +1978,7 @@ msgid "Mrs."
 msgstr "Paní"
 
 #: src/Presentation/BloodRelationshipBadge.php:24
-msgid "Biologically related — exception"
+msgid "Also biologically related"
 msgstr ""
 
 #: src/Presentation/BloodRelationshipBadge.php:25
@@ -1986,7 +1986,7 @@ msgid "Biologically related"
 msgstr ""
 
 #: src/Presentation/BloodRelationshipBadge.php:27
-msgid "Genealogical research establishes a biological relationship with the proband, contrary to the general family-part heading."
+msgid "This person is also biologically related to the proband. This additional connection is based on the recorded family relationships."
 msgstr ""
 
 #: src/Presentation/BloodRelationshipBadge.php:28

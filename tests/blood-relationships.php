@@ -84,7 +84,7 @@ $context = (object) ['config' => $config, 'bloodRelationships' => $relationships
 $badge = BloodRelationshipBadge::render($cousin, $context, 'cousins');
 $exception = BloodRelationshipBadge::render($cousin, $context, 'partners');
 $check(str_contains($badge, 'Biologically related') && !str_contains($badge, 'exception'), 'Normal positive label');
-$check(str_contains($exception, 'exception') && str_contains($exception, 'contrary'), 'Positive exception label');
+$check(str_contains($exception, 'Also biologically related') && str_contains($exception, 'This additional connection is based on the recorded family relationships.'), 'Additional biological relationship label');
 $check(!str_contains($badge, '%') && !str_contains($exception, '%'), 'No individual percentage in phase 1');
 $check(BloodRelationshipBadge::render($partner, $context, 'partners') === '', 'No negative label for an unproven relation');
 $config->showThumbnail = false;
@@ -96,10 +96,10 @@ $variables = [
     'indi' => $cousin, 'i' => 1, 'propName' => 'partners',
 ];
 $html = $render('partials/person-box.phtml', $variables);
-$check(str_contains($html, 'Biologically related — exception'), 'Compact person box contains exception badge');
+$check(str_contains($html, 'Also biologically related'), 'Compact person box contains additional-relationship badge');
 $config->useCompactDesign = false;
 $html = $render('partials/person-box.phtml', $variables);
-$check(str_contains($html, 'Biologically related — exception'), 'Enriched person box contains exception badge');
+$check(str_contains($html, 'Also biologically related'), 'Enriched person box contains additional-relationship badge');
 $cousin->visible = false;
 $check(!str_contains($render('partials/person-box.phtml', $variables), 'hh-blood-relationship'),
     'Private person box does not show evidence, even after a previous positive');

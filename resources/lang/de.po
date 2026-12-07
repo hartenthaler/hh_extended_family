@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Extended Family\n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-06 01:37+0100\n"
+"POT-Creation-Date: 2026-12-07 15:10+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Hermann Hartenthaler <hermann@hartenthaler.de>\n"
 "Language-Team: \n"
@@ -1978,16 +1978,16 @@ msgid "Mrs."
 msgstr "Frau"
 
 #: src/Presentation/BloodRelationshipBadge.php:24
-msgid "Biologically related — exception"
-msgstr "Blutsverwandt — Ausnahme"
+msgid "Also biologically related"
+msgstr "Zusätzlich blutsverwandt"
 
 #: src/Presentation/BloodRelationshipBadge.php:25
 msgid "Biologically related"
 msgstr "Blutsverwandt"
 
 #: src/Presentation/BloodRelationshipBadge.php:27
-msgid "Genealogical research establishes a biological relationship with the proband, contrary to the general family-part heading."
-msgstr "Laut genealogischer Forschung besteht eine Blutsverwandtschaft mit dem Probanden, abweichend von der allgemeinen Angabe zum Familienteil."
+msgid "This person is also biologically related to the proband. This additional connection is based on the recorded family relationships."
+msgstr "Diese Person ist auch biologisch mit dem Probanden verwandt. Diese zusätzliche Verbindung ergibt sich aus den erfassten Familienbeziehungen."
 
 #: src/Presentation/BloodRelationshipBadge.php:28
 msgid "A biological relationship with the proband is established by genealogical research."

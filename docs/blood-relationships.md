@@ -27,7 +27,10 @@ positive result. A failed, incomplete, or limited search simply yields no label.
 
 Generalized block headings and their typical percentages remain unchanged. A
 positive finding in a family part generally described as non-blood-related is
-marked **Biologically related — exception**; its tooltip explains the difference.
+marked **Also biologically related**. Its tooltip says: “This person is also
+biologically related to the proband. This additional connection is based on the
+recorded family relationships.” The wording identifies an additional biological
+connection without referring to an unclear “exception” or general heading (#354).
 This is a person-level finding, regardless of which relationship caused the
 person to appear in that block. No percentages are calculated in phase 1.
 

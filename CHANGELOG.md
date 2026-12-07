@@ -7,6 +7,8 @@ User-visible translation updates must be mentioned in both the changelog and the
 
 ## After the latest release / Nach dem letzten Release
 
+- Clarify the person label as “Also biologically related” and simplify its tooltip, with updated German wording (#354).
+
 - Add a separate administrator option for DNA helix icons and explain the special-situation labels with examples.
 
 - Assess DNA support using proximity to at least one test person, allowing parents to benefit from distant matches; explain the actual match-group assessment in the details dialog.

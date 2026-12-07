@@ -21,10 +21,10 @@ final class BloodRelationshipBadge
         $coefficient = $context->config->familyPartParameters[$familyPart]['relationshipCoefficient'] ?? null;
         $exception = $coefficient !== null && (float) $coefficient === 0.0 && $familyPart !== 'godparents_witnesses';
         $label = $exception
-            ? I18N::translate('Biologically related — exception')
+            ? I18N::translate('Also biologically related')
             : I18N::translate('Biologically related');
         $description = $exception
-            ? I18N::translate('Genealogical research establishes a biological relationship with the proband, contrary to the general family-part heading.')
+            ? I18N::translate('This person is also biologically related to the proband. This additional connection is based on the recorded family relationships.')
             : I18N::translate('A biological relationship with the proband is established by genealogical research.');
         return '<span class="hh_extended_family_label_box hh-blood-relationship" title="' . e($description)
             . '">' . e($label) . '</span>';

@@ -4267,3 +4267,12 @@ msgstr "Für %s ist ein Ex-Partner eines Elternteils aufgezeichnet."
 
 msgid "For %s, %d ex-partners of parents are recorded."
 msgstr "Für %s sind %d Ex-Partner von Elternteilen aufgezeichnet."
+
+# Source wording replaced following issue #354. Retained for translation history.
+#: src/Presentation/BloodRelationshipBadge.php:24
+msgid "Biologically related — exception"
+msgstr "Blutsverwandt — Ausnahme"
+
+#: src/Presentation/BloodRelationshipBadge.php:27
+msgid "Genealogical research establishes a biological relationship with the proband, contrary to the general family-part heading."
+msgstr "Laut genealogischer Forschung besteht eine Blutsverwandtschaft mit dem Probanden, abweichend von der allgemeinen Angabe zum Familienteil."
