@@ -33,6 +33,7 @@ use Fisharebest\Webtrees\Registry;
 use Fisharebest\Webtrees\Http\Controllers\FamilyPage;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\MoreI18N;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Support\WebtreesCompatibility;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Support\PlainText;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Relationships\RelationshipStatus;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Relationships\RelationshipStatusResolver;
 
@@ -559,7 +560,8 @@ class ExtendedFamilySupport
                 return '';
             }
 
-            $relationshipNames[$cacheKey] = trim(strip_tags($relationshipService->getCloseRelationshipName($proband, $individual)));
+            $relationshipNames[$cacheKey] = trim(PlainText::fromHtml(
+                $relationshipService->getCloseRelationshipName($proband, $individual)));
 
             return $relationshipNames[$cacheKey];
         } catch (\Throwable) {

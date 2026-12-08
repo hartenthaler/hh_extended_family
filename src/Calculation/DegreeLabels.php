@@ -8,6 +8,7 @@ use Fisharebest\Webtrees\Individual;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Support\WebtreesCompatibility;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\MoreI18N;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Support\PlainText;
 
 /** Format and order Degree paths without changing their topology. */
 final class DegreeLabels
@@ -16,17 +17,18 @@ final class DegreeLabels
     public function degreePathLabel(array $path, array $graph, array $individuals): string
     {
         $first = array_shift($path);
-        $label = strip_tags(ExtendedFamilySupport::individualName($individuals[$first]));
+        $label = PlainText::fromHtml(ExtendedFamilySupport::individualName($individuals[$first]));
         $previous = $first;
 
         foreach ($path as $xref) {
             $relationship = ExtendedFamilySupport::relationshipNameToProband($individuals[$xref],
                 $individuals[$previous]);
             if ($relationship === '') {
-                $relationship = $this->degreeFallbackRelationship($graph[$previous][$xref] ?? '', $individuals[$xref]);
+                $relationship = PlainText::fromHtml(
+                    $this->degreeFallbackRelationship($graph[$previous][$xref] ?? '', $individuals[$xref]));
             }
             $label .= ' → ' . $relationship . ' ' .
-                strip_tags(ExtendedFamilySupport::individualName($individuals[$xref]));
+                PlainText::fromHtml(ExtendedFamilySupport::individualName($individuals[$xref]));
             $previous = $xref;
         }
 

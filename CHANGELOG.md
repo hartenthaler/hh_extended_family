@@ -7,6 +7,9 @@ User-visible translation updates must be mentioned in both the changelog and the
 
 ## After the latest release / Nach dem letzten Release
 
+- Decode formatted relationship names before tooltip output so soft-hyphen entities are not displayed literally (#355).
+- Synchronize Dutch translation updates from TheDutchJewel (#353, #356), including the clarified biological-relationship label.
+
 - Clarify the person label as “Also biologically related” and simplify its tooltip, with updated German wording (#354).
 
 - Add a separate administrator option for DNA helix icons and explain the special-situation labels with examples.
