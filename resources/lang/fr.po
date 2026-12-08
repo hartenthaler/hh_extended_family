@@ -19,15 +19,15 @@ msgstr ""
 #: resources/views/modals/dna-support.phtml:11
 #: src/Presentation/DnaSupportBadge.php:26
 msgid "DNA-supported connection"
-msgstr ""
+msgstr "Lien étayé par l’ADN"
 
 #: resources/views/modals/dna-support.phtml:15
 msgid "The brightness describes qualitative support, not a probability or proof of identity. Alternative paths and related matches are not independent confirmations."
-msgstr ""
+msgstr "La luminosité indique dans quelle mesure le lien est étayé sur le plan qualitatif, sans exprimer une probabilité ni constituer une preuve d’identité. Les chemins alternatifs et les correspondances liées ne constituent pas des confirmations indépendantes."
 
 #: resources/views/modals/dna-support.phtml:18
 msgid "Light: a documented autosomal match supports a possible genealogical path."
-msgstr ""
+msgstr "Clair: une correspondance autosomique avérée vient étayer une piste généalogique possible."
 
 #: resources/views/modals/dna-support.phtml:19
 msgid "Medium: the person occurs on every found path for a match, at most three parent-child steps from at least one test person on each path."
@@ -35,7 +35,7 @@ msgstr ""
 
 #: resources/views/modals/dna-support.phtml:20
 msgid "Dark: at least two such match groups, without a known common ancestor within two generations of their endpoints."
-msgstr ""
+msgstr "Sombre: au moins deux groupes de correspondances de ce type, sans ancêtre commun connu au sein des deux générations précédant leurs extrémités."
 
 #: resources/views/modals/dna-support.phtml:31
 msgid "For this person:"
@@ -43,43 +43,43 @@ msgstr ""
 
 #: resources/views/modals/dna-support.phtml:37
 msgid "The search is incomplete. To keep the page responsive, it stops at the following boundaries:"
-msgstr ""
+msgstr "La recherche n'est pas terminée. Afin de garantir la réactivité de la page, elle s'arrête aux limites suivantes :"
 
 #: resources/views/modals/dna-support.phtml:43
 msgid "The connections found so far are shown below. Additional matches or ancestry paths may be missing."
-msgstr ""
+msgstr "Les liens identifiés à ce jour sont présentés ci-dessous. Il se peut que certains liens ou certaines lignées ancestrales ne figurent pas dans cette liste."
 
 #: resources/views/modals/dna-support.phtml:48
 #, php-format
 msgid "Autosomal match with %s"
-msgstr ""
+msgstr "Correspondance autosomique avec %s"
 
 #: resources/views/modals/dna-support.phtml:49
 #, php-format
 msgid "%s alternative genealogical paths found; %s include this person."
-msgstr ""
+msgstr "%s parcours généalogiques alternatifs ont été trouvés ; %s incluent cette personne."
 
 #: resources/views/modals/dna-support.phtml:57
 #, php-format
 msgid "Common ancestor: %s"
-msgstr ""
+msgstr "Ancêtre commun : %s"
 
 #: resources/views/modals/dna-support.phtml:59
 #, php-format
 msgid "Steps from the proband: %1$s; steps from the match person: %2$s."
-msgstr ""
+msgstr "Nombre d’étapes depuis le sujet d’étude : %1$s ; depuis la personne correspondante : %2$s."
 
 #: resources/views/modals/dna-support.phtml:67
 msgid "At most 64 paths are listed in this dialog."
-msgstr ""
+msgstr "Cette boîte de dialogue affiche au maximum 64 chemins."
 
 #: resources/views/modals/family-events.phtml:18
 msgid "Family details"
-msgstr ""
+msgstr "Détails familiaux"
 
 #: resources/views/modals/family-events.phtml:21
 msgid "Family events"
-msgstr ""
+msgstr "Événements familiaux"
 
 #: resources/views/modals/family-events.phtml:28
 #: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:39
@@ -562,11 +562,11 @@ msgstr "Afficher la chronologie des générations"
 
 #: resources/views/settings.phtml:246
 msgid "Show family details in family headings"
-msgstr ""
+msgstr "Afficher les détails de la famille dans les en-têtes de famille"
 
 #: resources/views/settings.phtml:252
 msgid "Click the information icon next to a family to view its events and children."
-msgstr ""
+msgstr "Cliquez sur l'icône d'information située à côté d'une famille pour afficher ses événements et ses enfants."
 
 #: resources/views/settings.phtml:258
 msgid "Which columns should be shown in the direct-line summary table?"
@@ -806,11 +806,11 @@ msgstr ""
 
 #: resources/views/settings.phtml:490
 msgid "Show established biological relationships"
-msgstr ""
+msgstr "Afficher les relations biologiques établies"
 
 #: resources/views/settings.phtml:496
 msgid "Mark positively established relationships with the proband, including exceptions to the family-part heading."
-msgstr ""
+msgstr "Signaler les liens établis avec le sujet d’étude, y compris les exceptions à l’intitulé de la rubrique familiale."
 
 #: resources/views/settings.phtml:504
 msgid "Show DNA-supported connections"
@@ -1983,7 +1983,7 @@ msgstr ""
 
 #: src/Presentation/BloodRelationshipBadge.php:25
 msgid "Biologically related"
-msgstr ""
+msgstr "Lien biologique établi"
 
 #: src/Presentation/BloodRelationshipBadge.php:27
 msgid "This person is also biologically related to the proband. This additional connection is based on the recorded family relationships."
@@ -1991,72 +1991,72 @@ msgstr ""
 
 #: src/Presentation/BloodRelationshipBadge.php:28
 msgid "A biological relationship with the proband is established by genealogical research."
-msgstr ""
+msgstr "La recherche généalogique établit un lien biologique avec le sujet d’étude."
 
 #: src/Presentation/DnaSearchLimits.php:18
 #, php-format
 msgid "The search covers at most %s generations of ancestors."
-msgstr ""
+msgstr "La recherche porte sur un maximum de %s générations d'ancêtres."
 
 #: src/Presentation/DnaSearchLimits.php:19
 #, php-format
 msgid "At most %s DNA match people are considered."
-msgstr ""
+msgstr "Au maximum %s personnes présentant une correspondance ADN sont prises en compte."
 
 #: src/Presentation/DnaSearchLimits.php:20
 #, php-format
 msgid "At most %s records are checked for incoming DNA matches."
-msgstr ""
+msgstr "Au maximum %s enregistrements font l'objet d'une vérification des correspondances ADN entrantes."
 
 #: src/Presentation/DnaSearchLimits.php:21
 #, php-format
 msgid "Parent links are examined for at most %s people."
-msgstr ""
+msgstr "Les liens parentaux sont examinés pour un maximum de %s personnes."
 
 #: src/Presentation/DnaSearchLimits.php:22
 #, php-format
 msgid "At most %s ancestry paths are examined."
-msgstr ""
+msgstr "Au maximum %s lignées ancestrales sont examinées."
 
 #: src/Presentation/DnaSearchLimits.php:23
 #, php-format
 msgid "At most %s paths to the same ancestor are followed per test person."
-msgstr ""
+msgstr "Au maximum %s chemins menant au même ancêtre sont suivis par personne testée."
 
 #: src/Presentation/DnaSearchLimits.php:24
 #, php-format
 msgid "At most %s further ancestry paths are kept for examination."
-msgstr ""
+msgstr "Au maximum %s lignées ancestrales supplémentaires sont conservées pour examen."
 
 #: src/Presentation/DnaSearchLimits.php:25
 #, php-format
 msgid "At most %s connecting paths are evaluated in total."
-msgstr ""
+msgstr "Au total, %s chemins de connexion au maximum sont évalués."
 
 #: src/Presentation/DnaSearchLimits.php:26
 #, php-format
 msgid "At most %s connecting paths are evaluated per match."
-msgstr ""
+msgstr "Au maximum %s chemins de liaison sont évalués par correspondance."
 
 #: src/Presentation/DnaSearchLimits.php:27
 msgid "An ancestry path loops back to a person already on that path and cannot be followed further."
-msgstr ""
+msgstr "Un chemin d'ascendance revient à une personne déjà présente sur ce chemin et ne peut donc pas être suivi plus loin."
 
 #: src/Presentation/DnaSupportBadge.php:25
 msgid "DNA-supported connection — exception"
-msgstr ""
+msgstr "Lien étayé par l’ADN — exception"
 
 #: src/Presentation/DnaSupportBadge.php:41
 msgid "Support from several distinct match groups"
-msgstr ""
+msgstr "Lien étayé par plusieurs groupes de correspondances distincts"
 
 #: src/Presentation/DnaSupportBadge.php:42
 msgid "Close, consistently supported path"
-msgstr ""
+msgstr "Parcours proche et cohérent"
 
 #: src/Presentation/DnaSupportBadge.php:43
 msgid "Possible path supported by a recorded match"
-msgstr ""
+msgstr "Lignée possible étayée par une correspondance enregistrée"
 
 #: src/Presentation/DnaSupportExplanation.php:16
 #, php-format
@@ -2089,7 +2089,7 @@ msgstr ""
 
 #: src/Presentation/FamilyHeadingLink.php:34
 msgid "Show family details"
-msgstr ""
+msgstr "Afficher les détails de la famille"
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:39
 #, php-format
