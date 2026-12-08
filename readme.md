@@ -40,7 +40,7 @@ This Readme contains the following main sections
 The standard webtrees individual page focuses on a person's direct family context.
 This module adds a broader relationship view that helps users understand the wider family network around a proband.
 
-It is based on the [Eskimo kinship system](https://en.wikipedia.org/wiki/Kinship_terminology), which distinguishes the nuclear family from collateral relatives such as uncles, aunts, cousins, nephews, and nieces.
+It is based on the [Inuit kinship system](https://en.wikipedia.org/wiki/Kinship_terminology), which distinguishes the nuclear family from collateral relatives such as uncles, aunts, cousins, nephews, and nieces.
 
 <a name="Scope"></a>
 ## 🔎 Scope
