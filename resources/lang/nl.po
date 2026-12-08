@@ -2043,7 +2043,7 @@ msgstr "Nabij, consequent ondersteund pad"
 
 #: src/Presentation/DnaSupportBadge.php:43
 msgid "Possible path supported by a recorded match"
-msgstr "Mogelijk pad ondersteund door een vastgelegde overeenkomst"
+msgstr "Mogelijk pad ondersteund door een geregistreerde overeenkomst"
 
 #: src/Presentation/FamilyHeadingLink.php:34
 msgid "Show family details"
@@ -2052,12 +2052,12 @@ msgstr "Toon gezinsdetails"
 #: src/Presentation/FamilyPartSummaryPresenter.php:39
 #, php-format
 msgid "For %s, one ex-partner of a parent is recorded."
-msgstr "Voor %s is één ex-partner van een ouder vastgelegd."
+msgstr "Voor %s is één ex-partner van een ouder geregistreerd."
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:40
 #, php-format
 msgid "For %s, %d ex-partners of parents are recorded."
-msgstr "Voor %s zijn %d ex-partners van ouders vastgelegd."
+msgstr "Voor %s zijn %d ex-partners van ouders geregistreerd."
 
 #: src/Presentation/FamilyPartSummaryPresenter.php:112
 #: src/Presentation/FamilyPartSummaryPresenter.php:366
