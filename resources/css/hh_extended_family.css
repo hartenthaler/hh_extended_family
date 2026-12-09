@@ -89,6 +89,7 @@
 #hh_extended_family_content_compact .wt-chart-box-f,
 #hh_extended_family_content_compact .wt-chart-box-u {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     align-items: baseline;
     clear: left;
@@ -403,6 +404,20 @@
     font-weight: bold;
     background-color: lightgrey;
     color: green;
+}
+
+/* Keep each normal badge in one box, while allowing long translations to wrap
+ * inside it. Account for the existing 2px/20px horizontal margins. */
+.hh_extended_family_label_box:not(.hh-extended-family-degree-label) {
+    display: inline-block;
+    box-sizing: border-box;
+    max-width: calc(100% - 22px);
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    line-height: 1.35;
+    vertical-align: top;
+    align-self: flex-start;
 }
 
 .hh_extended_family_label_box.hh-extended-family-degree-label {

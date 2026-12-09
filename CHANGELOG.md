@@ -7,8 +7,12 @@ User-visible translation updates must be mentioned in both the changelog and the
 
 ## After the latest release / Nach dem letzten Release
 
+## 2.2.6.19 - 2026-12-09
+
+- Keep long translated person badges fully visible, including alongside SOSA labels,
+  by wrapping complete badges and their text in narrow and compact boxes (#357).
 - Decode formatted relationship names before tooltip output so soft-hyphen entities are not displayed literally (#355).
-- Synchronize Dutch translation updates from TheDutchJewel (#353, #356), including the clarified biological-relationship label.
+- Synchronize Dutch translation updates from TheDutchJewel (#353, #356) and French updates from Fa10175 (#358), including the clarified biological-relationship label.
 
 - Clarify the person label as “Also biologically related” and simplify its tooltip, with updated German wording (#354).
 
