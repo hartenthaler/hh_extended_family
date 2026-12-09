@@ -31,7 +31,7 @@ msgstr "Licht: een gedocumenteerde autosomale overeenkomst ondersteunt een mogel
 
 #: resources/views/modals/dna-support.phtml:19
 msgid "Medium: the person occurs on every found path for a match, at most three parent-child steps from at least one test person on each path."
-msgstr ""
+msgstr "Middel: de persoon komt voor op elk gevonden pad dat tot een overeenkomst leidt, op maximaal drie ouder-kind-stappen afstand van ten minste één testpersoon op elk pad."
 
 #: resources/views/modals/dna-support.phtml:20
 msgid "Dark: at least two such match groups, without a known common ancestor within two generations of their endpoints."
@@ -39,7 +39,7 @@ msgstr "Donker: ten minste twee van zulke overeenkomstgroepen, zonder bekende ge
 
 #: resources/views/modals/dna-support.phtml:31
 msgid "For this person:"
-msgstr ""
+msgstr "Voor deze persoon:"
 
 #: resources/views/modals/dna-support.phtml:37
 msgid "The search is incomplete. To keep the page responsive, it stops at the following boundaries:"
@@ -722,7 +722,7 @@ msgstr "Toon naam van proband als korte naam of als volledige naam?"
 
 #: resources/views/settings.phtml:400
 msgid "The short name is based on the probands Rufname or nickname. If these are not available, the first of the given names is used, if one is given. Otherwise the last name is used."
-msgstr "De korte naam is gebaseerd op de roepnaam of bijnaam van de proband. Als deze niet beschikbaar zijn, wordt de eerste van de voornamen gebruikt, als er een is opgegeven. Anders wordt de achternaam gebruikt."
+msgstr "De korte naam is gebaseerd op de _ROEPNAAM of roepnaam van de proband. Als deze niet beschikbaar zijn, wordt de eerste van de voornamen gebruikt, als er een is opgegeven. Anders wordt de achternaam gebruikt."
 
 #: resources/views/settings.phtml:405
 msgid "Show short name"
@@ -802,7 +802,7 @@ msgstr "Toon labels"
 
 #: resources/views/settings.phtml:481
 msgid "Examples: adoption, foster care, rada, levirate, sororate, twins, and other special family situations."
-msgstr ""
+msgstr "Voorbeelden: adoptie, pleegzorg, geadopteerde familiekinderen, leviraat, sororaat, tweelingen en andere bijzondere gezinssituaties."
 
 #: resources/views/settings.phtml:490
 msgid "Show established biological relationships"
@@ -814,11 +814,11 @@ msgstr "Markeer aangetoonde bloedverwantschappen met de proband, inclusief uitzo
 
 #: resources/views/settings.phtml:504
 msgid "Show DNA-supported connections"
-msgstr ""
+msgstr "Toon DNA-ondersteunde verbindingen"
 
 #: resources/views/settings.phtml:510
 msgid "Show helix icons for connections supported by documented autosomal DNA matches. Visible only to tree members and higher access levels."
-msgstr ""
+msgstr "Toon helixpictogrammen voor verbindingen die worden ondersteund door gedocumenteerde autosomale DNA-overeenkomsten. Alleen zichtbaar voor stamboomleden en hogere toegangsniveaus."
 
 #: resources/views/settings.phtml:515
 msgid "Show SOSA numbers for the proband and biological ancestors?"
@@ -1215,11 +1215,11 @@ msgstr "Peetouders en getuigen"
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1138
 msgid "Siblings"
-msgstr "Broers en zussen"
+msgstr "Broers/zussen"
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1139
 msgid "Siblings-in-law"
-msgstr "Zwagers en schoonzussen"
+msgstr "Zwagers/schoonzussen"
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1140
 msgid "Co-siblings-in-law"
@@ -1327,7 +1327,7 @@ msgstr "broers/zussen"
 #: src/Factory/Objects/ExtendedFamilySupport.php:1179
 msgctxt "Family part name in sentence"
 msgid "siblings-in-law"
-msgstr "zwagers en schoonzussen"
+msgstr "zwagers/schoonzussen"
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1180
 msgctxt "Family part name in sentence"
@@ -1986,7 +1986,7 @@ msgstr "Bloedverwant"
 
 #: src/Presentation/BloodRelationshipBadge.php:27
 msgid "This person is also biologically related to the proband. This additional connection is based on the recorded family relationships."
-msgstr "Deze persoon is ook bloedverwant van de proband. Deze aanvullende verwantschap volgt uit de vastgelegde familieverbanden."
+msgstr "Deze persoon is ook bloedverwant van de proband. Deze aanvullende verbinding is gebaseerd op de geregistreerde gezinsrelaties."
 
 #: src/Presentation/BloodRelationshipBadge.php:28
 msgid "A biological relationship with the proband is established by genealogical research."
@@ -2060,31 +2060,31 @@ msgstr "Mogelijk pad ondersteund door een geregistreerde overeenkomst"
 #: src/Presentation/DnaSupportExplanation.php:16
 #, php-format
 msgid "Matches involving this person: %1$s. Qualifying matches: %2$s. Qualifying match groups: %3$s."
-msgstr ""
+msgstr "Overeenkomsten die deze persoon bevatten: %1$s. Kwalificerende overeenkomsten: %2$s. Kwalificerende overeenkomstgroepen: %3$s."
 
 #: src/Presentation/DnaSupportExplanation.php:22
 msgid "Dark: at least two qualifying match groups were found."
-msgstr ""
+msgstr "Donker: er zijn ten minste twee kwalificerende overeenkomstgroepen gevonden."
 
 #: src/Presentation/DnaSupportExplanation.php:23
 msgid "Medium: one qualifying match group was found. Closely related match persons are grouped together."
-msgstr ""
+msgstr "Gemiddeld: er is één kwalificerende overeenkomstgroep gevonden. Nauw verwante personen met een overeenkomst worden samengevoegd tot één groep."
 
 #: src/Presentation/DnaSupportExplanation.php:25
 msgid "Light: the ancestry search is incomplete, so a higher level cannot be assigned."
-msgstr ""
+msgstr "Licht: het afstammingsonderzoek is onvolledig. Daarom kan geen hoger niveau worden toegekend."
 
 #: src/Presentation/DnaSupportExplanation.php:26
 msgid "Light: no match meets both the proximity and path criteria."
-msgstr ""
+msgstr "Licht: geen overeenkomst voldoet aan de nabijheids- én de padcriteria."
 
 #: src/Presentation/DnaSupportExplanation.php:29
 msgid "Some matches have alternative paths that bypass this person. These matches do not qualify for a higher level."
-msgstr ""
+msgstr "Sommige overeenkomsten hebben alternatieve paden die niet via deze persoon lopen. Deze overeenkomsten kwalificeren daarom niet voor een hoger niveau."
 
 #: src/Presentation/DnaSupportExplanation.php:32
 msgid "Some matches have paths on which this person is more than three parent-child steps from both test persons. These matches do not qualify for a higher level."
-msgstr ""
+msgstr "Sommige overeenkomsten hebben paden waarop deze persoon meer dan drie ouder-kind-stappen verwijderd is van beide testpersonen. Deze overeenkomsten kwalificeren daarom niet voor een hoger niveau."
 
 #: src/Presentation/FamilyHeadingLink.php:34
 msgid "Show family details"
