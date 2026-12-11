@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Extended Family\n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-08 14:37+0100\n"
+"POT-Creation-Date: 2026-12-11 23:09+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Hermann Hartenthaler <hermann@hartenthaler.de>\n"
 "Language-Team: \n"
@@ -1055,10 +1055,6 @@ msgstr "Levirat"
 msgid "Sororate"
 msgstr "Sororat"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:119
-msgid "Private"
-msgstr ""
-
 #: src/Factory/Objects/ExtendedFamilySupport.php:337
 msgid "all generations"
 msgstr "alle Generationen"
@@ -1075,11 +1071,6 @@ msgstr "Taufdatum wird als Geburtsdatum angezeigt"
 #: src/Factory/Objects/ExtendedFamilySupport.php:673
 #: src/Factory/Objects/ExtendedFamilySupport.php:676
 msgid "…"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:683
-#, php-format
-msgid "%1$s–%2$s"
 msgstr ""
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:841
@@ -1140,10 +1131,6 @@ msgid "Died as infant"
 msgstr "Als Kleinkind gestorben"
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1059
-msgid "Brother"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1059
 msgid "Half-brother"
 msgstr "Halbbruder"
 
@@ -1151,17 +1138,9 @@ msgstr "Halbbruder"
 msgid "Half-sister"
 msgstr "Halbschwester"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1060
-msgid "Sister"
-msgstr ""
-
 #: src/Factory/Objects/ExtendedFamilySupport.php:1061
 msgid "Half-sibling"
 msgstr "Halbgeschwister"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1061
-msgid "Sibling"
-msgstr ""
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1126
 #: src/Presentation/SummaryValueFormatter.php:43

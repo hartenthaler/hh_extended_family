@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-08 14:37+0100\n"
+"POT-Creation-Date: 2026-12-11 23:09+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: TheDutchJewel <thedutchjewel@gmail.com>\n"
 "Language-Team: \n"
@@ -1055,10 +1055,6 @@ msgstr "Leviraat"
 msgid "Sororate"
 msgstr "Soraat"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:119
-msgid "Private"
-msgstr ""
-
 #: src/Factory/Objects/ExtendedFamilySupport.php:337
 msgid "all generations"
 msgstr "alle generaties"
@@ -1076,11 +1072,6 @@ msgstr "Doopdatum getoond als geboortedatum"
 #: src/Factory/Objects/ExtendedFamilySupport.php:676
 msgid "…"
 msgstr "…"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:683
-#, php-format
-msgid "%1$s–%2$s"
-msgstr ""
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:841
 msgid "Linkage challenged"
@@ -1139,10 +1130,6 @@ msgid "Died as infant"
 msgstr "Minder dan 1 jaar oud"
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1059
-msgid "Brother"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1059
 msgid "Half-brother"
 msgstr "Halfbroer"
 
@@ -1150,17 +1137,9 @@ msgstr "Halfbroer"
 msgid "Half-sister"
 msgstr "Halfzus"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1060
-msgid "Sister"
-msgstr ""
-
 #: src/Factory/Objects/ExtendedFamilySupport.php:1061
 msgid "Half-sibling"
 msgstr "Halfbroer/-zus"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1061
-msgid "Sibling"
-msgstr ""
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1126
 #: src/Presentation/SummaryValueFormatter.php:43

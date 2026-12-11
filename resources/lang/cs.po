@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Extended Family\n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-08 14:37+0100\n"
+"POT-Creation-Date: 2026-12-11 23:09+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Josef Prause <josef.prause@gmail.com>\n"
 "Language-Team: Josef Prause (josef.prause@gmail.com)\n"
@@ -1056,10 +1056,6 @@ msgstr "Levirát"
 msgid "Sororate"
 msgstr "Sororát"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:119
-msgid "Private"
-msgstr ""
-
 #: src/Factory/Objects/ExtendedFamilySupport.php:337
 msgid "all generations"
 msgstr "všechny generace"
@@ -1076,11 +1072,6 @@ msgstr ""
 #: src/Factory/Objects/ExtendedFamilySupport.php:673
 #: src/Factory/Objects/ExtendedFamilySupport.php:676
 msgid "…"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:683
-#, php-format
-msgid "%1$s–%2$s"
 msgstr ""
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:841
@@ -1140,10 +1131,6 @@ msgid "Died as infant"
 msgstr "Zemřelo v kojeneckém věku"
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1059
-msgid "Brother"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1059
 msgid "Half-brother"
 msgstr "Nevlastní bratr"
 
@@ -1151,17 +1138,9 @@ msgstr "Nevlastní bratr"
 msgid "Half-sister"
 msgstr "Nevlastní sestra"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1060
-msgid "Sister"
-msgstr ""
-
 #: src/Factory/Objects/ExtendedFamilySupport.php:1061
 msgid "Half-sibling"
 msgstr "Nevlastní sourozenec"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1061
-msgid "Sibling"
-msgstr ""
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1126
 #: src/Presentation/SummaryValueFormatter.php:43

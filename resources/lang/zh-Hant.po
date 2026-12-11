@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-08 14:37+0100\n"
+"POT-Creation-Date: 2026-12-11 23:09+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Hermann Hartenthaler <hermann@hartenthaler.de>\n"
 "Language-Team: \n"
@@ -1119,10 +1119,6 @@ msgstr ""
 msgid "Sororate"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:119
-msgid "Private"
-msgstr ""
-
 #: src/Factory/Objects/ExtendedFamilySupport.php:337
 msgid "all generations"
 msgstr ""
@@ -1139,11 +1135,6 @@ msgstr ""
 #: src/Factory/Objects/ExtendedFamilySupport.php:673
 #: src/Factory/Objects/ExtendedFamilySupport.php:676
 msgid "…"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:683
-#, php-format
-msgid "%1$s–%2$s"
 msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
@@ -1226,19 +1217,11 @@ msgid "Died as infant"
 msgstr "在嬰兒時期就去世了"
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1059
-msgid "Brother"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1059
 msgid "Half-brother"
 msgstr ""
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1060
 msgid "Half-sister"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1060
-msgid "Sister"
 msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
@@ -1248,10 +1231,6 @@ msgstr ""
 #| msgid "Half siblings"
 msgid "Half-sibling"
 msgstr "同父異母的兄弟姐妹"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1061
-msgid "Sibling"
-msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old

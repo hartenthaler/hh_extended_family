@@ -116,7 +116,7 @@ class ExtendedFamilySupport
     public static function individualName(Individual $person): string
     {
         if (!self::canShowIndividualName($person)) {
-            return I18N::translate('Private');
+            return MoreI18N::xlate('Private');
         }
 
         return $person->fullName();
@@ -680,7 +680,7 @@ class ExtendedFamilySupport
         $birthSpan = '<span class="hh-extended-family-birth-fallback" title="' . e($birthTitle) . '">' . $birthYear . '</span>';
         $deathSpan = '<span title="' . e($deathPlace . ' ' . $deathDate) . '">' . $deathYear . '</span>';
 
-        return I18N::translate('%1$s–%2$s', $birthSpan, $deathSpan);
+        return MoreI18N::xlate('%1$s–%2$s', $birthSpan, $deathSpan);
     }
 
     private static function birthFactForDisplay(Individual $individual, bool $useBaptismAsBirthFallback, string $baptismFallbackPriority): ?Fact
@@ -1056,9 +1056,9 @@ class ExtendedFamilySupport
         $isHalfSibling = $referenceSibling instanceof Individual && self::areHalfSiblings($sibling, $referenceSibling);
 
         return match ($sibling->sex()) {
-            'M'     => ($isHalfSibling ? I18N::translate('Half-brother') : I18N::translate('Brother')),
-            'F'     => ($isHalfSibling ? I18N::translate('Half-sister') : I18N::translate('Sister')),
-            default => ($isHalfSibling ? I18N::translate('Half-sibling') : I18N::translate('Sibling')),
+            'M'     => ($isHalfSibling ? I18N::translate('Half-brother') : MoreI18N::xlate('Brother')),
+            'F'     => ($isHalfSibling ? I18N::translate('Half-sister') : MoreI18N::xlate('Sister')),
+            default => ($isHalfSibling ? I18N::translate('Half-sibling') : MoreI18N::xlate('Sibling')),
         };
     }
 

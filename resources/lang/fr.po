@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Extended Family\n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-08 14:37+0100\n"
+"POT-Creation-Date: 2026-12-11 23:09+0100\n"
 "PO-Revision-Date: 2026-12-05 05:09+0100\n"
 "Last-Translator: Fa10175\n"
 "Language-Team: French\n"
@@ -1055,10 +1055,6 @@ msgstr "Lévirat"
 msgid "Sororate"
 msgstr "Sororat"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:119
-msgid "Private"
-msgstr "Privé"
-
 #: src/Factory/Objects/ExtendedFamilySupport.php:337
 msgid "all generations"
 msgstr "toutes les générations"
@@ -1076,11 +1072,6 @@ msgstr "Date de baptême indiquée comme date de naissance"
 #: src/Factory/Objects/ExtendedFamilySupport.php:676
 msgid "…"
 msgstr "…"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:683
-#, php-format
-msgid "%1$s–%2$s"
-msgstr "%1$s–%2$s"
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:841
 msgid "Linkage challenged"
@@ -1140,10 +1131,6 @@ msgid "Died as infant"
 msgstr "Mort en bas âge"
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1059
-msgid "Brother"
-msgstr "Frère"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1059
 msgid "Half-brother"
 msgstr "Demi-frère"
 
@@ -1151,17 +1138,9 @@ msgstr "Demi-frère"
 msgid "Half-sister"
 msgstr "Demi-sœur"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1060
-msgid "Sister"
-msgstr "Sœur"
-
 #: src/Factory/Objects/ExtendedFamilySupport.php:1061
 msgid "Half-sibling"
 msgstr "Beaux-frères et belles-sœurs"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1061
-msgid "Sibling"
-msgstr "Frère ou sœur"
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:1126
 #: src/Presentation/SummaryValueFormatter.php:43

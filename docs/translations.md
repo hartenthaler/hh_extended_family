@@ -36,7 +36,9 @@ An optional first argument specifies the gettext binary directory, for example
 `"C:/Program Files/msys2/ucrt64/bin"` on Windows. The script:
 
 1. Extracts direct calls from PHP/PHTML sources. The `MoreI18N::xlate` helpers
-   deliberately reuse core translations and are not added as module messages.
+   deliberately reuse core translations and are not added as module messages. This includes
+   `Private`, `Brother`, `Sister`, `Sibling`, and the `%1$s–%2$s` date-range format;
+   leave these to the webtrees catalogs instead of asking module translators to repeat them.
 2. Extracts summary messages and their singular/plural pairs directly from
    literal translation calls; no reflection or special template generation is needed.
 3. Synchronizes every PO with the template using `--no-fuzzy-matching` so new
