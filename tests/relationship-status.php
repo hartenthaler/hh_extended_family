@@ -105,7 +105,7 @@ $expect('K09', $makeFamily(), 'unknown');
 $expect('K10', $makeFamily('1 NCHI 0'), 'unknown', '', ['none']);
 $expect('K11', $childFamily('', '', '1 NCHI 0'), 'parents', '', ['birth']);
 $expect('K11-counts', $makeFamily("1 NCHI 0\n1 NCHI 2"), 'parents');
-$expect('K12', $childFamily("2 STAT disproven\n"), 'parents', '', ['unspecified']);
+$expect('K12', $childFamily("2 STAT disproven\n"), 'unknown');
 $expect('P04', $childFamily("2 PEDI adopted\n2 RESN confidential\n"), 'parents');
 $expect('P01', $makeFamily("1 MARR\n1 DIV\n2 RESN confidential"), 'marriage');
 $expect('P02', $makeFamily("1 MARR\n2 RESN confidential"), 'unknown');

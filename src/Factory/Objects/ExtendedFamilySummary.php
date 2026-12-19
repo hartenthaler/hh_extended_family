@@ -22,6 +22,9 @@ class ExtendedFamilySummary
 
     public ?FamilyRoleLoopSummary $familyRoleLoops = null;
 
+    /** @var list<array{child:\Fisharebest\Webtrees\Individual,family:\Fisharebest\Webtrees\Family}> */
+    public array $disprovenParentage = [];
+
     /** @var array<int,array{count:int,individuals:array<int,\Fisharebest\Webtrees\Individual>}> */
     public array $degrees = [];
 

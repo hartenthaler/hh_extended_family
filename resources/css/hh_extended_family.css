@@ -87,6 +87,7 @@
 
 #hh_extended_family_content_compact .wt-chart-box-m,
 #hh_extended_family_content_compact .wt-chart-box-f,
+#hh_extended_family_content_compact .wt-chart-box-x,
 #hh_extended_family_content_compact .wt-chart-box-u {
     display: flex;
     flex-wrap: wrap;
@@ -113,6 +114,7 @@
 
 #hh_extended_family_content .wt-chart-box-m,
 #hh_extended_family_content .wt-chart-box-f,
+#hh_extended_family_content .wt-chart-box-x,
 #hh_extended_family_content .wt-chart-box-u {
     align-items: baseline;
     clear: left;
@@ -437,12 +439,14 @@
 
 #hh_extended_family_content_compact .wt-chart-box-m .hh_extended_family_lifespan,
 #hh_extended_family_content_compact .wt-chart-box-f .hh_extended_family_lifespan,
+#hh_extended_family_content_compact .wt-chart-box-x .hh_extended_family_lifespan,
 #hh_extended_family_content_compact .wt-chart-box-u .hh_extended_family_lifespan {
     order: 2;
 }
 
 #hh_extended_family_content_compact .wt-chart-box-m .hh_extended_family_label_box.hh-extended-family-degree-label,
 #hh_extended_family_content_compact .wt-chart-box-f .hh_extended_family_label_box.hh-extended-family-degree-label,
+#hh_extended_family_content_compact .wt-chart-box-x .hh_extended_family_label_box.hh-extended-family-degree-label,
 #hh_extended_family_content_compact .wt-chart-box-u .hh_extended_family_label_box.hh-extended-family-degree-label {
     align-self: flex-start;
     order: 3;
@@ -450,6 +454,7 @@
 
 #hh_extended_family_content_compact .wt-chart-box-m .hh_extended_family_label_box:not(.hh-extended-family-degree-label),
 #hh_extended_family_content_compact .wt-chart-box-f .hh_extended_family_label_box:not(.hh-extended-family-degree-label),
+#hh_extended_family_content_compact .wt-chart-box-x .hh_extended_family_label_box:not(.hh-extended-family-degree-label),
 #hh_extended_family_content_compact .wt-chart-box-u .hh_extended_family_label_box:not(.hh-extended-family-degree-label) {
     order: 4;
 }
@@ -473,9 +478,11 @@
 
 #hh_extended_family_content .wt-chart-box-m .hh_extended_family_label,
 #hh_extended_family_content .wt-chart-box-f .hh_extended_family_label,
+#hh_extended_family_content .wt-chart-box-x .hh_extended_family_label,
 #hh_extended_family_content .wt-chart-box-u .hh_extended_family_label,
 #hh_extended_family_content_compact .wt-chart-box-m .hh_extended_family_label,
 #hh_extended_family_content_compact .wt-chart-box-f .hh_extended_family_label,
+#hh_extended_family_content_compact .wt-chart-box-x .hh_extended_family_label,
 #hh_extended_family_content_compact .wt-chart-box-u .hh_extended_family_label {
     font-size: 10px;
     padding: 1px 5px 1px 5px;
@@ -486,12 +493,14 @@
  * Combining a physical right offset with this logical offset stretches RTL labels. */
 #hh_extended_family_content .wt-chart-box-m,
 #hh_extended_family_content .wt-chart-box-f,
+#hh_extended_family_content .wt-chart-box-x,
 #hh_extended_family_content .wt-chart-box-u {
     position: relative;
 }
 
 #hh_extended_family_content .wt-chart-box-m .hh_extended_family_label_box.hh-extended-family-degree-label,
 #hh_extended_family_content .wt-chart-box-f .hh_extended_family_label_box.hh-extended-family-degree-label,
+#hh_extended_family_content .wt-chart-box-x .hh_extended_family_label_box.hh-extended-family-degree-label,
 #hh_extended_family_content .wt-chart-box-u .hh_extended_family_label_box.hh-extended-family-degree-label {
     float: none;
     inset-inline-end: 5px;
@@ -716,6 +725,7 @@
     .hh_extended_family_box,
     .wt-chart-box-m,
     .wt-chart-box-f,
+    .wt-chart-box-x,
     .wt-chart-box-u {
         break-inside: avoid;
         page-break-inside: avoid;

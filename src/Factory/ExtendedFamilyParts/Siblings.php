@@ -24,6 +24,8 @@ namespace Hartenthaler\Webtrees\Module\ExtendedFamily;
 
 use Fisharebest\Webtrees\Family;
 use Fisharebest\Webtrees\Individual;
+use Fisharebest\Webtrees\Elements\PedigreeLinkageType;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Relationships\RadaLabels;
 
 /**
  * class Siblings
@@ -47,6 +49,9 @@ class Siblings extends ExtendedFamilyPart
         $parents = new Parents($this->getProband(), 'all', $this->placeFormat);
 
         foreach ($parents->getEfpObject()->groups as $group) {
+            if ($group->groupName === Parents::GROUP_PARENTS_SEALING) {
+                continue;
+            }
             foreach ($group->entries as $entry) {
                 $parent = $entry->individual;
                 $family = $entry->family;
@@ -70,6 +75,7 @@ class Siblings extends ExtendedFamilyPart
     {
         if ($parentGroupName === Parents::GROUP_PARENTS_BIO) {
             $this->addFullSiblingsFromFamily($family);
+            $this->addRadaSiblingsFromFamily($family);
             $this->addHalfSiblingsFromOtherFamilies($parent, $family);
             return;
         }
@@ -92,7 +98,7 @@ class Siblings extends ExtendedFamilyPart
      */
     private function addFullSiblingsFromFamily(Family $family): void
     {
-        foreach ($family->children() as $sibling) {
+        foreach ($this->childrenInFamily($family) as $sibling) {
             if ($sibling->xref() !== $this->getProband()->xref() && $this->isBiologicalChildInFamily($sibling, $family)) {
                 $this->addIndividualToFamily(new IndividualFamily($sibling, $family), self::GROUP_SIBLINGS_FULL);
             }
@@ -113,7 +119,7 @@ class Siblings extends ExtendedFamilyPart
                 continue;
             }
 
-            foreach ($family->children() as $sibling) {
+            foreach ($this->childrenInFamily($family) as $sibling) {
                 if ($sibling->xref() !== $this->getProband()->xref() && $this->isBiologicalChildInFamily($sibling, $family)) {
                     $this->addIndividualToFamily(new IndividualFamily($sibling, $family), self::GROUP_SIBLINGS_HALF);
                 }
@@ -129,11 +135,33 @@ class Siblings extends ExtendedFamilyPart
      */
     private function addSocialSiblingsFromFamily(Family $family): void
     {
-        foreach ($family->children() as $sibling) {
+        foreach ($this->childrenInFamily($family) as $sibling) {
             if ($sibling->xref() !== $this->getProband()->xref()) {
                 $this->addIndividualToFamily(new IndividualFamily($sibling, $family), self::GROUP_SIBLINGS_SOCIAL);
             }
         }
+    }
+
+    /** Rada kinship is reciprocal: a birth child also has the family's Rada children as milk siblings. */
+    private function addRadaSiblingsFromFamily(Family $family): void
+    {
+        foreach ($this->childrenInFamily($family) as $sibling) {
+            if ($sibling->xref() !== $this->getProband()->xref()
+                && $this->childFamilyPedigreeType($sibling, $family) === PedigreeLinkageType::VALUE_RADA) {
+                $this->addIndividualToFamily(new IndividualFamily($sibling, $family), self::GROUP_SIBLINGS_SOCIAL);
+            }
+        }
+    }
+
+    /** @return array<int,string> */
+    protected function labelsForIndividual(IndividualFamily $indifam, string $groupName): array
+    {
+        $labels = parent::labelsForIndividual($indifam, $groupName);
+        if ($groupName === self::GROUP_SIBLINGS_SOCIAL && $indifam->getFamily() !== null) {
+            $labels = array_merge($labels, RadaLabels::siblingLabels($this->getProband(),
+                $indifam->getIndividual(), $indifam->getFamily()));
+        }
+        return array_values(array_unique($labels));
     }
 
     /**
@@ -145,7 +173,7 @@ class Siblings extends ExtendedFamilyPart
     private function addStepSiblingsFromStepParent(Individual $stepparent): void
     {
         foreach ($stepparent->spouseFamilies() as $family) {
-            foreach ($family->children() as $sibling) {
+            foreach ($this->childrenInFamily($family) as $sibling) {
                 if ($sibling->xref() !== $this->getProband()->xref()) {
                     $this->addIndividualToFamily(new IndividualFamily($sibling, $family), self::GROUP_SIBLINGS_STEP);
                 }

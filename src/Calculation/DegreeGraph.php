@@ -7,6 +7,8 @@ namespace Hartenthaler\Webtrees\Module\ExtendedFamily\Calculation;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Support\WebtreesCompatibility;
 
 use Fisharebest\Webtrees\Individual;
+use Fisharebest\Webtrees\Elements\PedigreeLinkageType;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Relationships\ChildFamilyLinks;
 
 /** Build the relation graph including necessary connector nodes. */
 final class DegreeGraph
@@ -63,7 +65,9 @@ final class DegreeGraph
             $spouses = array_values(array_filter(WebtreesCompatibility::collectionArray($family->spouses()), static
                 fn (Individual $person): bool => isset($individuals[$person->xref()])));
             $children = array_values(array_filter(WebtreesCompatibility::collectionArray($family->children()),
-                static fn (Individual $person): bool => isset($individuals[$person->xref()])));
+                static fn (Individual $person): bool => isset($individuals[$person->xref()])
+                    && !in_array(ChildFamilyLinks::pedigreeType($person, $family),
+                        [null, PedigreeLinkageType::VALUE_SEALING], true)));
             $this->addDegreeClique($graph, $spouses, 'partner');
             $this->addDegreeClique($graph, $children, 'sibling'); // WikiTree: siblings are directly one Degree apart.
             foreach ($spouses as $parent) {

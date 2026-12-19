@@ -28,6 +28,7 @@ use Fisharebest\Webtrees\Date;
 use Fisharebest\Webtrees\Fact;
 use Fisharebest\Webtrees\Family;
 use Fisharebest\Webtrees\Individual;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Relationships\ChildFamilyLinks;
 
 use function array_key_exists;
 
@@ -187,6 +188,14 @@ abstract class ExtendedFamilyPart
         ]);
     }
 
+    /** Direct religious assignments only; excluded from the general parent-navigation helper.
+     *  @return array<int,IndividualFamily>
+     */
+    protected function findSealingparentsIndividuals(Individual $individual): array
+    {
+        return $this->findParentsIndividualsByPedigreeTypes($individual, [PedigreeLinkageType::VALUE_SEALING]);
+    }
+
     /**
      * find individuals: biological and social parents
      *
@@ -226,21 +235,21 @@ abstract class ExtendedFamilyPart
     }
 
     /**
-     * get PEDI value for a child-family link; missing PEDI is treated as birth
+     * Get normalized PEDI; absent visible PEDI means birth, visible DISPROVEN means null.
      *
      * @param Individual $individual
      * @param Family $family
-     * @return string
+     * @return string|null
      */
-    protected function childFamilyPedigreeType(Individual $individual, Family $family): string
+    protected function childFamilyPedigreeType(Individual $individual, Family $family): ?string
     {
-        $fact = $individual->facts(['FAMC'])->first(static fn (Fact $fact): bool => $fact->value() === '@' . $family->xref() . '@');
+        return ChildFamilyLinks::pedigreeType($individual, $family);
+    }
 
-        if ($fact instanceof Fact) {
-            return $fact->attribute('PEDI') ?: PedigreeLinkageType::VALUE_BIRTH;
-        }
-
-        return PedigreeLinkageType::VALUE_BIRTH;
+    /** @return iterable<Individual> */
+    protected function childrenInFamily(Family $family, bool $includeSealing = false): iterable
+    {
+        return ChildFamilyLinks::children($family, $includeSealing);
     }
 
     /**
@@ -517,7 +526,7 @@ abstract class ExtendedFamilyPart
             if (!$this->isBiologicalChildInFamily($individual, $family)) {
                 continue;
             }
-            foreach ($family->children() as $sibling) {
+            foreach ($this->childrenInFamily($family) as $sibling) {
                 if ($sibling->xref() !== $individual->xref() && $this->isBiologicalChildInFamily($sibling, $family)) {
                     $siblings[] = new IndividualFamily($sibling, $family);
                 }
@@ -542,7 +551,7 @@ abstract class ExtendedFamilyPart
             foreach ($childFamily->spouses() as $parent) {
                 foreach ($parent->spouseFamilies() as $family) {
                     if ($family->xref() !== $childFamily->xref()) {
-                        foreach ($family->children() as $sibling) {
+                        foreach ($this->childrenInFamily($family) as $sibling) {
                             if ($sibling->xref() !== $individual->xref() && $this->isBiologicalChildInFamily($sibling, $family)) {
                                 $siblings[] = new IndividualFamily($sibling, $childFamily);
                             }
@@ -641,7 +650,7 @@ abstract class ExtendedFamilyPart
         $cousins = [];
         foreach ((($branch == 'full')? $this->findFullsiblingsIndividuals($parent): $this->findHalfsiblingsIndividuals($parent)) as $sibling) {
             foreach ($sibling->getIndividual()->spouseFamilies() as $family) {
-                foreach ($family->children() as $cousin) {
+                foreach ($this->childrenInFamily($family) as $cousin) {
                     $cousins[] = new IndividualFamily($cousin, $sibling->getFamily());
                 }
             }
@@ -757,7 +766,7 @@ abstract class ExtendedFamilyPart
                 $indifam->getFamily(),
                 ExtendedFamilySupport::findFamilyStatus($indifam->getFamily()),
                 $indifam->getReferencePersons(),
-                ExtendedFamilySupport::generateChildLabels($indifam->getIndividual()),
+                $this->labelsForIndividual($indifam, $groupName),
                 $this->vitalEventsSummary($indifam->getIndividual())
             )
         );
@@ -800,13 +809,19 @@ abstract class ExtendedFamilyPart
         $newObj = new FamilyPart(
             $groupName,
             $indifam->getIndividual(),
-            ExtendedFamilySupport::generateChildLabels($indifam->getIndividual()),
+            $this->labelsForIndividual($indifam, $groupName),
             $indifam->getFamily(),
             ExtendedFamilySupport::findFamilyStatus($indifam->getFamily()),
             $indifam->getReferencePersons(),
             $this->vitalEventsSummary($indifam->getIndividual())
         );
         $this->efpObject->groups[$groupName] = $newObj->getFamilyPart();
+    }
+
+    /** @return array<int,string> */
+    protected function labelsForIndividual(IndividualFamily $indifam, string $groupName): array
+    {
+        return ExtendedFamilySupport::generateChildLabels($indifam->getIndividual(), $indifam->getFamily());
     }
 
     /**

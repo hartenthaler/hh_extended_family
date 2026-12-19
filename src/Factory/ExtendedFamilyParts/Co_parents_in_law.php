@@ -54,6 +54,9 @@ class Co_parents_in_law extends ExtendedFamilyPart
         $children = new Children($this->getProband(), 'all', $this->placeFormat);
 
         foreach ($children->getEfpObject()->groups as $group) {
+            if ($group->groupName === Children::GROUP_CHILDREN_SEALING) {
+                continue;
+            }
             $groupName = $this->coParentsInLawGroupName($group->groupName);
 
             foreach ($group->entries as $entry) {

@@ -74,6 +74,12 @@ final class FamilyRecords
         return $this->collectUniqueRecords($this->individualCandidates($extendedFamily), Individual::class);
     }
 
+    /** Summary notices also apply to displayed association/network people excluded from totals. */
+    public function collectDisplayedIndividuals(object $extendedFamily): Collection|ModernCollection
+    {
+        return $this->collectUniqueRecords($this->individualCandidates($extendedFamily, true), Individual::class);
+    }
+
     /** Collect members' families, optionally including additional partner-chain families. */
     public function collectAllFamilies(object $extendedFamily): Collection|ModernCollection
     {
@@ -81,21 +87,22 @@ final class FamilyRecords
     }
 
     /** Skip summary/associations and apply the partner-chain membership setting in one place. */
-    private function memberParts(object $extendedFamily): iterable
+    private function memberParts(object $extendedFamily, bool $includeUncounted = false): iterable
     {
         foreach ($extendedFamily->efp as $name => $part) {
-            if (!is_object($part) || in_array($name, ['summary', 'godparents_witnesses'], true)
-                || ($name === 'partner_chains' && !$this->config->countPartnerChainsToTotal)) {
+            if (!is_object($part) || $name === 'summary'
+                || (!$includeUncounted && ($name === 'godparents_witnesses'
+                    || ($name === 'partner_chains' && !$this->config->countPartnerChainsToTotal)))) {
                 continue;
             }
             yield $name => $part;
         }
     }
 
-    private function individualCandidates(object $extendedFamily): iterable
+    private function individualCandidates(object $extendedFamily, bool $includeUncounted = false): iterable
     {
         yield $this->proband->indi;
-        foreach ($this->memberParts($extendedFamily) as $name => $part) {
+        foreach ($this->memberParts($extendedFamily, $includeUncounted) as $name => $part) {
             if ($name === 'partner_chains') {
                 yield from $this->iterableValues($part->collectionIndividuals ?? null);
                 continue;

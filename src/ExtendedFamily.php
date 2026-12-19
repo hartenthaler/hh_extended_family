@@ -108,7 +108,7 @@ class ExtendedFamily
         $this->proband = new ExtendedFamilyProband(
             $proband,
             ProbandName::findNiceName($proband, $this->config->showShortName),
-            ExtendedFamilySupport::generateChildLabels($proband),
+            ExtendedFamilySupport::generateIndividualLabels($proband),
             $this->config->showSosaNumbers ? [ExtendedFamilySupport::generateSosaLabel([1])] : []
         );
     }

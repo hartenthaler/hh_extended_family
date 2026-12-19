@@ -49,6 +49,9 @@ class Grandchildren extends ExtendedFamilyPart
         $children = new Children($this->getProband(), 'all', $this->placeFormat);
 
         foreach ($children->getEfpObject()->groups as $group) {
+            if ($group->groupName === Children::GROUP_CHILDREN_SEALING) {
+                continue;
+            }
             foreach ($group->entries as $entry) {
                 $child = $entry->individual;
                 if ($child instanceof Individual) {
@@ -69,7 +72,7 @@ class Grandchildren extends ExtendedFamilyPart
     private function addChildrenOfChild(Individual $child, string $childGroupName): void
     {
         foreach ($child->spouseFamilies() as $family) {
-            foreach ($family->children() as $grandchild) {
+            foreach ($this->childrenInFamily($family) as $grandchild) {
                 $this->addIndividualToFamily(
                     new IndividualFamily($grandchild, $family),
                     $this->childrenOfChildGroupName($childGroupName, $grandchild, $family)
@@ -100,7 +103,7 @@ class Grandchildren extends ExtendedFamilyPart
                         continue;
                     }
 
-                    foreach ($stepFamily->children() as $stepGrandchild) {
+                    foreach ($this->childrenInFamily($stepFamily) as $stepGrandchild) {
                         $this->addIndividualToFamily(
                             new IndividualFamily($stepGrandchild, $stepFamily, $child),
                             $this->stepchildrenOfChildGroupName($childGroupName)

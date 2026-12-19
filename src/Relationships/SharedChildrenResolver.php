@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Hartenthaler\Webtrees\Module\ExtendedFamily\Relationships;
 
 use Fisharebest\Webtrees\Family;
+use Fisharebest\Webtrees\Elements\PedigreeLinkageType;
 use Fisharebest\Webtrees\Individual;
 use Fisharebest\Webtrees\Registry;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Support\WebtreesCompatibility;
@@ -20,7 +21,9 @@ final class SharedChildrenResolver
         $parentsVisible = $this->hasTwoVisibleParents($family);
         foreach ($family->facts(['CHIL']) as $link) {
             $child = Registry::individualFactory()->make(trim($link->value(), '@'), $family->tree());
-            if ($child === null || !$child->canShow()) {
+            if ($child === null || !$child->canShow()
+                || in_array(ChildFamilyLinks::pedigreeType($child, $family),
+                    [null, PedigreeLinkageType::VALUE_SEALING], true)) {
                 continue;
             }
             $hasChildren = true;

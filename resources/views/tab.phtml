@@ -108,14 +108,17 @@ use Fisharebest\Webtrees\Individual;
                         <?php endif ?>
                     <?php endif ?>
                 <?php endforeach ?>
-                <?php if ($extfam_obj->config->showSummary == 1) : ?>
-                    <?= view($module . '::partials/summary', [
-                        'extfam_obj' => $extfam_obj,
-                        'filterObj'  => $filterObj,
-                    ]) ?>
-                <?php endif ?>
             <?php else: ?>
                 <h3><?= I18N::translate('No family available') ?></h3>
+            <?php endif ?>
+            <?php if ($extfam_obj->config->showSummary == 1 && ($hasVisibleFamilyPart($filterObj)
+                || ($filterObj->efp->summary->disprovenParentage ?? []) !== [])) : ?>
+                <?= view($module . '::partials/summary', [
+                    'extfam_obj' => $extfam_obj,
+                    'filterObj'  => $filterObj,
+                ]) ?>
+            <?php elseif (($filterObj->efp->summary->disprovenParentage ?? []) !== []) : ?>
+                <?= view($module . '::partials/disproven-parentage-notices', ['filterObj' => $filterObj]) ?>
             <?php endif ?>
         </div>
     <?php endforeach ?>

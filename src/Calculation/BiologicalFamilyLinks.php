@@ -6,8 +6,8 @@ namespace Hartenthaler\Webtrees\Module\ExtendedFamily\Calculation;
 
 use Fisharebest\Webtrees\Family;
 use Fisharebest\Webtrees\Elements\PedigreeLinkageType;
-use Fisharebest\Webtrees\Fact;
 use Fisharebest\Webtrees\Individual;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Relationships\ChildFamilyLinks;
 
 /** Navigate documented biological parent and child assignments. */
 final class BiologicalFamilyLinks
@@ -61,14 +61,7 @@ final class BiologicalFamilyLinks
      */
     private function isBiologicalChildInFamily(Individual $individual, Family $family): bool
     {
-        $fact = $individual->facts(['FAMC'])->first(static fn (Fact $fact): bool => $fact->value() === '@' .
-            $family->xref() . '@');
-
-        if ($fact instanceof Fact) {
-            return ($fact->attribute('PEDI') ?: PedigreeLinkageType::VALUE_BIRTH) === PedigreeLinkageType::VALUE_BIRTH;
-        }
-
-        return true;
+        return ChildFamilyLinks::pedigreeType($individual, $family) === PedigreeLinkageType::VALUE_BIRTH;
     }
 
     /**

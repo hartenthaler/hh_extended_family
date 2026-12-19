@@ -82,7 +82,7 @@ class Nephews_and_nieces extends ExtendedFamilyPart
     private function addChildrenOfSibling(Individual $sibling): void
     {
         foreach ($sibling->spouseFamilies() as $family) {
-            foreach ($family->children() as $child) {
+            foreach ($this->childrenInFamily($family) as $child) {
                 $this->addIndividualToFamily(new IndividualFamily($child, $family, $sibling), self::GROUP_NEPHEW_NIECES_CHILD_SIBLING);
             }
         }
@@ -109,7 +109,7 @@ class Nephews_and_nieces extends ExtendedFamilyPart
                         continue;
                     }
 
-                    foreach ($stepFamily->children() as $stepchild) {
+                    foreach ($this->childrenInFamily($stepFamily) as $stepchild) {
                         $this->addIndividualToFamily(new IndividualFamily($stepchild, $family, $sibling), self::GROUP_NEPHEW_NIECES_CHILD_PARTNER_SIBLING);
                     }
                 }
@@ -127,7 +127,7 @@ class Nephews_and_nieces extends ExtendedFamilyPart
     private function addChildrenOfPartnersSibling(Individual $siblingInLaw, Individual $partner): void
     {
         foreach ($siblingInLaw->spouseFamilies() as $family) {
-            foreach ($family->children() as $child) {
+            foreach ($this->childrenInFamily($family) as $child) {
                 $this->addIndividualToFamily(new IndividualFamily($child, $family, $partner, $siblingInLaw), self::GROUP_NEPHEW_NIECES_CHILD_SIBLING_PARTNER);
             }
         }

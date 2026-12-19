@@ -1,0 +1,15 @@
+<?php
+
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\SummaryTextPresenter;
+
+/** @var object $filterObj */
+$parentageNotices = (new SummaryTextPresenter())->disprovenParentageSentences($filterObj->efp->summary);
+?>
+
+<?php if ($parentageNotices !== []) : ?>
+    <div class="alert alert-info hh-extended-family-parentage-notices" role="note">
+        <?php foreach ($parentageNotices as $notice) : ?>
+            <p class="mb-1"><?= $notice ?></p>
+        <?php endforeach ?>
+    </div>
+<?php endif ?>

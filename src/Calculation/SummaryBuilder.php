@@ -28,6 +28,8 @@ final class SummaryBuilder
 
         $extendedFamily->efp->summary->summaryMessageEmptyBlocks = $this->summaryMessageEmptyBlocks($extendedFamily);
         $extendedFamily->efp->summary->allCountUnique = $individuals->count();
+        $extendedFamily->efp->summary->disprovenParentage = (new DisprovenParentage())->links(
+            $this->familyRecords->collectDisplayedIndividuals($extendedFamily));
         $extendedFamily->efp->summary->statistics = $this->summaryStatisticsBuilder->summaryStatistics($individuals);
         $extendedFamily->efp->summary->lineageStatistics =
             $this->lineageStatisticsBuilder->lineageStatistics($extendedFamily);

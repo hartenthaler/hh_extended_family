@@ -36,6 +36,7 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Support\WebtreesCompatibility;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Support\PlainText;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Relationships\RelationshipStatus;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Relationships\RelationshipStatusResolver;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Relationships\ChildFamilyLinks;
 
 // string functions
 use function e;
@@ -477,16 +478,33 @@ class ExtendedFamilySupport
      * generate an array of labels for a child
      *
      * @param Individual $child
+     * @param Family|null $family Family in which the child is displayed; null uses its first child family.
      * @return array<int,string> with child labels
      */
-    public static function generateChildLabels(Individual $child): array
+    public static function generateChildLabels(Individual $child, ?Family $family = null): array
+    {
+        $familyLink = self::childFamilyLink($child, $family);
+        return array_merge(array_filter([
+            self::generatePedigreeLabel($child, $familyLink),
+            self::generateChildLinkageStatusLabel($familyLink),
+        ]), self::generateIndividualLabels($child));
+    }
+
+    /** Labels that do not describe an assignment to a particular parent family.
+     *  @return array<int,string>
+     */
+    public static function generateIndividualLabels(Individual $individual): array
     {
         return array_filter([
-            self::generatePedigreeLabel($child),
-            self::generateChildLinkageStatusLabel($child),
-            self::generateMultipleBirthLabel($child),
-            self::generateAgeLabel($child),
+            self::generateMultipleBirthLabel($individual),
+            self::generateAgeLabel($individual),
         ]);
+    }
+
+    /** Status of this particular child's assignment, also used on its displayed parents. */
+    public static function generateFamilyLinkageStatusLabel(Individual $child, Family $family): string
+    {
+        return self::generateChildLinkageStatusLabel(self::childFamilyLink($child, $family));
     }
 
     /**
@@ -792,52 +810,51 @@ class ExtendedFamilySupport
         return '';
     }
 
+    /** Return the visible FAMC fact for the displayed family, without another-family fallback. */
+    private static function childFamilyLink(Individual $child, ?Family $family): ?Fact
+    {
+        $family ??= $child->childFamilies()->first();
+        if (!$family instanceof Family || !$family->canShow() || $family->tree()->id() !== $child->tree()->id()) {
+            return null;
+        }
+
+        return $child->facts(['FAMC'])->first(static fn (Fact $fact): bool =>
+            $fact->canShow() && $fact->value() === '@' . $family->xref() . '@');
+    }
+
     /**
      * generate a translated pedigree label for a child
      * GEDCOM record could be for example "1 FAMC @xref@\n ...\n2 PEDI adopted"
      *
      * @param Individual $child
+     * @param Fact|null $familyLink
      * @return string
      */
-    private static function generatePedigreeLabel(Individual $child): string
+    private static function generatePedigreeLabel(Individual $child, ?Fact $familyLink): string
     {
-        $label = '';
-        if ($child->childFamilies()->first()) {
-            $fact = $child->facts(['FAMC'])->first();
-            if ($fact instanceof Fact) {
-                $pedi = $fact->attribute('PEDI');
-            } else {
-                $pedi = '';
-            }
-            if ($pedi !== '' && $pedi !== PedigreeLinkageType::VALUE_BIRTH) {
-                $label  = Registry::elementFactory()->make('INDI:FAMC:PEDI')->value($pedi, $child->tree());
-            } else {
-                $label  = Registry::elementFactory()->make('INDI:FAMC:PEDI')->value('', $child->tree());
-            }
+        if ($familyLink === null) {
+            return '';
         }
-        return $label;
+
+        $pedi = $familyLink->attribute('PEDI');
+        return Registry::elementFactory()->make('INDI:FAMC:PEDI')->value(
+            $pedi !== PedigreeLinkageType::VALUE_BIRTH ? $pedi : '', $child->tree());
     }
 
     /**
      * generate a child linkage status label [challenged | disproven | proven]
      * GEDCOM record is for example "1 FAMC @F1@\n2 PEDI birth\n2 STAT proven"
      *
-     * @param Individual $child
+     * @param Fact|null $familyLink
      * @return string
      */
-    private static function generateChildLinkageStatusLabel(Individual $child): string
+    private static function generateChildLinkageStatusLabel(?Fact $familyLink): string
     {
-        $family = $child->childFamilies()->first();
-        if (!$family instanceof Family) {
+        if ($familyLink === null) {
             return '';
         }
 
-        $fact = $child->facts(['FAMC'])->first(static fn (Fact $fact): bool => $fact->value() === '@' . $family->xref() . '@');
-        if (!$fact instanceof Fact) {
-            return '';
-        }
-
-        return match (strtolower($fact->attribute('STAT'))) {
+        return match (strtolower(trim($familyLink->attribute('STAT')))) {
             'challenged' => I18N::translate('Linkage challenged'),
             'disproven' => I18N::translate('Linkage disproven'),
             'proven' => I18N::translate('Linkage proven'),
@@ -1097,21 +1114,15 @@ class ExtendedFamilySupport
     }
 
     /**
-     * get PEDI value for a child-family link; missing PEDI is treated as birth
+     * Get normalized PEDI; absent visible PEDI means birth, visible DISPROVEN means null.
      *
      * @param Individual $individual
      * @param Family $family
-     * @return string
+     * @return string|null
      */
-    private static function childFamilyPedigreeType(Individual $individual, Family $family): string
+    private static function childFamilyPedigreeType(Individual $individual, Family $family): ?string
     {
-        $fact = $individual->facts(['FAMC'])->first(static fn (Fact $fact): bool => $fact->value() === '@' . $family->xref() . '@');
-
-        if ($fact instanceof Fact) {
-            return $fact->attribute('PEDI') ?: PedigreeLinkageType::VALUE_BIRTH;
-        }
-
-        return PedigreeLinkageType::VALUE_BIRTH;
+        return ChildFamilyLinks::pedigreeType($individual, $family);
     }
 
    /**
@@ -1270,6 +1281,7 @@ class ExtendedFamilySupport
             Grandaunts_uncles::GROUP_GRANDAUNTUNCLE_STEP_GRANDPARENT   => I18N::translate('Siblings and half siblings of stepgrandparents'),
             Parents::GROUP_PARENTS_BIO                          => I18N::translate('Biological parents'),
             Parents::GROUP_PARENTS_SOCIAL                       => I18N::translate('Social parents'),
+            Parents::GROUP_PARENTS_SEALING                      => I18N::translate('Sealing parents'),
             Parents::GROUP_PARENTS_STEP                         => I18N::translate('Stepparents'),
             Ex_partners_of_parents::GROUP_EX_PARTNERS_BIOLOGICAL => I18N::translate('Ex-partners of biological parents'),
             Ex_partners_of_parents::GROUP_EX_PARTNERS_STEP       => I18N::translate('Ex-partners of stepparents'),
@@ -1300,6 +1312,7 @@ class ExtendedFamilySupport
             Co_siblings_in_law::GROUP_COSIBLINGSINLAW_PARSIBPAR => I18N::translate('Partners of siblings-in-law'),
             Children::GROUP_CHILDREN_BIO                         => I18N::translate('Biological children'),
             Children::GROUP_CHILDREN_SOCIAL                     => I18N::translate('Social children'),
+            Children::GROUP_CHILDREN_SEALING                    => I18N::translate('Children linked by sealing'),
             Children::GROUP_CHILDREN_STEP                       => I18N::translate('Stepchildren'),
             Children_in_law::GROUP_CHILDRENINLAW_BIO            => I18N::translate('Partners of biological children'),
             Children_in_law::GROUP_CHILDRENINLAW_SOCIAL         => I18N::translate('Partners of social children'),

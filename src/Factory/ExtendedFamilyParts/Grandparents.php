@@ -75,6 +75,9 @@ class Grandparents extends ExtendedFamilyPart
         $parents = new Parents($this->getProband(), 'all', $this->placeFormat);
 
         foreach ($parents->getEfpObject()->groups as $group) {
+            if ($group->groupName === Parents::GROUP_PARENTS_SEALING) {
+                continue;
+            }
             foreach ($group->entries as $entry) {
                 $parent = $entry->individual;
                 if ($parent instanceof Individual) {

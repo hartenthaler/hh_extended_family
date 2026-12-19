@@ -80,7 +80,7 @@ class Cousins extends ExtendedFamilyPart
     private function addChildrenOfUncleOrAunt(Individual $uncleAunt, Individual $referenceParent, string $groupName): void
     {
         foreach ($uncleAunt->spouseFamilies() as $family) {
-            foreach ($family->children() as $cousin) {
+            foreach ($this->childrenInFamily($family) as $cousin) {
                 $this->addIndividualToFamily(new IndividualFamily($cousin, $family, $uncleAunt, $referenceParent), $groupName);
             }
         }

@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Hartenthaler\Webtrees\Module\ExtendedFamily\Calculation;
 
 use Fisharebest\Webtrees\Individual;
-use Fisharebest\Webtrees\I18N;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\FamilyRoleLoopRelationLabel;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\FamilyRoleLoop;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\FamilyRoleLoopStep;
@@ -94,7 +94,7 @@ final class FamilyRoleLoopDetector
 
             $steps[] = new FamilyRoleLoopStep(
                 $individual,
-                $this->familyRoleLoopRelationLabel($edge, $cycleXrefs[$index]),
+                FamilyRoleLoopRelationLabel::label($edge, $cycleXrefs[$index]),
                 $edge['type'],
                 $canShow,
                 ExtendedFamilySupport::individualName($individual),
@@ -120,17 +120,4 @@ final class FamilyRoleLoopDetector
         );
     }
 
-    /**
-     * @param array<string,mixed> $edge
-     */
-    private function familyRoleLoopRelationLabel(array $edge, string $fromXref): string
-    {
-        if ($edge['type'] === 'spouse') {
-            return I18N::translate('spouse of');
-        }
-
-        return $edge['a'] === $fromXref
-            ? I18N::translate('parent of')
-            : I18N::translate('child of');
-    }
 }

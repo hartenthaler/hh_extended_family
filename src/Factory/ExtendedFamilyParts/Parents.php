@@ -22,6 +22,9 @@
 
 namespace Hartenthaler\Webtrees\Module\ExtendedFamily;
 
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Relationships\RadaLabels;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\MoreI18N;
+
 /**
  * class Parents
  *
@@ -32,6 +35,7 @@ class Parents extends ExtendedFamilyPart
     public const GROUP_PARENTS_BIO    = 'Biological parents';
     public const GROUP_PARENTS_SOCIAL = 'Social parents';
     public const GROUP_PARENTS_STEP   = 'Stepparents';
+    public const GROUP_PARENTS_SEALING = 'Sealing parents';
 
     /**
      * @var object $_efpObject data structure for this extended family part
@@ -60,8 +64,33 @@ class Parents extends ExtendedFamilyPart
         foreach ($this->findSocialparentsIndividuals($this->getProband()) as $parent) {
             $this->addIndividualToFamily($parent, self::GROUP_PARENTS_SOCIAL);
         }
+        foreach ($this->findSealingparentsIndividuals($this->getProband()) as $parent) {
+            $this->addIndividualToFamily($parent, self::GROUP_PARENTS_SEALING);
+        }
         foreach ($this->findStepparentsIndividuals($this->getProband()) as $stepparent) {
             $this->addIndividualToFamily($stepparent, self::GROUP_PARENTS_STEP);
         }
+    }
+
+    /** @return array<int,string> */
+    protected function labelsForIndividual(IndividualFamily $indifam, string $groupName): array
+    {
+        $labels = parent::labelsForIndividual($indifam, $groupName);
+        if ($indifam->getFamily() !== null && in_array($groupName,
+            [self::GROUP_PARENTS_BIO, self::GROUP_PARENTS_SOCIAL, self::GROUP_PARENTS_SEALING], true)) {
+            $status = ExtendedFamilySupport::generateFamilyLinkageStatusLabel(
+                $this->getProband(), $indifam->getFamily());
+            if ($status !== '') {
+                $labels[] = $status;
+            }
+        }
+        if ($groupName === self::GROUP_PARENTS_SOCIAL && $indifam->getFamily() !== null) {
+            $labels = array_merge($labels, RadaLabels::parentLabels($this->getProband(),
+                $indifam->getIndividual(), $indifam->getFamily()));
+        }
+        if ($groupName === self::GROUP_PARENTS_SEALING) {
+            $labels[] = MoreI18N::xlateContext('Pedigree', 'Sealing');
+        }
+        return array_values(array_unique($labels));
     }
 }

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-11 23:09+0100\n"
+"POT-Creation-Date: 2026-12-19 23:53+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: TheDutchJewel <thedutchjewel@gmail.com>\n"
 "Language-Team: \n"
@@ -87,7 +87,7 @@ msgid "Event"
 msgstr "Gebeurtenis"
 
 #: resources/views/modals/family-events.phtml:42
-#: src/Factory/Objects/ExtendedFamilySupport.php:1144
+#: src/Factory/Objects/ExtendedFamilySupport.php:1155
 #: src/Presentation/SummaryValueFormatter.php:44
 msgid "Children"
 msgstr "Kinderen"
@@ -262,13 +262,13 @@ msgstr "Ex-partner van %s"
 
 #: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:70
 #: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:96
-#: src/Factory/Objects/ExtendedFamilySupport.php:1293
+#: src/Factory/Objects/ExtendedFamilySupport.php:1305
 msgid "Full siblings"
 msgstr "Volle broers/zussen"
 
 #: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:70
 #: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:96
-#: src/Factory/Objects/ExtendedFamilySupport.php:1294
+#: src/Factory/Objects/ExtendedFamilySupport.php:1306
 msgid "Half siblings"
 msgstr "Halfbroers/-zussen"
 
@@ -346,7 +346,7 @@ msgid "Partner of sibling-in-law %s"
 msgstr "Partner van zwager/schoonzus %s"
 
 #: resources/views/partials/family-part-renderers/partner-chains.phtml:19
-#: src/Presentation/SummaryTextPresenter.php:68
+#: src/Presentation/SummaryTextPresenter.php:85
 msgid "(additional members of the partner network are not counted)"
 msgstr "(extra leden van het partnernetwerk worden niet meegeteld)"
 
@@ -460,7 +460,7 @@ msgstr "familierol-lus"
 msgid "Print/PDF"
 msgstr "Afdrukken/PDF"
 
-#: resources/views/print.phtml:86 resources/views/tab.phtml:118
+#: resources/views/print.phtml:80 resources/views/tab.phtml:112
 msgid "No family available"
 msgstr "Geen familie gevonden"
 
@@ -948,18 +948,6 @@ msgctxt "Association role"
 msgid "Godmother confirmation"
 msgstr "Bevestiging peetmoeder"
 
-#: src/Calculation/FamilyRoleLoopDetector.php:129
-msgid "spouse of"
-msgstr "echtgenoot van"
-
-#: src/Calculation/FamilyRoleLoopDetector.php:133
-msgid "parent of"
-msgstr "ouder van"
-
-#: src/Calculation/FamilyRoleLoopDetector.php:134
-msgid "child of"
-msgstr "kind van"
-
 #: src/ExtendedFamilyTabModule.php:678
 #: src/Presentation/LineageTablePresenter.php:56
 msgid "Relation"
@@ -1055,849 +1043,857 @@ msgstr "Leviraat"
 msgid "Sororate"
 msgstr "Soraat"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:337
+#: src/Factory/Objects/ExtendedFamilySupport.php:338
 msgid "all generations"
 msgstr "alle generaties"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:500
+#: src/Factory/Objects/ExtendedFamilySupport.php:518
 msgid "Sosa"
 msgstr "Sosa"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:638
-#: src/Factory/Objects/ExtendedFamilySupport.php:679
+#: src/Factory/Objects/ExtendedFamilySupport.php:656
+#: src/Factory/Objects/ExtendedFamilySupport.php:697
 msgid "Baptismal date shown as birth date"
 msgstr "Doopdatum getoond als geboortedatum"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:673
-#: src/Factory/Objects/ExtendedFamilySupport.php:676
+#: src/Factory/Objects/ExtendedFamilySupport.php:691
+#: src/Factory/Objects/ExtendedFamilySupport.php:694
 msgid "…"
 msgstr "…"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:841
+#: src/Factory/Objects/ExtendedFamilySupport.php:858
 msgid "Linkage challenged"
 msgstr "Koppeling betwist"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:842
+#: src/Factory/Objects/ExtendedFamilySupport.php:859
 msgid "Linkage disproven"
 msgstr "Koppeling weerlegd"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:843
+#: src/Factory/Objects/ExtendedFamilySupport.php:860
 msgid "Linkage proven"
 msgstr "Koppeling bewezen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:888
+#: src/Factory/Objects/ExtendedFamilySupport.php:905
 msgid "Twin"
 msgstr "Tweeling"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:889
+#: src/Factory/Objects/ExtendedFamilySupport.php:906
 msgid "Triplet"
 msgstr "Drieling"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:890
+#: src/Factory/Objects/ExtendedFamilySupport.php:907
 msgid "Quadruplet"
 msgstr "Vierling"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:891
+#: src/Factory/Objects/ExtendedFamilySupport.php:908
 msgid "Quintuplet"
 msgstr "Vijfling"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:892
+#: src/Factory/Objects/ExtendedFamilySupport.php:909
 msgid "Sextuplet"
 msgstr "Zesling"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:893
+#: src/Factory/Objects/ExtendedFamilySupport.php:910
 msgid "Septuplet"
 msgstr "Zevenling"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:894
+#: src/Factory/Objects/ExtendedFamilySupport.php:911
 msgid "Octuplet"
 msgstr "Achtling"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:895
+#: src/Factory/Objects/ExtendedFamilySupport.php:912
 msgid "Nonuplet"
 msgstr "Negenling"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:896
+#: src/Factory/Objects/ExtendedFamilySupport.php:913
 msgid "Decuplet"
 msgstr "Tienling"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:914
+#: src/Factory/Objects/ExtendedFamilySupport.php:931
 msgid "Stillborn"
 msgstr "Levenloos geboren"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:917
+#: src/Factory/Objects/ExtendedFamilySupport.php:934
 msgid "Died as infant"
 msgstr "Minder dan 1 jaar oud"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1059
+#: src/Factory/Objects/ExtendedFamilySupport.php:1076
 msgid "Half-brother"
 msgstr "Halfbroer"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1060
+#: src/Factory/Objects/ExtendedFamilySupport.php:1077
 msgid "Half-sister"
 msgstr "Halfzus"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1061
+#: src/Factory/Objects/ExtendedFamilySupport.php:1078
 msgid "Half-sibling"
 msgstr "Halfbroer/-zus"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1126
+#: src/Factory/Objects/ExtendedFamilySupport.php:1137
 #: src/Presentation/SummaryValueFormatter.php:43
 msgid "Great-grandparents"
 msgstr "Overgrootouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1127
+#: src/Factory/Objects/ExtendedFamilySupport.php:1138
 #: src/Presentation/SummaryValueFormatter.php:42
 msgid "Grandparents"
 msgstr "Grootouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1128
+#: src/Factory/Objects/ExtendedFamilySupport.php:1139
 msgid "Grandaunts and Granduncles"
 msgstr "Oudooms en oudtantes"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1129
+#: src/Factory/Objects/ExtendedFamilySupport.php:1140
 msgid "Uncles and Aunts"
 msgstr "Ooms en tantes"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1130
+#: src/Factory/Objects/ExtendedFamilySupport.php:1141
 msgid "Uncles and Aunts by marriage"
 msgstr "Aangetrouwde ooms en tantes"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1131
+#: src/Factory/Objects/ExtendedFamilySupport.php:1142
 #: src/Presentation/SummaryValueFormatter.php:41
 msgid "Parents"
 msgstr "Ouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1132
+#: src/Factory/Objects/ExtendedFamilySupport.php:1143
 msgid "Ex-partners of parents"
 msgstr "Ex-partners van de ouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1133
+#: src/Factory/Objects/ExtendedFamilySupport.php:1144
 msgid "Parents-in-law"
 msgstr "Schoonouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1134
+#: src/Factory/Objects/ExtendedFamilySupport.php:1145
 msgid "Co-parents-in-law"
 msgstr "Mede-schoonouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1135
+#: src/Factory/Objects/ExtendedFamilySupport.php:1146
 msgid "Partners"
 msgstr "Partners"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1136
+#: src/Factory/Objects/ExtendedFamilySupport.php:1147
 msgid "Partner network"
 msgstr "Partnernetwerk"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1137
+#: src/Factory/Objects/ExtendedFamilySupport.php:1148
 msgid "Godparents and witnesses"
 msgstr "Peetouders en getuigen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1138
+#: src/Factory/Objects/ExtendedFamilySupport.php:1149
 msgid "Siblings"
 msgstr "Broers/zussen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1139
+#: src/Factory/Objects/ExtendedFamilySupport.php:1150
 msgid "Siblings-in-law"
 msgstr "Zwagers/schoonzussen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1140
+#: src/Factory/Objects/ExtendedFamilySupport.php:1151
 msgid "Co-siblings-in-law"
 msgstr "Mede-zwagers/schoonzussen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1141
+#: src/Factory/Objects/ExtendedFamilySupport.php:1152
 msgid "Cousins"
 msgstr "Volle neven en nichten (kinderen van oom of tante)"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1142
+#: src/Factory/Objects/ExtendedFamilySupport.php:1153
 msgid "Nephews and Nieces"
 msgstr "Neefjes en nichtjes (kinderen van broer of zus)"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1143
+#: src/Factory/Objects/ExtendedFamilySupport.php:1154
 msgid "Grandnephews and Grandnieces"
 msgstr "Achterneven en achternichtjes"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1145
+#: src/Factory/Objects/ExtendedFamilySupport.php:1156
 msgid "Children-in-law"
 msgstr "Schoonkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1146
+#: src/Factory/Objects/ExtendedFamilySupport.php:1157
 #: src/Presentation/SummaryValueFormatter.php:45
 msgid "Grandchildren"
 msgstr "Kleinkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1147
+#: src/Factory/Objects/ExtendedFamilySupport.php:1158
 #: src/Presentation/SummaryValueFormatter.php:46
 msgid "Great-grandchildren"
 msgstr "Achterkleinkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1148
+#: src/Factory/Objects/ExtendedFamilySupport.php:1159
 msgid "Grandchildren-in-law"
 msgstr "Schoonkleinkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1149
+#: src/Factory/Objects/ExtendedFamilySupport.php:1160
 msgid "Great-grandchildren-in-law"
 msgstr "Schoonachterkleinkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1166
+#: src/Factory/Objects/ExtendedFamilySupport.php:1177
 msgctxt "Family part name in sentence"
 msgid "great-grandparents"
 msgstr "overgrootouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1167
+#: src/Factory/Objects/ExtendedFamilySupport.php:1178
 msgctxt "Family part name in sentence"
 msgid "grandparents"
 msgstr "grootouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1168
+#: src/Factory/Objects/ExtendedFamilySupport.php:1179
 msgctxt "Family part name in sentence"
 msgid "grandaunts and granduncles"
 msgstr "oudooms en oudtantes"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1169
+#: src/Factory/Objects/ExtendedFamilySupport.php:1180
 msgctxt "Family part name in sentence"
 msgid "uncles and aunts"
 msgstr "ooms en tantes"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1170
+#: src/Factory/Objects/ExtendedFamilySupport.php:1181
 msgctxt "Family part name in sentence"
 msgid "uncles and aunts by marriage"
 msgstr "aangetrouwde ooms en tantes"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1171
+#: src/Factory/Objects/ExtendedFamilySupport.php:1182
 msgctxt "Family part name in sentence"
 msgid "parents"
 msgstr "ouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1172
+#: src/Factory/Objects/ExtendedFamilySupport.php:1183
 msgctxt "Family part name in sentence"
 msgid "ex-partners of parents"
 msgstr "ex-partners van de ouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1173
+#: src/Factory/Objects/ExtendedFamilySupport.php:1184
 msgctxt "Family part name in sentence"
 msgid "parents-in-law"
 msgstr "schoonouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1174
+#: src/Factory/Objects/ExtendedFamilySupport.php:1185
 msgctxt "Family part name in sentence"
 msgid "co-parents-in-law"
 msgstr "mede-schoonouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1175
+#: src/Factory/Objects/ExtendedFamilySupport.php:1186
 msgctxt "Family part name in sentence"
 msgid "partners"
 msgstr "partners"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1176
+#: src/Factory/Objects/ExtendedFamilySupport.php:1187
 msgctxt "Family part name in sentence"
 msgid "partner networks"
 msgstr "partnernetwerken"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1177
+#: src/Factory/Objects/ExtendedFamilySupport.php:1188
 msgctxt "Family part name in sentence"
 msgid "godparents and witnesses"
 msgstr "peetouders en getuigen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1178
+#: src/Factory/Objects/ExtendedFamilySupport.php:1189
 msgctxt "Family part name in sentence"
 msgid "siblings"
 msgstr "broers/zussen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1179
+#: src/Factory/Objects/ExtendedFamilySupport.php:1190
 msgctxt "Family part name in sentence"
 msgid "siblings-in-law"
 msgstr "zwagers/schoonzussen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1180
+#: src/Factory/Objects/ExtendedFamilySupport.php:1191
 msgctxt "Family part name in sentence"
 msgid "co-siblings-in-law"
 msgstr "mede-zwagers/schoonzussen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1181
+#: src/Factory/Objects/ExtendedFamilySupport.php:1192
 msgctxt "Family part name in sentence"
 msgid "cousins"
 msgstr "volle neven en nichten"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1182
+#: src/Factory/Objects/ExtendedFamilySupport.php:1193
 msgctxt "Family part name in sentence"
 msgid "nephews and nieces"
 msgstr "neefjes en nichtjes"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1183
+#: src/Factory/Objects/ExtendedFamilySupport.php:1194
 msgctxt "Family part name in sentence"
 msgid "grandnephews and grandnieces"
 msgstr "achterneefjes en achternichtjes"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1184
+#: src/Factory/Objects/ExtendedFamilySupport.php:1195
 msgctxt "Family part name in sentence"
 msgid "children"
 msgstr "kinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1185
+#: src/Factory/Objects/ExtendedFamilySupport.php:1196
 msgctxt "Family part name in sentence"
 msgid "children-in-law"
 msgstr "schoonkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1186
+#: src/Factory/Objects/ExtendedFamilySupport.php:1197
 msgctxt "Family part name in sentence"
 msgid "grandchildren"
 msgstr "kleinkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1187
+#: src/Factory/Objects/ExtendedFamilySupport.php:1198
 msgctxt "Family part name in sentence"
 msgid "great-grandchildren"
 msgstr "achterkleinkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1188
+#: src/Factory/Objects/ExtendedFamilySupport.php:1199
 msgctxt "Family part name in sentence"
 msgid "grandchildren-in-law"
 msgstr "schoonkleinkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1189
+#: src/Factory/Objects/ExtendedFamilySupport.php:1200
 msgctxt "Family part name in sentence"
 msgid "great-grandchildren-in-law"
 msgstr "schoonachterkleinkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1203
+#: src/Factory/Objects/ExtendedFamilySupport.php:1214
 msgid "Biological great-grandparents"
 msgstr "Biologische overgrootouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1204
+#: src/Factory/Objects/ExtendedFamilySupport.php:1215
 msgid "Biological grandparents"
 msgstr "Biologische grootouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1205
+#: src/Factory/Objects/ExtendedFamilySupport.php:1216
 msgid "Biological full siblings of biological grandparents"
 msgstr "Biologische volle broers/zussen van biologische grootouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1206
+#: src/Factory/Objects/ExtendedFamilySupport.php:1217
 msgid "Biological full siblings of biological parents"
 msgstr "Biologische volle broers/zussen van biologische ouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1207
-#: src/Factory/Objects/ExtendedFamilySupport.php:1271
+#: src/Factory/Objects/ExtendedFamilySupport.php:1218
+#: src/Factory/Objects/ExtendedFamilySupport.php:1282
 msgid "Biological parents"
 msgstr "Biologische ouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1208
+#: src/Factory/Objects/ExtendedFamilySupport.php:1219
 msgid "Biological full siblings"
 msgstr "Biologische volle broers/zussen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1209
+#: src/Factory/Objects/ExtendedFamilySupport.php:1220
 msgid "Biological children of biological full siblings of biological parents"
 msgstr "Biologische kinderen van biologische volle broers/zussen van biologische ouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1210
+#: src/Factory/Objects/ExtendedFamilySupport.php:1221
 msgid "Biological children of biological full siblings"
 msgstr "Biologische kinderen van biologische volle broers/zussen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1211
+#: src/Factory/Objects/ExtendedFamilySupport.php:1222
 msgid "Biological grandchildren of biological full siblings"
 msgstr "Biologische kleinkinderen van biologische volle broers/zussen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1212
-#: src/Factory/Objects/ExtendedFamilySupport.php:1301
+#: src/Factory/Objects/ExtendedFamilySupport.php:1223
+#: src/Factory/Objects/ExtendedFamilySupport.php:1313
 msgid "Biological children"
 msgstr "Biologische kinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1213
-#: src/Factory/Objects/ExtendedFamilySupport.php:1322
+#: src/Factory/Objects/ExtendedFamilySupport.php:1224
+#: src/Factory/Objects/ExtendedFamilySupport.php:1335
 msgid "Biological grandchildren"
 msgstr "Biologische kleinkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1214
-#: src/Factory/Objects/ExtendedFamilySupport.php:1333
+#: src/Factory/Objects/ExtendedFamilySupport.php:1225
+#: src/Factory/Objects/ExtendedFamilySupport.php:1346
 msgid "Biological great-grandchildren"
 msgstr "Biologische achterkleinkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1228
+#: src/Factory/Objects/ExtendedFamilySupport.php:1239
 msgid "Biological grandparents of father"
 msgstr "Biologische grootouders van de vader"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1229
+#: src/Factory/Objects/ExtendedFamilySupport.php:1240
 msgid "Biological grandparents of mother"
 msgstr "Biologische grootouders van de moeder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1230
+#: src/Factory/Objects/ExtendedFamilySupport.php:1241
 msgid "Biological grandparents of parent"
 msgstr "Biologische grootouders van een ouder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1231
+#: src/Factory/Objects/ExtendedFamilySupport.php:1242
 msgid "Stepparents of biological parent of father"
 msgstr "Stiefouders van een biologische ouder van de vader"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1232
+#: src/Factory/Objects/ExtendedFamilySupport.php:1243
 msgid "Stepparents of biological parent of mother"
 msgstr "Stiefouders van een biologische ouder van de moeder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1233
+#: src/Factory/Objects/ExtendedFamilySupport.php:1244
 msgid "Stepparents of biological grandparent"
 msgstr "Stiefouders van een biologische grootouder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1234
+#: src/Factory/Objects/ExtendedFamilySupport.php:1245
 msgid "Social parents of biological parent of father"
 msgstr "Sociale ouders van een biologische ouder van de vader"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1235
+#: src/Factory/Objects/ExtendedFamilySupport.php:1246
 msgid "Social parents of biological parent of mother"
 msgstr "Sociale ouders van een biologische ouder van de moeder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1236
+#: src/Factory/Objects/ExtendedFamilySupport.php:1247
 msgid "Social parents of biological grandparent"
 msgstr "Sociale ouders van een biologische grootouder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1237
+#: src/Factory/Objects/ExtendedFamilySupport.php:1248
 msgid "Parents of stepparent of father"
 msgstr "Ouders van een stiefouder van de vader"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1238
+#: src/Factory/Objects/ExtendedFamilySupport.php:1249
 msgid "Parents of stepparent of mother"
 msgstr "Ouders van een stiefouder van de moeder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1239
+#: src/Factory/Objects/ExtendedFamilySupport.php:1250
 msgid "Parents of stepparent of parent"
 msgstr "Ouders van een stiefouder van een ouder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1240
+#: src/Factory/Objects/ExtendedFamilySupport.php:1251
 msgid "Stepparents of stepparent of father"
 msgstr "Stiefouders van een stiefouder van de vader"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1241
+#: src/Factory/Objects/ExtendedFamilySupport.php:1252
 msgid "Stepparents of stepparent of mother"
 msgstr "Stiefouders van een stiefouder van de moeder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1242
+#: src/Factory/Objects/ExtendedFamilySupport.php:1253
 msgid "Stepparents of stepparent of parent"
 msgstr "Stiefouders van een stiefouder van een ouder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1243
+#: src/Factory/Objects/ExtendedFamilySupport.php:1254
 msgid "Parents of social parent of father"
 msgstr "Ouders van een sociale ouder van de vader"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1244
+#: src/Factory/Objects/ExtendedFamilySupport.php:1255
 msgid "Parents of social parent of mother"
 msgstr "Ouders van een sociale ouder van de moeder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1245
+#: src/Factory/Objects/ExtendedFamilySupport.php:1256
 msgid "Parents of social parent of parent"
 msgstr "Ouders van een sociale ouder van een ouder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1246
+#: src/Factory/Objects/ExtendedFamilySupport.php:1257
 msgid "Stepparents of social parent of father"
 msgstr "Stiefouders van een sociale ouder van de vader"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1247
+#: src/Factory/Objects/ExtendedFamilySupport.php:1258
 msgid "Stepparents of social parent of mother"
 msgstr "Stiefouders van een sociale ouder van de moeder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1248
+#: src/Factory/Objects/ExtendedFamilySupport.php:1259
 msgid "Stepparents of social parent of parent"
 msgstr "Stiefouders van een sociale ouder van een ouder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1249
+#: src/Factory/Objects/ExtendedFamilySupport.php:1260
 msgid "Grandparents of stepparent"
 msgstr "Grootouders van een stiefouder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1250
+#: src/Factory/Objects/ExtendedFamilySupport.php:1261
 msgid "Grandparents of social parent"
 msgstr "Grootouders van een sociale ouder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1251
+#: src/Factory/Objects/ExtendedFamilySupport.php:1262
 msgid "Biological parents of father"
 msgstr "Biologische ouders van de vader"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1252
+#: src/Factory/Objects/ExtendedFamilySupport.php:1263
 msgid "Biological parents of mother"
 msgstr "Biologische ouders van de moeder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1253
+#: src/Factory/Objects/ExtendedFamilySupport.php:1264
 msgid "Biological parents of parent"
 msgstr "Biologische ouders van een ouder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1254
+#: src/Factory/Objects/ExtendedFamilySupport.php:1265
 msgid "Stepparents of father"
 msgstr "Stiefouders van de vader"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1255
+#: src/Factory/Objects/ExtendedFamilySupport.php:1266
 msgid "Stepparents of mother"
 msgstr "Stiefouders van de moeder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1256
+#: src/Factory/Objects/ExtendedFamilySupport.php:1267
 msgid "Stepparents of parent"
 msgstr "Stiefouders van een ouder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1257
+#: src/Factory/Objects/ExtendedFamilySupport.php:1268
 msgid "Parents of stepparent"
 msgstr "Ouders van een stiefouder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1258
+#: src/Factory/Objects/ExtendedFamilySupport.php:1269
 msgid "Social parents of father"
 msgstr "Sociale ouders van de vader"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1259
+#: src/Factory/Objects/ExtendedFamilySupport.php:1270
 msgid "Social parents of mother"
 msgstr "Sociale ouders van de moeder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1260
+#: src/Factory/Objects/ExtendedFamilySupport.php:1271
 msgid "Social parents of parent"
 msgstr "Sociale ouders van een ouder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1261
+#: src/Factory/Objects/ExtendedFamilySupport.php:1272
 msgid "Parents of social father"
 msgstr "Ouders van de sociale vader"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1262
+#: src/Factory/Objects/ExtendedFamilySupport.php:1273
 msgid "Parents of social mother"
 msgstr "Ouders van de sociale moeder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1263
+#: src/Factory/Objects/ExtendedFamilySupport.php:1274
 msgid "Parents of social parent"
 msgstr "Ouders van een sociale ouder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1264
+#: src/Factory/Objects/ExtendedFamilySupport.php:1275
 msgid "Stepparents of social father"
 msgstr "Stiefouders van de sociale vader"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1265
+#: src/Factory/Objects/ExtendedFamilySupport.php:1276
 msgid "Stepparents of social mother"
 msgstr "Stiefouders van de sociale moeder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1266
+#: src/Factory/Objects/ExtendedFamilySupport.php:1277
 msgid "Stepparents of social parent"
 msgstr "Stiefouders van een sociale ouder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1267
+#: src/Factory/Objects/ExtendedFamilySupport.php:1278
 msgid "Stepparents of stepparent"
 msgstr "Stiefouders van een stiefouder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1268
+#: src/Factory/Objects/ExtendedFamilySupport.php:1279
 msgid "Siblings and half siblings of biological grandparents"
 msgstr "Broers/zussen en halfbroers/-zussen van biologische grootouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1269
+#: src/Factory/Objects/ExtendedFamilySupport.php:1280
 msgid "Siblings and half siblings of social grandparents"
 msgstr "Broers/zussen en halfbroers/-zussen van sociale grootouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1270
+#: src/Factory/Objects/ExtendedFamilySupport.php:1281
 msgid "Siblings and half siblings of stepgrandparents"
 msgstr "Broers/zussen en halfbroers/-zussen van stiefgrootouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1272
+#: src/Factory/Objects/ExtendedFamilySupport.php:1283
 msgid "Social parents"
 msgstr "Sociale ouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1273
+#: src/Factory/Objects/ExtendedFamilySupport.php:1284
+msgid "Sealing parents"
+msgstr "Ouders verbonden door verzegeling"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:1285
 msgid "Stepparents"
 msgstr "Stiefouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1274
+#: src/Factory/Objects/ExtendedFamilySupport.php:1286
 msgid "Ex-partners of biological parents"
 msgstr "Ex-partners van de biologische ouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1275
+#: src/Factory/Objects/ExtendedFamilySupport.php:1287
 msgid "Ex-partners of stepparents"
 msgstr "Ex-partners van de stiefouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1276
+#: src/Factory/Objects/ExtendedFamilySupport.php:1288
 msgid "Ex-partners of social parents"
 msgstr "Ex-partners van de sociale ouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1277
+#: src/Factory/Objects/ExtendedFamilySupport.php:1289
 msgid "Siblings and half siblings of biological parents"
 msgstr "Broers/zussen en halfbroers/-zussen van de biologische ouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1278
+#: src/Factory/Objects/ExtendedFamilySupport.php:1290
 msgid "Siblings and half siblings of social parents"
 msgstr "Broers/zussen en halfbroers/-zussen van de sociale ouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1279
+#: src/Factory/Objects/ExtendedFamilySupport.php:1291
 msgid "Siblings and half siblings of stepparents"
 msgstr "Broers/zussen en halfbroers/-zussen van de stiefouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1280
+#: src/Factory/Objects/ExtendedFamilySupport.php:1292
 msgid "Partners of siblings and half siblings of biological parents"
 msgstr "Partners van de broers/zussen en halfbroers/-zussen van de biologische ouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1281
+#: src/Factory/Objects/ExtendedFamilySupport.php:1293
 msgid "Partners of siblings and half siblings of social parents"
 msgstr "Partners van de broers/zussen en halfbroers/-zussen van de sociale ouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1282
+#: src/Factory/Objects/ExtendedFamilySupport.php:1294
 msgid "Partners of siblings and half siblings of stepparents"
 msgstr "Partners van de broers/zussen en halfbroers/-zussen van de stiefouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1283
+#: src/Factory/Objects/ExtendedFamilySupport.php:1295
 msgid "Children of full siblings of father"
 msgstr "Kinderen van de volle broers/zussen van de vader"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1284
+#: src/Factory/Objects/ExtendedFamilySupport.php:1296
 msgid "Children of full siblings of mother"
 msgstr "Kinderen van de volle broers/zussen van de moeder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1285
+#: src/Factory/Objects/ExtendedFamilySupport.php:1297
 msgid "Children of full siblings of parent"
 msgstr "Kinderen van de volle broers/zussen van een ouder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1286
+#: src/Factory/Objects/ExtendedFamilySupport.php:1298
 msgid "Children of half siblings of father"
 msgstr "Kinderen van de halfbroers/-zussen van de vader"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1287
+#: src/Factory/Objects/ExtendedFamilySupport.php:1299
 msgid "Children of half siblings of mother"
 msgstr "Kinderen van de halfbroers/-zussen van de moeder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1288
+#: src/Factory/Objects/ExtendedFamilySupport.php:1300
 msgid "Children of half siblings of parent"
 msgstr "Kinderen van de halfbroers/-zussen van een ouder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1289
+#: src/Factory/Objects/ExtendedFamilySupport.php:1301
 msgid "Children of full siblings of social parents"
 msgstr "Kinderen van de volle broers/zussen van de sociale ouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1290
+#: src/Factory/Objects/ExtendedFamilySupport.php:1302
 msgid "Children of half siblings of social parents"
 msgstr "Kinderen van de halfbroers/-zussen van de sociale ouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1291
+#: src/Factory/Objects/ExtendedFamilySupport.php:1303
 msgid "Children of full siblings of stepparents"
 msgstr "Kinderen van de volle broers/zussen van de stiefouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1292
+#: src/Factory/Objects/ExtendedFamilySupport.php:1304
 msgid "Children of half siblings of stepparents"
 msgstr "Kinderen van de halfbroers/-zussen van de stiefouders"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1295
+#: src/Factory/Objects/ExtendedFamilySupport.php:1307
 msgid "Social siblings"
 msgstr "Sociale broers/zussen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1296
+#: src/Factory/Objects/ExtendedFamilySupport.php:1308
 msgid "Stepsiblings"
 msgstr "Stiefbroers/-zussen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1297
+#: src/Factory/Objects/ExtendedFamilySupport.php:1309
 msgid "Siblings of partners"
 msgstr "Broers/zussen van de partners"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1298
+#: src/Factory/Objects/ExtendedFamilySupport.php:1310
 msgid "Partners of siblings"
 msgstr "Partners van de broers/zussen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1299
+#: src/Factory/Objects/ExtendedFamilySupport.php:1311
 msgid "Siblings of siblings-in-law"
 msgstr "Broers/zussen van de zwagers/schoonzussen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1300
+#: src/Factory/Objects/ExtendedFamilySupport.php:1312
 msgid "Partners of siblings-in-law"
 msgstr "Partners van de zwagers/schoonzussen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1302
+#: src/Factory/Objects/ExtendedFamilySupport.php:1314
 msgid "Social children"
 msgstr "Sociale kinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1303
+#: src/Factory/Objects/ExtendedFamilySupport.php:1315
+msgid "Children linked by sealing"
+msgstr "Kinderen verbonden door verzegeling"
+
+#: src/Factory/Objects/ExtendedFamilySupport.php:1316
 msgid "Stepchildren"
 msgstr "Stiefkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1304
+#: src/Factory/Objects/ExtendedFamilySupport.php:1317
 msgid "Partners of biological children"
 msgstr "Partners van de biologische kinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1305
+#: src/Factory/Objects/ExtendedFamilySupport.php:1318
 msgid "Partners of social children"
 msgstr "Partners van de sociale kinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1306
+#: src/Factory/Objects/ExtendedFamilySupport.php:1319
 msgid "Partners of stepchildren"
 msgstr "Partners van de stiefkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1307
+#: src/Factory/Objects/ExtendedFamilySupport.php:1320
 msgid "Parents-in-law of biological children"
 msgstr "Schoonouders van de biologische kinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1308
+#: src/Factory/Objects/ExtendedFamilySupport.php:1321
 msgid "Parents-in-law of stepchildren"
 msgstr "Schoonouders van de stiefkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1309
+#: src/Factory/Objects/ExtendedFamilySupport.php:1322
 msgid "Children of siblings"
 msgstr "Kinderen van de broers/zussen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1310
+#: src/Factory/Objects/ExtendedFamilySupport.php:1323
 msgid "Siblings' stepchildren"
 msgstr "Stiefkinderen van de broers/zussen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1311
+#: src/Factory/Objects/ExtendedFamilySupport.php:1324
 msgid "Children of siblings of partners"
 msgstr "Kinderen van de broers/zussen van de partners"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1312
+#: src/Factory/Objects/ExtendedFamilySupport.php:1325
 msgid "Children of nephews and nieces"
 msgstr "Kinderen van neefjes en nichtjes"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1313
+#: src/Factory/Objects/ExtendedFamilySupport.php:1326
 msgid "Social children of nephews and nieces"
 msgstr "Sociale kinderen van neefjes en nichtjes"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1314
+#: src/Factory/Objects/ExtendedFamilySupport.php:1327
 msgid "Stepchildren of nephews and nieces"
 msgstr "Stiefkinderen van neefjes en nichtjes"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1315
+#: src/Factory/Objects/ExtendedFamilySupport.php:1328
 msgid "Children of nephews and nieces from the sibling line"
 msgstr "Kinderen van neven en nichten uit de broer-/zuslijn"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1316
+#: src/Factory/Objects/ExtendedFamilySupport.php:1329
 msgid "Social children of nephews and nieces from the sibling line"
 msgstr "Sociale kinderen van neven en nichten uit de broer-/zuslijn"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1317
+#: src/Factory/Objects/ExtendedFamilySupport.php:1330
 msgid "Children of nephews and nieces from the step-sibling line"
 msgstr "Kinderen van neven en nichten uit de stiefbroer-/stiefzuslijn"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1318
+#: src/Factory/Objects/ExtendedFamilySupport.php:1331
 msgid "Social children of nephews and nieces from the step-sibling line"
 msgstr "Sociale kinderen van neven en nichten uit de stiefbroer-/stiefzuslijn"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1319
+#: src/Factory/Objects/ExtendedFamilySupport.php:1332
 msgid "Children of nephews and nieces from the partners' sibling line"
 msgstr "Kinderen van neven en nichten uit de broer-/zuslijn van partners"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1320
+#: src/Factory/Objects/ExtendedFamilySupport.php:1333
 msgid "Social children of nephews and nieces from the partners' sibling line"
 msgstr "Sociale kinderen van neven en nichten uit de broer-/zuslijn van partners"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1321
+#: src/Factory/Objects/ExtendedFamilySupport.php:1334
 msgid "Godparents, witnesses, and other linked persons"
 msgstr "Peetouders, getuigen en andere gerelateerde personen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1323
+#: src/Factory/Objects/ExtendedFamilySupport.php:1336
 msgid "Children of social children"
 msgstr "Kinderen van de sociale kinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1324
+#: src/Factory/Objects/ExtendedFamilySupport.php:1337
 msgid "Social children of children"
 msgstr "Sociale kinderen van de kinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1325
+#: src/Factory/Objects/ExtendedFamilySupport.php:1338
 msgid "Stepchildren of children"
 msgstr "Stiefkinderen van de kinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1326
+#: src/Factory/Objects/ExtendedFamilySupport.php:1339
 msgid "Children of stepchildren"
 msgstr "Kinderen van de stiefkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1327
+#: src/Factory/Objects/ExtendedFamilySupport.php:1340
 msgid "Stepchildren of stepchildren"
 msgstr "Stiefkinderen van de stiefkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1328
+#: src/Factory/Objects/ExtendedFamilySupport.php:1341
 msgid "Partners of biological grandchildren"
 msgstr "Partners van de biologische kleinkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1329
+#: src/Factory/Objects/ExtendedFamilySupport.php:1342
 msgid "Partners of social children of children"
 msgstr "Partners van de sociale kinderen van de kinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1330
+#: src/Factory/Objects/ExtendedFamilySupport.php:1343
 msgid "Partners of stepchildren of children"
 msgstr "Partners van de stiefkinderen van de kinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1331
+#: src/Factory/Objects/ExtendedFamilySupport.php:1344
 msgid "Partners of children of stepchildren"
 msgstr "Partners van de kinderen van de stiefkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1332
+#: src/Factory/Objects/ExtendedFamilySupport.php:1345
 msgid "Partners of stepchildren of stepchildren"
 msgstr "Partners van de stiefkinderen van de stiefkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1334
+#: src/Factory/Objects/ExtendedFamilySupport.php:1347
 msgid "Children of biological grandchildren"
 msgstr "Kinderen van de biologische kleinkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1335
+#: src/Factory/Objects/ExtendedFamilySupport.php:1348
 msgid "Social children of grandchildren"
 msgstr "Sociale kinderen van de kleinkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1336
+#: src/Factory/Objects/ExtendedFamilySupport.php:1349
 msgid "Children of social grandchildren"
 msgstr "Kinderen van de sociale kleinkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1337
+#: src/Factory/Objects/ExtendedFamilySupport.php:1350
 msgid "Children of stepgrandchildren"
 msgstr "Kinderen van de stiefkleinkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1338
+#: src/Factory/Objects/ExtendedFamilySupport.php:1351
 msgid "Stepchildren of grandchildren"
 msgstr "Stiefkinderen van de kleinkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1339
+#: src/Factory/Objects/ExtendedFamilySupport.php:1352
 msgid "Stepchildren of social grandchildren"
 msgstr "Stiefkinderen van de sociale kleinkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1340
+#: src/Factory/Objects/ExtendedFamilySupport.php:1353
 msgid "Stepchildren of stepgrandchildren"
 msgstr "Stiefkinderen van de stiefkleinkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1341
+#: src/Factory/Objects/ExtendedFamilySupport.php:1354
 msgid "Partners of biological great-grandchildren"
 msgstr "Partners van de biologische achterkleinkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1342
+#: src/Factory/Objects/ExtendedFamilySupport.php:1355
 msgid "Partners of social children of grandchildren"
 msgstr "Partners van de sociale kinderen van de kleinkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1343
+#: src/Factory/Objects/ExtendedFamilySupport.php:1356
 msgid "Partners of children of social grandchildren"
 msgstr "Partners van de kinderen van de sociale kinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1344
+#: src/Factory/Objects/ExtendedFamilySupport.php:1357
 msgid "Partners of children of stepgrandchildren"
 msgstr "Partners van de kinderen van de stiefkleinkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1345
+#: src/Factory/Objects/ExtendedFamilySupport.php:1358
 msgid "Partners of stepchildren of grandchildren"
 msgstr "Partners van de stiefkinderen van de kleinkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1346
+#: src/Factory/Objects/ExtendedFamilySupport.php:1359
 msgid "Partners of stepchildren of social grandchildren"
 msgstr "Partners van de stiefkinderen van de sociale kleinkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1347
+#: src/Factory/Objects/ExtendedFamilySupport.php:1360
 msgid "Partners of stepchildren of stepgrandchildren"
 msgstr "Partners van de stiefkinderen van de stiefkleinkinderen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1365
+#: src/Factory/Objects/ExtendedFamilySupport.php:1378
 #, php-format
 msgctxt "Date range: year to today"
 msgid "The known dates range from %1$s to today."
 msgstr "De bekende datums lopen van %1$s tot vandaag."
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1366
+#: src/Factory/Objects/ExtendedFamilySupport.php:1379
 #, php-format
 msgctxt "Date range: date to today"
 msgid "The known dates range from %1$s to today."
 msgstr "De bekende datums lopen van %1$s tot vandaag."
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1367
+#: src/Factory/Objects/ExtendedFamilySupport.php:1380
 #, php-format
 msgctxt "Date range: year to year"
 msgid "The known dates range from %1$s to %2$s."
 msgstr "De bekende datums lopen van %1$s tot %2$s."
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1368
+#: src/Factory/Objects/ExtendedFamilySupport.php:1381
 #, php-format
 msgctxt "Date range: year to date"
 msgid "The known dates range from %1$s to %2$s."
 msgstr "De bekende datums lopen van %1$s tot %2$s."
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1369
+#: src/Factory/Objects/ExtendedFamilySupport.php:1382
 #, php-format
 msgctxt "Date range: date to year"
 msgid "The known dates range from %1$s to %2$s."
 msgstr "De bekende datums lopen van %1$s tot %2$s."
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1370
-#: src/Factory/Objects/ExtendedFamilySupport.php:1371
+#: src/Factory/Objects/ExtendedFamilySupport.php:1383
+#: src/Factory/Objects/ExtendedFamilySupport.php:1384
 #, php-format
 msgctxt "Date range: date to date"
 msgid "The known dates range from %1$s to %2$s."
@@ -3863,96 +3859,137 @@ msgid_plural "%d great-grandchildren-in-law of diverse or unknown sex recorded (
 msgstr[0] "%d schoonachterkleinkind van onbekend geslacht geregistreerd (%d in totaal)."
 msgstr[1] "%d schoonachterkleinkinderen van onbekend geslacht geregistreerd (%d in totaal)."
 
-#: src/Presentation/SummaryTextPresenter.php:28
+#: src/Presentation/FamilyRoleLoopRelationLabel.php:16
+msgid "spouse of"
+msgstr "echtgenoot van"
+
+#: src/Presentation/FamilyRoleLoopRelationLabel.php:20
+msgid "adoptive parent of"
+msgstr "adoptieouder van"
+
+#: src/Presentation/FamilyRoleLoopRelationLabel.php:21
+msgid "foster parent of"
+msgstr "pleegouder van"
+
+#: src/Presentation/FamilyRoleLoopRelationLabel.php:22
+msgid "parent by Rada of"
+msgstr "ouder via Rada van"
+
+#: src/Presentation/FamilyRoleLoopRelationLabel.php:23
+msgid "parent of"
+msgstr "ouder van"
+
+#: src/Presentation/FamilyRoleLoopRelationLabel.php:27
+msgid "adopted child of"
+msgstr "adoptiekind van"
+
+#: src/Presentation/FamilyRoleLoopRelationLabel.php:28
+msgid "foster child of"
+msgstr "pleegkind van"
+
+#: src/Presentation/FamilyRoleLoopRelationLabel.php:29
+msgid "child by Rada of"
+msgstr "kind via Rada van"
+
+#: src/Presentation/FamilyRoleLoopRelationLabel.php:30
+msgid "child of"
+msgstr "kind van"
+
+#: src/Presentation/SummaryTextPresenter.php:29
 #, php-format
 msgid "One family role loop was detected in the extended family."
 msgid_plural "%s family role loops were detected in the extended family."
 msgstr[0] "Er is één familierol-lus gedetecteerd in de uitgebreide familie."
 msgstr[1] "Er zijn %s familierol-lussen gedetecteerd in de uitgebreide familie."
 
-#: src/Presentation/SummaryTextPresenter.php:39
+#: src/Presentation/SummaryTextPresenter.php:40
 #, php-format
 msgid "The selected direct line covers a span of %s."
 msgstr "De geselecteerde directe lijn beslaat een bereik van %s."
 
-#: src/Presentation/SummaryTextPresenter.php:40
+#: src/Presentation/SummaryTextPresenter.php:41
 #, php-format
 msgid "%s generation"
 msgid_plural "%s generations"
 msgstr[0] "%s generatie"
 msgstr[1] "%s generaties"
 
-#: src/Presentation/SummaryTextPresenter.php:60
+#: src/Presentation/SummaryTextPresenter.php:63
+#, php-format
+msgid "The recorded parent–child link between %1$s and family %2$s is disproven."
+msgstr "De vastgelegde ouder-kindrelatie tussen %1$s en het gezin %2$s is weerlegd."
+
+#: src/Presentation/SummaryTextPresenter.php:77
 #, php-format
 msgid "The extended family has only %1$s as a member."
 msgid_plural "The extended family of %1$s has %2$d members (including %3$s)."
 msgstr[0] "De uitgebreide familie heeft alleen %1$s als lid."
 msgstr[1] "De uitgebreide familie van %1$s heeft %2$d leden (inclusief %3$s)."
 
-#: src/Presentation/SummaryTextPresenter.php:74
+#: src/Presentation/SummaryTextPresenter.php:91
 msgid "Some of them are member in more than one part of the extended family."
 msgstr "Sommigen van hen zijn lid van meer dan één deel van de uitgebreide familie."
 
-#: src/Presentation/SummaryTextPresenter.php:84
+#: src/Presentation/SummaryTextPresenter.php:101
 #, php-format
 msgid "Ancestor implex: %s."
 msgstr "Voorouder-implex: %s."
 
-#: src/Presentation/SummaryTextPresenter.php:88
+#: src/Presentation/SummaryTextPresenter.php:105
 #, php-format
 msgid "Descendant implex: %s."
 msgstr "Nakomeling-implex: %s."
 
-#: src/Presentation/SummaryTextPresenter.php:93
+#: src/Presentation/SummaryTextPresenter.php:110
 msgid "No ancestor or descendant implex was detected in the selected direct-line generations."
 msgstr "Geen voorouder- of nakomeling-implexen aangetroffen in de geselecteerde generaties in directe lijn."
 
-#: src/Presentation/SummaryTextPresenter.php:110
+#: src/Presentation/SummaryTextPresenter.php:127
 #, php-format
 msgid "Living members: %1$s (%2$s); deceased members: %3$s (%4$s)."
 msgstr "Levende leden: %1$s (%2$s); overleden leden: %3$s (%4$s)."
 
-#: src/Presentation/SummaryTextPresenter.php:128
+#: src/Presentation/SummaryTextPresenter.php:145
 #, php-format
 msgid "Gender distribution: %1$s male (%2$s), %3$s female (%4$s), %5$s other or unknown (%6$s)."
 msgstr "Geslachtsverdeling: %1$s mannen (%2$s), %3$s vrouwen (%4$s), %5$s overig of onbekend (%6$s)."
 
-#: src/Presentation/SummaryTextPresenter.php:137
+#: src/Presentation/SummaryTextPresenter.php:154
 #, php-format
 msgid "Gender distribution: %1$s male (%2$s), %3$s female (%4$s)."
 msgstr "Geslachtsverdeling: %1$s mannen (%2$s), %3$s vrouwen (%4$s)."
 
-#: src/Presentation/SummaryTextPresenter.php:153
+#: src/Presentation/SummaryTextPresenter.php:170
 #, php-format
 msgid "Average generation length: %s years."
 msgstr "Gemiddelde generatieduur: %s jaar."
 
-#: src/Presentation/SummaryTextPresenter.php:157
+#: src/Presentation/SummaryTextPresenter.php:174
 #, php-format
 msgid "Average lifespan: %s years."
 msgstr "Gemiddelde levensduur: %s jaar."
 
-#: src/Presentation/SummaryTextPresenter.php:163
+#: src/Presentation/SummaryTextPresenter.php:180
 #, php-format
 msgid "Oldest person: %s."
 msgstr "Oudste persoon: %s."
 
-#: src/Presentation/SummaryTextPresenter.php:167
+#: src/Presentation/SummaryTextPresenter.php:184
 #, php-format
 msgid "Oldest male person: %s."
 msgstr "Oudste man: %s."
 
-#: src/Presentation/SummaryTextPresenter.php:171
+#: src/Presentation/SummaryTextPresenter.php:188
 #, php-format
 msgid "Oldest female person: %s."
 msgstr "Oudste vrouw: %s."
 
-#: src/Presentation/SummaryTextPresenter.php:189
+#: src/Presentation/SummaryTextPresenter.php:206
 #, php-format
 msgid "%s has no %s recorded."
 msgstr "Voor %s zijn geen %s geregistreerd."
 
-#: src/Presentation/SummaryTextPresenter.php:194
+#: src/Presentation/SummaryTextPresenter.php:211
 #, php-format
 msgid "%s has no %s, and no %s recorded."
 msgstr "Voor %s zijn geen %s en geen %s geregistreerd."
@@ -3975,6 +4012,22 @@ msgstr "%1$s (%2$s posities)"
 #, php-format
 msgid "%s more"
 msgstr "%s meer"
+
+#: src/Relationships/RadaLabels.php:28
+msgid "Wet nurse"
+msgstr "Min"
+
+#: src/Relationships/RadaLabels.php:55
+msgid "Milk brother"
+msgstr "Zoogbroer"
+
+#: src/Relationships/RadaLabels.php:56
+msgid "Milk sister"
+msgstr "Zoogzus"
+
+#: src/Relationships/RadaLabels.php:57
+msgid "Milk sibling"
+msgstr "Zoogbroer of zoogzus"
 
 #: src/Relationships/RelationshipStatus.php:27
 msgctxt "Family relationship status"

@@ -80,7 +80,7 @@ class Grandnephews_nieces extends ExtendedFamilyPart
         $referencePerson2 = $referencePerson2 instanceof Individual ? $referencePerson2 : null;
 
         foreach ($nephewOrNiece->spouseFamilies() as $family) {
-            foreach ($family->children() as $grandnephewOrGrandniece) {
+            foreach ($this->childrenInFamily($family) as $grandnephewOrGrandniece) {
                 $this->addIndividualToFamily(
                     new IndividualFamily($grandnephewOrGrandniece, $family, $nephewOrNiece, $referencePerson2),
                     $this->childrenOfNephewOrNieceGroupName($grandnephewOrGrandniece, $family, $sourceGroupName)
@@ -110,7 +110,7 @@ class Grandnephews_nieces extends ExtendedFamilyPart
                         continue;
                     }
 
-                    foreach ($stepFamily->children() as $stepGrandnephewOrGrandniece) {
+                    foreach ($this->childrenInFamily($stepFamily) as $stepGrandnephewOrGrandniece) {
                         $this->addIndividualToFamily(
                             new IndividualFamily($stepGrandnephewOrGrandniece, $stepFamily, $nephewOrNiece),
                             self::GROUP_GRANDNEPHEW_NIECES_STEPCHILD

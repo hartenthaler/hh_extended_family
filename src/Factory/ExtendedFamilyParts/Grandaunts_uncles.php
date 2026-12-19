@@ -97,7 +97,7 @@ class Grandaunts_uncles extends ExtendedFamilyPart
 
     private function addFullSiblingsOfGrandparent(Individual $grandparent, Family $grandparentFamily, string $groupName): void
     {
-        foreach ($grandparentFamily->children() as $grandauntGranduncle) {
+        foreach ($this->childrenInFamily($grandparentFamily) as $grandauntGranduncle) {
             if ($grandauntGranduncle->xref() !== $grandparent->xref() && $this->isBiologicalChildInFamily($grandauntGranduncle, $grandparentFamily)) {
                 $this->addIndividualToFamily(new IndividualFamily($grandauntGranduncle, $grandparentFamily, $grandparent), $groupName);
             }
@@ -112,7 +112,7 @@ class Grandaunts_uncles extends ExtendedFamilyPart
                     continue;
                 }
 
-                foreach ($halfSiblingFamily->children() as $grandauntGranduncle) {
+                foreach ($this->childrenInFamily($halfSiblingFamily) as $grandauntGranduncle) {
                     if ($grandauntGranduncle->xref() !== $grandparent->xref() && $this->isBiologicalChildInFamily($grandauntGranduncle, $halfSiblingFamily)) {
                         $this->addIndividualToFamily(new IndividualFamily($grandauntGranduncle, $halfSiblingFamily, $grandparent), $groupName);
                     }

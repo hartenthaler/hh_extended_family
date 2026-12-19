@@ -71,7 +71,7 @@ class Great_grandchildren extends ExtendedFamilyPart
     private function addChildrenOfGrandchild(Individual $grandchild, string $grandchildGroupName): void
     {
         foreach ($grandchild->spouseFamilies() as $family) {
-            foreach ($family->children() as $greatGrandchild) {
+            foreach ($this->childrenInFamily($family) as $greatGrandchild) {
                 $this->addIndividualToFamily(
                     new IndividualFamily($greatGrandchild, $family),
                     $this->childrenOfGrandchildGroupName($grandchildGroupName, $greatGrandchild, $family)
@@ -102,7 +102,7 @@ class Great_grandchildren extends ExtendedFamilyPart
                         continue;
                     }
 
-                    foreach ($stepFamily->children() as $stepGreatGrandchild) {
+                    foreach ($this->childrenInFamily($stepFamily) as $stepGreatGrandchild) {
                         $this->addIndividualToFamily(
                             new IndividualFamily($stepGreatGrandchild, $stepFamily),
                             $this->stepchildrenOfGrandchildGroupName($grandchildGroupName)

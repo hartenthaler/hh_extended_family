@@ -174,6 +174,36 @@ $tree->individualFactPrivacy = ['IASSO' => ['DEAT' => WebtreesCompatibility::hid
 $check(!in_array('Died as infant', Privacy::generateChildLabels($publicAssociation), true), 'Individual fact privacy applied to labels');
 $tree->individualFactPrivacy = [];
 
+// #360: PEDI and STAT belong to the displayed child-family link, not the first FAMC.
+$birthFamily = $records['F360B'] = new PrivacyFamily('F360B', "0 @F360B@ FAM", null, $tree);
+$adoptiveFamily = $records['F360A'] = new PrivacyFamily('F360A', "0 @F360A@ FAM", null, $tree);
+$birthLink = "1 FAMC @F360B@\n2 PEDI birth\n2 STAT proven";
+$adoptiveLink = "1 FAMC @F360A@\n2 PEDI adopted\n2 STAT challenged";
+$adoptedLabel = Registry::elementFactory()->make('INDI:FAMC:PEDI')->value('adopted', $tree);
+foreach ([[$birthLink, $adoptiveLink], [$adoptiveLink, $birthLink]] as $index => $links) {
+    $child = $person('I360' . $index, "1 NAME Two /Families/\n" . implode("\n", $links));
+    $birthLabels = Privacy::generateChildLabels($child, $birthFamily);
+    $adoptiveLabels = Privacy::generateChildLabels($child, $adoptiveFamily);
+    $check(in_array('Linkage proven', $birthLabels, true) && !in_array($adoptedLabel, $birthLabels, true),
+        'Birth-family labels use its own PEDI/STAT regardless of FAMC order');
+    $check(in_array($adoptedLabel, $adoptiveLabels, true)
+        && in_array('Linkage challenged', $adoptiveLabels, true)
+        && !in_array('Linkage proven', $adoptiveLabels, true),
+        'Adoptive-family labels use its own PEDI/STAT regardless of FAMC order');
+    $check(Privacy::generateChildLabels($child) === ($index === 0 ? $birthLabels : $adoptiveLabels),
+        'No family context retains the first-child-family fallback');
+    $check(Privacy::generateChildLabels($child, $family) === [],
+        'An unrelated displayed family does not borrow labels from another FAMC');
+}
+$restrictedLink = $person('I360R', "1 NAME Restricted /Link/\n" . $birthLink
+    . "\n" . $adoptiveLink . "\n2 RESN confidential");
+$check(Privacy::generateChildLabels($restrictedLink, $adoptiveFamily) === [],
+    'A protected FAMC fact supplies no family-specific labels or fallback');
+$adoptiveFamily->visible = false;
+$check(Privacy::generateChildLabels($child, $adoptiveFamily) === [],
+    'A protected displayed family supplies no pedigree or status labels');
+$adoptiveFamily->visible = true;
+
 // Link visibility and target-record visibility are independent requirements.
 $visibleLinks = [];
 $hiddenLinks = [];

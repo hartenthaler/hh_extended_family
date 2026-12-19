@@ -62,6 +62,9 @@ class Uncles_and_aunts extends ExtendedFamilyPart
         $parents = new Parents($this->getProband(), 'all', $this->placeFormat);
 
         foreach ($parents->getEfpObject()->groups as $group) {
+            if ($group->groupName === Parents::GROUP_PARENTS_SEALING) {
+                continue;
+            }
             $groupName = $this->unclesAndAuntsGroupName($group->groupName);
 
             foreach ($group->entries as $entry) {
@@ -117,7 +120,7 @@ class Uncles_and_aunts extends ExtendedFamilyPart
      */
     private function addFullSiblingsOfParent(Individual $parent, Family $parentFamily, string $groupName): void
     {
-        foreach ($parentFamily->children() as $uncleAunt) {
+        foreach ($this->childrenInFamily($parentFamily) as $uncleAunt) {
             if ($uncleAunt->xref() !== $parent->xref() && $this->isBiologicalChildInFamily($uncleAunt, $parentFamily)) {
                 $this->addIndividualToFamily(new IndividualFamily($uncleAunt, $parentFamily, $parent), $groupName);
             }
@@ -140,7 +143,7 @@ class Uncles_and_aunts extends ExtendedFamilyPart
                     continue;
                 }
 
-                foreach ($halfSiblingFamily->children() as $uncleAunt) {
+                foreach ($this->childrenInFamily($halfSiblingFamily) as $uncleAunt) {
                     if ($uncleAunt->xref() !== $parent->xref() && $this->isBiologicalChildInFamily($uncleAunt, $halfSiblingFamily)) {
                         $this->addIndividualToFamily(new IndividualFamily($uncleAunt, $halfSiblingFamily, $parent), $groupName);
                     }

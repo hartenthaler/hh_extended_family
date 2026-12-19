@@ -22,6 +22,8 @@
 
 namespace Hartenthaler\Webtrees\Module\ExtendedFamily;
 
+use Fisharebest\Webtrees\Elements\PedigreeLinkageType;
+
 /**
  * class Children
  *
@@ -32,6 +34,7 @@ class Children extends ExtendedFamilyPart
     public const GROUP_CHILDREN_BIO    = 'Biological children';
     public const GROUP_CHILDREN_SOCIAL = 'Social children';
     public const GROUP_CHILDREN_STEP   = 'Stepchildren';
+    public const GROUP_CHILDREN_SEALING = 'Children linked by sealing';
 
     /**
      * @var object $_efpObject data structure for this extended family part
@@ -52,8 +55,10 @@ class Children extends ExtendedFamilyPart
     protected function addEfpMembers()
     {
         foreach ($this->getProband()->spouseFamilies() as $family1) {                           // Gen  0 F
-            foreach ($family1->children() as $child) {                                          // Gen -1 P
-                if ($this->isSocialChildInFamily($child, $family1)) {
+            foreach ($this->childrenInFamily($family1, true) as $child) {                  // Gen -1 P
+                if ($this->childFamilyPedigreeType($child, $family1) === PedigreeLinkageType::VALUE_SEALING) {
+                    $this->addIndividualToFamily(new IndividualFamily($child, $family1), self::GROUP_CHILDREN_SEALING);
+                } elseif ($this->isSocialChildInFamily($child, $family1)) {
                     $this->addIndividualToFamily(new IndividualFamily($child, $family1), self::GROUP_CHILDREN_SOCIAL);
                 } else {
                     $this->addIndividualToFamily(new IndividualFamily($child, $family1), self::GROUP_CHILDREN_BIO);
@@ -63,7 +68,7 @@ class Children extends ExtendedFamilyPart
         foreach ($this->getProband()->spouseFamilies() as $family1) {                           // Gen  0 F
             foreach ($family1->spouses() as $spouse1) {                                         // Gen  0 P
                 foreach ($spouse1->spouseFamilies() as $family2) {                              // Gen  0 F
-                    foreach ($family2->children() as $child) {                                  // Gen -1 P
+                    foreach ($this->childrenInFamily($family2) as $child) {                                  // Gen -1 P
                         $this->addIndividualToFamily(new IndividualFamily($child, $family2), self::GROUP_CHILDREN_STEP);
                     }
                 }

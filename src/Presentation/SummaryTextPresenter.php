@@ -22,7 +22,8 @@ final class SummaryTextPresenter
         $lineageStatistics = $summary->lineageStatistics ?? null;
         $familyRoleLoops = $summary->familyRoleLoops ?? null;
         $showStatistics = $extfam_obj->config->showSummaryStatistics && $statistics !== null;
-        $sentences = $this->membershipSentences($extfam_obj, $filterObj);
+        $sentences = array_merge($this->membershipSentences($extfam_obj, $filterObj),
+            $this->disprovenParentageSentences($summary));
         if ($familyRoleLoops?->hasAny()) {
             $sentences[] = I18N::plural(
                 'One family role loop was detected in the extended family.',
@@ -47,6 +48,22 @@ final class SummaryTextPresenter
         }
         if ($extfam_obj->config->showEmptyBlock == 1) {
             $sentences = array_merge($sentences, $this->emptyFamilySentences($extfam_obj, $filterObj));
+        }
+        return $sentences;
+    }
+
+    /** Also used independently when the normal summary is disabled.
+     *  @return list<string>
+     */
+    public function disprovenParentageSentences(object $summary): array
+    {
+        $sentences = [];
+        foreach ($summary->disprovenParentage ?? [] as $link) {
+            $sentences[] = I18N::translate(
+                'The recorded parent–child link between %1$s and family %2$s is disproven.',
+                ExtendedFamilySupport::individualLink($link['child']),
+                ExtendedFamilySupport::recordLink($link['family'])
+            );
         }
         return $sentences;
     }

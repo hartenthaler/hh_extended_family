@@ -49,6 +49,11 @@ The **Extended family** tab presents a person's wider family network, covering b
 
 An extensive summary brings together family counts, statistical tables, relationship distances, and visual overviews across generations.
 
+Disproven parent–child assignments do not establish family membership. Affected
+people can still appear through another relationship. Visible disproven assignments
+involving displayed people are explained in the summary, or separately when the
+summary is disabled. [Child-family assignments](docs/child-family-links.md).
+
 Administrators can configure the scope, order, appearance, and level of detail. Within the enabled options, users can adapt the family parts and filters for the person they are viewing.
 
 <a name="Family"></a>

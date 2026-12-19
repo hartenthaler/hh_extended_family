@@ -6,6 +6,8 @@ namespace Hartenthaler\Webtrees\Module\ExtendedFamily\Calculation;
 
 use Fisharebest\Webtrees\Family;
 use Fisharebest\Webtrees\Individual;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Relationships\ChildFamilyLinks;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Relationships\ParentChildRelation;
 
 /** Build the graph used to detect family role loops. */
 final class FamilyRoleLoopGraph
@@ -67,13 +69,14 @@ final class FamilyRoleLoopGraph
             }
         }
 
-        foreach ($family->children() as $child) {
+        foreach (ChildFamilyLinks::children($family) as $child) {
             if (!isset($individuals[$child->xref()])) {
                 continue;
             }
 
             foreach ($spouses as $parent) {
-                $this->addFamilyRoleLoopEdge('descent', $parent, $child, $family, $edges, $adjacency);
+                $this->addFamilyRoleLoopEdge('descent', $parent, $child, $family, $edges, $adjacency,
+                    ParentChildRelation::type($parent, $child, $family));
             }
         }
     }
@@ -84,7 +87,7 @@ final class FamilyRoleLoopGraph
      * @return array<string,mixed>|null
      */
     private function addFamilyRoleLoopEdge(string $type, Individual $from, Individual $to, Family $family, array
-        &$edges, array &$adjacency): ?array
+        &$edges, array &$adjacency, ?string $parentage = null): ?array
     {
         if ($from->xref() === $to->xref()) {
             return null;
@@ -104,6 +107,7 @@ final class FamilyRoleLoopGraph
             'a' => $type === 'descent' ? $from->xref() : $pair[0],
             'b' => $type === 'descent' ? $to->xref() : $pair[1],
             'familyXref' => $family->xref(),
+            'parentage' => $parentage,
         ];
 
         $edges[$id] = $edge;

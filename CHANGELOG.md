@@ -7,6 +7,28 @@ User-visible translation updates must be mentioned in both the changelog and the
 
 ## After the latest release / Nach dem letzten Release
 
+- Apply the full person-box layout to sex X, keeping thumbnails and labels inside
+  the box in normal and compact views.
+
+- List sealing parents and children in separate groups; do not derive further
+  genealogical or in-law paths from religious sealing.
+
+- Identify Rada mothers as wet nurses and relevant siblings as milk siblings,
+  including the reciprocal view from a biological child in the same family.
+
+- Identify adoption, foster and Rada relationships on family-role-loop edges in
+  both directions, including visible parent-specific adoption assignments.
+
+- Exclude visible disproven parent–child assignments from family navigation and
+  relationship calculations while retaining people connected in another way.
+  Explain relevant disproven assignments in the summary, or separately when it is
+  disabled, respecting privacy (#361).
+
+- Use the displayed family for child pedigree and linkage-status labels when a person
+  has several parent families, instead of reusing labels from the first family.
+  Show the matching linkage status on parent entries as well, and keep family-specific
+  labels out of the general proband heading (#360).
+
 ## 2.2.6.19 - 2026-12-09
 
 - Keep long translated person badges fully visible, including alongside SOSA labels,
