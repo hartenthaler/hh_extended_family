@@ -7,6 +7,10 @@ User-visible translation updates must be mentioned in both the changelog and the
 
 ## After the latest release / Nach dem letzten Release
 
+## 2.2.6.20 - 2026-12-19
+
+- Update the Dutch translation, thanks to TheDutchJewel (#359).
+
 - Apply the full person-box layout to sex X, keeping thumbnails and labels inside
   the box in normal and compact views.
 
