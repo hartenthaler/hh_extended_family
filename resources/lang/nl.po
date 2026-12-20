@@ -802,7 +802,7 @@ msgstr "Toon labels"
 
 #: resources/views/settings.phtml:481
 msgid "Examples: adoption, foster care, rada, levirate, sororate, twins, and other special family situations."
-msgstr "Voorbeelden: adoptie, pleegzorg, geadopteerde familiekinderen, leviraat, sororaat, tweelingen en andere bijzondere gezinssituaties."
+msgstr "Voorbeelden: adoptie, pleegzorg, melkverwantschap, leviraat, sororaat, tweelingen en andere bijzondere gezinssituaties."
 
 #: resources/views/settings.phtml:490
 msgid "Show established biological relationships"
@@ -3873,7 +3873,7 @@ msgstr "pleegouder van"
 
 #: src/Presentation/FamilyRoleLoopRelationLabel.php:22
 msgid "parent by Rada of"
-msgstr "adoptieouder van een familiekind van"
+msgstr "ouder via melkverwantschap van"
 
 #: src/Presentation/FamilyRoleLoopRelationLabel.php:23
 msgid "parent of"
@@ -3889,7 +3889,7 @@ msgstr "pleegkind van"
 
 #: src/Presentation/FamilyRoleLoopRelationLabel.php:29
 msgid "child by Rada of"
-msgstr "geadopteerd familiekind van"
+msgstr "kind via melkverwantschap van"
 
 #: src/Presentation/FamilyRoleLoopRelationLabel.php:30
 msgid "child of"
@@ -4117,7 +4117,7 @@ msgstr "met gezamenlijke pleegkinderen"
 #: src/Relationships/RelationshipStatus.php:65
 msgctxt "Family relationship children"
 msgid "with shared rada children"
-msgstr "met gezamenlijke geadopteerde familiekinderen"
+msgstr "met gezamenlijke kinderen via melkverwantschap"
 
 #: src/Relationships/RelationshipStatus.php:66
 msgctxt "Family relationship children"
