@@ -3873,7 +3873,7 @@ msgstr "pleegouder van"
 
 #: src/Presentation/FamilyRoleLoopRelationLabel.php:22
 msgid "parent by Rada of"
-msgstr "ouder via Rada van"
+msgstr "adoptieouder van een familiekind van"
 
 #: src/Presentation/FamilyRoleLoopRelationLabel.php:23
 msgid "parent of"
@@ -3889,7 +3889,7 @@ msgstr "pleegkind van"
 
 #: src/Presentation/FamilyRoleLoopRelationLabel.php:29
 msgid "child by Rada of"
-msgstr "kind via Rada van"
+msgstr "geadopteerd familiekind van"
 
 #: src/Presentation/FamilyRoleLoopRelationLabel.php:30
 msgid "child of"
@@ -4015,7 +4015,7 @@ msgstr "%s meer"
 
 #: src/Relationships/RadaLabels.php:28
 msgid "Wet nurse"
-msgstr "Min"
+msgstr "Zoogmoeder"
 
 #: src/Relationships/RadaLabels.php:55
 msgid "Milk brother"
@@ -4027,7 +4027,7 @@ msgstr "Zoogzus"
 
 #: src/Relationships/RadaLabels.php:57
 msgid "Milk sibling"
-msgstr "Zoogbroer of zoogzus"
+msgstr "Zoogbroer/-zus"
 
 #: src/Relationships/RelationshipStatus.php:27
 msgctxt "Family relationship status"
