@@ -7,6 +7,8 @@ User-visible translation updates must be mentioned in both the changelog and the
 
 ## After the latest release / Nach dem letzten Release
 
+- Update Dutch relationship labels, thanks to TheDutchJewel (#363).
+
 ## 2.2.6.20 - 2026-12-19
 
 - Update the Dutch translation, thanks to TheDutchJewel (#359).
