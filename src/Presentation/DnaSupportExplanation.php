@@ -19,11 +19,9 @@ final class DnaSupportExplanation
             I18N::number($assessment['groups'])
         )];
         $paragraphs[] = match ($assessment['level']) {
-            3 => I18N::translate('Dark: at least two qualifying match groups were found.'),
-            2 => I18N::translate('Medium: one qualifying match group was found. Closely related match persons are grouped together.'),
-            default => $assessment['incompletePaths']
-                ? I18N::translate('Light: the ancestry search is incomplete, so a higher level cannot be assigned.')
-                : I18N::translate('Light: no match meets both the proximity and path criteria.'),
+            3 => I18N::translate('Dark: a close path is included in every found path for at least one match.'),
+            2 => I18N::translate('Medium: a close path is possible, but another found path bypasses this person.'),
+            default => I18N::translate('Light: no match meets both the proximity and path criteria.'),
         };
         if ($assessment['ambiguousMatches'] > 0) {
             $paragraphs[] = I18N::translate('Some matches have alternative paths that bypass this person. These matches do not qualify for a higher level.');

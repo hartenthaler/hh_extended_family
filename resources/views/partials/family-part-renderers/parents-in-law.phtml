@@ -20,7 +20,7 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Nephews_and_nieces;
             <div class="hh_extended_family_box">
                 <h4>
                     <?php $relationshipName = $extfam_obj->config->showRelationshipToProband ? ExtendedFamilySupport::relationshipNameToProband($group->partner, $extfam_obj->proband->indi) : '' ?>
-                    <span class="hh_extended_family_name"><?= ExtendedFamilySupport::individualLink($group->partner, $relationshipName) ?></span>
+                    <?= I18N::translate('Parents of %s', '<span class="hh_extended_family_name">' . ExtendedFamilySupport::individualLink($group->partner, $relationshipName) . '</span>') ?>
                     &nbsp;(<?= count($group->entries) ?>)
                 </h4>
                 <?php foreach ($group->partnerFamilies as $partnerFamily): ?>

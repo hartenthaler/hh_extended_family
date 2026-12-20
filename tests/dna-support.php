@@ -87,7 +87,7 @@ $distantMatch = $distantEndpoints['MATCH'];
 $insert->execute([$distantMatch->xref(), $tree->id(), $distantMatch->gedcom()]);
 $distantAnalysis = new DnaSupport($distantEndpoints['PROBAND']);
 $distantSupport = $distantAnalysis->forPerson($distantFather);
-$check($distantSupport !== null && $distantSupport['level'] === 2
+$check($distantSupport !== null && $distantSupport['level'] === 3
     && count($distantSupport['rows'][0]['paths'][0]) === 14,
     'Proximity to the match endpoint qualifies its father despite a distant proband');
 $distantRootReport = $distantAnalysis->forPerson($distantAncestor);
@@ -117,6 +117,18 @@ foreach ([5, 6, 9, 12, 12] as $branch => $distance) {
     $insert->execute([$match->xref(), $tree->id(), $match->gedcom()]);
 }
 $maternalSupport = new DnaSupport($child);
+$untestedMotherSupport = new DnaSupport($mother);
+$childReport = $untestedMotherSupport->forPerson($child);
+$check($childReport !== null && count($childReport['rows']) === 5,
+    'An untested proband finds matches between other people when their paths pass through her');
+$check(($untestedMotherSupport->forPerson($father)) === null,
+    'An unrelated parent is not marked by a match path through the mother');
+$indirectHtml = $render('modals/dna-support.phtml', [
+    'proband' => $mother, 'person' => $child, 'report' => $childReport,
+]);
+$check(str_contains($indirectHtml, 'Autosomal match between')
+    && str_contains($indirectHtml, 'first test person') && str_contains($indirectHtml, 'second test person'),
+    'Indirect evidence names both actual test people and their distances');
 $motherReport = $maternalSupport->forPerson($mother);
 $check($motherReport['level'] === 3 && $motherReport['assessment']['qualifiedMatches'] === 5
     && $motherReport['assessment']['groups'] === 5,
@@ -129,7 +141,7 @@ $motherHtml = $render('modals/dna-support.phtml', [
     'proband' => $child, 'person' => $mother, 'report' => $motherReport,
 ]);
 $check(str_contains($motherHtml, 'Qualifying matches: 5. Qualifying match groups: 5.')
-    && str_contains($motherHtml, 'Dark: at least two qualifying match groups were found.'),
+    && str_contains($motherHtml, 'Dark: a close path is included in every found path for at least one match.'),
     'The actual dialog explains why the mother reaches dark');
 $top = $person('IDLIMITTOP', '1 NAME Upper ancestor /DNA/');
 $middle = $person('IDLIMITMID', "1 NAME Middle ancestor /DNA/\n1 FAMC @FDLIMITTOP@");
@@ -139,9 +151,28 @@ $limitMatch = $person('IDLIMITMATCH', "1 NAME Limited match /DNA/\n1 FAMC @FDLIM
 $dnaFamily('FDLIMITTOP', [$top->xref()], [$middle->xref()]);
 $dnaFamily('FDLIMITMID', [$middle->xref()], [$limitEgo->xref(), $limitMatch->xref()]);
 $boundedReport = (new DnaSupport($limitEgo, paths: new AncestorPaths(maxDepth: 1)))->forPerson($middle);
-$check($boundedReport['level'] === 1 && $boundedReport['assessment']['incompletePaths']
-    && str_contains(implode(' ', DnaSupportExplanation::paragraphs($boundedReport['assessment'])),
-        'the ancestry search is incomplete'), 'Incomplete enumeration remains light and explains its actual reason');
+$check($boundedReport['level'] === 3 && $boundedReport['assessment']['incompletePaths']
+    && $boundedReport['limited'], 'A close mandatory path remains dark when the search is incomplete');
+$great = $person('IDCOUPLEGREAT', '1 NAME Great ancestor /DNA/');
+$coupleFather = $person('IDCOUPLEFATHER', "1 NAME Common father /DNA/\n1 FAMC @FDCOUPLEGREAT@");
+$coupleMother = $person('IDCOUPLEMOTHER', '1 NAME Common mother /DNA/');
+$grandfather = $person('IDCOUPLEGRANDFATHER', "1 NAME Grandfather /DNA/\n1 FAMC @FDCOUPLE@");
+$sibling = $person('IDCOUPLESIBLING', "1 NAME Sibling /DNA/\n1 FAMC @FDCOUPLE@");
+$parent = $person('IDCOUPLEPARENT', "1 NAME Parent /DNA/\n1 FAMC @FDCOUPLEGRAND@");
+$cousinParent = $person('IDCOUPLECOUSINPARENT', "1 NAME Cousin parent /DNA/\n1 FAMC @FDCOUPLESIB@");
+$tested = $person('IDCOUPLETESTED', "1 NAME Tested /DNA/\n1 FAMC @FDCOUPLEPARENT@\n1 FACT 40\n2 TYPE DNA Match\n2 _ASSO @IDCOUPLEMATCH@");
+$coupleMatch = $person('IDCOUPLEMATCH', "1 NAME Match /DNA/\n1 FAMC @FDCOUPLECOUSIN@");
+$dnaFamily('FDCOUPLEGREAT', [$great->xref()], [$coupleFather->xref()]);
+$dnaFamily('FDCOUPLE', [$coupleFather->xref(), $coupleMother->xref()], [$grandfather->xref(), $sibling->xref()]);
+$dnaFamily('FDCOUPLEGRAND', [$grandfather->xref()], [$parent->xref()]);
+$dnaFamily('FDCOUPLESIB', [$sibling->xref()], [$cousinParent->xref()]);
+$dnaFamily('FDCOUPLEPARENT', [$parent->xref()], [$tested->xref()]);
+$dnaFamily('FDCOUPLECOUSIN', [$cousinParent->xref()], [$coupleMatch->xref()]);
+$insert->execute([$tested->xref(), $tree->id(), $tested->gedcom()]);
+$coupleReport = (new DnaSupport($tested, paths: new AncestorPaths(maxDepth: 3)))->forPerson($grandfather);
+$check($coupleReport['limited'] && $coupleReport['level'] === 3
+    && $coupleReport['rows'][0]['alternatives'] === 2 && count($coupleReport['rows'][0]['paths']) === 2,
+    'Two paths through a common ancestral couple both support a close grandfather despite a search limit');
 $markdown = "1 ASSO @IDEGO@\n2 RELA DNA\n2 NOTE ### Gemeinsame DNA"
     . "\n3 CONT |Chromosom |Anfangsposition |Endposition |Anfangs-RSID |End RSID |Größe |SNPs|"
     . "\n3 CONT |:---:|---:|---:|---:|---:|---:|---:|"
@@ -167,8 +198,8 @@ $check((new DnaSupport($m1))->forPerson($ancestor) !== null,
 $report = $support->forPerson($ancestor);
 $check($report !== null && $report['level'] === 3 && count($report['rows']) === 2,
     'Two separated match groups support the common intermediate ancestor');
-$check($support->forPerson($b)['level'] === 2, 'A close mandatory path gives medium support');
-$check($support->forPerson($m1)['level'] === 2, 'The match endpoint itself meets the one-endpoint proximity criterion');
+$check($support->forPerson($b)['level'] === 3, 'A close mandatory path gives strong support');
+$check($support->forPerson($m1)['level'] === 3, 'The match endpoint itself meets the one-endpoint proximity criterion');
 $unmatched = $person('IDNONE', "1 NAME Unmatched /DNA/\n1 EVEN Autosomal\n2 TYPE DNA Test");
 $check($support->forPerson($unmatched) === null, 'Test presence without a match creates no support');
 $check((new DnaSupport($unmatched))->forPerson($ancestor) === null, 'An isolated test supports no other people');
@@ -190,7 +221,7 @@ $check(!DnaSupport::permitted($ego, $user), 'A signed-in tree visitor is ineligi
 $tree->role = 'access';
 $b->visible = false;
 $reduced = (new DnaSupport($ego))->forPerson($ancestor);
-$check(count($reduced['rows']) === 1 && $reduced['level'] === 2, 'Hidden intermediate people do not contribute strength');
+$check(count($reduced['rows']) === 1 && $reduced['level'] === 3, 'Hidden intermediate people do not contribute strength');
 $b->visible = true;
 $m1->visible = false;
 $check(count((new DnaSupport($ego))->forPerson($ancestor)['rows']) === 1, 'A hidden match endpoint is excluded');
@@ -198,6 +229,8 @@ $m1->visible = true;
 $protected = $person('IDPROT', "1 NAME Protected /DNA/\n1 FACT 200\n2 TYPE DNA Match\n2 _ASSO @IDM1@\n2 RESN confidential");
 $check(!$reader->hasTest($protected) && (new DnaSupport($protected))->forPerson($m1) === null,
     'Protected match facts do not establish eligibility or support');
+$protectedLink = $person('IDPRIVATEASSO', "1 NAME Hidden link /DNA/\n1 FACT 200\n2 TYPE DNA Match\n2 _ASSO @IDM1@\n3 RESN confidential");
+$check(!$reader->hasTest($protectedLink), 'A restricted nested match link cannot establish DNA evidence');
 $eventsModule->setPreference('show_family_events', '0');
 $eventsModule->setPreference('show_blood_relationships', '0');
 foreach (ExtendedFamilySupport::listFamilyParts() as $part) {
@@ -221,20 +254,20 @@ $m3 = $person('IDM3', "1 NAME Related match /DNA/\n1 FAMC @FDC@\n1 FACT 190\n2 T
 $dnaFamily('FDC', ['IDC'], ['IDM1', 'IDM3']);
 $insert->execute([$m3->xref(), $tree->id(), $m3->gedcom()]);
 $relatedReport = (new DnaSupport($ego))->forPerson($c);
-$check(count($relatedReport['rows']) === 2 && $relatedReport['level'] === 2,
-    'Two sibling match endpoints form one support group and cannot produce level 3');
+$check(count($relatedReport['rows']) === 2 && $relatedReport['level'] === 3 && $relatedReport['assessment']['groups'] === 1,
+    'Related match endpoints remain one group while a close mandatory path gives strong support');
 $check(str_contains(implode(' ', DnaSupportExplanation::paragraphs($relatedReport['assessment'])),
-    'Closely related match persons are grouped together.'), 'The medium explanation accounts for related matches');
+    'a close path is included in every found path'), 'The strong explanation describes close paths');
 $alt = $person('IDALT', "1 NAME Alternative /DNA/\n1 FAMC @FDA@\n1 FACT 180\n2 TYPE DNA Match\n2 _ASSO @IDM3@");
 $m3 = $person('IDM3', "1 NAME Related match /DNA/\n1 FAMC @FDC@\n1 FAMC @FDALT@");
 $dnaFamily('FDA', ['IDA'], ['IDEGO', 'IDB', 'IDD', 'IDALT']);
 $dnaFamily('FDALT', ['IDD'], ['IDM3']);
 $alternativeReport = (new DnaSupport($alt))->forPerson($b);
-$check($alternativeReport['level'] === 1 && count($alternativeReport['rows']) === 1
+$check($alternativeReport['level'] === 2 && count($alternativeReport['rows']) === 1
     && $alternativeReport['rows'][0]['alternatives'] > count($alternativeReport['rows'][0]['paths']),
     'Alternative ancestry paths for one match do not inflate support for a possible intermediate');
 $check(str_contains(implode(' ', DnaSupportExplanation::paragraphs($alternativeReport['assessment'])),
-    'alternative paths that bypass this person'), 'The light explanation identifies alternative bypass paths');
+    'alternative paths that bypass this person'), 'The explanation identifies alternative bypass paths');
 $cycle = $person('IDCYCLE', "1 NAME Cycle /DNA/\n1 FAMC @FDCYCLE@");
 $dnaFamily('FDCYCLE', ['IDCYCLE'], ['IDCYCLE']);
 $paths = new AncestorPaths(maxDepth: 1);
@@ -318,7 +351,7 @@ $germanMother = $render('modals/dna-support.phtml', [
     'proband' => $child, 'person' => $mother, 'report' => $motherReport,
 ]);
 $check(str_contains($germanMother, 'Daraus gebildete Match-Gruppen: 5.')
-    && str_contains($germanMother, 'Dunkel: Mindestens zwei Match-Gruppen')
+    && str_contains($germanMother, 'Dunkel: Bei mindestens einem Match')
     && str_contains($germanMother, 'mindestens einer der beiden Testpersonen'),
     'German dialog translates both the new proximity rule and the actual assessment');
 Fisharebest\Webtrees\I18N::init('en-US');

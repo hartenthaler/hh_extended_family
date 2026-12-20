@@ -1,0 +1,49 @@
+<?php
+use Fisharebest\Webtrees\View;
+?>
+<?php View::pushunique('javascript') ?>
+<script>
+(() => {
+    if (window.hhExtendedFamilyGov) return;
+    const requests = new Map();
+    const queue = [];
+    let active = 0;
+    const run = () => {
+        while (active < 4 && queue.length) {
+            const {url, resolve} = queue.shift();
+            active++;
+            fetch(url, {credentials: 'same-origin', cache: 'no-store'})
+                .then(response => response.ok ? response.text() : null)
+                .catch(() => null).then(resolve).finally(() => { active--; run(); });
+        }
+    };
+    const load = element => {
+        if (element.dataset.govStarted) return element.govPromise;
+        element.dataset.govStarted = '1';
+        const url = element.dataset.govUrl;
+        if (!requests.has(url)) {
+            requests.set(url, new Promise(resolve => { queue.push({url, resolve}); run(); }));
+        }
+        element.govPromise = requests.get(url).then(value => {
+            const text = value === null ? element.dataset.govError : value;
+            element.textContent = text ? element.dataset.govPrefix + text : '';
+        });
+        return element.govPromise;
+    };
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => { if (entry.isIntersecting) { observer.unobserve(entry.target); load(entry.target); } });
+    });
+    const scan = root => {
+        if (root.nodeType !== Node.ELEMENT_NODE && root.nodeType !== Node.DOCUMENT_NODE) return;
+        if (root.matches?.('.hh-extended-family-gov-place')) observer.observe(root);
+        root.querySelectorAll('.hh-extended-family-gov-place:not([data-gov-started])').forEach(el => observer.observe(el));
+    };
+    window.hhExtendedFamilyGov = {loadAll: () => Promise.all(
+        [...document.querySelectorAll('.hh-extended-family-gov-place')].map(load))};
+    const start = () => { scan(document); new MutationObserver(changes => changes.forEach(change =>
+        change.addedNodes.forEach(scan))).observe(document.body, {childList: true, subtree: true}); };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, {once:true});
+    else start();
+})();
+</script>
+<?php View::endpush() ?>

@@ -16,8 +16,8 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\DnaSupportExplanati
     <ul>
         <?php foreach ([
             1 => I18N::translate('Light: a documented autosomal match supports a possible genealogical path.'),
-            2 => I18N::translate('Medium: the person occurs on every found path for a match, at most three parent-child steps from at least one test person on each path.'),
-            3 => I18N::translate('Dark: at least two such match groups, without a known common ancestor within two generations of their endpoints.'),
+            2 => I18N::translate('Medium: a person is within three parent-child steps of a test person on a possible path, but another found path bypasses that person.'),
+            3 => I18N::translate('Dark: the person occurs on every found path for a match, at most three parent-child steps from at least one test person on each path.'),
         ] as $level => $description): ?>
             <li>
                 <?php if ($report['level'] === $level): ?>
@@ -45,7 +45,11 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\DnaSupportExplanati
     <?php endif ?>
     <?php $remainingPaths = 64 ?>
     <?php foreach ($report['rows'] as $row): ?>
-        <h4><?= I18N::translate('Autosomal match with %s', ExtendedFamilySupport::individualLink($row['match'])) ?></h4>
+        <h4><?php if (($row['source'] ?? $proband)->xref() === $proband->xref()): ?>
+            <?= I18N::translate('Autosomal match with %s', ExtendedFamilySupport::individualLink($row['match'])) ?>
+        <?php else: ?>
+            <?= I18N::translate('Autosomal match between %1$s and %2$s', ExtendedFamilySupport::individualLink($row['source']), ExtendedFamilySupport::individualLink($row['match'])) ?>
+        <?php endif ?></h4>
         <p><?= I18N::translate('%s alternative genealogical paths found; %s include this person.',
             I18N::number($row['alternatives']), I18N::number(count($row['paths']))) ?></p>
         <ol>
@@ -56,8 +60,13 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\DnaSupportExplanati
                     <p class="small text-muted">
                         <?= I18N::translate('Common ancestor: %s',
                             ExtendedFamilySupport::individualLink($row['ancestors'][$index])) ?><br>
-                        <?= I18N::translate('Steps from the proband: %1$s; steps from the match person: %2$s.',
-                            I18N::number($row['distances'][$index][0]), I18N::number($row['distances'][$index][1])) ?>
+                        <?php if (($row['source'] ?? $proband)->xref() === $proband->xref()): ?>
+                            <?= I18N::translate('Steps from the proband: %1$s; steps from the match person: %2$s.',
+                                I18N::number($row['distances'][$index][0]), I18N::number($row['distances'][$index][1])) ?>
+                        <?php else: ?>
+                            <?= I18N::translate('Steps from the first test person: %1$s; steps from the second test person: %2$s.',
+                                I18N::number($row['distances'][$index][0]), I18N::number($row['distances'][$index][1])) ?>
+                        <?php endif ?>
                     </p>
                 </li>
             <?php endforeach ?>

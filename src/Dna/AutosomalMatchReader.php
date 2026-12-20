@@ -73,6 +73,49 @@ final class AutosomalMatchReader
         return $matches;
     }
 
+    /** @return array<string,array{Individual,Individual}> Visible documented match pairs, deduplicated. */
+    public function pairs(Individual $proband): array
+    {
+        $pairs = [];
+        foreach ($this->matches($proband) as $match) {
+            $ids = [$proband->xref(), $match->xref()];
+            sort($ids);
+            $pairs[implode(':', $ids)] = [$proband, $match];
+        }
+        $query = DB::query()->from('individuals');
+        $query = method_exists($query, 'whereEqual')
+            ? $query->whereEqual('i_file', $proband->tree()->id())->whereLike('i_gedcom', '%DNA%')->orderBy(DB::ascending('i_id'))
+            : $query->where('i_file', $proband->tree()->id())->where('i_gedcom', 'LIKE', '%DNA%')->orderBy('i_id');
+        $count = 0;
+        foreach ($query->limit(2001)->pluck('i_id') as $xref) {
+            if (++$count > 2000) {
+                $this->limited = true;
+                $this->limits['candidates'] = 2000;
+                break;
+            }
+            $owner = Registry::individualFactory()->make((string) $xref, $proband->tree());
+            if (!$owner instanceof Individual || !$owner->canShow() || !ExtendedFamilySupport::canShowIndividualName($owner)) {
+                continue;
+            }
+            foreach ($owner->facts(['FACT', 'EVEN', 'ASSO', '_ASSO']) as $fact) {
+                $target = $this->matchXref($fact);
+                if ($target === null || $target === $owner->xref()) continue;
+                $other = Registry::individualFactory()->make($target, $proband->tree());
+                if (!$other instanceof Individual || !$other->canShow() || !ExtendedFamilySupport::canShowIndividualName($other)) continue;
+                $ids = [$owner->xref(), $other->xref()];
+                sort($ids);
+                $key = implode(':', $ids);
+                if (!isset($pairs[$key]) && count($pairs) >= 2000) {
+                    $this->limited = true;
+                    $this->limits['match_pairs'] = 2000;
+                    break 2;
+                }
+                $pairs[$key] ??= [$owner, $other];
+            }
+        }
+        return $pairs;
+    }
+
     private function readMatches(Individual $owner, Individual $proband, array &$matches): void
     {
         if (!$owner->canShow() || !ExtendedFamilySupport::canShowIndividualName($owner)) {
@@ -100,14 +143,21 @@ final class AutosomalMatchReader
     /** A DNA Match fact is autosomal in dna4webtrees; ASSO requires autosomal segment evidence. */
     public function matchXref(Fact $fact): ?string
     {
-        if ($fact->isPendingDeletion()) {
+        if (!$fact->canShow() || $fact->isPendingDeletion()) {
             return null;
         }
         $type = strtolower(trim($fact->attribute('TYPE')));
         $gedcom = $fact->gedcom();
         if ($type === 'dna match' && preg_match('/^\d+(?:[.,]\d+)?(?: ?cM)?$/i', $fact->value())
             && (float) str_replace(',', '.', $fact->value()) > 0) {
-            return preg_match('/\n2 _?ASSO @([^@\s]+)@(?:\n|$)/', $gedcom, $m) ? $m[1] : null;
+            if (!preg_match('/\n2 (_?ASSO) @([^@\s]+)@((?:\n[3-9] [^\n]*)*)/', $gedcom, $m)) {
+                return null;
+            }
+            $children = preg_replace_callback('/\n([3-9]) /',
+                static fn (array $line): string => "\n" . ((int) $line[1] - 1) . ' ', $m[3]);
+            $link = '1 ' . $m[1] . ' @' . $m[2] . '@' . $children;
+            $association = new Fact($link, $fact->record(), sha1($link));
+            return $association->canShow() && !$association->isPendingDeletion() ? $m[2] : null;
         }
         if (in_array($fact->tag(), ['INDI:ASSO', 'INDI:_ASSO'], true)
             && strtoupper(trim($fact->attribute('RELA'))) === 'DNA'

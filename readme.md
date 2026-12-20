@@ -102,7 +102,7 @@ Family headings describe the documented relationship status, its course, and vis
 
 An information icon beside a family reference opens its visible events and children in a dialog, including event dates and places and children's birth dates. The existing baptism fallback setting also applies to the children's dates. See [Family details](docs/family-details.md).
 
-Optional person labels identify biological relationships established from the available genealogical records, including exceptions to generalized family-part headings. For tree members, graded helix icons additionally identify DNA-supported connections based on documented autosomal matches with the proband. Details explain the matches and paths. GEDCOM data in the dna4webtrees/Gramps forms can be used without installing dna4webtrees. See [Biological-relationship evidence](docs/blood-relationships.md) for the qualitative scale, permissions, and search limits.
+Optional person labels identify biological relationships established from the available genealogical records, including exceptions to generalized family-part headings. For tree members, graded helix icons additionally identify DNA-supported connections based on documented autosomal matches, including matches between other people whose possible paths pass through the proband. Details explain the matches and paths. GEDCOM data in the dna4webtrees/Gramps forms can be used without installing dna4webtrees. See [Biological-relationship evidence](docs/blood-relationships.md) for the qualitative scale, permissions, and search limits.
 
 The module supports
 

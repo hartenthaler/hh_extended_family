@@ -388,6 +388,8 @@ $coreYes = MoreI18N::xlate('yes');
                 'plac' => I18N::translate('PLAC information'),
                 'loc_historical' => I18N::translate('_LOC hierarchy at the event date'),
                 'loc_current' => I18N::translate('Current _LOC hierarchy'),
+                'gov_historical' => I18N::translate('GOV hierarchy at the event date'),
+                'gov_current' => I18N::translate('GOV hierarchy today'),
             ] as $value => $label): ?>
                 <label class="form-check form-check-inline">
                     <input class="form-check-input" type="checkbox" name="place_display_sources[]" value="<?= e($value) ?>" <?= in_array($value, $place_display_sources, true) ? 'checked' : '' ?> />
@@ -395,6 +397,7 @@ $coreYes = MoreI18N::xlate('yes');
                 </label>
             <?php endforeach ?>
         </fieldset>
+        <p class="small text-muted"><?= I18N::translate('GOV hierarchies require GOV4Webtrees and an explicit GOV identifier. Public GOV identifiers are sent to GOV; names and event dates are not sent. Historical hierarchies require a bounded event date.') ?></p>
 
         <h3><?= I18N::translate('Show name of proband as short name or as full name?') ?></h3>
         <p><?= I18N::translate('The short name is based on the probands Rufname or nickname. If these are not available, the first of the given names is used, if one is given. Otherwise the last name is used.') ?></p>

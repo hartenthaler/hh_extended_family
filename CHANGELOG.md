@@ -8,6 +8,12 @@ User-visible translation updates must be mentioned in both the changelog and the
 ## After the latest release / Nach dem letzten Release
 
 - Update Dutch relationship labels, thanks to TheDutchJewel (#363).
+- Offer optional historical and current GOV hierarchies for person and family
+  event details, using GOV4Webtrees and visible GOV identifiers.
+- Match the size of last-residence and last-occupation details to birth and death,
+  and identify the partner in parents-in-law group headings as their child.
+- Include documented DNA matches between other people when a possible biological
+  path passes through the proband, and emphasize close unambiguous paths.
 
 ## 2.2.6.20 - 2026-12-19
 

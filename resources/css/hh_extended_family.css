@@ -350,7 +350,8 @@
 
 .hh_extended_family_name {}
 
-.hh_extended_family_birth_death {
+.hh_extended_family_birth_death,
+.hh-extended-family-additional-details.small {
     font-size: 12px;
     margin: 0;
     padding: 2px 0;
@@ -736,7 +737,8 @@
     }
 
     .hh_extended_family_name,
-    .hh_extended_family_birth_death {
+    .hh_extended_family_birth_death,
+    .hh-extended-family-additional-details.small {
         line-height: 1.2;
     }
 
@@ -747,7 +749,8 @@
         color: #000000 !important;
     }
 
-    .hh_extended_family_birth_death {
+    .hh_extended_family_birth_death,
+    .hh-extended-family-additional-details.small {
         font-size: 8pt;
     }
 

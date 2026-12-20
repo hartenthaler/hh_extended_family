@@ -90,9 +90,11 @@ $summaryName = '<span class="hh-extended-family-summary-name">' . $extfam_obj->p
     <?php endif ?>
 </div>
 
+<?php include __DIR__ . '/partials/gov-place-script.phtml'; ?>
 <?php View::push('javascript') ?>
 <script>
-  window.addEventListener("load", function () {
+  window.addEventListener("load", async function () {
+    if (window.hhExtendedFamilyGov) await window.hhExtendedFamilyGov.loadAll();
     window.print();
   });
 </script>

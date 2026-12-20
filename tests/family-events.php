@@ -197,6 +197,7 @@ $check(str_contains($formatted, 'Berlin, Germany') && !str_contains($formatted, 
 $eventsModule->setPreference('place_format', '0');
 Registry::cache()->array()->forget('all-modules');
 Registry::cache()->array()->remember('all-modules', static fn () => new $moduleCollection([
+    $eventsModule,
     new Fisharebest\Webtrees\Module\LanguageEnglishUnitedStates(),
     new Fisharebest\Webtrees\Module\LanguageGerman(),
 ]));
@@ -204,6 +205,12 @@ Fisharebest\Webtrees\I18N::init('de');
 $german = (string) $eventsModule->getFamilyEventsAction($formatRequest)->getBody();
 $check(substr_count($german, '<th scope="row">Kirchliche Trauung</th>') === 3,
     'Religious marriage uses the German core translation in the actual dialog');
+$germanHeading = $render('partials/family-part-renderers/parents-in-law.phtml', [
+    'filterObj' => (object) ['efp' => (object) ['parents_in_law' => (object) ['groups' => [$parentsGroup]]]],
+    'propName' => 'parents_in_law', 'extfam_obj' => $model, 'module' => 'events-fixture',
+]);
+$check(str_contains($germanHeading, 'Eltern von <span class="hh_extended_family_name">'),
+    'German parents-in-law heading identifies the partner whose parents are shown');
 Fisharebest\Webtrees\I18N::init('en-US');
 $familyLink = Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport::recordLink($familyEvents);
 $familyName = Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport::recordName($familyEvents);

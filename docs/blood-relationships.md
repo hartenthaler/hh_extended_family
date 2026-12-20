@@ -39,16 +39,16 @@ person to appear in that block. No percentages are calculated in phase 1.
 The DNA variant displays a helix icon alongside the genealogical label. The
 maintainer has specified the following scope:
 
-- No DNA display without available autosomal test evidence for the proband. A
-  visible documented autosomal match also establishes that both endpoints were
-  tested, so ASSO/NOTE-only imports do not need a redundant EVEN test entry.
+- A documented visible autosomal match is required; the proband need not be
+  tested when a match between other test people has a genealogical path through
+  the proband. A test entry alone is not a match.
 - DNA display is restricted to members of the current tree and higher access
   levels. An authenticated visitor is still a visitor. All underlying facts and
   people must also be available under the ordinary webtrees access settings.
-- Evaluate only documented autosomal matches with the proband. A test entry in
-  two people is not sufficient. Matching people may be anywhere in the same tree,
-  outside the displayed extended family. Intersect the people on the relevant
-  biological paths with the displayed extended-family people before adding icons.
+- Evaluate documented autosomal matches with the proband and matches between
+  other people with a biological path through the proband. Matching people may
+  be outside the displayed family. Only people on paths through the proband
+  receive icons; alternative paths are still considered when assessing ambiguity.
 - Use a double-helix icon with a few discrete brightness levels describing the
   qualitative degree of support, not a numerical identification probability;
   hover, keyboard focus, or click provides further information. Preserve readable
@@ -72,7 +72,9 @@ segments, generic DNA mentions, and haplogroup entries do not establish an
 autosomal match. Matches need not be recorded in both directions. Repeated kits,
 duplicate facts and reciprocal records for the same endpoint count once.
 
-The maintainer approved these choices on 5 December 2026. Y-DNA, mtDNA,
+The original scope was approved on 5 December 2026; the treatment of paths
+through an untested proband and the brightness scale were subsequently revised.
+Y-DNA, mtDNA,
 haplogroup-only entries, and potential connections between people without a
 documented match do not contribute to this first DNA implementation.
 
@@ -101,19 +103,18 @@ normal contrast. The accessible label and dialog name the level in words.
 1. **Light:** the person occurs on at least one valid path for a documented match.
    This also applies when that match has alternative paths bypassing the person,
    or the person is more than three parent-child steps from both endpoints on a path.
-2. **Medium:** at least one match has the person on every found valid path and
-   every such occurrence is at most three steps from at least one endpoint.
-   A parent of either test person can therefore qualify even when the other
-   test person is a distant relative. Only distance from both endpoints prevents
-   that path from meeting the proximity criterion.
-3. **Dark:** at least two match groups meet the medium rule. Match endpoints
-   sharing a known ancestor within two generations are grouped, transitively,
-   so close relatives do not raise the level merely by supplying several tests.
+2. **Medium:** a possible path places the person at most three steps from a test
+   person, but another found path bypasses that person.
+3. **Dark:** at least one match has the person on every found path and every such
+   occurrence is at most three parent-child steps from at least one test person.
+   This is qualitative support, not a calculated probability or proof. Unknown
+   relationships may still provide alternatives even if none are recorded.
 
 Grouping is a conservative heuristic using available genealogy, not proof of
 statistical independence. Unrecorded pedigree collapse remains possible. Several
 paths for one match never count as several matches. When path enumeration is
-incomplete, only the light level is used. Missing paths or matches never imply
+incomplete, the level still describes the paths found and the dialog warns that
+additional paths or matches may be missing. Missing paths or matches never imply
 that someone is unrelated. The algorithm does not validate cM ranges against a
 specific relationship or independently assess the quality of the reported match.
 
@@ -122,7 +123,7 @@ the person, qualifying matches and qualifying groups. It states why the level
 applies and identifies alternative paths, distance from both endpoints, or an
 incomplete ancestry search where relevant. These counts use only visible evidence.
 
-`DnaSupport` analyses the same-tree match partners once per viewer/proband
+`DnaSupport` analyses visible same-tree match pairs once per viewer/proband
 instance and reuses the result across boxes and filters. Only displayed people
 receive icons; match endpoints and connector people may be outside the displayed
 family. The detail action independently checks membership, module settings,
@@ -133,7 +134,7 @@ helix icons separately. Until a separate DNA preference is saved, the former
 shared label setting remains effective for DNA to preserve existing choices.
 
 The following work limits bound CPU, database work and memory: at most 2,000
-incoming candidate records, 200 distinct matches, 12 ancestor generations, 4,000
+candidate records, 200 direct match people, 2,000 distinct match pairs, 12 ancestor generations, 4,000
 shared parent lookups, 20,000 ancestor paths, 16 paths per ancestor per endpoint,
 4,096 queued paths, 256 connections per match and 4,096 connections in total.
 The dialog lists at most 64 paths. Reaching a bound is reported as an incomplete

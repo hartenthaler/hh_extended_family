@@ -15,7 +15,7 @@ final class DnaSupport
     private bool $loaded = false;
     private array $evidence = [];
     private ?array $matches = null;
-    private ?bool $testAvailable = null;
+    private array $ancestry = [];
 
     public function __construct(
         private readonly Individual $proband,
@@ -35,9 +35,8 @@ final class DnaSupport
         if (!self::permitted($this->proband)) {
             return false;
         }
-        // A visible autosomal match also documents that both endpoints were tested (ASSO-only imports).
-        $this->matches ??= $this->reader->matches($this->proband);
-        return $this->testAvailable ??= $this->reader->hasTest($this->proband) || $this->matches !== [];
+        $this->matches ??= $this->reader->pairs($this->proband);
+        return $this->matches !== [];
     }
 
     /** @return array{level:int,assessment:array,rows:array,limited:bool,limits:array<string,int>}|null */
@@ -64,11 +63,45 @@ final class DnaSupport
     private function analyse(): void
     {
         $this->loaded = true;
-        $first = $this->paths->from($this->proband);
-        foreach ($this->matches as $matchXref => $match) {
-            $paths = $this->paths->between($first, $this->paths->from($match));
+        // Prioritize matches involving known descendants before spending the
+        // shared ancestry-path budget on unrelated matches. This is only an
+        // ordering hint; pairs outside this small traversal are still checked.
+        $descendants = [$this->proband->xref() => true];
+        $queue = [$this->proband];
+        for ($position = 0; $position < count($queue) && count($descendants) < 256; ++$position) {
+            $parent = $queue[$position];
+            foreach ($parent->spouseFamilies() as $family) {
+                if (!$family->canShow()) continue;
+                foreach ($family->facts(['CHIL']) as $link) {
+                    $child = $link->target();
+                    if (!$child instanceof Individual || isset($descendants[$child->xref()])
+                        || !isset($this->paths->parentsOf($child)[$parent->xref()])) continue;
+                    $descendants[$child->xref()] = true;
+                    $queue[] = $child;
+                    if (count($descendants) >= 256) break 2;
+                }
+            }
+        }
+        $score = fn (array $pair): int => $pair[0]->xref() === $this->proband->xref()
+            || $pair[1]->xref() === $this->proband->xref() ? 0
+            : (isset($descendants[$pair[0]->xref()]) || isset($descendants[$pair[1]->xref()]) ? 1 : 2);
+        uasort($this->matches, static fn (array $a, array $b): int => $score($a) <=> $score($b));
+        foreach ($this->matches as $pairKey => [$source, $match]) {
+            $first = $this->ancestry[$source->xref()] ??= $this->paths->from($source);
+            $second = $this->ancestry[$match->xref()] ??= $this->paths->from($match);
+            if (!isset($first[$this->proband->xref()]) && !isset($second[$this->proband->xref()])) {
+                continue;
+            }
+            $paths = $this->paths->between($first, $second);
+            if (!array_filter($paths, fn (array $path): bool => in_array($this->proband->xref(),
+                array_map(static fn (Individual $person): string => $person->xref(), $path), true))) {
+                continue;
+            }
             $people = [];
             foreach ($paths as $path) {
+                if (!in_array($this->proband->xref(), array_map(static fn (Individual $person): string => $person->xref(), $path), true)) {
+                    continue;
+                }
                 $ancestor = $this->commonAncestor($path);
                 foreach ($path as $index => $person) {
                     $xref = $person->xref();
@@ -78,8 +111,8 @@ final class DnaSupport
                 }
             }
             foreach ($people as $xref => $data) {
-                $this->evidence[$xref][$matchXref] = [
-                    'match' => $match, 'paths' => $data['paths'], 'distances' => $data['distances'],
+                $this->evidence[$xref][$pairKey] = [
+                    'source' => $source, 'match' => $match, 'paths' => $data['paths'], 'distances' => $data['distances'],
                     'ancestors' => $data['ancestors'],
                     'alternatives' => count($paths),
                     'near' => max(array_map(static fn ($d) => min($d), $data['distances'])) <= 3,
@@ -95,6 +128,9 @@ final class DnaSupport
         $groups = [];
         foreach ($qualified as $row) {
             $nearAncestors = $this->nearAncestors($row['match']);
+            if ($row['source']->xref() !== $this->proband->xref()) {
+                $nearAncestors += $this->nearAncestors($row['source']);
+            }
             foreach ($groups as $index => $group) {
                 if (array_intersect_key($nearAncestors, $group) !== []) {
                     $nearAncestors += $group;
@@ -104,13 +140,13 @@ final class DnaSupport
             $groups[] = $nearAncestors;
         }
         return [
-            'level' => $this->paths->limited || $qualified === [] ? 1 : (count($groups) >= 2 ? 3 : 2),
+            'level' => $qualified !== [] ? 3 : (array_filter($rows, static fn ($row) => $row['near']) !== [] ? 2 : 1),
             'matches' => count($rows),
             'qualifiedMatches' => count($qualified),
             'groups' => count($groups),
             'ambiguousMatches' => count(array_filter($rows, static fn ($row) => $row['ambiguous'])),
             'distantMatches' => count(array_filter($rows, static fn ($row) => !$row['near'])),
-            'incompletePaths' => $this->paths->limited,
+            'incompletePaths' => $this->paths->limited || $this->reader->limited,
         ];
     }
 

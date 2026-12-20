@@ -73,6 +73,7 @@ foreach ([$publicFamily, $maskedFamily, $privateFamily] as $familyConnection) {
         // and the parents' family. No person boxes are needed for this test.
         $group = (object) ['partner' => $public, 'entries' => [], 'partnerFamilies' => [$familyConnection], 'family' => $familyConnection, 'familyStatus' => $state];
         $html = $render('partials/family-part-renderers/parents-in-law.phtml', ['filterObj' => (object) ['efp' => (object) ['parents_in_law' => (object) ['groups' => [$group]]]], 'propName' => 'parents_in_law', 'extfam_obj' => (object) ['config' => (object) ['showRelationshipToProband' => false]]]);
+        $check(str_contains($html, 'Parents of <span class="hh_extended_family_name">'), 'Parents-in-law heading identifies whose parents are shown');
         $check(substr_count($html, Privacy::recordLink($familyConnection)) === 2, 'Parents-in-law connection and parent family retain their references');
         $check(substr_count($html, ':&nbsp;' . Privacy::recordLink($familyConnection)) === 2, 'Parents-in-law descriptions separate status and family with a colon');
         ++$linkChecks;

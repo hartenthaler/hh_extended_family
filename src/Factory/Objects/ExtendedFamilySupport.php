@@ -604,17 +604,41 @@ class ExtendedFamilySupport
         }
 
         $places = self::eventPlaces($event, $placeDisplay);
-        if ($places === []) {
-            return $summary;
+        $shortPlace = $event->place()->shortName();
+        $gov = '';
+        if (($placeDisplay->uses(PlaceDisplayConfig::SOURCE_GOV_HISTORICAL)
+            || $placeDisplay->uses(PlaceDisplayConfig::SOURCE_GOV_CURRENT))
+            && $placeDisplay->module !== '' && $event->canShow() && !$event->isPendingDeletion()) {
+            $record = $event->record();
+            $type = $record instanceof Individual ? 'individual' : ($record instanceof Family ? 'family' : '');
+            if ($type !== '') {
+                $url = route('module', ['module' => $placeDisplay->module,
+                    'action' => 'GovPlace', 'tree' => $record->tree()->name(), 'xref' => $record->xref(),
+                    'type' => $type, 'fact' => $event->id()]);
+                $prefix = $places !== [] ? ' | ' : ($shortPlace === '' ? ' — ' : '');
+                $gov = '<span class="hh-extended-family-gov-place" data-gov-url="' . e($url)
+                    . '" data-gov-prefix="' . e($prefix) . '" data-gov-error="'
+                    . e(I18N::translate('GOV hierarchy is not available.')) . '" aria-live="polite"></span>';
+            }
         }
 
         $place = implode(' | ', $places);
-        $shortPlace = $event->place()->shortName();
-        $renderedPlace = '<span class="ut">' . e($place) . '</span>';
+        $renderedPlace = ($place === '' ? '' : '<span class="ut">' . e($place) . '</span>') . $gov;
 
-        return $shortPlace === ''
-            ? $summary . ' — ' . $renderedPlace
-            : str_replace($shortPlace, $renderedPlace, $summary);
+        if ($shortPlace !== '') {
+            if ($renderedPlace === '' && str_contains($summary, ' — ' . $shortPlace)) {
+                return str_replace(' — ' . $shortPlace, '', $summary);
+            }
+            return str_replace($shortPlace, $renderedPlace, $summary);
+        }
+
+        if ($renderedPlace === '') {
+            return $summary;
+        }
+        $insertion = ($place === '' ? '' : ' — ') . $renderedPlace;
+        return preg_match('/<\/span><\/div>$/', $summary)
+            ? (string) preg_replace('/<\/span><\/div>$/', $insertion . '</span></div>', $summary, 1)
+            : $summary . $insertion;
     }
 
     /**

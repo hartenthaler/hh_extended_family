@@ -179,6 +179,8 @@ class ExtendedFamilyTabModule extends AbstractModule
         PlaceDisplayConfig::SOURCE_PLAC,
         PlaceDisplayConfig::SOURCE_LOC_HISTORICAL,
         PlaceDisplayConfig::SOURCE_LOC_CURRENT,
+        PlaceDisplayConfig::SOURCE_GOV_HISTORICAL,
+        PlaceDisplayConfig::SOURCE_GOV_CURRENT,
     ];
 
     /**
@@ -850,7 +852,7 @@ class ExtendedFamilyTabModule extends AbstractModule
 
     private function placeDisplayConfig(): PlaceDisplayConfig
     {
-        return new PlaceDisplayConfig($this->placeDisplaySources(), $this->placeFormat());
+        return new PlaceDisplayConfig($this->placeDisplaySources(), $this->placeFormat(), $this->name());
     }
 
     private function showLastOccupation(): bool
@@ -1210,6 +1212,50 @@ class ExtendedFamilyTabModule extends AbstractModule
             'useBaptismFallback' => $this->useBaptismAsBirthFallback(),
             'placeDisplay' => $this->placeDisplayConfig(),
         ]));
+    }
+
+    /** Resolve only an authorized existing fact; the browser never supplies a GOV ID or date. */
+    public function getGovPlaceAction(ServerRequestInterface $request): ResponseInterface
+    {
+        $tree = Validator::attributes($request)->tree();
+        $user = Validator::attributes($request)->user();
+        $sources = $this->placeDisplayConfig();
+        if (!$this->isEnabled()
+            || (!$sources->uses(PlaceDisplayConfig::SOURCE_GOV_HISTORICAL)
+                && !$sources->uses(PlaceDisplayConfig::SOURCE_GOV_CURRENT))
+            || WebtreesCompatibility::accessLevelValue($this->accessLevel($tree, ModuleTabInterface::class))
+                < WebtreesCompatibility::accessLevelValue(Auth::accessLevel($tree, $user))) {
+            WebtreesCompatibility::denyAccess();
+        }
+        $xref = Validator::queryParams($request)->isXref()->string('xref');
+        $type = Validator::queryParams($request)->isInArray(['individual', 'family'])->string('type');
+        $factId = Validator::queryParams($request)->string('fact');
+        $record = $type === 'individual'
+            ? Auth::checkIndividualAccess(Registry::individualFactory()->make($xref, $tree))
+            : Auth::checkFamilyAccess(Registry::familyFactory()->make($xref, $tree));
+        $event = null;
+        foreach ($record->facts() as $fact) {
+            if ($fact->id() === $factId && $fact->canShow() && !$fact->isPendingDeletion()) {
+                $event = $fact;
+                break;
+            }
+        }
+        if ($event === null) {
+            WebtreesCompatibility::denyAccess();
+        }
+        $resolver = new \Hartenthaler\Webtrees\Module\ExtendedFamily\Places\GovPlaces(
+            new \Hartenthaler\Webtrees\Module\ExtendedFamily\Places\VisibilityPolicy($tree),
+            new \Hartenthaler\Webtrees\Module\ExtendedFamily\Places\VestaGovProvider($tree), [
+                'place_gov_historical' => $sources->uses(PlaceDisplayConfig::SOURCE_GOV_HISTORICAL),
+                'place_gov_current' => $sources->uses(PlaceDisplayConfig::SOURCE_GOV_CURRENT),
+            ]);
+        $parts = [];
+        foreach ($resolver->read($event) as $row) {
+            $notes = array_merge($row['origins'], array_filter([$row['validity'] ?? '', $row['adjustment'] ?? '']));
+            $parts[] = $row['label'] . ($notes === [] ? '' : ' (' . implode('; ', $notes) . ')');
+        }
+        return response(implode(' | ', $parts))->withHeader('Content-Type', 'text/plain; charset=UTF-8')
+            ->withHeader('Cache-Control', 'private, no-store');
     }
 
     /** Recheck permissions and membership before disclosing the evidence behind a DNA icon. */

@@ -38,8 +38,8 @@ final class DnaSupportBadge
     public static function levelName(int $level): string
     {
         return match ($level) {
-            3 => I18N::translate('Support from several distinct match groups'),
-            2 => I18N::translate('Close, consistently supported path'),
+            3 => I18N::translate('Close, consistently supported path'),
+            2 => I18N::translate('Close possible path with alternatives'),
             default => I18N::translate('Possible path supported by a recorded match'),
         };
     }

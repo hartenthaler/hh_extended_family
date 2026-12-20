@@ -17,7 +17,8 @@ final class DnaSearchLimits
             $message = match ($reason) {
                 'depth' => I18N::translate('The search covers at most %s generations of ancestors.', I18N::number($value)),
                 'matches' => I18N::translate('At most %s DNA match people are considered.', I18N::number($value)),
-                'candidates' => I18N::translate('At most %s records are checked for incoming DNA matches.', I18N::number($value)),
+                'match_pairs' => I18N::translate('At most %s documented DNA match pairs are considered.', I18N::number($value)),
+                'candidates' => I18N::translate('At most %s records are checked for DNA matches.', I18N::number($value)),
                 'parents' => I18N::translate('Parent links are examined for at most %s people.', I18N::number($value)),
                 'ancestor_paths' => I18N::translate('At most %s ancestry paths are examined.', I18N::number($value)),
                 'paths_per_ancestor' => I18N::translate('At most %s paths to the same ancestor are followed per test person.', I18N::number($value)),
