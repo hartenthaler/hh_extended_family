@@ -9,6 +9,8 @@ User-visible translation updates must be mentioned in both the changelog and the
 
 - Complete the Dutch and French translations, with thanks to TheDutchJewel (#367)
   and Fa10175 (#368).
+- Clarify French DNA-support explanations, coefficient terminology and special
+  family situations; retain GOV4Webtrees as a product name (#368).
 
 ## 2.2.6.21 - 2026-12-21
 

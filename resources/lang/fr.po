@@ -31,11 +31,11 @@ msgstr "Clair: une correspondance autosomique avérée vient étayer une piste g
 
 #: resources/views/modals/dna-support.phtml:19
 msgid "Medium: a person is within three parent-child steps of a test person on a possible path, but another found path bypasses that person."
-msgstr "Moyen : la personne apparaît sur chaque chemin trouvé correspondant à une correspondance, à trois degrés parent-enfant au maximum d'au moins une personne de référence sur chaque chemin."
+msgstr "Moyen : sur un chemin possible, la personne se trouve à trois étapes parent-enfant au maximum d’une personne testée, mais un autre chemin trouvé ne passe pas par elle."
 
 #: resources/views/modals/dna-support.phtml:20
 msgid "Dark: the person occurs on every found path for a match, at most three parent-child steps from at least one test person on each path."
-msgstr "Sombre: au moins deux groupes de correspondances de ce type, sans ancêtre commun connu au sein des deux générations précédant leurs extrémités."
+msgstr "Sombre : pour une correspondance, la personne figure sur tous les chemins trouvés et se trouve, sur chacun d’eux, à trois étapes parent-enfant au maximum d’au moins une des personnes testées."
 
 #: resources/views/modals/dna-support.phtml:31
 msgid "For this person:"
@@ -77,7 +77,7 @@ msgstr "Nombre d’étapes depuis le sujet d’étude : %1$s ; depuis la personn
 #: resources/views/modals/dna-support.phtml:67
 #, php-format
 msgid "Steps from the first test person: %1$s; steps from the second test person: %2$s."
-msgstr "Nombre d’étapes depuis le sujet d’étude : %1$s ; depuis la personne correspondante : %2$s."
+msgstr "Étapes depuis la première personne testée : %1$s ; étapes depuis la seconde personne testée : %2$s."
 
 #: resources/views/modals/dna-support.phtml:76
 msgid "At most 64 paths are listed in this dialog."
@@ -139,7 +139,7 @@ msgstr "Les parents inconnus sont considérés comme des fondateurs sans lien de
 
 #: resources/views/modals/relationship-coefficient.phtml:31
 msgid "Challenged parent–child links were excluded from the calculation."
-msgstr "Les liens parent-enfant problématiques ont été exclus du calcul."
+msgstr "Les liens parent-enfant contestés ont été exclus du calcul."
 
 #: resources/views/modals/relationship-coefficient.phtml:34
 msgid "Disproven parent–child links were excluded from the calculation."
@@ -147,7 +147,7 @@ msgstr "Les liens parent-enfant qui se sont révélés infondés ont été exclu
 
 #: resources/views/modals/relationship-coefficient.phtml:37
 msgid "Common ancestors and paths"
-msgstr "Ancêtres et parcours communs"
+msgstr "Ancêtres communs et chemins de parenté"
 
 #: resources/views/modals/relationship-coefficient.phtml:39
 msgid "These paths connect the proband’s parents and explain the proband’s inbreeding coefficient."
@@ -810,7 +810,7 @@ msgstr "Hiérarchie du GOV aujourd'hui"
 
 #: resources/views/settings.phtml:401
 msgid "GOV hierarchies require GOV4Webtrees and an explicit GOV identifier. Public GOV identifiers are sent to GOV; names and event dates are not sent. Historical hierarchies require a bounded event date."
-msgstr "Les hiérarchies GOV nécessitent des arborescences GOV4Web et un identifiant GOV explicite. Les identifiants GOV publics sont transmis à GOV ; les noms et les dates d'événements ne sont pas transmis. Les hiérarchies historiques nécessitent une date d'événement délimitée."
+msgstr "Les hiérarchies GOV nécessitent GOV4Webtrees et un identifiant GOV explicite. Les identifiants GOV publics sont transmis à GOV ; les noms et les dates des événements ne sont pas transmis. Les hiérarchies historiques nécessitent une date d’événement dont les limites sont connues."
 
 #: resources/views/settings.phtml:403
 msgid "Show name of proband as short name or as full name?"
@@ -898,7 +898,7 @@ msgstr "Afficher les étiquettes"
 
 #: resources/views/settings.phtml:485
 msgid "Examples: adoption, foster care, rada, levirate, sororate, twins, and other special family situations."
-msgstr "Exemples : adoption, placement en famille d'accueil, Référent, beau-frère, belle-soeur, soeur, jumeaux et autres situations familiales particulières."
+msgstr "Exemples : adoption, placement en famille d’accueil, rada (parenté de lait), lévirat, sororat, jumeaux et autres situations familiales particulières."
 
 #: resources/views/settings.phtml:494
 msgid "Show established biological relationships"
@@ -910,7 +910,7 @@ msgstr "Signaler les liens établis avec le sujet d’étude, y compris les exce
 
 #: resources/views/settings.phtml:508
 msgid "Show coefficients of relationship"
-msgstr "Afficher les coefficients de corrélation"
+msgstr "Afficher les coefficients de parenté"
 
 #: resources/views/settings.phtml:513
 msgctxt "Relationship coefficient display"
@@ -919,7 +919,7 @@ msgstr "Toujours"
 
 #: resources/views/settings.phtml:514
 msgid "Only when different from the displayed family-part value"
-msgstr "Uniquement si elle diffère de la valeur partie familiale affichée"
+msgstr "Uniquement si le coefficient diffère de la valeur affichée pour la partie familiale"
 
 #: resources/views/settings.phtml:518
 msgid "Show coefficients always, only when they differ from a visible family-part value, or never. Without that reference label, both display modes show the coefficient. Never also disables the calculation. This setting is independent of biological labels and DNA icons."
@@ -927,7 +927,7 @@ msgstr "Afficher toujours les coefficients, uniquement lorsqu'ils diffèrent d'u
 
 #: resources/views/settings.phtml:526
 msgid "Show DNA-supported connections"
-msgstr "Afficher les liens confirmés par l'ADN"
+msgstr "Afficher les liens étayés par l’ADN"
 
 #: resources/views/settings.phtml:532
 msgid "Show helix icons for connections supported by documented autosomal DNA matches. Visible only to tree members and higher access levels."
@@ -2112,7 +2112,7 @@ msgstr "Ce chiffre est calculé à partir des liens entre parents biologiques en
 
 #: src/Presentation/CoefficientFormatter.php:43
 msgid "The recorded ancestry contains a cycle. No coefficient is shown for affected people."
-msgstr "L'ascendance enregistrée suit un cycle. Aucun coefficient n'est indiqué pour les personnes concernées."
+msgstr "L’ascendance enregistrée contient une boucle. Aucun coefficient n’est affiché pour les personnes concernées."
 
 #: src/Presentation/CoefficientFormatter.php:44
 msgid "The biological parentage is ambiguous or contradictory. No coefficient is shown."
@@ -2194,7 +2194,7 @@ msgstr "Parcours proche et cohérent"
 
 #: src/Presentation/DnaSupportBadge.php:42
 msgid "Close possible path with alternatives"
-msgstr "Parcours possible avec des alternatives"
+msgstr "Chemin possible avec proximité et autres chemins possibles"
 
 #: src/Presentation/DnaSupportBadge.php:43
 msgid "Possible path supported by a recorded match"
@@ -2203,7 +2203,7 @@ msgstr "Lignée possible étayée par une correspondance enregistrée"
 #: src/Presentation/DnaSupportExplanation.php:16
 #, php-format
 msgid "Matches involving this person: %1$s. Qualifying matches: %2$s. Qualifying match groups: %3$s."
-msgstr "Rencontres impliquant cette personne : %1$s. Rencontres de qualification : %2$s. Groupes de qualification : %3$s."
+msgstr "Correspondances impliquant cette personne : %1$s. Correspondances répondant aux critères : %2$s. Groupes de correspondances répondant aux critères : %3$s."
 
 #: src/Presentation/DnaSupportExplanation.php:22
 msgid "Dark: a close path is included in every found path for at least one match."
@@ -2211,7 +2211,7 @@ msgstr "Sombre : chaque chemin trouvé comprend un chemin proche pour au moins u
 
 #: src/Presentation/DnaSupportExplanation.php:23
 msgid "Medium: a close path is possible, but another found path bypasses this person."
-msgstr "Moyen : un chemin direct est possible, mais un autre chemin découvert permet de contourner cette personne."
+msgstr "Moyen : un chemin répondant au critère de proximité est possible, mais un autre chemin trouvé ne passe pas par cette personne."
 
 #: src/Presentation/DnaSupportExplanation.php:24
 msgid "Light: no match meets both the proximity and path criteria."
