@@ -7,6 +7,9 @@ User-visible translation updates must be mentioned in both the changelog and the
 
 ## After the latest release / Nach dem letzten Release
 
+- Restructure shared family-part calculations into focused navigation, chronology
+  and group-building components while preserving relationship and privacy rules (#283).
+
 - Complete the Dutch and French translations, with thanks to TheDutchJewel (#367)
   and Fa10175 (#368).
 - Clarify French DNA-support explanations, coefficient terminology and special
