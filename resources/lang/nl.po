@@ -31,11 +31,11 @@ msgstr "Licht: een gedocumenteerde autosomale overeenkomst ondersteunt een mogel
 
 #: resources/views/modals/dna-support.phtml:19
 msgid "Medium: a person is within three parent-child steps of a test person on a possible path, but another found path bypasses that person."
-msgstr ""
+msgstr "Gemiddeld: de persoon bevindt zich op een mogelijk pad op maximaal drie ouder-kind-stappen van een testpersoon, maar een ander gevonden pad loopt niet via deze persoon."
 
 #: resources/views/modals/dna-support.phtml:20
 msgid "Dark: the person occurs on every found path for a match, at most three parent-child steps from at least one test person on each path."
-msgstr ""
+msgstr "Donker: de persoon komt voor op elk gevonden pad dat tot een overeenkomst leidt, op maximaal drie ouder-kind-stappen afstand van ten minste één testpersoon op elk pad."
 
 #: resources/views/modals/dna-support.phtml:31
 msgid "For this person:"
@@ -57,7 +57,7 @@ msgstr "Autosomale overeenkomst met %s"
 #: resources/views/modals/dna-support.phtml:51
 #, php-format
 msgid "Autosomal match between %1$s and %2$s"
-msgstr ""
+msgstr "Autosomale DNA-overeenkomst tussen %1$s en %2$s"
 
 #: resources/views/modals/dna-support.phtml:53
 #, php-format
@@ -77,7 +77,7 @@ msgstr "Stappen vanaf de proband: %1$s; stappen vanaf de persoon met de overeenk
 #: resources/views/modals/dna-support.phtml:67
 #, php-format
 msgid "Steps from the first test person: %1$s; steps from the second test person: %2$s."
-msgstr ""
+msgstr "Stappen vanaf de eerste testpersoon: %1$s; stappen vanaf de tweede testpersoon: %2$s."
 
 #: resources/views/modals/dna-support.phtml:76
 msgid "At most 64 paths are listed in this dialog."
@@ -111,70 +111,70 @@ msgstr "Persoon of naam"
 #: resources/views/modals/relationship-coefficient.phtml:15
 #: src/Presentation/CoefficientFormatter.php:31
 msgid "Coefficient of relationship (Wright)"
-msgstr ""
+msgstr "Verwantschapscoëfficiënt (Wright)"
 
 #: resources/views/modals/relationship-coefficient.phtml:17
 #: src/Presentation/CoefficientFormatter.php:33
 msgid "Kinship coefficient"
-msgstr ""
+msgstr "Verwantschapscoëfficiënt (Malécot)"
 
 #: resources/views/modals/relationship-coefficient.phtml:19
 #: src/Presentation/CoefficientFormatter.php:34
 #: src/Presentation/RelationshipCoefficientBadge.php:50
 msgid "Inbreeding coefficient of the proband"
-msgstr ""
+msgstr "Inteeltcoëfficiënt van de proband"
 
 #: resources/views/modals/relationship-coefficient.phtml:21
 #: src/Presentation/CoefficientFormatter.php:36
 msgid "Inbreeding coefficient of this person"
-msgstr ""
+msgstr "Inteeltcoëfficiënt van deze persoon"
 
 #: resources/views/modals/relationship-coefficient.phtml:24
 msgid "The relationship coefficient normalises kinship by the inbreeding of both people. Kinship is the probability that one allele from each person has the same ancestral origin; inbreeding is the corresponding probability for the two alleles of one person."
-msgstr ""
+msgstr "De verwantschapscoëfficiënt normaliseert de verwantschap door rekening te houden met de inteelt van beide personen. Verwantschap is de kans dat één allel van elke persoon dezelfde voorouderlijke oorsprong heeft; inteelt is de overeenkomstige kans voor de twee allelen van één persoon."
 
 #: resources/views/modals/relationship-coefficient.phtml:29
 msgid "Unknown parents are treated as unrelated founders with no recorded inbreeding. This is a calculation assumption, not a statement about their actual ancestry."
-msgstr ""
+msgstr "Onbekende ouders worden beschouwd als niet-verwante stamouders zonder geregistreerde inteelt. Dit is een aanname voor de berekening, geen uitspraak over hun werkelijke afstamming."
 
 #: resources/views/modals/relationship-coefficient.phtml:31
 msgid "Challenged parent–child links were excluded from the calculation."
-msgstr ""
+msgstr "Betwiste ouder-kindrelaties zijn uitgesloten van de berekening."
 
 #: resources/views/modals/relationship-coefficient.phtml:34
 msgid "Disproven parent–child links were excluded from the calculation."
-msgstr ""
+msgstr "Weerlegde ouder-kindrelaties zijn uitgesloten van de berekening."
 
 #: resources/views/modals/relationship-coefficient.phtml:37
 msgid "Common ancestors and paths"
-msgstr ""
+msgstr "Gemeenschappelijke voorouders en paden"
 
 #: resources/views/modals/relationship-coefficient.phtml:39
 msgid "These paths connect the proband’s parents and explain the proband’s inbreeding coefficient."
-msgstr ""
+msgstr "Deze paden verbinden de ouders van de proband en verklaren de inteeltcoëfficiënt van de proband."
 
 #: resources/views/modals/relationship-coefficient.phtml:41
 msgid "Each path contribution refers to kinship (φ), before normalisation. The numerical coefficient is calculated independently of this path list."
-msgstr ""
+msgstr "Elke bijdrage van een pad heeft betrekking op de verwantschap (φ), vóór normalisatie. De numerieke coëfficiënt wordt onafhankelijk van deze lijst met paden berekend."
 
 #: resources/views/modals/relationship-coefficient.phtml:47
 #, php-format
 msgid "Steps from the first parent: %1$s; steps from the second parent: %2$s."
-msgstr ""
+msgstr "Stappen vanaf de eerste ouder: %1$s; stappen vanaf de tweede ouder: %2$s."
 
 #: resources/views/modals/relationship-coefficient.phtml:50
 #, php-format
 msgid "Steps from the proband: %1$s; steps from this person: %2$s."
-msgstr ""
+msgstr "Stappen vanaf de proband: %1$s; stappen vanaf deze persoon: %2$s."
 
 #: resources/views/modals/relationship-coefficient.phtml:55
 #, php-format
 msgid "Contribution to kinship: %s"
-msgstr ""
+msgstr "Bijdrage aan de verwantschap: %s"
 
 #: resources/views/modals/relationship-coefficient.phtml:62
 msgid "This path list is incomplete and contains at most 64 paths. Its contributions need not add up to the full kinship coefficient."
-msgstr ""
+msgstr "Deze lijst met paden is onvolledig en bevat maximaal 64 paden. De bijdragen hoeven samen niet de volledige verwantschapscoëfficiënt op te leveren."
 
 #: resources/views/partials/clippings-cart-button.phtml:61
 msgid "copy all members of the extended family to the clippings cart"
@@ -427,7 +427,7 @@ msgstr "Partner van zwager/schoonzus %s"
 #: resources/views/partials/family-part-renderers/parents-in-law.phtml:23
 #, php-format
 msgid "Parents of %s"
-msgstr ""
+msgstr "Ouders van %s"
 
 #: resources/views/partials/family-part-renderers/partner-chains.phtml:19
 #: src/Presentation/SummaryTextPresenter.php:85
@@ -802,15 +802,15 @@ msgstr "Huidige _LOC-hiërarchie"
 
 #: resources/views/settings.phtml:392
 msgid "GOV hierarchy at the event date"
-msgstr ""
+msgstr "GOV-hiërarchie op de gebeurtenisdatum"
 
 #: resources/views/settings.phtml:393
 msgid "GOV hierarchy today"
-msgstr ""
+msgstr "Huidige GOV-hiërarchie"
 
 #: resources/views/settings.phtml:401
 msgid "GOV hierarchies require GOV4Webtrees and an explicit GOV identifier. Public GOV identifiers are sent to GOV; names and event dates are not sent. Historical hierarchies require a bounded event date."
-msgstr ""
+msgstr "GOV-hiërarchieën vereisen GOV4Webtrees en een expliciete GOV-id. Openbare GOV-id's worden naar GOV verzonden; namen en gebeurtenisdatums worden niet verzonden. Historische hiërarchieën vereisen een begrensde gebeurtenisdatum."
 
 #: resources/views/settings.phtml:403
 msgid "Show name of proband as short name or as full name?"
@@ -910,20 +910,20 @@ msgstr "Markeer aangetoonde bloedverwantschappen met de proband, inclusief uitzo
 
 #: resources/views/settings.phtml:508
 msgid "Show coefficients of relationship"
-msgstr ""
+msgstr "Toon verwantschapscoëfficiënten"
 
 #: resources/views/settings.phtml:513
 msgctxt "Relationship coefficient display"
 msgid "Always"
-msgstr ""
+msgstr "Altijd"
 
 #: resources/views/settings.phtml:514
 msgid "Only when different from the displayed family-part value"
-msgstr ""
+msgstr "Alleen bij afwijking van de weergegeven waarde van het familiedeel"
 
 #: resources/views/settings.phtml:518
 msgid "Show coefficients always, only when they differ from a visible family-part value, or never. Without that reference label, both display modes show the coefficient. Never also disables the calculation. This setting is independent of biological labels and DNA icons."
-msgstr ""
+msgstr "Toon coëfficiënten altijd, alleen wanneer ze afwijken van een zichtbare waarde van het familiedeel, of nooit. Zonder dat referentielabel tonen beide weergavemodi de coëfficiënt. Nooit schakelt ook de berekening uit. Deze instelling staat los van biologische labels en DNA-pictogrammen."
 
 #: resources/views/settings.phtml:526
 msgid "Show DNA-supported connections"
@@ -1167,7 +1167,7 @@ msgstr "Sosa"
 #: src/Factory/Objects/ExtendedFamilySupport.php:621
 #: src/Places/GovPlaces.php:53 src/Places/GovPlaces.php:68
 msgid "GOV hierarchy is not available."
-msgstr ""
+msgstr "De GOV-hiërarchie is niet beschikbaar."
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:680
 #: src/Factory/Objects/ExtendedFamilySupport.php:721
@@ -1195,6 +1195,7 @@ msgstr "Koppeling bewezen"
 msgid "Twin"
 msgstr "Tweeling"
 
+# Migrated from ExtendedFamilyTranslations.php.old
 #: src/Factory/Objects/ExtendedFamilySupport.php:930
 msgid "Triplet"
 msgstr "Drieling"
@@ -2071,23 +2072,23 @@ msgstr "Mevrouw"
 
 #: src/Places/GovPlaces.php:41
 msgid "Historical hierarchy could not be determined."
-msgstr ""
+msgstr "De historische hiërarchie kon niet worden bepaald."
 
 #: src/Places/GovPlaces.php:58
 msgid "With local GOV adjustments"
-msgstr ""
+msgstr "Met lokale GOV-aanpassingen"
 
 #: src/Places/GovPlaces.php:76
 msgid "The GOV hierarchy is not available at the event date."
-msgstr ""
+msgstr "De GOV-hiërarchie is niet beschikbaar op de gebeurtenisdatum."
 
 #: src/Places/PlaceRows.php:15
 msgid "GOV at the event date"
-msgstr ""
+msgstr "GOV op de gebeurtenisdatum"
 
 #: src/Places/PlaceRows.php:16
 msgid "GOV today"
-msgstr ""
+msgstr "GOV vandaag"
 
 #: src/Presentation/BloodRelationshipBadge.php:34
 msgid "Also biologically related"
@@ -2107,27 +2108,27 @@ msgstr "Volgens genealogisch onderzoek is een bloedverwantschap met de proband a
 
 #: src/Presentation/CoefficientFormatter.php:23
 msgid "Calculated from the recorded biological parent links available to you. Additional or corrected ancestry can change this value. This is not measured DNA sharing."
-msgstr ""
+msgstr "Berekend op basis van de voor u toegankelijke geregistreerde biologische ouder-kindrelaties. Aanvullende of gecorrigeerde afstammingsgegevens kunnen deze waarde veranderen. Dit is geen gemeten hoeveelheid gedeeld DNA."
 
 #: src/Presentation/CoefficientFormatter.php:43
 msgid "The recorded ancestry contains a cycle. No coefficient is shown for affected people."
-msgstr ""
+msgstr "De geregistreerde afstamming bevat een cyclus. Voor de betrokken personen wordt geen coëfficiënt weergegeven."
 
 #: src/Presentation/CoefficientFormatter.php:44
 msgid "The biological parentage is ambiguous or contradictory. No coefficient is shown."
-msgstr ""
+msgstr "De biologische afstamming is dubbelzinnig of tegenstrijdig. Er wordt geen coëfficiënt weergegeven."
 
 #: src/Presentation/CoefficientFormatter.php:45
 msgid "The ancestry search reached a work limit. No partial coefficient is shown."
-msgstr ""
+msgstr "Het zoeken naar voorouders heeft een verwerkingslimiet bereikt. Er wordt geen gedeeltelijk berekende coëfficiënt weergegeven."
 
 #: src/Presentation/CoefficientFormatter.php:47
 msgid "The calculation reached a work limit. No partial coefficient is shown."
-msgstr ""
+msgstr "De berekening heeft een verwerkingslimiet bereikt. Er wordt geen gedeeltelijk berekende coëfficiënt weergegeven."
 
 #: src/Presentation/CoefficientFormatter.php:48
 msgid "No coefficient could be calculated from the available pedigree."
-msgstr ""
+msgstr "Op basis van de beschikbare afstammingsgegevens kon geen coëfficiënt worden berekend."
 
 #: src/Presentation/DnaSearchLimits.php:18
 #, php-format
@@ -2142,12 +2143,12 @@ msgstr "Er worden maximaal %s personen met een DNA-overeenkomst meegenomen."
 #: src/Presentation/DnaSearchLimits.php:20
 #, php-format
 msgid "At most %s documented DNA match pairs are considered."
-msgstr ""
+msgstr "Er worden maximaal %s gedocumenteerde DNA-overeenkomstparen meegenomen."
 
 #: src/Presentation/DnaSearchLimits.php:21
 #, php-format
 msgid "At most %s records are checked for DNA matches."
-msgstr ""
+msgstr "Er worden maximaal %s records gecontroleerd op DNA-overeenkomsten."
 
 #: src/Presentation/DnaSearchLimits.php:22
 #, php-format
@@ -2193,7 +2194,7 @@ msgstr "Nabij, consequent ondersteund pad"
 
 #: src/Presentation/DnaSupportBadge.php:42
 msgid "Close possible path with alternatives"
-msgstr ""
+msgstr "Nabij mogelijk pad met alternatieven"
 
 #: src/Presentation/DnaSupportBadge.php:43
 msgid "Possible path supported by a recorded match"
@@ -2206,11 +2207,11 @@ msgstr "Overeenkomsten die deze persoon bevatten: %1$s. Kwalificerende overeenko
 
 #: src/Presentation/DnaSupportExplanation.php:22
 msgid "Dark: a close path is included in every found path for at least one match."
-msgstr ""
+msgstr "Donker: bij ten minste één overeenkomst maakt een nabij pad deel uit van elk gevonden pad."
 
 #: src/Presentation/DnaSupportExplanation.php:23
 msgid "Medium: a close path is possible, but another found path bypasses this person."
-msgstr ""
+msgstr "Gemiddeld: een nabij pad is mogelijk, maar een ander gevonden pad loopt niet via deze persoon."
 
 #: src/Presentation/DnaSupportExplanation.php:24
 msgid "Light: no match meets both the proximity and path criteria."
@@ -4061,11 +4062,11 @@ msgstr "kind van"
 #: src/Presentation/RelationshipCoefficientBadge.php:32
 #, php-format
 msgid "Coefficient: %s"
-msgstr ""
+msgstr "Coëfficiënt: %s"
 
 #: src/Presentation/RelationshipCoefficientBadge.php:33
 msgid "Coefficient unavailable"
-msgstr ""
+msgstr "Coëfficiënt niet beschikbaar"
 
 #: src/Presentation/SummaryTextPresenter.php:29
 #, php-format
@@ -4187,11 +4188,11 @@ msgstr "%s meer"
 
 #: src/Privacy/GovNotice.php:24
 msgid "When GOV place hierarchies are enabled, the server retrieves public place objects through GOV4Webtrees and its cache to display places for visible events. Personal names, record identifiers and event dates are not sent to GOV. The visitor’s browser does not contact GOV for these lookups."
-msgstr ""
+msgstr "Wanneer GOV-plaatsenhiërarchieën zijn ingeschakeld, haalt de server openbare plaatsobjecten op via GOV4Webtrees en de cache daarvan om plaatsen bij zichtbare gebeurtenissen weer te geven. Persoonsnamen, record-id's en gebeurtenisdatums worden niet naar GOV verzonden. De browser van de bezoeker maakt voor deze zoekopdrachten geen verbinding met GOV."
 
 #: src/Privacy/GovNotice.php:25
 msgid "Public GOV place identifiers, server IP address and technical request metadata"
-msgstr ""
+msgstr "Openbare GOV-plaats-id's, IP-adres van de server en technische metagegevens van het verzoek"
 
 #: src/Relationships/RadaLabels.php:28
 msgid "Wet nurse"
