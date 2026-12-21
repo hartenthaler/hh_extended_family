@@ -93,7 +93,7 @@ The family part "godparents and witnesses" also searches configured proprietary 
 individual and family events.
 The initial list is `_GODP`, `_WITN`, `_WITNESS`, `_SPON`, and `_SPONSOR`.
 It has its own counters, including sex/gender counts, but its entries are not included in the total number of extended-family members.
-The generation and relationship-coefficient badges are not shown for this family part because linked people can belong to any generation.
+General generation and typical relationship-coefficient badges are not shown for this family part because linked people can belong to any generation. Individual calculated coefficients can still appear for biologically related people.
 
 <a name="Features"></a>
 ## 💡 Main features
@@ -103,6 +103,8 @@ Family headings describe the documented relationship status, its course, and vis
 An information icon beside a family reference opens its visible events and children in a dialog, including event dates and places and children's birth dates. The existing baptism fallback setting also applies to the children's dates. See [Family details](docs/family-details.md).
 
 Optional person labels identify biological relationships established from the available genealogical records, including exceptions to generalized family-part headings. For tree members, graded helix icons additionally identify DNA-supported connections based on documented autosomal matches, including matches between other people whose possible paths pass through the proband. Details explain the matches and paths. GEDCOM data in the dna4webtrees/Gramps forms can be used without installing dna4webtrees. See [Biological-relationship evidence](docs/blood-relationships.md) for the qualitative scale, permissions, and search limits.
+
+Optional individual [coefficients of relationship](docs/relationship-coefficients.md) account for recorded biological ancestry, multiple connections and inbreeding. Click a value to inspect the explanation and common-ancestor paths. The proband's nonzero inbreeding coefficient also appears in the summary. These are pedigree calculations, separate from measured DNA sharing.
 
 The module supports
 
@@ -162,6 +164,9 @@ Administrators define the available features and default presentation. The most 
 * which thumbnail size is used in the enriched design
 * whether labels, SOSA numbers, and relationship parameters are displayed
 * whether established biological relationships with the proband are marked on individual people
+* whether individual coefficients appear always, only when different from a visible family-part reference, or never;
+  without a reference label both enabled modes display the value. This is independent of biological labels and DNA icons;
+  “never” also stops the calculation, and “always” is the default
 * whether DNA-supported connections are shown with helix icons, independently of the genealogical labels
 * whether relationship-path mouseover information is available for shown people
 * whether a dated CHR/BAPM event is used as a colored fallback when a birth date is missing, and which event has priority

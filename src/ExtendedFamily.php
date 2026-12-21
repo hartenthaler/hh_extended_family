@@ -26,6 +26,7 @@ namespace Hartenthaler\Webtrees\Module\ExtendedFamily;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Calculation\CalculationFactory;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Calculation\BiologicalFamilyLinks;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Calculation\BloodRelationships;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Calculation\RelationshipCoefficients;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Calculation\FamilyRecords;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Calculation\SosaLabels;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Calculation\SummaryBuilder;
@@ -58,6 +59,7 @@ class ExtendedFamily
     private SummaryBuilder $summaryBuilder;
     public ?BloodRelationships $bloodRelationships = null;
     public ?DnaSupport $dnaSupport = null;
+    public ?RelationshipCoefficients $relationshipCoefficients = null;
         
     /**
      * @var $filters                                        array<string,ExtendedFamilyFilterResult> (index is
@@ -86,6 +88,15 @@ class ExtendedFamily
         $this->constructProband($proband);
         $this->constructCalculators();
         $this->constructFiltersExtendedFamilyParts();
+        if ($this->config->showRelationshipCoefficients && $this->config->relationshipCoefficientDisplay !== 'never') {
+            $displayed = [];
+            foreach ($this->filters as $filter) {
+                foreach ($this->familyRecords->collectDisplayedIndividuals($filter) as $person) {
+                    $displayed[$person->xref()] = $person;
+                }
+            }
+            $this->relationshipCoefficients = new RelationshipCoefficients($proband, $displayed);
+        }
     }
 
     /**

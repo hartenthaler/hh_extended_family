@@ -18,6 +18,12 @@ use Fisharebest\Webtrees\View;
   newSheet.setAttribute("href","<?= $extended_family_css ?>");
   document.head.appendChild(newSheet);
 
+  document.querySelectorAll('[data-hh-coefficient-tooltip]').forEach((button) => {
+      if (window.bootstrap?.Tooltip) {
+          bootstrap.Tooltip.getOrCreateInstance(button, {trigger: 'hover focus', html: false});
+      }
+  });
+
   // filter: reset filter values
   sessionStorage.removeItem('sexFilterValue');
   sessionStorage.removeItem('aliveFilterValue');

@@ -48,6 +48,8 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\DnaSupportBadge;
                                     <?php if ($entry->associatedIndividual instanceof Individual): ?>
                                         <?php $relationshipName = $extfam_obj->config->showRelationshipToProband ? ExtendedFamilySupport::relationshipNameToProband($entry->associatedIndividual, $extfam_obj->proband->indi) : '' ?>
                                         <?= ExtendedFamilySupport::individualLink($entry->associatedIndividual, $relationshipName) ?>
+                                        <?= \Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RelationshipCoefficientBadge::render(
+                                            $entry->associatedIndividual, $extfam_obj, $module ?? '', $propName) ?>
                                         <?= BloodRelationshipBadge::render($entry->associatedIndividual, $extfam_obj, $propName) ?>
                                         <?= DnaSupportBadge::render(
                                             $entry->associatedIndividual, $extfam_obj, $module ?? '', $propName

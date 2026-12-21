@@ -7,6 +7,19 @@ User-visible translation updates must be mentioned in both the changelog and the
 
 ## After the latest release / Nach dem letzten Release
 
+- Add optional individual coefficients of relationship, accounting for multiple
+  biological paths and inbreeding, with a separate administrator option for
+  always displaying them, displaying them only when different from a visible
+  family-part reference, or never calculating/displaying them. Without a reference
+  label, the conditional mode displays the value too. Use the same small green
+  lettering as the biological-relationship badge. Show explanations and paths on demand,
+  print the values, and explain the proband's nonzero inbreeding in the summary.
+  Incomplete or ambiguous calculations do not produce a misleading percentage (#352).
+- Localise the typical relationship percentage in family-part headings, including
+  the decimal separator and percent format.
+- Resolve biological ancestry separately for each parent, retaining a documented
+  biological connection to one parent when the other relationship is adoptive.
+
 - Update Dutch relationship labels, thanks to TheDutchJewel (#363).
 - Offer optional historical and current GOV hierarchies for person and family
   event details, using GOV4Webtrees and visible GOV identifiers.

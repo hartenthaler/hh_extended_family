@@ -1,0 +1,210 @@
+[
+  {
+    "title": "Parent-child",
+    "proband": "BP",
+    "person": "BF",
+    "relationship": 0.5,
+    "status": "complete",
+    "role": "none"
+  },
+  {
+    "title": "Full siblings",
+    "proband": "BP",
+    "person": "BS",
+    "relationship": 0.5,
+    "status": "complete",
+    "role": "none"
+  },
+  {
+    "title": "Half siblings",
+    "proband": "BP",
+    "person": "BH",
+    "relationship": 0.25,
+    "status": "complete",
+    "role": "none"
+  },
+  {
+    "title": "Uncle-nephew",
+    "proband": "BP",
+    "person": "BU",
+    "relationship": 0.25,
+    "status": "complete",
+    "role": "none"
+  },
+  {
+    "title": "First cousins",
+    "proband": "BP",
+    "person": "BC",
+    "relationship": 0.125,
+    "status": "complete",
+    "role": "none"
+  },
+  {
+    "title": "Own child",
+    "proband": "BP",
+    "person": "BCH",
+    "relationship": 0.5,
+    "status": "complete",
+    "role": "none"
+  },
+  {
+    "title": "Double first cousins",
+    "proband": "DX",
+    "person": "DY",
+    "relationship": 0.25,
+    "status": "complete",
+    "role": "none"
+  },
+  {
+    "title": "FREL/MREL biological mother",
+    "proband": "AX",
+    "person": "AM",
+    "relationship": 0.5,
+    "status": "complete",
+    "role": "none"
+  },
+  {
+    "title": "FREL/MREL adoptive father",
+    "proband": "AX",
+    "person": "AF",
+    "relationship": 0,
+    "status": "complete",
+    "role": "none"
+  },
+  {
+    "title": "ADOP HUSB biological mother",
+    "proband": "AY",
+    "person": "AM",
+    "relationship": 0.5,
+    "status": "complete",
+    "role": "none"
+  },
+  {
+    "title": "ADOP HUSB adoptive father",
+    "proband": "AY",
+    "person": "AF",
+    "relationship": 0,
+    "status": "complete",
+    "role": "none"
+  },
+  {
+    "title": "Maternal half siblings despite adoption",
+    "proband": "AX",
+    "person": "AZ",
+    "relationship": 0.25,
+    "status": "complete",
+    "role": "none"
+  },
+  {
+    "title": "Ambiguous father role",
+    "proband": "QCH",
+    "person": "QM",
+    "relationship": null,
+    "status": "incomplete_parentage",
+    "role": "none"
+  },
+  {
+    "title": "Cycle endpoint",
+    "proband": "CY1",
+    "person": "BG1",
+    "relationship": null,
+    "status": "cyclic_parentage",
+    "role": "none"
+  },
+  {
+    "title": "Cycle descendant",
+    "proband": "CY3",
+    "person": "BG1",
+    "relationship": null,
+    "status": "cyclic_parentage",
+    "role": "none"
+  },
+  {
+    "title": "Confidential FAMC none",
+    "proband": "PC",
+    "person": "PM",
+    "relationship": 0,
+    "status": "complete",
+    "role": "none"
+  },
+  {
+    "title": "Confidential ADOP none",
+    "proband": "PAC",
+    "person": "PM",
+    "relationship": 0,
+    "status": "complete",
+    "role": "none"
+  },
+  {
+    "title": "Confidential FAMC admin",
+    "proband": "PC",
+    "person": "PM",
+    "relationship": 0.5,
+    "status": "complete",
+    "role": "admin"
+  },
+  {
+    "title": "Confidential ADOP admin",
+    "proband": "PAC",
+    "person": "PM",
+    "relationship": 0.5,
+    "status": "complete",
+    "role": "admin"
+  },
+  {
+    "title": "Private only common ancestor visitor",
+    "proband": "HC1",
+    "person": "HC2",
+    "relationship": 0,
+    "status": "complete",
+    "role": "none"
+  },
+  {
+    "title": "Private only common ancestor manager",
+    "proband": "HC1",
+    "person": "HC2",
+    "relationship": 0.0625,
+    "status": "complete",
+    "role": "admin"
+  },
+  {
+    "title": "Fourth-cousin spouse",
+    "proband": "RPRO",
+    "person": "RWIFE",
+    "relationship": 0.001953125,
+    "status": "complete",
+    "role": "none"
+  },
+  {
+    "title": "Partners nephew: half spouse coefficient",
+    "proband": "RPRO",
+    "person": "RN",
+    "relationship": 0.0009765625,
+    "status": "complete",
+    "role": "none"
+  },
+  {
+    "title": "Partners grandnephew: quarter spouse coefficient",
+    "proband": "RPRO",
+    "person": "RGN",
+    "relationship": 0.00048828125,
+    "status": "complete",
+    "role": "none"
+  },
+  {
+    "title": "Own biological nephew",
+    "proband": "RPRO",
+    "person": "RON",
+    "relationship": 0.25,
+    "status": "complete",
+    "role": "none"
+  },
+  {
+    "title": "Own biological grandnephew",
+    "proband": "RPRO",
+    "person": "ROGN",
+    "relationship": 0.125,
+    "status": "complete",
+    "role": "none"
+  }
+]

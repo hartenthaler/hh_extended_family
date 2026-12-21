@@ -18,6 +18,7 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\PlaceAbbreviation;
  * @var boolean                 $show_labels
  * @var string                  $show_blood_relationships
  * @var string                  $show_dna_support
+ * @var string                  $show_relationship_coefficients
  * @var boolean                 $show_sosa_numbers
  * @var boolean                 $show_relationship_to_proband
  * @var string                  $step_parent_concept
@@ -497,6 +498,24 @@ $coreYes = MoreI18N::xlate('yes');
                         'options' => [$coreYes, $coreNo], 'selected' => (int) $show_blood_relationships]) ?>
                     <p class="small text-muted">
                         <?= I18N::translate('Mark positively established relationships with the proband, including exceptions to the family-part heading.') ?>
+                    </p>
+                </div>
+            </div>
+        </fieldset>
+        <fieldset class="form-group">
+            <div class="row">
+                <legend class="col-form-label col-sm-3">
+                    <?= I18N::translate('Show coefficients of relationship') ?>
+                </legend>
+                <div class="col-sm-9">
+                    <?= view('components/radios-inline', ['name' => 'show_relationship_coefficients',
+                        'options' => [
+                            0 => I18N::translateContext('Relationship coefficient display', 'Always'),
+                            2 => I18N::translate('Only when different from the displayed family-part value'),
+                            1 => MoreI18N::xlate('Never'),
+                        ], 'selected' => (int) $show_relationship_coefficients]) ?>
+                    <p class="small text-muted">
+                        <?= I18N::translate('Show coefficients always, only when they differ from a visible family-part value, or never. Without that reference label, both display modes show the coefficient. Never also disables the calculation. This setting is independent of biological labels and DNA icons.') ?>
                     </p>
                 </div>
             </div>

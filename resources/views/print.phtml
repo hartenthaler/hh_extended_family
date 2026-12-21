@@ -82,6 +82,7 @@ $summaryName = '<span class="hh-extended-family-summary-name">' . $extfam_obj->p
     <?php if ($extfam_obj->config->showSummary == 1 && ($filterObj->efp->summary->allCount > 0
         || ($filterObj->efp->summary->disprovenParentage ?? []) !== [])) : ?>
         <?= view($module . '::partials/summary', [
+                    'module' => $module,
             'extfam_obj' => $extfam_obj,
             'filterObj'  => $filterObj,
         ]) ?>

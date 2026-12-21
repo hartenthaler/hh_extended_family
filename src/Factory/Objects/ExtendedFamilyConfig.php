@@ -51,6 +51,8 @@ class ExtendedFamilyConfig
         public bool $showFamilyEvents = true,
         public bool $showBloodRelationships = true,
         public bool $showDnaSupport = true,
+        public bool $showRelationshipCoefficients = true,
+        public string $relationshipCoefficientDisplay = 'always',
     ) {
     }
 }

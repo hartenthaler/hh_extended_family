@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-20 23:15+0100\n"
+"POT-Creation-Date: 2026-12-21 09:40+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Hermann Hartenthaler <hermann@hartenthaler.de>\n"
 "Language-Team: \n"
@@ -108,6 +108,75 @@ msgstr "Con"
 msgid "Person or name"
 msgstr ""
 
+#: resources/views/modals/relationship-coefficient.phtml:10
+#: resources/views/modals/relationship-coefficient.phtml:15
+#: src/Presentation/CoefficientFormatter.php:31
+msgid "Coefficient of relationship (Wright)"
+msgstr ""
+
+#: resources/views/modals/relationship-coefficient.phtml:17
+#: src/Presentation/CoefficientFormatter.php:33
+msgid "Kinship coefficient"
+msgstr ""
+
+#: resources/views/modals/relationship-coefficient.phtml:19
+#: src/Presentation/CoefficientFormatter.php:34
+#: src/Presentation/RelationshipCoefficientBadge.php:50
+msgid "Inbreeding coefficient of the proband"
+msgstr ""
+
+#: resources/views/modals/relationship-coefficient.phtml:21
+#: src/Presentation/CoefficientFormatter.php:36
+msgid "Inbreeding coefficient of this person"
+msgstr ""
+
+#: resources/views/modals/relationship-coefficient.phtml:24
+msgid "The relationship coefficient normalises kinship by the inbreeding of both people. Kinship is the probability that one allele from each person has the same ancestral origin; inbreeding is the corresponding probability for the two alleles of one person."
+msgstr ""
+
+#: resources/views/modals/relationship-coefficient.phtml:29
+msgid "Unknown parents are treated as unrelated founders with no recorded inbreeding. This is a calculation assumption, not a statement about their actual ancestry."
+msgstr ""
+
+#: resources/views/modals/relationship-coefficient.phtml:31
+msgid "Challenged parent–child links were excluded from the calculation."
+msgstr ""
+
+#: resources/views/modals/relationship-coefficient.phtml:34
+msgid "Disproven parent–child links were excluded from the calculation."
+msgstr ""
+
+#: resources/views/modals/relationship-coefficient.phtml:37
+msgid "Common ancestors and paths"
+msgstr ""
+
+#: resources/views/modals/relationship-coefficient.phtml:39
+msgid "These paths connect the proband’s parents and explain the proband’s inbreeding coefficient."
+msgstr ""
+
+#: resources/views/modals/relationship-coefficient.phtml:41
+msgid "Each path contribution refers to kinship (φ), before normalisation. The numerical coefficient is calculated independently of this path list."
+msgstr ""
+
+#: resources/views/modals/relationship-coefficient.phtml:47
+#, php-format
+msgid "Steps from the first parent: %1$s; steps from the second parent: %2$s."
+msgstr ""
+
+#: resources/views/modals/relationship-coefficient.phtml:50
+#, php-format
+msgid "Steps from the proband: %1$s; steps from this person: %2$s."
+msgstr ""
+
+#: resources/views/modals/relationship-coefficient.phtml:55
+#, php-format
+msgid "Contribution to kinship: %s"
+msgstr ""
+
+#: resources/views/modals/relationship-coefficient.phtml:62
+msgid "This path list is incomplete and contains at most 64 paths. Its contributions need not add up to the full kinship coefficient."
+msgstr ""
+
 #: resources/views/partials/clippings-cart-button.phtml:61
 msgid "copy all members of the extended family to the clippings cart"
 msgstr "copy all members of the extended family to the clippings cart"
@@ -168,10 +237,10 @@ msgstr ""
 
 #: resources/views/partials/family-part-header.phtml:26
 #, php-format
-msgid "relationship coefficient: %.1f"
+msgid "relationship coefficient: %s"
 msgstr ""
 
-#: resources/views/partials/family-part-header.phtml:31
+#: resources/views/partials/family-part-header.phtml:32
 msgid "no blood relationship"
 msgstr ""
 
@@ -444,42 +513,42 @@ msgstr ""
 msgid "Last residence"
 msgstr ""
 
-#: resources/views/partials/summary.phtml:28
+#: resources/views/partials/summary.phtml:27
 #, fuzzy, php-format
 #| msgid "Summary for the shown extended family"
 msgid "Summary for the extended family of %s"
 msgstr "Summary for the shown extended family"
 
-#: resources/views/partials/summary.phtml:30
+#: resources/views/partials/summary.phtml:31
 msgid "Summary table for direct line"
 msgstr ""
 
-#: resources/views/partials/summary.phtml:35
+#: resources/views/partials/summary.phtml:36
 msgid "Generation"
 msgstr ""
 
-#: resources/views/partials/summary.phtml:58
+#: resources/views/partials/summary.phtml:59
 msgid "Degree shells"
 msgstr ""
 
-#: resources/views/partials/summary.phtml:63 resources/views/settings.phtml:111
-#: resources/views/settings.phtml:112
+#: resources/views/partials/summary.phtml:64 resources/views/settings.phtml:112
+#: resources/views/settings.phtml:113
 msgid "Degree"
 msgstr ""
 
-#: resources/views/partials/summary.phtml:64
+#: resources/views/partials/summary.phtml:65
 msgid "Number of persons"
 msgstr ""
 
-#: resources/views/partials/summary.phtml:65
+#: resources/views/partials/summary.phtml:66
 msgid "List of linked persons"
 msgstr ""
 
-#: resources/views/partials/summary.phtml:84
+#: resources/views/partials/summary.phtml:85
 msgid "Family role loops"
 msgstr ""
 
-#: resources/views/partials/summary.phtml:89
+#: resources/views/partials/summary.phtml:90
 msgid "family role loop"
 msgstr ""
 
@@ -491,486 +560,503 @@ msgstr ""
 msgid "No family available"
 msgstr "Không có thông tin về gia đình"
 
-#: resources/views/settings.phtml:61 src/ExtendedFamilyTabModule.php:283
+#: resources/views/settings.phtml:62 src/ExtendedFamilyTabModule.php:285
 msgid "small"
 msgstr ""
 
-#: resources/views/settings.phtml:62 src/ExtendedFamilyTabModule.php:284
+#: resources/views/settings.phtml:63 src/ExtendedFamilyTabModule.php:286
 msgid "medium"
 msgstr ""
 
-#: resources/views/settings.phtml:63 src/ExtendedFamilyTabModule.php:285
+#: resources/views/settings.phtml:64 src/ExtendedFamilyTabModule.php:287
 msgid "large"
 msgstr ""
 
-#: resources/views/settings.phtml:88
+#: resources/views/settings.phtml:89
 msgid "In which sequence should the parts of the extended family be shown?"
 msgstr "Thứ tự các thành phần trong gia đình mở rộng được hiển thị?"
 
-#: resources/views/settings.phtml:90 resources/views/settings.phtml:91
+#: resources/views/settings.phtml:91 resources/views/settings.phtml:92
 msgid "Quick selection for family parts"
 msgstr ""
 
-#: resources/views/settings.phtml:94
+#: resources/views/settings.phtml:95
 msgid "Reset order to default"
 msgstr ""
 
-#: resources/views/settings.phtml:99
+#: resources/views/settings.phtml:100
 msgid "Enable all"
 msgstr ""
 
-#: resources/views/settings.phtml:102
+#: resources/views/settings.phtml:103
 msgid "Disable all"
 msgstr ""
 
-#: resources/views/settings.phtml:107
+#: resources/views/settings.phtml:108
 msgid "Disable all non-blood family parts"
 msgstr ""
 
-#: resources/views/settings.phtml:112
+#: resources/views/settings.phtml:113
 msgid "unlimited"
 msgstr ""
 
-#: resources/views/settings.phtml:114
+#: resources/views/settings.phtml:115
 msgid "Enable up to this degree"
 msgstr ""
 
-#: resources/views/settings.phtml:119
+#: resources/views/settings.phtml:120
 msgid "The quick selection changes only the checkboxes below. The order reset changes only the sequence below. The configuration is saved when you click \"save\"."
 msgstr ""
 
-#: resources/views/settings.phtml:126
+#: resources/views/settings.phtml:127
 msgid "Family part (generation relative to proband)"
 msgstr "Thành phần gia đình (generation relative to proband)"
 
-#: resources/views/settings.phtml:127 resources/views/settings.phtml:158
+#: resources/views/settings.phtml:128 resources/views/settings.phtml:159
 msgid "Available to users"
 msgstr ""
 
-#: resources/views/settings.phtml:128 resources/views/settings.phtml:176
+#: resources/views/settings.phtml:129 resources/views/settings.phtml:177
 msgid "Shown by default"
 msgstr ""
 
-#: resources/views/settings.phtml:198
+#: resources/views/settings.phtml:199
 msgid "Should a summary block be shown?"
 msgstr ""
 
-#: resources/views/settings.phtml:199
+#: resources/views/settings.phtml:200
 msgid "The summary contains information about the extended family in total."
 msgstr ""
 
-#: resources/views/settings.phtml:204
+#: resources/views/settings.phtml:205
 msgid "Show summary"
 msgstr ""
 
-#: resources/views/settings.phtml:212
+#: resources/views/settings.phtml:213
 msgid "Should summary statistics be shown?"
 msgstr ""
 
-#: resources/views/settings.phtml:213
+#: resources/views/settings.phtml:214
 msgid "The summary statistics contain additional information about living and deceased members, gender distribution, and the known date range."
 msgstr ""
 
-#: resources/views/settings.phtml:215 resources/views/settings.phtml:292
+#: resources/views/settings.phtml:216 resources/views/settings.phtml:293
 msgid "This option only has an effect if the summary block is shown."
 msgstr ""
 
-#: resources/views/settings.phtml:218
+#: resources/views/settings.phtml:219
 msgid "Summary statistics cannot be shown while the summary block is disabled."
 msgstr ""
 
-#: resources/views/settings.phtml:224
+#: resources/views/settings.phtml:225
 msgid "Show summary statistics"
 msgstr ""
 
-#: resources/views/settings.phtml:235
+#: resources/views/settings.phtml:236
 msgid "Show generation timeline"
 msgstr ""
 
-#: resources/views/settings.phtml:246
+#: resources/views/settings.phtml:247
 msgid "Show family details in family headings"
 msgstr ""
 
-#: resources/views/settings.phtml:252
+#: resources/views/settings.phtml:253
 msgid "Click the information icon next to a family to view its events and children."
 msgstr ""
 
-#: resources/views/settings.phtml:258
+#: resources/views/settings.phtml:259
 msgid "Which columns should be shown in the direct-line summary table?"
 msgstr ""
 
-#: resources/views/settings.phtml:260
+#: resources/views/settings.phtml:261
 msgid "The generation column is always shown. All other columns can be selected by the administrator."
 msgstr ""
 
-#: resources/views/settings.phtml:263
+#: resources/views/settings.phtml:264
 msgid "The direct-line summary table cannot be shown while the summary block or the summary statistics are disabled."
 msgstr ""
 
-#: resources/views/settings.phtml:268
+#: resources/views/settings.phtml:269
 msgid "Summary table columns"
 msgstr ""
 
-#: resources/views/settings.phtml:290
+#: resources/views/settings.phtml:291
 msgid "Should a Degree table be shown?"
 msgstr ""
 
-#: resources/views/settings.phtml:291
+#: resources/views/settings.phtml:292
 msgid "The Degree table lists the number of persons at each distance and provides a list of linked persons."
 msgstr ""
 
-#: resources/views/settings.phtml:294
+#: resources/views/settings.phtml:295
 msgid "The Degree table cannot be shown while the summary block is disabled."
 msgstr ""
 
-#: resources/views/settings.phtml:298
+#: resources/views/settings.phtml:299
 msgid "Show Degree table"
 msgstr ""
 
-#: resources/views/settings.phtml:305
+#: resources/views/settings.phtml:306
 msgid "How should empty parts of extended family be presented?"
 msgstr "Các thành phần gia đình không có thông tin được trình bày như thế nào?"
 
-#: resources/views/settings.phtml:307
+#: resources/views/settings.phtml:308
 #, fuzzy
 msgid "The option to collect messages about empty family parts at the summary block only has an effect if the summary block is shown."
 msgstr "Không, nhưng thu thập thông báo về các khối trống ở cuối"
 
-#: resources/views/settings.phtml:310
+#: resources/views/settings.phtml:311
 msgid "Empty family parts cannot be collected at the summary block while the summary block is disabled."
 msgstr ""
 
-#: resources/views/settings.phtml:316
+#: resources/views/settings.phtml:317
 msgid "Show empty block"
 msgstr "Hiển thị thành phần gia đình không có thông tin"
 
-#: resources/views/settings.phtml:319
+#: resources/views/settings.phtml:320
 msgid "never"
 msgstr "Không hiển thị"
 
-#: resources/views/settings.phtml:319
+#: resources/views/settings.phtml:320
 #, fuzzy
 msgid "no, but collect messages about empty blocks at the summary block"
 msgstr "Không, nhưng thu thập thông báo về các khối trống ở cuối"
 
-#: resources/views/settings.phtml:319
+#: resources/views/settings.phtml:320
 msgid "yes, always at standard location"
 msgstr "Luôn hiển thị"
 
-#: resources/views/settings.phtml:324
+#: resources/views/settings.phtml:325
 msgid "Count the members of the partner network as members of the extended family?"
 msgstr ""
 
-#: resources/views/settings.phtml:326
+#: resources/views/settings.phtml:327
 msgid "If you select \"no\", then the additional members in the partner network will not be counted to the total number of individuals in the extended family."
 msgstr ""
 
-#: resources/views/settings.phtml:327
+#: resources/views/settings.phtml:328
 msgid "And these persons and families will be not selected when a user decides to copy the extended family to the clippings cart."
 msgstr ""
 
-#: resources/views/settings.phtml:328
+#: resources/views/settings.phtml:329
 msgid "But even in this case, you can copy these persons and families to the clippings cart by using a special menu topic of the custom module \"enhanced clippings cart\": \"add partner chains for an individual\"."
 msgstr ""
 
-#: resources/views/settings.phtml:329
+#: resources/views/settings.phtml:330
 msgid "This is only relevant if you have chosen in the above table, that the partner network should be shown as a part of the extended family."
 msgstr ""
 
-#: resources/views/settings.phtml:335
+#: resources/views/settings.phtml:336
 msgid "Include them"
 msgstr ""
 
-#: resources/views/settings.phtml:343
+#: resources/views/settings.phtml:344
 msgid "Which additional information should be shown?"
 msgstr ""
 
-#: resources/views/settings.phtml:344
+#: resources/views/settings.phtml:345
 msgid "Birth and death are always shown. The options below control additional information."
 msgstr ""
 
-#: resources/views/settings.phtml:346
+#: resources/views/settings.phtml:347
 msgid "Show last occupation"
 msgstr ""
 
-#: resources/views/settings.phtml:347
+#: resources/views/settings.phtml:348
 msgid "Show last residence"
 msgstr ""
 
-#: resources/views/settings.phtml:348
+#: resources/views/settings.phtml:349
 msgid "Use a baptismal date as a fallback for a missing birth date"
 msgstr ""
 
-#: resources/views/settings.phtml:361
+#: resources/views/settings.phtml:362
 msgid "Preferred baptismal event"
 msgstr ""
 
-#: resources/views/settings.phtml:364
+#: resources/views/settings.phtml:365
 msgid "Christening (CHR)"
 msgstr ""
 
-#: resources/views/settings.phtml:365
+#: resources/views/settings.phtml:366
 msgid "Baptism (BAPM)"
 msgstr ""
 
-#: resources/views/settings.phtml:367
+#: resources/views/settings.phtml:368
 msgid "If both events are available, this event is used first as the birth-date fallback."
 msgstr ""
 
-#: resources/views/settings.phtml:372
+#: resources/views/settings.phtml:373
 msgid "Which place information should be shown in event boxes?"
 msgstr ""
 
-#: resources/views/settings.phtml:373
+#: resources/views/settings.phtml:374
 msgid "You can show the place from the GEDCOM PLAC tag, the shared-place (_LOC) hierarchy at the event date, the current shared-place hierarchy, or any combination of these sources. PLAC place names can be shown in full or abbreviated form."
 msgstr ""
 
-#: resources/views/settings.phtml:378
+#: resources/views/settings.phtml:379
 msgid "PLAC place format"
 msgstr ""
 
-#: resources/views/settings.phtml:386
+#: resources/views/settings.phtml:387
 msgid "Place information sources"
 msgstr ""
 
-#: resources/views/settings.phtml:388
+#: resources/views/settings.phtml:389
 msgid "PLAC information"
 msgstr ""
 
-#: resources/views/settings.phtml:389
+#: resources/views/settings.phtml:390
 msgid "_LOC hierarchy at the event date"
 msgstr ""
 
-#: resources/views/settings.phtml:390
+#: resources/views/settings.phtml:391
 msgid "Current _LOC hierarchy"
 msgstr ""
 
-#: resources/views/settings.phtml:391
+#: resources/views/settings.phtml:392
 msgid "GOV hierarchy at the event date"
 msgstr ""
 
-#: resources/views/settings.phtml:392
+#: resources/views/settings.phtml:393
 msgid "GOV hierarchy today"
 msgstr ""
 
-#: resources/views/settings.phtml:400
+#: resources/views/settings.phtml:401
 msgid "GOV hierarchies require GOV4Webtrees and an explicit GOV identifier. Public GOV identifiers are sent to GOV; names and event dates are not sent. Historical hierarchies require a bounded event date."
 msgstr ""
 
-#: resources/views/settings.phtml:402
+#: resources/views/settings.phtml:403
 msgid "Show name of proband as short name or as full name?"
 msgstr "Hiển thị tên dưới dạng tên ngắn hay tên đầy đủ?"
 
-#: resources/views/settings.phtml:403
+#: resources/views/settings.phtml:404
 msgid "The short name is based on the probands Rufname or nickname. If these are not available, the first of the given names is used, if one is given. Otherwise the last name is used."
 msgstr "Tên viết tắt dựa hoặc biệt danh. Nếu chúng không có sẵn, tên đầu tiên trong số các tên đã cho sẽ được sử dụng, nếu một tên được đưa ra. Nếu không, họ sẽ được sử dụng."
 
-#: resources/views/settings.phtml:408
+#: resources/views/settings.phtml:409
 msgid "Show short name"
 msgstr "Hiển thị tên rút gọn"
 
-#: resources/views/settings.phtml:416
+#: resources/views/settings.phtml:417
 #, fuzzy
 msgid "Show parameters of extended family part?"
 msgstr "Các thành phần gia đình không có thông tin được trình bày như thế nào?"
 
-#: resources/views/settings.phtml:417
+#: resources/views/settings.phtml:418
 msgid "Display of additional information for each part of the extended family, such as the generation shift and the coefficient of relationship, which is a measure of the degree of consanguinity."
 msgstr ""
 
-#: resources/views/settings.phtml:422
+#: resources/views/settings.phtml:423
 #, fuzzy
 msgid "Show parameters"
 msgstr "Hiển thị nhãn dán"
 
-#: resources/views/settings.phtml:430
+#: resources/views/settings.phtml:431
 msgid "Use the compact design?"
 msgstr "Hiển thị các thông tin rút gọn?"
 
-#: resources/views/settings.phtml:431
+#: resources/views/settings.phtml:432
 msgid "The compact design only shows the name and life span for each person. The enriched design also shows a photo (if this is activated for this tree) as well as birth and death information and optional additional information."
 msgstr ""
 
-#: resources/views/settings.phtml:436
+#: resources/views/settings.phtml:437
 msgid "Use the compact design"
 msgstr "Áp dụng hiển thị thông tin rút gọn"
 
-#: resources/views/settings.phtml:444
+#: resources/views/settings.phtml:445
 msgid "Which thumbnail size should be used in the enriched design?"
 msgstr ""
 
-#: resources/views/settings.phtml:445
+#: resources/views/settings.phtml:446
 msgid "This setting affects the photo or silhouette size in the enriched design. The compact design does not show thumbnails."
 msgstr ""
 
-#: resources/views/settings.phtml:450
+#: resources/views/settings.phtml:451
 msgid "Thumbnail size"
 msgstr ""
 
-#: resources/views/settings.phtml:458
+#: resources/views/settings.phtml:459
 msgid "How should step-parent relationships be interpreted?"
 msgstr ""
 
-#: resources/views/settings.phtml:459
+#: resources/views/settings.phtml:460
 msgid "The strict concept treats a parent's earlier partner as no step-parent of children from a later partnership. The relaxed concept keeps the previous symmetrical patchwork interpretation."
 msgstr ""
 
-#: resources/views/settings.phtml:464
+#: resources/views/settings.phtml:465
 msgid "Step-parent concept"
 msgstr ""
 
-#: resources/views/settings.phtml:467
+#: resources/views/settings.phtml:468
 msgid "relaxed / symmetrical"
 msgstr ""
 
-#: resources/views/settings.phtml:467
+#: resources/views/settings.phtml:468
 msgid "strict / sequential"
 msgstr ""
 
-#: resources/views/settings.phtml:472
+#: resources/views/settings.phtml:473
 msgid "Labels"
 msgstr ""
 
-#: resources/views/settings.phtml:473
+#: resources/views/settings.phtml:474
 msgid "Labels (or stickers) are used for example for adopted persons or foster children."
 msgstr "Nhãn (hoặc nhãn dán) được sử dụng chẳng hạn cho người được nhận nuôi hoặc cha/mẹ kế. "
 
-#: resources/views/settings.phtml:474
+#: resources/views/settings.phtml:475
 msgid "Show labels in special situations?"
 msgstr "Hiển thị nhãn trong các trường hợp đặc biệt?"
 
-#: resources/views/settings.phtml:479
+#: resources/views/settings.phtml:480
 msgid "Show labels"
 msgstr "Hiển thị nhãn dán"
 
-#: resources/views/settings.phtml:484
+#: resources/views/settings.phtml:485
 msgid "Examples: adoption, foster care, rada, levirate, sororate, twins, and other special family situations."
 msgstr ""
 
-#: resources/views/settings.phtml:493
+#: resources/views/settings.phtml:494
 msgid "Show established biological relationships"
 msgstr ""
 
-#: resources/views/settings.phtml:499
+#: resources/views/settings.phtml:500
 msgid "Mark positively established relationships with the proband, including exceptions to the family-part heading."
 msgstr ""
 
-#: resources/views/settings.phtml:507
-msgid "Show DNA-supported connections"
+#: resources/views/settings.phtml:508
+msgid "Show coefficients of relationship"
 msgstr ""
 
 #: resources/views/settings.phtml:513
-msgid "Show helix icons for connections supported by documented autosomal DNA matches. Visible only to tree members and higher access levels."
+msgctxt "Relationship coefficient display"
+msgid "Always"
+msgstr ""
+
+#: resources/views/settings.phtml:514
+msgid "Only when different from the displayed family-part value"
 msgstr ""
 
 #: resources/views/settings.phtml:518
-msgid "Show SOSA numbers for the proband and biological ancestors?"
+msgid "Show coefficients always, only when they differ from a visible family-part value, or never. Without that reference label, both display modes show the coefficient. Never also disables the calculation. This setting is independent of biological labels and DNA icons."
 msgstr ""
 
-#: resources/views/settings.phtml:519
-msgid "SOSA numbers are shown as separate labels for the proband and biological ancestors in the direct line."
-msgstr ""
-
-#: resources/views/settings.phtml:524
-msgid "Show SOSA numbers"
+#: resources/views/settings.phtml:526
+msgid "Show DNA-supported connections"
 msgstr ""
 
 #: resources/views/settings.phtml:532
-msgid "Should Degree labels be shown?"
+msgid "Show helix icons for connections supported by documented autosomal DNA matches. Visible only to tree members and higher access levels."
 msgstr ""
 
-#: resources/views/settings.phtml:533
-msgid "Degree follows the WikiTree definition and counts parent, child, partner, and sibling relationships as one step."
+#: resources/views/settings.phtml:537
+msgid "Show SOSA numbers for the proband and biological ancestors?"
 msgstr ""
 
-#: resources/views/settings.phtml:536
-msgid "Show Degree labels"
+#: resources/views/settings.phtml:538
+msgid "SOSA numbers are shown as separate labels for the proband and biological ancestors in the direct line."
 msgstr ""
 
 #: resources/views/settings.phtml:543
-msgid "Show relationship to the proband as mouse-over text?"
+msgid "Show SOSA numbers"
 msgstr ""
 
-#: resources/views/settings.phtml:544
-msgid "This shows the relationship of a person to the proband when the mouse pointer is over the name."
-msgstr ""
-
-#: resources/views/settings.phtml:546 src/ExtendedFamilyTabModule.php:1011
-msgid "Vesta relationship names are not available. Mouse-over text for relationships to the proband will not be shown."
+#: resources/views/settings.phtml:551
+msgid "Should Degree labels be shown?"
 msgstr ""
 
 #: resources/views/settings.phtml:552
+msgid "Degree follows the WikiTree definition and counts parent, child, partner, and sibling relationships as one step."
+msgstr ""
+
+#: resources/views/settings.phtml:555
+msgid "Show Degree labels"
+msgstr ""
+
+#: resources/views/settings.phtml:562
+msgid "Show relationship to the proband as mouse-over text?"
+msgstr ""
+
+#: resources/views/settings.phtml:563
+msgid "This shows the relationship of a person to the proband when the mouse pointer is over the name."
+msgstr ""
+
+#: resources/views/settings.phtml:565 src/ExtendedFamilyTabModule.php:1032
+msgid "Vesta relationship names are not available. Mouse-over text for relationships to the proband will not be shown."
+msgstr ""
+
+#: resources/views/settings.phtml:571
 #, fuzzy
 #| msgid "Show filter options"
 msgid "Show relationship"
 msgstr "Hiển thị các tùy chọn bộ lọc"
 
-#: resources/views/settings.phtml:560
+#: resources/views/settings.phtml:579
 msgid "Buttons"
 msgstr ""
 
-#: resources/views/settings.phtml:562
+#: resources/views/settings.phtml:581
 msgid "Show options to filter the results?"
 msgstr "Hiển thị các tùy chọn để lọc kết quả?"
 
-#: resources/views/settings.phtml:563
+#: resources/views/settings.phtml:582
 msgid "This allows a user to filter the members of the extended family by gender and if they are alive or dead."
 msgstr ""
 
-#: resources/views/settings.phtml:568
+#: resources/views/settings.phtml:587
 msgid "Show filter options"
 msgstr "Hiển thị các tùy chọn bộ lọc"
 
-#: resources/views/settings.phtml:576
+#: resources/views/settings.phtml:595
 #, fuzzy
 msgid "Show a button \"Print/PDF\"?"
 msgstr "copy to clippings cart"
 
-#: resources/views/settings.phtml:577
+#: resources/views/settings.phtml:596
 msgid "This allows a user to open a print-optimized view and save it as a PDF file from the browser print dialog."
 msgstr ""
 
-#: resources/views/settings.phtml:582 resources/views/settings.phtml:601
+#: resources/views/settings.phtml:601 resources/views/settings.phtml:620
 #, fuzzy
 msgid "Show button"
 msgstr "Hiển thị các tùy chọn bộ lọc"
 
-#: resources/views/settings.phtml:590
+#: resources/views/settings.phtml:609
 msgid "Show a button \"Copy to clippings cart\"?"
 msgstr ""
 
-#: resources/views/settings.phtml:591
+#: resources/views/settings.phtml:610
 msgid "This allows a user to copy all members of the extended family to the clippings cart."
 msgstr ""
 
-#: resources/views/settings.phtml:594 src/ExtendedFamilyTabModule.php:1001
+#: resources/views/settings.phtml:613 src/ExtendedFamilyTabModule.php:1022
 msgid "The custom module “huhwt-cce” is not available. The button “Copy to clippings cart” will use the internal Extended Family action."
 msgstr ""
 
-#: resources/views/settings.phtml:613
+#: resources/views/settings.phtml:632
 msgid "Clippings cart action"
 msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: resources/views/settings.phtml:616 src/ExtendedFamilyTabModule.php:1021
-#: src/ExtendedFamilyTabModule.php:1322
+#: resources/views/settings.phtml:635 src/ExtendedFamilyTabModule.php:1042
+#: src/ExtendedFamilyTabModule.php:1368
 msgid "Extended family"
 msgstr "Gia đình mở rộng"
 
-#: resources/views/settings.phtml:616
+#: resources/views/settings.phtml:635
 msgid "huhwt-cce (recommended)"
 msgstr ""
 
-#: resources/views/settings.phtml:624
+#: resources/views/settings.phtml:643
 msgid "When should the extended family tab be loaded?"
 msgstr ""
 
-#: resources/views/settings.phtml:625
+#: resources/views/settings.phtml:644
 msgid "Choose whether the extended family tab content is calculated immediately while the individual page opens or later by Ajax when the user opens the tab. Loading it immediately can lead to generally longer page load times."
 msgstr ""
 
-#: resources/views/settings.phtml:630
+#: resources/views/settings.phtml:649
 msgid "Load later"
 msgstr ""
 
@@ -997,58 +1083,58 @@ msgctxt "Association role"
 msgid "Godmother confirmation"
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:680
+#: src/ExtendedFamilyTabModule.php:701
 #: src/Presentation/LineageTablePresenter.php:56
 msgid "Relation"
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:681
+#: src/ExtendedFamilyTabModule.php:702
 #: src/Presentation/LineageTablePresenter.php:60
 msgid "Total profiles"
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:682
+#: src/ExtendedFamilyTabModule.php:703
 #: src/Presentation/LineageTablePresenter.php:64
 msgid "Living / deceased"
 msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/ExtendedFamilyTabModule.php:683
+#: src/ExtendedFamilyTabModule.php:704
 #: src/Presentation/LineageTablePresenter.php:68
 #, fuzzy
 #| msgid "Biological parents"
 msgid "Biological"
 msgstr "Bố mẹ"
 
-#: src/ExtendedFamilyTabModule.php:684
+#: src/ExtendedFamilyTabModule.php:705
 #: src/Presentation/LineageTablePresenter.php:72
 msgid "Earliest / latest birth year"
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:685
+#: src/ExtendedFamilyTabModule.php:706
 #: src/Presentation/LineageTablePresenter.php:78
 msgid "Average birth year"
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:686
+#: src/ExtendedFamilyTabModule.php:707
 #: src/Presentation/LineageTablePresenter.php:83
 msgid "Average marriage age"
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:687
+#: src/ExtendedFamilyTabModule.php:708
 #: src/Presentation/LineageTablePresenter.php:88
 msgid "Generation length"
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:688
+#: src/ExtendedFamilyTabModule.php:709
 #: src/Presentation/LineageTablePresenter.php:93
 msgid "Average lifespan"
 msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/ExtendedFamilyTabModule.php:689
+#: src/ExtendedFamilyTabModule.php:710
 #: src/Presentation/LineageTablePresenter.php:98
 #, fuzzy
 #| msgid "Grandchildren"
@@ -1057,19 +1143,19 @@ msgstr "Cháu nội"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/ExtendedFamilyTabModule.php:1031
+#: src/ExtendedFamilyTabModule.php:1052
 msgid "A tab showing the extended family of an individual."
 msgstr "Một bảng hiển thị thêm các thành phần gia đình mở rộng của một cá nhân."
 
-#: src/ExtendedFamilyTabModule.php:1178 src/ExtendedFamilyTabModule.php:1368
+#: src/ExtendedFamilyTabModule.php:1199 src/ExtendedFamilyTabModule.php:1414
 msgid "The selected individual could not be found."
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:1361
+#: src/ExtendedFamilyTabModule.php:1407
 msgid "The selected tree could not be found."
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:1395
+#: src/ExtendedFamilyTabModule.php:1441
 #, php-format
 msgid "The extended family has been copied to the clippings cart. New entries: %s"
 msgstr ""
@@ -2414,20 +2500,44 @@ msgstr ""
 msgid "GOV today"
 msgstr ""
 
-#: src/Presentation/BloodRelationshipBadge.php:24
+#: src/Presentation/BloodRelationshipBadge.php:34
 msgid "Also biologically related"
 msgstr ""
 
-#: src/Presentation/BloodRelationshipBadge.php:25
+#: src/Presentation/BloodRelationshipBadge.php:35
 msgid "Biologically related"
 msgstr ""
 
-#: src/Presentation/BloodRelationshipBadge.php:27
+#: src/Presentation/BloodRelationshipBadge.php:37
 msgid "This person is also biologically related to the proband. This additional connection is based on the recorded family relationships."
 msgstr ""
 
-#: src/Presentation/BloodRelationshipBadge.php:28
+#: src/Presentation/BloodRelationshipBadge.php:38
 msgid "A biological relationship with the proband is established by genealogical research."
+msgstr ""
+
+#: src/Presentation/CoefficientFormatter.php:23
+msgid "Calculated from the recorded biological parent links available to you. Additional or corrected ancestry can change this value. This is not measured DNA sharing."
+msgstr ""
+
+#: src/Presentation/CoefficientFormatter.php:43
+msgid "The recorded ancestry contains a cycle. No coefficient is shown for affected people."
+msgstr ""
+
+#: src/Presentation/CoefficientFormatter.php:44
+msgid "The biological parentage is ambiguous or contradictory. No coefficient is shown."
+msgstr ""
+
+#: src/Presentation/CoefficientFormatter.php:45
+msgid "The ancestry search reached a work limit. No partial coefficient is shown."
+msgstr ""
+
+#: src/Presentation/CoefficientFormatter.php:47
+msgid "The calculation reached a work limit. No partial coefficient is shown."
+msgstr ""
+
+#: src/Presentation/CoefficientFormatter.php:48
+msgid "No coefficient could be calculated from the available pedigree."
 msgstr ""
 
 #: src/Presentation/DnaSearchLimits.php:18
@@ -4163,6 +4273,15 @@ msgstr "con theo Rada của"
 
 #: src/Presentation/FamilyRoleLoopRelationLabel.php:30
 msgid "child of"
+msgstr ""
+
+#: src/Presentation/RelationshipCoefficientBadge.php:32
+#, php-format
+msgid "Coefficient: %s"
+msgstr ""
+
+#: src/Presentation/RelationshipCoefficientBadge.php:33
+msgid "Coefficient unavailable"
 msgstr ""
 
 #: src/Presentation/SummaryTextPresenter.php:29

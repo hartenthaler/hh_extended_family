@@ -22,6 +22,8 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\DnaSupportBadge;
     <?php include __DIR__ . '/person-additional-details.phtml'; ?>
 <?php endif ?>
 <?php include __DIR__ . '/degree-label.phtml'; ?>
+<?= \Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RelationshipCoefficientBadge::render(
+    $indi, $extfam_obj, $module ?? '', $propName ?? '') ?>
 <?= BloodRelationshipBadge::render($indi, $extfam_obj, $propName ?? '') ?>
 <?= DnaSupportBadge::render($indi, $extfam_obj, $module ?? '', $propName ?? '') ?>
 <?php if ($extfam_obj->config->showLabels && $entry->labels): ?>

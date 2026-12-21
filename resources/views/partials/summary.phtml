@@ -23,9 +23,10 @@ $summarySentences = (new SummaryTextPresenter($formatter))->sentences(
 $formatGeneration = $formatter->formatGeneration(...);
 $formatRelation = $formatter->formatRelation(...);
 ?>
-
 <div id="hh-extended-family-summary-block">
     <h2><?= I18N::translate('Summary for the extended family of %s',$extfam_obj->proband->niceName->name) ?></h2>
+    <?= \Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RelationshipCoefficientBadge::summary(
+        $extfam_obj, $module ?? '') ?>
     <?php if ($extfam_obj->config->showSummaryStatistics && $statistics !== null && $lineageRows !== []) : ?>
         <p class="hh-extended-family-table-caption"><em><?= I18N::translate('Summary table for direct line') ?></em></p>
         <div class="table-responsive">

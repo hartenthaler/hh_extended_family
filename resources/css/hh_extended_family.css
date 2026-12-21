@@ -617,8 +617,22 @@
     margin: 12mm;
 }
 
-.hh-blood-relationship {
+.hh-blood-relationship,
+.hh-relationship-coefficient {
     border-inline-start: 0.3em solid #226644;
+}
+
+/* Inherit the normal badge's small green text instead of Bootstrap link typography. */
+.hh-relationship-coefficient > .btn,
+.hh-relationship-coefficient > .btn:hover,
+.hh-relationship-coefficient > .btn:focus,
+.hh-relationship-coefficient > .btn:active {
+    color: inherit;
+    font: inherit;
+    line-height: inherit;
+    text-align: inherit;
+    text-decoration: none;
+    vertical-align: baseline;
 }
 
 .hh-dna-support {

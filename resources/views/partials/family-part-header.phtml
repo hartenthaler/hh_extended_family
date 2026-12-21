@@ -23,7 +23,8 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
     </span>
     <span class="hh_extended_family_parameter">
         <?php if ($extfam_obj->config->familyPartParameters[$propName]['relationshipCoefficient'] > 0): ?>
-            <?= I18N::translate('relationship coefficient: %.1f', 100 * $extfam_obj->config->familyPartParameters[$propName]['relationshipCoefficient']) ?>%
+            <?= I18N::translate('relationship coefficient: %s', I18N::percentage(
+                $extfam_obj->config->familyPartParameters[$propName]['relationshipCoefficient'], 1)) ?>
             <?php if (isset($extfam_obj->config->familyPartParameters[$propName]['relationshipCoefficientComment'])): ?>
                 (<?= ExtendedFamilySupport::translateRelationshipCoefficientComment($extfam_obj->config->familyPartParameters[$propName]['relationshipCoefficientComment']) ?>)
             <?php endif ?>

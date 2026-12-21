@@ -255,7 +255,9 @@ class ExtendedFamilyTabModule extends AbstractModule
             $this->showGenerationTimeline(),
             $this->showFamilyEvents(),
             $this->showBloodRelationships(),
-            $this->showDnaSupport()
+            $this->showDnaSupport(),
+            $this->showRelationshipCoefficients(),
+            $this->relationshipCoefficientDisplay()
         );
     }
 
@@ -300,6 +302,7 @@ class ExtendedFamilyTabModule extends AbstractModule
             'show_short_name',
             'show_labels',
             'show_blood_relationships',
+            'show_relationship_coefficients',
             'show_dna_support',
             'show_sosa_numbers',
             'show_degree_labels',
@@ -347,6 +350,9 @@ class ExtendedFamilyTabModule extends AbstractModule
         $response['show_generation_timeline'] = $this->showGenerationTimeline() ? '0' : '1';
         $response['show_family_events'] = $this->showFamilyEvents() ? '0' : '1';
         $response['show_blood_relationships'] = $this->showBloodRelationships() ? '0' : '1';
+        $response['show_relationship_coefficients'] = match ($this->relationshipCoefficientDisplay()) {
+            'different' => '2', 'never' => '1', default => '0',
+        };
         $response['show_dna_support'] = $this->showDnaSupport() ? '0' : '1';
         $response['step_parent_concept'] = $this->stepParentConcept();
 
@@ -428,6 +434,8 @@ class ExtendedFamilyTabModule extends AbstractModule
             'show_labels'             => Validator::parsedBody($request)->isInArray(['0', '1'])->string('show_labels', '0'),
             'show_blood_relationships' => Validator::parsedBody($request)->isInArray(['0', '1'])
                 ->string('show_blood_relationships', '0'),
+            'show_relationship_coefficients' => Validator::parsedBody($request)->isInArray(['0', '1', '2'])
+                ->string('show_relationship_coefficients', '0'),
             'show_dna_support'        => Validator::parsedBody($request)->isInArray(['0', '1'])
                 ->string('show_dna_support', $this->showDnaSupport() ? '0' : '1'),
             'show_sosa_numbers'       => Validator::parsedBody($request)->isInArray(['0', '1'])->string('show_sosa_numbers', '1'),
@@ -642,6 +650,19 @@ class ExtendedFamilyTabModule extends AbstractModule
     private function showBloodRelationships(): bool
     {
         return $this->getPreference('show_blood_relationships', '0') === '0';
+    }
+
+    private function showRelationshipCoefficients(): bool
+    {
+        return $this->relationshipCoefficientDisplay() !== 'never';
+    }
+
+    private function relationshipCoefficientDisplay(): string
+    {
+        // Preserve the original yes/no values: 0 = always, 1 = never; 2 adds the conditional display.
+        return match ($this->getPreference('show_relationship_coefficients', '0')) {
+            '1' => 'never', '2' => 'different', default => 'always',
+        };
     }
 
     private function showDnaSupport(): bool
@@ -1256,6 +1277,31 @@ class ExtendedFamilyTabModule extends AbstractModule
         }
         return response(implode(' | ', $parts))->withHeader('Content-Type', 'text/plain; charset=UTF-8')
             ->withHeader('Cache-Control', 'private, no-store');
+    }
+
+    /** Rebuild authorised ancestry for the current viewer; never accept precomputed browser results. */
+    public function getRelationshipCoefficientAction(ServerRequestInterface $request): ResponseInterface
+    {
+        if (!$this->isEnabled() || !$this->showRelationshipCoefficients()) {
+            WebtreesCompatibility::denyAccess();
+        }
+        $tree = Validator::attributes($request)->tree();
+        $probandXref = Validator::queryParams($request)->isXref()->string('proband');
+        $proband = $this->checkIndividualActionAccess(Registry::individualFactory()->make($probandXref, $tree), $request);
+        $xref = Validator::queryParams($request)->isXref()->string('xref');
+        $person = $this->checkIndividualActionAccess(Registry::individualFactory()->make($xref, $tree), $request);
+        $config = $this->buildConfig($proband);
+        $config->filterOptions = ['all'];
+        $family = new ExtendedFamily($proband, $config);
+        if (($xref !== $probandXref && !$family->displaysIndividual($xref))
+            || !ExtendedFamilySupport::canShowIndividualName($person)
+            || !ExtendedFamilySupport::canShowIndividualName($proband)) {
+            WebtreesCompatibility::denyAccess();
+        }
+        return response(view($this->name() . '::modals/relationship-coefficient', [
+            'person' => $person, 'proband' => $proband,
+            'report' => $family->relationshipCoefficients->report($person),
+        ]))->withHeader('Cache-Control', 'private, no-store');
     }
 
     /** Recheck permissions and membership before disclosing the evidence behind a DNA icon. */

@@ -8,11 +8,10 @@ use Fisharebest\Webtrees\Fact;
 use Fisharebest\Webtrees\Family;
 use Fisharebest\Webtrees\Individual;
 
-/** Combine visible pedigree and adoption statements for one child and FAM. */
+/** Eligible, visible, accepted biological evidence, evaluated separately for each parent role. */
 final class ChildParentage
 {
-    private array $types = [];
-    private bool $explicit = false;
+    public bool $conflicting = false;
 
     public function __construct(
         private readonly Individual $child,
@@ -23,90 +22,94 @@ final class ChildParentage
 
     public function resolve(): string
     {
-        $this->types = [];
-        $this->explicit = false;
-        $this->readPedigree();
-        // A CHIL assignment without a different statement defaults to birth.
-        if ($this->types === []) {
-            $this->types = ['birth'];
-        }
-        $this->applyParentSpecificLinks();
-        $this->applyAdoptions();
-        return $this->commonType();
+        $roles = $this->resolveRoles();
+        return $roles['HUSB'] === $roles['WIFE'] ? $roles['HUSB'] : 'unspecified';
     }
 
-    private function readPedigree(): void
+    /** @return array{HUSB:string,WIFE:string} */
+    public function resolveRoles(): array
     {
-        foreach ($this->child->facts(['FAMC']) as $fact) {
-            if (trim($fact->value(), '@') !== $this->family->xref()) {
+        $this->conflicting = false;
+        $base = [];
+        foreach (ChildFamilyLinks::facts($this->child, $this->family) as $fact) {
+            if ($fact->isPendingAddition()) {
                 continue;
             }
-            $pedi = strtolower(trim($fact->attribute('PEDI')));
-            $contested = in_array(strtolower(trim($fact->attribute('STAT'))), ['disproven', 'challenged'], true);
-            $this->explicit = $this->explicit || $pedi !== '' || $contested;
-            $this->types[] = $contested ? 'unspecified' : $this->pedigreeType($pedi);
+            if (in_array(strtolower(trim($fact->attribute('STAT'))), ['disproven', 'challenged'], true)) {
+                return ['HUSB' => 'unspecified', 'WIFE' => 'unspecified'];
+            }
+            $base[] = $this->pedigreeType($fact->attribute('PEDI'));
         }
+        if ($base === [] || count(array_unique($base)) !== 1) {
+            $this->conflicting = count(array_unique($base)) > 1;
+            return ['HUSB' => 'unspecified', 'WIFE' => 'unspecified'];
+        }
+        $roles = ['HUSB' => $base[0], 'WIFE' => $base[0]];
+        $explicit = [];
+        foreach (['HUSB' => '_FREL', 'WIFE' => '_MREL'] as $role => $attribute) {
+            $value = trim($this->link->attribute($attribute));
+            if ($value !== '') {
+                $roles[$role] = $this->specificType($value);
+                $explicit[$role] = true;
+            }
+        }
+        return $this->applyAdoptions($roles, $explicit, $base[0]);
     }
 
     private function pedigreeType(string $value): string
     {
+        $value = strtolower(trim($value));
         return match ($value) {
             '', 'birth' => 'birth',
-            'adopted', 'foster', 'rada' => $value,
+            'adopted', 'foster', 'rada', 'sealing' => $value,
             default => 'unspecified',
         };
     }
 
-    private function applyParentSpecificLinks(): void
+    private function specificType(string $value): string
     {
-        $father = trim($this->link->attribute('_FREL'));
-        $mother = trim($this->link->attribute('_MREL'));
-        if ($father === '' && $mother === '') {
-            return;
-        }
-        $base = $this->commonType();
-        $fatherType = $father === '' ? $base : $this->parentSpecificType($father);
-        $motherType = $mother === '' ? $base : $this->parentSpecificType($mother);
-        $consistent = $fatherType === $motherType && (!$this->explicit || $fatherType === $base);
-        $this->types = [$consistent ? $fatherType : 'unspecified'];
-        $this->explicit = true;
-    }
-
-    private function parentSpecificType(string $value): string
-    {
-        return match (strtolower($value)) {
+        return match (strtolower(trim($value))) {
             'birth', 'biological', 'natural' => 'birth',
             'adopted', 'adoptive' => 'adopted',
-            'foster' => 'foster',
-            'rada' => 'rada',
+            'foster' => 'foster', 'rada' => 'rada',
             default => 'unspecified',
         };
     }
 
-    private function applyAdoptions(): void
+    /** @param array{HUSB:string,WIFE:string} $roles
+     *  @param array<string,bool> $explicit
+     *  @return array{HUSB:string,WIFE:string}
+     */
+    private function applyAdoptions(array $roles, array $explicit, string $base): array
     {
-        $familyPattern = '/\n2 FAMC @' . preg_quote($this->family->xref(), '/') . '@(?:\n|$)/';
+        $adopted = [];
+        $pattern = '/\n2 FAMC @' . preg_quote($this->family->xref(), '/')
+            . '@(?=\n|$)((?:\n(?:[3-9]|[1-9][0-9]+) [^\n]*)*)/';
         foreach ($this->child->facts(['ADOP']) as $adoption) {
-            if (preg_match($familyPattern, $adoption->gedcom())) {
-                $this->applyAdoption($adoption);
+            if ($adoption->isPendingAddition()
+                || !preg_match_all($pattern, $adoption->gedcom(), $assignments)) {
+                continue;
+            }
+            foreach ($assignments[1] as $assignment) {
+                if (!preg_match('/\n3 ADOP (HUSB|WIFE|BOTH)(?:\n|$)/i', $assignment, $match)) {
+                    return ['HUSB' => 'unspecified', 'WIFE' => 'unspecified'];
+                }
+                foreach (['HUSB', 'WIFE'] as $role) {
+                    if (in_array(strtoupper($match[1]), [$role, 'BOTH'], true)) {
+                        $adopted[$role] = true;
+                    }
+                }
             }
         }
-    }
-
-    private function applyAdoption(Fact $adoption): void
-    {
-        if (!preg_match('/\n3 ADOP BOTH(?:\n|$)/', $adoption->gedcom())) {
-            $this->types[] = 'unspecified';
-        } elseif ($this->explicit) {
-            $this->types[] = 'adopted';
-        } else {
-            $this->types = ['adopted'];
+        foreach ($roles as $role => $type) {
+            if (isset($adopted[$role])) {
+                $conflict = isset($explicit[$role]) && $type !== 'adopted';
+                $roles[$role] = $conflict ? 'unspecified' : 'adopted';
+                $this->conflicting = $this->conflicting || $conflict;
+            } elseif ($adopted !== [] && $base === 'adopted' && !isset($explicit[$role])) {
+                $roles[$role] = 'unspecified';
+            }
         }
-        $this->explicit = true;
-    }
-
-    private function commonType(): string
-    {
-        return count(array_unique($this->types)) === 1 ? $this->types[0] : 'unspecified';
+        return $roles;
     }
 }

@@ -18,8 +18,11 @@ The result is based on the recorded genealogy, not an independent verification
 of its research sources. Missing PEDI means biological, following the module's
 existing convention. Explicit adoptive, foster, Rada, challenged, disproven,
 conflicting, and ambiguous assignments do not provide positive evidence.
-Parent-specific or adoption evidence that does not establish a biological link
-to the family conservatively stops that branch. No negative claim is made.
+Parent-specific pedigree/adoption evidence is evaluated separately for HUSB and
+WIFE, independently of SEX. An adoption by one parent does not discard an
+independently established biological link to the other. Different biological
+parents for the same role are ambiguous and that role does not provide evidence.
+No negative claim is made.
 
 Only available individuals, names, family records, and child/parent link facts
 can support a label. Protected parentage statements are not used to derive a
@@ -179,3 +182,10 @@ Issue #352 tracks individual coefficients of relationship, including the formula
 multiple ancestry paths, incomplete data, and performance. A pedigree-based
 coefficient must remain distinct from explicit DNA confirmation and measured
 DNA sharing.
+
+The reviewed [coefficient specification](relationship-coefficients.md) records
+the approved formula, per-parent evidence rules, implementation sequence and
+corrections to the original handover. The independent administrator option
+controls both calculation and display; it does not depend on these labels or
+the DNA-icon option. Both functions use the same per-parent evidence resolver.
+The interface is implemented locally and awaits the maintainer's server test.

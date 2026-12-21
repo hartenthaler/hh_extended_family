@@ -1,0 +1,65 @@
+<?php
+
+use Fisharebest\Webtrees\I18N;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\CoefficientFormatter;
+
+/** @var array $report */
+$result = $report['result'];
+?>
+<?= view('modals/header', ['title' => I18N::translate('Coefficient of relationship (Wright)')]) ?>
+<div class="modal-body">
+    <p><?= ExtendedFamilySupport::individualLink($proband) ?> → <?= ExtendedFamilySupport::individualLink($person) ?></p>
+    <?php if ($result->status === 'complete'): ?>
+        <dl>
+            <dt><?= I18N::translate('Coefficient of relationship (Wright)') ?> · r</dt>
+            <dd><strong><?= e(CoefficientFormatter::percentage($result->relationship)) ?></strong></dd>
+            <dt><?= I18N::translate('Kinship coefficient') ?> · φ</dt>
+            <dd><?= e(CoefficientFormatter::percentage($result->kinship)) ?></dd>
+            <dt><?= I18N::translate('Inbreeding coefficient of the proband') ?> · F</dt>
+            <dd><?= e(CoefficientFormatter::percentage($result->inbreedingProband)) ?></dd>
+            <dt><?= I18N::translate('Inbreeding coefficient of this person') ?> · F</dt>
+            <dd><?= e(CoefficientFormatter::percentage($result->inbreedingPerson)) ?></dd>
+        </dl>
+        <p><?= I18N::translate('The relationship coefficient normalises kinship by the inbreeding of both people. Kinship is the probability that one allele from each person has the same ancestral origin; inbreeding is the corresponding probability for the two alleles of one person.') ?></p>
+    <?php else: ?>
+        <p class="alert alert-info"><?= e(CoefficientFormatter::reason($result->status)) ?></p>
+    <?php endif ?>
+    <p><?= e(CoefficientFormatter::explanation()) ?></p>
+    <p><?= I18N::translate('Unknown parents are treated as unrelated founders with no recorded inbreeding. This is a calculation assumption, not a statement about their actual ancestry.') ?></p>
+    <?php if (in_array('challenged', $report['notes'], true)): ?>
+        <p><?= I18N::translate('Challenged parent–child links were excluded from the calculation.') ?></p>
+    <?php endif ?>
+    <?php if (in_array('disproven', $report['notes'], true)): ?>
+        <p><?= I18N::translate('Disproven parent–child links were excluded from the calculation.') ?></p>
+    <?php endif ?>
+    <?php if ($report['paths'] !== []): ?>
+        <h4><?= I18N::translate('Common ancestors and paths') ?></h4>
+        <?php if ($report['inbreedingPaths']): ?>
+            <p><?= I18N::translate('These paths connect the proband’s parents and explain the proband’s inbreeding coefficient.') ?></p>
+        <?php endif ?>
+        <p><?= I18N::translate('Each path contribution refers to kinship (φ), before normalisation. The numerical coefficient is calculated independently of this path list.') ?></p>
+        <ol>
+            <?php foreach ($report['paths'] as $path): ?>
+                <li>
+                    <?= ExtendedFamilySupport::individualLink($path['ancestor']) ?> —
+                    <?php if ($report['inbreedingPaths']): ?>
+                        <?= I18N::translate('Steps from the first parent: %1$s; steps from the second parent: %2$s.',
+                            I18N::number($path['distances'][0]), I18N::number($path['distances'][1])) ?>
+                    <?php else: ?>
+                        <?= I18N::translate('Steps from the proband: %1$s; steps from this person: %2$s.',
+                            I18N::number($path['distances'][0]), I18N::number($path['distances'][1])) ?>
+                    <?php endif ?>
+                    <br><?= implode(' → ', array_map(
+                        static fn ($p) => ExtendedFamilySupport::individualLink($p), $path['people'])) ?>
+                    <br><?= I18N::translate('Contribution to kinship: %s',
+                        e(CoefficientFormatter::percentage($path['contribution']))) ?>
+                </li>
+            <?php endforeach ?>
+        </ol>
+    <?php endif ?>
+    <?php if ($report['pathsLimited']): ?>
+        <p class="alert alert-info"><?= I18N::translate('This path list is incomplete and contains at most 64 paths. Its contributions need not add up to the full kinship coefficient.') ?></p>
+    <?php endif ?>
+</div>
+<?= view('modals/footer-close') ?>
