@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hh_extended_family\n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-21 09:40+0100\n"
+"POT-Creation-Date: 2026-12-21 10:33+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Hermann Hartenthaler <hermann@hartenthaler.de>\n"
 "Language-Team: \n"
@@ -1035,7 +1035,7 @@ msgstr ""
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
 #: resources/views/settings.phtml:635 src/ExtendedFamilyTabModule.php:1042
-#: src/ExtendedFamilyTabModule.php:1368
+#: src/ExtendedFamilyTabModule.php:1379
 msgid "Extended family"
 msgstr "विस्तृत परिवार"
 
@@ -1138,15 +1138,15 @@ msgstr "Children of stepgrandchildren"
 msgid "A tab showing the extended family of an individual."
 msgstr "किसी व्यक्ति के विस्तृत परिवार को दर्शाने वाला टैब।"
 
-#: src/ExtendedFamilyTabModule.php:1199 src/ExtendedFamilyTabModule.php:1414
+#: src/ExtendedFamilyTabModule.php:1210 src/ExtendedFamilyTabModule.php:1425
 msgid "The selected individual could not be found."
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:1407
+#: src/ExtendedFamilyTabModule.php:1418
 msgid "The selected tree could not be found."
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:1441
+#: src/ExtendedFamilyTabModule.php:1452
 #, php-format
 msgid "The extended family has been copied to the clippings cart. New entries: %s"
 msgstr ""
@@ -4344,6 +4344,14 @@ msgstr ""
 #: src/Presentation/SummaryValueFormatter.php:102
 #, php-format
 msgid "%s more"
+msgstr ""
+
+#: src/Privacy/GovNotice.php:24
+msgid "When GOV place hierarchies are enabled, the server retrieves public place objects through GOV4Webtrees and its cache to display places for visible events. Personal names, record identifiers and event dates are not sent to GOV. The visitor’s browser does not contact GOV for these lookups."
+msgstr ""
+
+#: src/Privacy/GovNotice.php:25
+msgid "Public GOV place identifiers, server IP address and technical request metadata"
 msgstr ""
 
 #: src/Relationships/RadaLabels.php:28

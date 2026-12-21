@@ -30,21 +30,41 @@ final class VestaGovProvider implements GovProvider
 
     private function connect(Tree $tree): void
     {
-        if (!class_exists(Gov4WebtreesModule::class) || !class_exists(Client::class)
-            || !class_exists(\Fisharebest\Localization\Locale::class)) {
+        $module = self::enabledModule();
+        if ($module === null) {
             return;
         }
-        foreach (Registry::container()->get(ModuleService::class)->findByInterface(ModuleCustomInterface::class) as $module) {
-            if ($module instanceof Gov4WebtreesModule) {
-                // Limit only this request's client, never change the provider's global settings.
-                $copy = clone $module;
-                $copy->guzzleClient = new Client(array_replace($module->guzzleClient->getConfig(),
-                    ['timeout' => 2.0, 'connect_timeout' => 1.0]));
-                $this->bridge = new VestaGovBridge($copy, $tree);
-                $this->bridge->setDeadline(microtime(true) + 6.0);
-                break;
+        // Limit only this request's client, never change the provider's global settings.
+        $copy = clone $module;
+        $copy->guzzleClient = new Client(array_replace($module->guzzleClient->getConfig(),
+            ['timeout' => 2.0, 'connect_timeout' => 1.0]));
+        $this->bridge = new VestaGovBridge($copy, $tree);
+        $this->bridge->setDeadline(microtime(true) + 6.0);
+    }
+
+    /** Configuration-only check: no tree, bridge, HTTP client or GOV lookup is created. */
+    public static function enabled(): bool
+    {
+        return self::enabledModule() !== null;
+    }
+
+    private static function enabledModule(): ?Gov4WebtreesModule
+    {
+        try {
+            if (!class_exists(Gov4WebtreesModule::class) || !class_exists(Client::class)
+                || !class_exists(\Fisharebest\Localization\Locale::class)) {
+                return null;
             }
+            $modules = Registry::container()->get(ModuleService::class)->findByInterface(ModuleCustomInterface::class);
+            foreach ($modules as $module) {
+                if ($module instanceof Gov4WebtreesModule && $module->isEnabled()) {
+                    return $module;
+                }
+            }
+        } catch (Throwable) {
+            // An absent or incompatible optional provider cannot supply this service.
         }
+        return null;
     }
 
     public function available(): bool

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Extended Family\n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-21 09:40+0100\n"
+"POT-Creation-Date: 2026-12-21 10:33+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Josef Prause <josef.prause@gmail.com>\n"
 "Language-Team: Josef Prause (josef.prause@gmail.com)\n"
@@ -1019,7 +1019,7 @@ msgid "Clippings cart action"
 msgstr "Akce schránky"
 
 #: resources/views/settings.phtml:635 src/ExtendedFamilyTabModule.php:1042
-#: src/ExtendedFamilyTabModule.php:1368
+#: src/ExtendedFamilyTabModule.php:1379
 msgid "Extended family"
 msgstr "Širší rodina"
 
@@ -1116,15 +1116,15 @@ msgstr "Průměrný počet dětí"
 msgid "A tab showing the extended family of an individual."
 msgstr "Záložka zobrazující širší rodinu osoby."
 
-#: src/ExtendedFamilyTabModule.php:1199 src/ExtendedFamilyTabModule.php:1414
+#: src/ExtendedFamilyTabModule.php:1210 src/ExtendedFamilyTabModule.php:1425
 msgid "The selected individual could not be found."
 msgstr "Vybranou osobu se nepodařilo najít."
 
-#: src/ExtendedFamilyTabModule.php:1407
+#: src/ExtendedFamilyTabModule.php:1418
 msgid "The selected tree could not be found."
 msgstr "Vybraný strom se nepodařilo najít."
 
-#: src/ExtendedFamilyTabModule.php:1441
+#: src/ExtendedFamilyTabModule.php:1452
 #, php-format
 msgid "The extended family has been copied to the clippings cart. New entries: %s"
 msgstr "Širší rodina byla zkopírována do schránky. Nové záznamy: %s"
@@ -4391,6 +4391,14 @@ msgstr "%1$s (%2$s pozic)"
 #, php-format
 msgid "%s more"
 msgstr "ještě %s"
+
+#: src/Privacy/GovNotice.php:24
+msgid "When GOV place hierarchies are enabled, the server retrieves public place objects through GOV4Webtrees and its cache to display places for visible events. Personal names, record identifiers and event dates are not sent to GOV. The visitor’s browser does not contact GOV for these lookups."
+msgstr ""
+
+#: src/Privacy/GovNotice.php:25
+msgid "Public GOV place identifiers, server IP address and technical request metadata"
+msgstr ""
 
 #: src/Relationships/RadaLabels.php:28
 msgid "Wet nurse"

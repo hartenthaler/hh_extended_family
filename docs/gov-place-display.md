@@ -19,6 +19,16 @@ address and ordinary network metadata are visible to the GOV service. GOV access
 uses the enabled provider's public-object cache and is bounded by time and object
 limits. JavaScript is needed to load GOV rows; local sources remain available.
 
+The optional `privacyNotices()` contract reports GOV to `hh_legal_notice` only
+when historical and/or current GOV hierarchies are selected and a compatible,
+enabled GOV4Webtrees provider is available. The notice identifies the server-side
+lookup and public GOV IDs, server IP address and request metadata, explicitly
+distinguishing them from personal names, record IDs, event dates and the visitor's
+browser IP. It shares `service_id: genealogy-net-gov` with the CFT module, so
+the privacy policy can consolidate the provider while retaining each module's
+specific use. Generating the notice performs no GOV request. There is no
+dependency on `hh_legal_notice`; without it, the module works as before.
+
 The provider bridge is adapted from Contextual Family Tree and GOV4Webtrees API
 revision `3d37f758a964e0fdd93104f05ee17cc0ea2e3db4` by Richard Cissée,
 GPL-3.0-or-later. It is optional and does not require the Contextual Family Tree

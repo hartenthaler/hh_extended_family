@@ -114,7 +114,7 @@ class ExtendedFamilyTabModule extends AbstractModule
     public const CUSTOM_WEBSITE     = 'https://github.com/' . self::GITHUB_REPO . '/';
 
     // Custom module version
-    public const CUSTOM_VERSION     = '2.2.6.20';
+    public const CUSTOM_VERSION     = '2.2.6.21';
 
     // URL to the latest version of the custom module
     public const CUSTOM_LAST        = 'https://github.com/' . self::CUSTOM_GITHUB_USER . '/' .
@@ -1090,6 +1090,17 @@ class ExtendedFamilyTabModule extends AbstractModule
     public function customModuleSupportUrl(): string
     {
         return self::CUSTOM_WEBSITE;
+    }
+
+    /** Optional site-wide privacy information consumed by hh_legal_notice. */
+    public function privacyNotices(): array
+    {
+        $places = $this->placeDisplayConfig();
+        $usesGov = $places->uses(PlaceDisplayConfig::SOURCE_GOV_HISTORICAL)
+            || $places->uses(PlaceDisplayConfig::SOURCE_GOV_CURRENT);
+        return \Hartenthaler\Webtrees\Module\ExtendedFamily\Privacy\GovNotice::forPlaces(
+            $places, $usesGov && \Hartenthaler\Webtrees\Module\ExtendedFamily\Places\VestaGovProvider::enabled(),
+        );
     }
     
     /**

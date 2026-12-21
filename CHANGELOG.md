@@ -7,6 +7,8 @@ User-visible translation updates must be mentioned in both the changelog and the
 
 ## After the latest release / Nach dem letzten Release
 
+## 2.2.6.21 - 2026-12-21
+
 - Add optional individual coefficients of relationship, accounting for multiple
   biological paths and inbreeding, with a separate administrator option for
   always displaying them, displaying them only when different from a visible
@@ -25,6 +27,8 @@ User-visible translation updates must be mentioned in both the changelog and the
 - Update Dutch relationship labels and translations, thanks to TheDutchJewel (#363, #365).
 - Offer optional historical and current GOV hierarchies for person and family
   event details, using GOV4Webtrees and visible GOV identifiers.
+  Report the configured GOV service to hh_legal_notice when a compatible provider
+  is enabled, including the actual server-side data transfer.
 - Match the size of last-residence and last-occupation details to birth and death,
   and identify the partner in parents-in-law group headings as their child.
 - Include documented DNA matches between other people when a possible biological
