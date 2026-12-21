@@ -15,12 +15,14 @@ User-visible translation updates must be mentioned in both the changelog and the
   lettering as the biological-relationship badge. Show explanations and paths on demand,
   print the values, and explain the proband's nonzero inbreeding in the summary.
   Incomplete or ambiguous calculations do not produce a misleading percentage (#352).
+  The maintainer accepted the functional complex/synthetic-GEDCOM checklist;
+  large performance measurements remain separate follow-up work.
 - Localise the typical relationship percentage in family-part headings, including
   the decimal separator and percent format.
 - Resolve biological ancestry separately for each parent, retaining a documented
   biological connection to one parent when the other relationship is adoptive.
 
-- Update Dutch relationship labels, thanks to TheDutchJewel (#363).
+- Update Dutch relationship labels and translations, thanks to TheDutchJewel (#363, #365).
 - Offer optional historical and current GOV hierarchies for person and family
   event details, using GOV4Webtrees and visible GOV identifiers.
 - Match the size of last-residence and last-occupation details to birth and death,

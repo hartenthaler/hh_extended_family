@@ -1,11 +1,11 @@
 # Individual coefficients of relationship (#352)
 
-Status: locally implemented. The maintainer reports the values in
-`komplex-erweitert.ged` as correct. The small nephew/grandnephew values are
-explained by the confirmed partner-sibling subgroup, reproduced with a separate
-synthetic fourth-cousin pedigree; the general 25-/12.5-% reference does not
-describe that subgroup. This is not a general test acceptance. Synthetic manual
-cases, performance and other acceptance remain open.
+Status: implemented and functionally accepted by the maintainer after the
+`komplex-erweitert.ged` checks and the manual synthetic-GEDCOM checklist.
+Closure of #352 is authorised. The small partner-nephew values are explained by
+their subgroup; the general 25-/12.5-% reference describes own full-sibling
+descendants instead. Large performance tests, broader browser comparisons and
+the additional accepted-edit scenario were not part of this acceptance.
 
 The [original Claude handover](planning/relationship-coefficients-handover.md)
 is preserved unchanged for traceability. This document records the reviewed
@@ -194,7 +194,7 @@ is independent; it now shares the more precise per-parent ancestry resolver.
    linear-memory inbreeding method or persistent indexing is justified. Final
    acceptance includes these performance checks and the maintainer's server test.
 
-Steps 1–4 are implemented locally, pending the maintainer's GEDCOM/server test.
+Steps 1–4 are implemented, and the maintainer's GEDCOM/server checklist is accepted.
 Run `php tests/pedigree-coefficients.php` without
 a webtrees installation or database. It checks reference relationships and an
 independent small tabular matrix, endpoint inbreeding, source-order independence,
@@ -205,8 +205,10 @@ It uses only synthetic records and an isolated in-memory settings database:
 per-parent adoption, hidden facts, pending additions, ambiguity, all six
 administrator-option combinations, actual badge/modal rendering, summary F,
 path contributions and a disabled endpoint. Run against webtrees 2.2 and
-2.3.0-dev. No complex GEDCOM fixture or load test is run in this implementation
-step. Those acceptance checks and steps 5–6 remain open. The additional
+2.3.0-dev. The maintainer separately tested the complex GEDCOM and the manual
+synthetic checklist successfully. No large load test was run; further comparisons
+and measurements in steps 5–6 remain follow-up work under #194/#216/#339 rather
+than a claim of completed benchmarks. The additional
 [manual and automated synthetic cases](relationship-coefficient-test-cases.md)
 include a small importable GEDCOM and expected values. In particular, they
 separate own nephews from nephews belonging to a partner's sibling line.
@@ -240,7 +242,10 @@ X119–X127 (`φ=0.21875`, `r≈41.1765%`); X119–X117 (`φ=0.28125`,
 `r≈54.5705%`); X119–X121; X119–X129; E3/E4 STAT cases; A4–A5
 single-parent adoption; foster/Rada/sealing exclusions; ambiguous roles; cycles;
 protected facts/names/ancestors; repeated appearances; resource exhaustion.
-These are expected values to verify against the fixture, not verified outcomes.
+These are the handover's reference expectations. The maintainer reports the
+complex fixture and the synthetic checklist as correct; this does not assert
+that every theoretical comparison or resource-exhaustion scenario was manually
+executed. See the test-status document for the precise scope of acceptance.
 
 ## Sources
 

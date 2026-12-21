@@ -188,4 +188,5 @@ the approved formula, per-parent evidence rules, implementation sequence and
 corrections to the original handover. The independent administrator option
 controls both calculation and display; it does not depend on these labels or
 the DNA-icon option. Both functions use the same per-parent evidence resolver.
-The interface is implemented locally and awaits the maintainer's server test.
+The interface and the manual complex/synthetic checklist have been accepted by
+the maintainer. Additional performance measurements remain separate follow-up work.

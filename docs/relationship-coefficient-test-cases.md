@@ -9,10 +9,15 @@
   sind für eine zusätzliche entfernte Blutsverwandtschaft schlüssig; sie sind
   kein Nachweis eines Berechnungsfehlers. Der typische Familienteilwert von 25 %
   gilt für biologische Kinder eigener biologischer vollbürtiger Geschwister.
-- Die neue kleine synthetische GEDCOM ist für lokale Referenzprüfungen und einen
-  separaten manuellen Servertest angelegt. Der Maintainer hat diese zusätzlichen
-  manuellen Fälle noch nicht ausgeführt. Eine allgemeine Erfolgsmeldung oder
-  Schließung von #352 erfolgt daraus nicht.
+- Der Maintainer hat die bereitgestellte Checkliste mit der synthetischen GEDCOM
+  erfolgreich auf seinem Testserver geprüft und den Abschluss von #352 freigegeben.
+  Das umfasst Grundverwandtschaften, Adoption pro Elternteil, eigene/angeheiratete
+  Neffen, mehrdeutige Eltern, Schleifen, die aufgeführten Besucher-/Verwalterfälle,
+  Anzeigemodi, Labelgestaltung, lokalisierte Zahlen und den Dialog-/Druckzugriff.
+- Damit ist die funktionale Checklisten-Abnahme abgeschlossen. Nicht in der
+  kurzen Checkliste enthaltene Prüfungen werden dadurch nicht als durchgeführt
+  gewertet; insbesondere bleiben der unten beschriebene Änderungsfall und
+  umfangreiche Performance-/Browsermessungen separat dokumentiert.
 - Umfangreiche Performance- und Browserprüfungen sind nicht durchgeführt.
 
 ## Beobachteter Vergleich mit Vesta
@@ -26,8 +31,10 @@ konsistent. Die kleine synthetische Reproduktion weiter unten hat exakt
 Dies ist ein beobachteter Vergleich dieses einen Falls, kein Nachweis der
 Gleichheit beider Definitionen bei beliebigen Stammbäumen. Vestas hier genannte
 unkorrigierte Größe und Wrights normalisierter Wert können insbesondere bei
-Inzucht unterschiedlich ausfallen. Weitere Vesta-/Referenzvergleiche und die
-allgemeine Abnahme bleiben offen; #352 wird nicht geschlossen.
+Inzucht unterschiedlich ausfallen. Weitere Vesta-/Referenzvergleiche sind damit
+nicht vollständig geprüft.
+Die funktionale Abnahme der Checkliste ist inzwischen abgeschlossen; #352 wird
+auf Anweisung des Maintainers geschlossen.
 
 ## Dateien und Vorbereitung
 
@@ -108,7 +115,7 @@ Die jeweilige Person, das Modul und der Teststammbaum müssen für den Testnutze
 ansonsten zugänglich sein. Keine vertraulichen Namen, Pfade oder Häufigkeiten
 dürfen über den Koeffizienten oder den Dialog offengelegt werden.
 
-## Aktualität nach Änderungen / ausstehender manueller Fall
+## Aktualität nach Änderungen / ergänzender manueller Fall
 
 1. BP–BU prüfen: 25 %.
 2. In Familie BF1 den Vater BF durch BU ersetzen, zunächst nur als unbestätigte
@@ -164,4 +171,5 @@ php -d extension=pdo_sqlite tests/relationship-coefficients.php <webtrees-root>
 Die erste Datei prüft die 26 GEDCOM-Referenzen und vier tatsächliche Untergruppen;
 die zweite die Einstellungen, Darstellung, Grenzen und Datenschutzfälle mit
 kleinen Objekten und einer isolierten In-Memory-Datenbank. Diese lokalen Checks
-ersetzen die noch offenen manuellen Serverprüfungen nicht.
+ergänzen die inzwischen erfolgreiche manuelle Checklisten-Prüfung. Sie sind kein
+Ersatz für die gesondert dokumentierten Performance- und weiteren Prüfungen.
