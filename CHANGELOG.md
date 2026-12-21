@@ -7,6 +7,9 @@ User-visible translation updates must be mentioned in both the changelog and the
 
 ## After the latest release / Nach dem letzten Release
 
+- Complete the Dutch and French translations, with thanks to TheDutchJewel (#367)
+  and Fa10175 (#368).
+
 ## 2.2.6.21 - 2026-12-21
 
 - Add optional individual coefficients of relationship, accounting for multiple

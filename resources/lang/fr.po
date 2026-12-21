@@ -31,15 +31,15 @@ msgstr "Clair: une correspondance autosomique avérée vient étayer une piste g
 
 #: resources/views/modals/dna-support.phtml:19
 msgid "Medium: a person is within three parent-child steps of a test person on a possible path, but another found path bypasses that person."
-msgstr ""
+msgstr "Moyen : la personne apparaît sur chaque chemin trouvé correspondant à une correspondance, à trois degrés parent-enfant au maximum d'au moins une personne de référence sur chaque chemin."
 
 #: resources/views/modals/dna-support.phtml:20
 msgid "Dark: the person occurs on every found path for a match, at most three parent-child steps from at least one test person on each path."
-msgstr ""
+msgstr "Sombre: au moins deux groupes de correspondances de ce type, sans ancêtre commun connu au sein des deux générations précédant leurs extrémités."
 
 #: resources/views/modals/dna-support.phtml:31
 msgid "For this person:"
-msgstr ""
+msgstr "Pour cette personne :"
 
 #: resources/views/modals/dna-support.phtml:37
 msgid "The search is incomplete. To keep the page responsive, it stops at the following boundaries:"
@@ -57,7 +57,7 @@ msgstr "Correspondance autosomique avec %s"
 #: resources/views/modals/dna-support.phtml:51
 #, php-format
 msgid "Autosomal match between %1$s and %2$s"
-msgstr ""
+msgstr "Correspondance autosomique entre %1$s et %2$s"
 
 #: resources/views/modals/dna-support.phtml:53
 #, php-format
@@ -77,7 +77,7 @@ msgstr "Nombre d’étapes depuis le sujet d’étude : %1$s ; depuis la personn
 #: resources/views/modals/dna-support.phtml:67
 #, php-format
 msgid "Steps from the first test person: %1$s; steps from the second test person: %2$s."
-msgstr ""
+msgstr "Nombre d’étapes depuis le sujet d’étude : %1$s ; depuis la personne correspondante : %2$s."
 
 #: resources/views/modals/dna-support.phtml:76
 msgid "At most 64 paths are listed in this dialog."
@@ -111,70 +111,70 @@ msgstr "Personne ou nom"
 #: resources/views/modals/relationship-coefficient.phtml:15
 #: src/Presentation/CoefficientFormatter.php:31
 msgid "Coefficient of relationship (Wright)"
-msgstr ""
+msgstr "Coefficient de parenté (Wright)"
 
 #: resources/views/modals/relationship-coefficient.phtml:17
 #: src/Presentation/CoefficientFormatter.php:33
 msgid "Kinship coefficient"
-msgstr ""
+msgstr "Coefficient de parenté"
 
 #: resources/views/modals/relationship-coefficient.phtml:19
 #: src/Presentation/CoefficientFormatter.php:34
 #: src/Presentation/RelationshipCoefficientBadge.php:50
 msgid "Inbreeding coefficient of the proband"
-msgstr ""
+msgstr "Coefficient de consanguinité du sujet"
 
 #: resources/views/modals/relationship-coefficient.phtml:21
 #: src/Presentation/CoefficientFormatter.php:36
 msgid "Inbreeding coefficient of this person"
-msgstr ""
+msgstr "Coefficient de consanguinité de cette personne"
 
 #: resources/views/modals/relationship-coefficient.phtml:24
 msgid "The relationship coefficient normalises kinship by the inbreeding of both people. Kinship is the probability that one allele from each person has the same ancestral origin; inbreeding is the corresponding probability for the two alleles of one person."
-msgstr ""
+msgstr "Le coefficient de parenté normalise la parenté en fonction du degré de consanguinité des deux personnes. La parenté correspond à la probabilité qu’un allèle de chaque personne ait la même origine ancestrale ; le degré de consanguinité correspond à la probabilité équivalente pour les deux allèles d’une même personne."
 
 #: resources/views/modals/relationship-coefficient.phtml:29
 msgid "Unknown parents are treated as unrelated founders with no recorded inbreeding. This is a calculation assumption, not a statement about their actual ancestry."
-msgstr ""
+msgstr "Les parents inconnus sont considérés comme des fondateurs sans lien de parenté, pour lesquels aucune consanguinité n'a été enregistrée. Il s'agit d'une hypothèse de calcul, et non d'une affirmation concernant leur ascendance réelle."
 
 #: resources/views/modals/relationship-coefficient.phtml:31
 msgid "Challenged parent–child links were excluded from the calculation."
-msgstr ""
+msgstr "Les liens parent-enfant problématiques ont été exclus du calcul."
 
 #: resources/views/modals/relationship-coefficient.phtml:34
 msgid "Disproven parent–child links were excluded from the calculation."
-msgstr ""
+msgstr "Les liens parent-enfant qui se sont révélés infondés ont été exclus du calcul."
 
 #: resources/views/modals/relationship-coefficient.phtml:37
 msgid "Common ancestors and paths"
-msgstr ""
+msgstr "Ancêtres et parcours communs"
 
 #: resources/views/modals/relationship-coefficient.phtml:39
 msgid "These paths connect the proband’s parents and explain the proband’s inbreeding coefficient."
-msgstr ""
+msgstr "Ces liens relient les parents du sujet étudié et permettent d'expliquer son coefficient de consanguinité."
 
 #: resources/views/modals/relationship-coefficient.phtml:41
 msgid "Each path contribution refers to kinship (φ), before normalisation. The numerical coefficient is calculated independently of this path list."
-msgstr ""
+msgstr "Chaque contribution de voie fait référence à la parenté (φ), avant normalisation. Le coefficient numérique est calculé indépendamment de cette liste de voies."
 
 #: resources/views/modals/relationship-coefficient.phtml:47
 #, php-format
 msgid "Steps from the first parent: %1$s; steps from the second parent: %2$s."
-msgstr ""
+msgstr "Étapes depuis le premier parent : %1$s ; étapes depuis le second parent : %2$s."
 
 #: resources/views/modals/relationship-coefficient.phtml:50
 #, php-format
 msgid "Steps from the proband: %1$s; steps from this person: %2$s."
-msgstr ""
+msgstr "Étapes depuis le propositus : %1$s ; étapes depuis cette personne : %2$s."
 
 #: resources/views/modals/relationship-coefficient.phtml:55
 #, php-format
 msgid "Contribution to kinship: %s"
-msgstr ""
+msgstr "Contribution aux liens de parenté : %s"
 
 #: resources/views/modals/relationship-coefficient.phtml:62
 msgid "This path list is incomplete and contains at most 64 paths. Its contributions need not add up to the full kinship coefficient."
-msgstr ""
+msgstr "Cette liste de chemins est incomplète et contient au maximum 64 chemins. La somme de ses contributions ne correspond pas nécessairement au coefficient de parenté total."
 
 #: resources/views/partials/clippings-cart-button.phtml:61
 msgid "copy all members of the extended family to the clippings cart"
@@ -427,7 +427,7 @@ msgstr "Partenaire du beau-frère ou de la belle-sœur %s"
 #: resources/views/partials/family-part-renderers/parents-in-law.phtml:23
 #, php-format
 msgid "Parents of %s"
-msgstr ""
+msgstr "Parents de %s"
 
 #: resources/views/partials/family-part-renderers/partner-chains.phtml:19
 #: src/Presentation/SummaryTextPresenter.php:85
@@ -802,15 +802,15 @@ msgstr "Hiérarchie _LOC actuelle"
 
 #: resources/views/settings.phtml:392
 msgid "GOV hierarchy at the event date"
-msgstr ""
+msgstr "Hiérarchie GOV à la date de l'événement"
 
 #: resources/views/settings.phtml:393
 msgid "GOV hierarchy today"
-msgstr ""
+msgstr "Hiérarchie du GOV aujourd'hui"
 
 #: resources/views/settings.phtml:401
 msgid "GOV hierarchies require GOV4Webtrees and an explicit GOV identifier. Public GOV identifiers are sent to GOV; names and event dates are not sent. Historical hierarchies require a bounded event date."
-msgstr ""
+msgstr "Les hiérarchies GOV nécessitent des arborescences GOV4Web et un identifiant GOV explicite. Les identifiants GOV publics sont transmis à GOV ; les noms et les dates d'événements ne sont pas transmis. Les hiérarchies historiques nécessitent une date d'événement délimitée."
 
 #: resources/views/settings.phtml:403
 msgid "Show name of proband as short name or as full name?"
@@ -898,7 +898,7 @@ msgstr "Afficher les étiquettes"
 
 #: resources/views/settings.phtml:485
 msgid "Examples: adoption, foster care, rada, levirate, sororate, twins, and other special family situations."
-msgstr ""
+msgstr "Exemples : adoption, placement en famille d'accueil, Référent, beau-frère, belle-soeur, soeur, jumeaux et autres situations familiales particulières."
 
 #: resources/views/settings.phtml:494
 msgid "Show established biological relationships"
@@ -910,28 +910,28 @@ msgstr "Signaler les liens établis avec le sujet d’étude, y compris les exce
 
 #: resources/views/settings.phtml:508
 msgid "Show coefficients of relationship"
-msgstr ""
+msgstr "Afficher les coefficients de corrélation"
 
 #: resources/views/settings.phtml:513
 msgctxt "Relationship coefficient display"
 msgid "Always"
-msgstr ""
+msgstr "Toujours"
 
 #: resources/views/settings.phtml:514
 msgid "Only when different from the displayed family-part value"
-msgstr ""
+msgstr "Uniquement si elle diffère de la valeur partie familiale affichée"
 
 #: resources/views/settings.phtml:518
 msgid "Show coefficients always, only when they differ from a visible family-part value, or never. Without that reference label, both display modes show the coefficient. Never also disables the calculation. This setting is independent of biological labels and DNA icons."
-msgstr ""
+msgstr "Afficher toujours les coefficients, uniquement lorsqu'ils diffèrent d'une valeur visible de la famille, ou jamais. En l'absence de cette étiquette de référence, les deux modes d'affichage montrent le coefficient. L'option « Jamais » désactive également le calcul. Ce paramètre est indépendant des étiquettes biologiques et des icônes d'ADN."
 
 #: resources/views/settings.phtml:526
 msgid "Show DNA-supported connections"
-msgstr ""
+msgstr "Afficher les liens confirmés par l'ADN"
 
 #: resources/views/settings.phtml:532
 msgid "Show helix icons for connections supported by documented autosomal DNA matches. Visible only to tree members and higher access levels."
-msgstr ""
+msgstr "Afficher les icônes en forme d'hélice pour les liens étayés par des correspondances ADN autosomiques documentées. Visibles uniquement par les membres de l'arbre généalogique et les utilisateurs disposant d'un niveau d'accès supérieur."
 
 #: resources/views/settings.phtml:537
 msgid "Show SOSA numbers for the proband and biological ancestors?"
@@ -1167,7 +1167,7 @@ msgstr "Sosa"
 #: src/Factory/Objects/ExtendedFamilySupport.php:621
 #: src/Places/GovPlaces.php:53 src/Places/GovPlaces.php:68
 msgid "GOV hierarchy is not available."
-msgstr ""
+msgstr "La hiérarchie GOV n'est pas disponible."
 
 #: src/Factory/Objects/ExtendedFamilySupport.php:680
 #: src/Factory/Objects/ExtendedFamilySupport.php:721
@@ -2072,27 +2072,27 @@ msgstr "Mme."
 
 #: src/Places/GovPlaces.php:41
 msgid "Historical hierarchy could not be determined."
-msgstr ""
+msgstr "Il n'a pas été possible de déterminer la hiérarchie historique."
 
 #: src/Places/GovPlaces.php:58
 msgid "With local GOV adjustments"
-msgstr ""
+msgstr "Avec les ajustements GOV locaux"
 
 #: src/Places/GovPlaces.php:76
 msgid "The GOV hierarchy is not available at the event date."
-msgstr ""
+msgstr "La hiérarchie GOV n'est pas disponible à la date de l'événement."
 
 #: src/Places/PlaceRows.php:15
 msgid "GOV at the event date"
-msgstr ""
+msgstr "GOV à la date de l'événement"
 
 #: src/Places/PlaceRows.php:16
 msgid "GOV today"
-msgstr ""
+msgstr "GOV aujourd'hui"
 
 #: src/Presentation/BloodRelationshipBadge.php:34
 msgid "Also biologically related"
-msgstr ""
+msgstr "Également apparentés sur le plan biologique"
 
 #: src/Presentation/BloodRelationshipBadge.php:35
 msgid "Biologically related"
@@ -2100,7 +2100,7 @@ msgstr "Lien biologique établi"
 
 #: src/Presentation/BloodRelationshipBadge.php:37
 msgid "This person is also biologically related to the proband. This additional connection is based on the recorded family relationships."
-msgstr ""
+msgstr "Cette personne a également un lien biologique avec le sujet. Ce lien supplémentaire repose sur les relations familiales enregistrées."
 
 #: src/Presentation/BloodRelationshipBadge.php:38
 msgid "A biological relationship with the proband is established by genealogical research."
@@ -2108,27 +2108,27 @@ msgstr "La recherche généalogique établit un lien biologique avec le sujet d�
 
 #: src/Presentation/CoefficientFormatter.php:23
 msgid "Calculated from the recorded biological parent links available to you. Additional or corrected ancestry can change this value. This is not measured DNA sharing."
-msgstr ""
+msgstr "Ce chiffre est calculé à partir des liens entre parents biologiques enregistrés dont vous disposez. Des informations généalogiques supplémentaires ou corrigées peuvent modifier cette valeur. Il ne s'agit pas d'une mesure du partage d'ADN."
 
 #: src/Presentation/CoefficientFormatter.php:43
 msgid "The recorded ancestry contains a cycle. No coefficient is shown for affected people."
-msgstr ""
+msgstr "L'ascendance enregistrée suit un cycle. Aucun coefficient n'est indiqué pour les personnes concernées."
 
 #: src/Presentation/CoefficientFormatter.php:44
 msgid "The biological parentage is ambiguous or contradictory. No coefficient is shown."
-msgstr ""
+msgstr "La filiation biologique est ambiguë ou contradictoire. Aucun coefficient n'est indiqué."
 
 #: src/Presentation/CoefficientFormatter.php:45
 msgid "The ancestry search reached a work limit. No partial coefficient is shown."
-msgstr ""
+msgstr "La recherche d'ascendance a atteint une limite de traitement. Aucun coefficient partiel n'est affiché."
 
 #: src/Presentation/CoefficientFormatter.php:47
 msgid "The calculation reached a work limit. No partial coefficient is shown."
-msgstr ""
+msgstr "Le calcul a atteint une limite de travail. Aucun coefficient partiel n'est affiché."
 
 #: src/Presentation/CoefficientFormatter.php:48
 msgid "No coefficient could be calculated from the available pedigree."
-msgstr ""
+msgstr "Aucun coefficient n'a pu être calculé à partir du pédigrée disponible."
 
 #: src/Presentation/DnaSearchLimits.php:18
 #, php-format
@@ -2143,12 +2143,12 @@ msgstr "Au maximum %s personnes présentant une correspondance ADN sont prises e
 #: src/Presentation/DnaSearchLimits.php:20
 #, php-format
 msgid "At most %s documented DNA match pairs are considered."
-msgstr ""
+msgstr "On prend en compte au maximum %s paires de correspondances d'ADN répertoriées."
 
 #: src/Presentation/DnaSearchLimits.php:21
 #, php-format
 msgid "At most %s records are checked for DNA matches."
-msgstr ""
+msgstr "Au maximum %s enregistrements sont examinés à la recherche de correspondances ADN."
 
 #: src/Presentation/DnaSearchLimits.php:22
 #, php-format
@@ -2194,7 +2194,7 @@ msgstr "Parcours proche et cohérent"
 
 #: src/Presentation/DnaSupportBadge.php:42
 msgid "Close possible path with alternatives"
-msgstr ""
+msgstr "Parcours possible avec des alternatives"
 
 #: src/Presentation/DnaSupportBadge.php:43
 msgid "Possible path supported by a recorded match"
@@ -2203,27 +2203,27 @@ msgstr "Lignée possible étayée par une correspondance enregistrée"
 #: src/Presentation/DnaSupportExplanation.php:16
 #, php-format
 msgid "Matches involving this person: %1$s. Qualifying matches: %2$s. Qualifying match groups: %3$s."
-msgstr ""
+msgstr "Rencontres impliquant cette personne : %1$s. Rencontres de qualification : %2$s. Groupes de qualification : %3$s."
 
 #: src/Presentation/DnaSupportExplanation.php:22
 msgid "Dark: a close path is included in every found path for at least one match."
-msgstr ""
+msgstr "Sombre : chaque chemin trouvé comprend un chemin proche pour au moins une correspondance."
 
 #: src/Presentation/DnaSupportExplanation.php:23
 msgid "Medium: a close path is possible, but another found path bypasses this person."
-msgstr ""
+msgstr "Moyen : un chemin direct est possible, mais un autre chemin découvert permet de contourner cette personne."
 
 #: src/Presentation/DnaSupportExplanation.php:24
 msgid "Light: no match meets both the proximity and path criteria."
-msgstr ""
+msgstr "Clair: aucune correspondance ne satisfait à la fois aux critères de proximité et de trajectoire."
 
 #: src/Presentation/DnaSupportExplanation.php:27
 msgid "Some matches have alternative paths that bypass this person. These matches do not qualify for a higher level."
-msgstr ""
+msgstr "Certaines correspondances empruntent d'autres chemins qui contournent cette personne. Ces correspondances ne peuvent pas prétendre à un niveau supérieur."
 
 #: src/Presentation/DnaSupportExplanation.php:30
 msgid "Some matches have paths on which this person is more than three parent-child steps from both test persons. These matches do not qualify for a higher level."
-msgstr ""
+msgstr "Certaines correspondances présentent des lignées dans lesquelles cette personne se trouve à plus de trois degrés de parenté (parent-enfant) par rapport aux deux personnes testées. Ces correspondances ne peuvent donc pas prétendre à un niveau supérieur."
 
 #: src/Presentation/FamilyHeadingLink.php:34
 msgid "Show family details"
@@ -4062,11 +4062,11 @@ msgstr "enfant de"
 #: src/Presentation/RelationshipCoefficientBadge.php:32
 #, php-format
 msgid "Coefficient: %s"
-msgstr ""
+msgstr "Coefficient : %s"
 
 #: src/Presentation/RelationshipCoefficientBadge.php:33
 msgid "Coefficient unavailable"
-msgstr ""
+msgstr "Coefficient non disponible"
 
 #: src/Presentation/SummaryTextPresenter.php:29
 #, php-format
@@ -4188,11 +4188,11 @@ msgstr "%s de plus"
 
 #: src/Privacy/GovNotice.php:24
 msgid "When GOV place hierarchies are enabled, the server retrieves public place objects through GOV4Webtrees and its cache to display places for visible events. Personal names, record identifiers and event dates are not sent to GOV. The visitor’s browser does not contact GOV for these lookups."
-msgstr ""
+msgstr "Lorsque les hiérarchies de lieux GOV sont activées, le serveur récupère les objets de lieux publics via GOV4Webtrees et son cache afin d'afficher les lieux associés aux événements visibles. Les noms de personnes, les identifiants d'enregistrements et les dates d'événements ne sont pas transmis à GOV. Le navigateur du visiteur ne contacte pas GOV pour ces recherches."
 
 #: src/Privacy/GovNotice.php:25
 msgid "Public GOV place identifiers, server IP address and technical request metadata"
-msgstr ""
+msgstr "Identifiants publics GOV, adresse IP du serveur et métadonnées techniques relatives aux requêtes"
 
 #: src/Relationships/RadaLabels.php:28
 msgid "Wet nurse"
