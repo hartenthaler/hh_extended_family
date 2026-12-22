@@ -57,15 +57,46 @@ boundaries and helper methods, while combined complexity falls by about 35%.
 
 The base file's previous letter grade was F. The PR build reports findings and
 raw metrics; main-branch grades and project totals require a separate main
-analysis. The PR table therefore does not claim an after-letter-grade or global
-debt ratio. The refreshed main baseline is A, 85 code smells and 4.94% debt,
-rather than the older result recorded in #283.
+analysis. The PR table above is supplemented by the confirmed main results below.
+The refreshed main baseline is A, 85 code smells and 4.94% debt, rather than the
+older result recorded in #283.
 
 The maintainer subsequently confirmed a successful live-server test and approved
 the merge. [PR #369](https://github.com/hartenthaler/hh_extended_family/pull/369)
-was merged as `f28782d0bb311cde01da5e1e61cb030eb42b4c6c`. The fresh post-merge
-main analysis and acceptance status are recorded in
-[issue #283](https://github.com/hartenthaler/hh_extended_family/issues/283).
+was merged as `f28782d0bb311cde01da5e1e61cb030eb42b4c6c`.
+
+### Confirmed main result and round completion
+
+After the merge and the pending GOV privacy-notice changes,
+[the main build](https://qlty.sh/gh/hartenthaler/projects/hh_extended_family/builds/01a29b93-dd7a-73cf-8d21-37c0d3347206)
+passed in 2m 34s for `3393446cd334218da74c1f7d7d89dbeeddc601db`.
+Qlty's main dashboard now confirms the letter grades, not just the PR metrics:
+
+| Metric | Baseline main | Final measured main |
+| --- | --- | --- |
+| `ExtendedFamilyPart.php` maintainability | F | A |
+| All six extracted production components | Not separate files | A each |
+| Project maintainability | A | A |
+| Project code smells | 85 | 81 |
+| Technical debt ratio | 4.94% | 3.77% |
+| Duplication | 0.6% | 0.6% |
+| Complexity / KLOC | 214 | 209 |
+| Security | A, no open issues | A, no open issues |
+
+All five original family-part structure findings are absent from this full main
+analysis, and the production metrics match the PR build. The net project count
+drops by four because the separately committed GOV contract test introduces one
+`boolean-logic` finding (`Complex binary expression`) in `tests/privacy-notices.php`.
+That test-expression cleanup remains a follow-up; it is not hidden or counted as
+an eliminated issue. Existing cosmetic naming/comment/85-character lint warnings
+were not pursued.
+
+This round is complete: code merged, successful maintainer server test recorded,
+GOV changes committed/pushed in Extended Family, Contextual Family Tree and Legal
+Notice, and the final main analysis verified. Subsequent changes to this report
+are documentation only and do not alter the measured production code.
+[Issue #283](https://github.com/hartenthaler/hh_extended_family/issues/283) remains
+open for the other priorities, starting with `ExtendedFamilySupport.php`.
 
 The baseline reported that php-codesniffer exceeded its per-file issue limit of
 500 in `ExtendedFamilySupport.php` and dropped that file's php-codesniffer results.
