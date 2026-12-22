@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Extended Family\n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-21 10:33+0100\n"
+"POT-Creation-Date: 2026-12-21 15:37+0100\n"
 "PO-Revision-Date: 2026-12-05 05:09+0100\n"
 "Last-Translator: Fa10175\n"
 "Language-Team: French\n"
@@ -4186,11 +4186,11 @@ msgstr "%1$s (%2$s places)"
 msgid "%s more"
 msgstr "%s de plus"
 
-#: src/Privacy/GovNotice.php:24
+#: src/Privacy/GovNotice.php:25
 msgid "When GOV place hierarchies are enabled, the server retrieves public place objects through GOV4Webtrees and its cache to display places for visible events. Personal names, record identifiers and event dates are not sent to GOV. The visitor’s browser does not contact GOV for these lookups."
 msgstr "Lorsque les hiérarchies de lieux GOV sont activées, le serveur récupère les objets de lieux publics via GOV4Webtrees et son cache afin d'afficher les lieux associés aux événements visibles. Les noms de personnes, les identifiants d'enregistrements et les dates d'événements ne sont pas transmis à GOV. Le navigateur du visiteur ne contacte pas GOV pour ces recherches."
 
-#: src/Privacy/GovNotice.php:25
+#: src/Privacy/GovNotice.php:26
 msgid "Public GOV place identifiers, server IP address and technical request metadata"
 msgstr "Identifiants publics GOV, adresse IP du serveur et métadonnées techniques relatives aux requêtes"
 

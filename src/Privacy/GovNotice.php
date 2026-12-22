@@ -17,9 +17,10 @@ final class GovNotice
             return [];
         }
         return ['third_party_services' => [[
-            'service_id' => 'genealogy-net-gov',
-            'name' => 'GOV (genealogy.net)',
+            'service_id' => 'gov',
+            'name' => 'GOV',
             'url' => 'https://gov.genealogy.net/',
+            'privacy_url' => 'https://www.compgen.de/datenschutzerklaerung/',
             'country' => 'Germany',
             'description' => I18N::translate('When GOV place hierarchies are enabled, the server retrieves public place objects through GOV4Webtrees and its cache to display places for visible events. Personal names, record identifiers and event dates are not sent to GOV. The visitor’s browser does not contact GOV for these lookups.'),
             'data' => [I18N::translate('Public GOV place identifiers, server IP address and technical request metadata')],

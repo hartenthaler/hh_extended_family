@@ -56,10 +56,16 @@ test. Total production LOC increases from 501 to 569 due to explicit component
 boundaries and helper methods, while combined complexity falls by about 35%.
 
 The base file's previous letter grade was F. The PR build reports findings and
-raw metrics; Qlty's main-branch file grades and project totals remain unchanged
-until a merge and main-branch analysis. No after-letter-grade or updated global
-debt ratio is claimed here. The refreshed main baseline is A, 85 code smells and
-4.94% debt, rather than the older result recorded in #283.
+raw metrics; main-branch grades and project totals require a separate main
+analysis. The PR table therefore does not claim an after-letter-grade or global
+debt ratio. The refreshed main baseline is A, 85 code smells and 4.94% debt,
+rather than the older result recorded in #283.
+
+The maintainer subsequently confirmed a successful live-server test and approved
+the merge. [PR #369](https://github.com/hartenthaler/hh_extended_family/pull/369)
+was merged as `f28782d0bb311cde01da5e1e61cb030eb42b4c6c`. The fresh post-merge
+main analysis and acceptance status are recorded in
+[issue #283](https://github.com/hartenthaler/hh_extended_family/issues/283).
 
 The baseline reported that php-codesniffer exceeded its per-file issue limit of
 500 in `ExtendedFamilySupport.php` and dropped that file's php-codesniffer results.
@@ -83,5 +89,6 @@ warnings were not pursued. Edited code stays within 120 characters.
   assertions in that script were not reached; this is not reported as a passing
   complete relationship-status suite.
 
-No live-server, browser or load test is claimed. The snapshot comparisons are
-small deterministic regression checks, not a new performance benchmark.
+The maintainer's successful live-server test is an additional acceptance result;
+no automated browser sweep or load test is claimed. The snapshot comparisons
+are small deterministic regression checks, not a new performance benchmark.

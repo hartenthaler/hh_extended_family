@@ -34,9 +34,11 @@ $check(!VestaGovProvider::enabled() && $supplier->privacyNotices() === [],
 foreach ([['gov_historical'], ['gov_current'], ['gov_historical', 'gov_current']] as $sources) {
     $notice = GovNotice::forPlaces(new PlaceDisplayConfig($sources), true);
     $services = $notice['third_party_services'] ?? [];
-    $check(count($services) === 1 && $services[0]['service_id'] === 'genealogy-net-gov'
+    $check(count($services) === 1 && $services[0]['service_id'] === 'gov' && $services[0]['name'] === 'GOV'
         && $services[0]['url'] === 'https://gov.genealogy.net/' && $services[0]['country'] === 'Germany',
         'Each GOV mode uses the shared service identity once');
+    $check($services[0]['privacy_url'] === 'https://www.compgen.de/datenschutzerklaerung/',
+        'Provider privacy information links to the CompGen privacy policy');
     $text = $services[0]['description'];
     $check(str_contains($text, 'not sent to GOV') && str_contains($services[0]['data'][0], 'server IP address'),
         'Notice distinguishes public identifiers/server metadata from personal records');

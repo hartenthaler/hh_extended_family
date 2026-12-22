@@ -24,10 +24,13 @@ when historical and/or current GOV hierarchies are selected and a compatible,
 enabled GOV4Webtrees provider is available. The notice identifies the server-side
 lookup and public GOV IDs, server IP address and request metadata, explicitly
 distinguishing them from personal names, record IDs, event dates and the visitor's
-browser IP. It shares `service_id: genealogy-net-gov` with the CFT module, so
-the privacy policy can consolidate the provider while retaining each module's
-specific use. Generating the notice performs no GOV request. There is no
+browser IP. It uses the common name `GOV` and `service_id: gov`, like CFT and
+External Places, so the privacy policy can consolidate the provider while
+retaining each module's specific use. Generating the notice performs no GOV request. There is no
 dependency on `hh_legal_notice`; without it, the module works as before.
+The provider's privacy link is
+[CompGen's privacy policy](https://www.compgen.de/datenschutzerklaerung/);
+the GOV homepage remains the separate service URL.
 
 The provider bridge is adapted from Contextual Family Tree and GOV4Webtrees API
 revision `3d37f758a964e0fdd93104f05ee17cc0ea2e3db4` by Richard Cissée,
