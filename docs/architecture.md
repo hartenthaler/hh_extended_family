@@ -68,6 +68,33 @@ The shared helpers also evaluate `FAMC/PEDI` links, so concrete family parts can
 
 Concrete family-part classes implement the relationship-specific logic.
 
+The base class retains its protected API and coordinates the lifecycle. Shared
+algorithms are grouped in `src/Factory/Concerns/`:
+
+| Concern | Responsibility |
+| --- | --- |
+| `TraversesParentFamilies` | Visible biological, social and sealing assignments, partners, PEDI/STAT access |
+| `FindsSiblings` | Full/half siblings, original reference families and discovery order |
+| `FindsStepparents` | Strict/relaxed stepparents, with at most one extra partner level |
+| `BuildsAncestorBranches` | Grandparent, great-grandparent and cousin branches |
+| `BuildsFamilyPartGroups` | Entry assembly, private placeholders, filtering and counters |
+
+These are traits of the same family-part object, rather than a second traversal
+implementation: existing subclass overrides, reference people, place configuration
+and protected helper calls continue to apply. Ancestor branches share one traversal
+routine; sibling discovery separates source families from candidate children;
+filter predicates are independent of group iteration. Moving these responsibilities
+must not introduce different parentage rules or new sorting/deduplication.
+
+`Relationships/PartnershipChronology` separately selects the earliest visible
+start/end evidence. Unknown dates remain unknown; the base class's protected date
+helpers still provide the override points used by the family-part algorithms.
+
+`tests/family-part-traversal.php` covers navigation and chronology with a small
+fictional graph. Its optional snapshot argument compares complete groups, entries,
+labels, reference people, sparse filter keys and counts against a snapshot taken
+before refactoring. See [the Qlty comparison](maintainability-family-parts.md).
+
 ### `ExtendedFamilyPartFactory`
 
 `src/Factory/ExtendedFamilyPartFactory.php` creates the concrete family-part calculator class from the configured family-part name.
