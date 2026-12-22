@@ -27,18 +27,44 @@ passed in 2m 30s using Qlty CLI 0.682.1.
 
 | Metric | Baseline | After restructuring |
 | --- | --- | --- |
-| `ExtendedFamilyPart.php` maintainability | F | Pending cloud analysis |
-| Code lines (Qlty LOC) | 501 | Pending cloud analysis |
-| File complexity | 184 | Pending cloud analysis |
-| Duplication | 0% | Pending cloud analysis |
-| Physical lines | 890 | 250 |
-| Project maintainability | A | Pending cloud analysis |
-| Project code smells | 85 | Pending cloud analysis |
-| Project debt ratio | 4.94% | Pending cloud analysis |
+| Code lines (Qlty LOC) in the base file | 501 | 101 |
+| Base-file complexity | 184 | 6 |
+| Base-file functions counted by Qlty | 46 | 12 |
+| Physical lines in the base file | 904 | 250 |
+| Structure findings, including the extracted code | 5 | 0 |
+| Combined production-code complexity | 184 | 119 |
 
-The baseline reported that the maximum issue count of 500 was reached for
-`ExtendedFamilySupport.php`. Project-wide findings are therefore not a complete
-inventory. The targeted family-part metrics remain available. No thresholds,
+The [after build](https://qlty.sh/gh/hartenthaler/projects/hh_extended_family/builds/01a29ab8-1112-77ed-a9d6-39d1b0394bc4)
+passed in 1m 21s for `bfc68051d998a51baa009af8982799d4b28fb25d` on
+[draft PR #369](https://github.com/hartenthaler/hh_extended_family/pull/369),
+using the same Qlty CLI 0.682.1. The downloaded build artifacts, not estimates
+from file length, supply these metrics.
+
+| Extracted file | Qlty LOC | Complexity | Structure/duplication findings |
+| --- | --- | --- | --- |
+| `TraversesParentFamilies.php` | 78 | 12 | 0 |
+| `FindsSiblings.php` | 55 | 22 | 0 |
+| `FindsStepparents.php` | 63 | 23 | 0 |
+| `BuildsAncestorBranches.php` | 82 | 17 | 0 |
+| `BuildsFamilyPartGroups.php` | 152 | 32 | 0 |
+| `PartnershipChronology.php` | 38 | 7 | 0 |
+
+The five removed findings were file complexity, nesting depth 5, and function
+complexities 25 (half siblings), 33 (great-grandparent branches), and 18 (filter).
+No structure/duplication finding appears in any new production file or the new
+test. Total production LOC increases from 501 to 569 due to explicit component
+boundaries and helper methods, while combined complexity falls by about 35%.
+
+The base file's previous letter grade was F. The PR build reports findings and
+raw metrics; Qlty's main-branch file grades and project totals remain unchanged
+until a merge and main-branch analysis. No after-letter-grade or updated global
+debt ratio is claimed here. The refreshed main baseline is A, 85 code smells and
+4.94% debt, rather than the older result recorded in #283.
+
+The baseline reported that php-codesniffer exceeded its per-file issue limit of
+500 in `ExtendedFamilySupport.php` and dropped that file's php-codesniffer results.
+That plugin's project-wide lint inventory is therefore incomplete; the targeted
+family-part metrics and Qlty structure results remain available. No thresholds,
 lint rules or exclusions were changed to improve the result; 85-character line
 warnings were not pursued. Edited code stays within 120 characters.
 
