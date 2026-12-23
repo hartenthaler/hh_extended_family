@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-21 15:37+0100\n"
+"POT-Creation-Date: 2026-12-21 10:33+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: TheDutchJewel <thedutchjewel@gmail.com>\n"
 "Language-Team: \n"
@@ -726,7 +726,7 @@ msgstr "En deze personen en gezinnen worden niet geselecteerd wanneer een gebrui
 
 #: resources/views/settings.phtml:329
 msgid "But even in this case, you can copy these persons and families to the clippings cart by using a special menu topic of the custom module \"enhanced clippings cart\": \"add partner chains for an individual\"."
-msgstr "Maar zelfs in dat geval kunt u deze personen en gezinnen naar de stamboomknipsels kopiëren door gebruik te maken van een speciaal menu-item in de aangepaste module \"uitgebreide stamboomknipsels\": \"voeg partnerketens toe voor een persoon\"."
+msgstr "Maar zelfs in dat geval kunt u deze personen en gezinnen naar de stamboomknipsels kopiëren door gebruik te maken van een speciaal menu-item in de uitbreidingsmodule \"uitgebreide stamboomknipsels\": \"voeg partnerketens toe voor een persoon\"."
 
 #: resources/views/settings.phtml:330
 msgid "This is only relevant if you have chosen in the above table, that the partner network should be shown as a part of the extended family."
@@ -1011,7 +1011,7 @@ msgstr "Hiermee kan een gebruiker alle leden van de uitgebreide familie naar de 
 
 #: resources/views/settings.phtml:613 src/ExtendedFamilyTabModule.php:1022
 msgid "The custom module “huhwt-cce” is not available. The button “Copy to clippings cart” will use the internal Extended Family action."
-msgstr "De aangepaste module “huhwt-cce” is niet beschikbaar. De knop “Kopiëren naar stamboomknipsels” maakt gebruik van de interne Uitgebreide family-actie."
+msgstr "De uitbreidingsmodule “huhwt-cce” is niet beschikbaar. De knop “Kopiëren naar stamboomknipsels” maakt gebruik van de interne Uitgebreide family-actie."
 
 #: resources/views/settings.phtml:632
 msgid "Clippings cart action"
@@ -4186,11 +4186,11 @@ msgstr "%1$s (%2$s posities)"
 msgid "%s more"
 msgstr "%s meer"
 
-#: src/Privacy/GovNotice.php:25
+#: src/Privacy/GovNotice.php:24
 msgid "When GOV place hierarchies are enabled, the server retrieves public place objects through GOV4Webtrees and its cache to display places for visible events. Personal names, record identifiers and event dates are not sent to GOV. The visitor’s browser does not contact GOV for these lookups."
 msgstr "Wanneer GOV-plaatsenhiërarchieën zijn ingeschakeld, haalt de server openbare plaatsobjecten op via GOV4Webtrees en de cache daarvan om plaatsen bij zichtbare gebeurtenissen weer te geven. Persoonsnamen, record-id's en gebeurtenisdatums worden niet naar GOV verzonden. De browser van de bezoeker maakt voor deze zoekopdrachten geen verbinding met GOV."
 
-#: src/Privacy/GovNotice.php:26
+#: src/Privacy/GovNotice.php:25
 msgid "Public GOV place identifiers, server IP address and technical request metadata"
 msgstr "Openbare GOV-plaats-id's, IP-adres van de server en technische metagegevens van het verzoek"
 
