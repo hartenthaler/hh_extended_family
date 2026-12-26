@@ -7,6 +7,8 @@ User-visible translation updates must be mentioned in both the changelog and the
 
 ## After the latest release / Nach dem letzten Release
 
+- Refine Dutch module terminology; thanks to TheDutchJewel (#370).
+
 - Use the common GOV service identity and link its privacy notice to CompGen's privacy policy.
 
 - Restructure shared family-part calculations into focused navigation, chronology
