@@ -207,6 +207,7 @@ Family parts that are no longer available to users cannot be shown through an ol
 
 If the Print/PDF button is enabled, users can open a print-optimized page for the currently selected filter variant.
 The browser's print dialog can then be used to print the report or save it as a PDF.
+The report requests landscape orientation. If the preview is portrait, choose Landscape in the browser or printer settings where available. The available options depend on the browser and print destination.
 
 If the clippings cart action is enabled, users can copy the currently selected filter variant to the cart for further processing. The internal action uses the standard webtrees clippings cart.
 

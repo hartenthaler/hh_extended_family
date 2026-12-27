@@ -22,7 +22,7 @@ $summaryName = '<span class="hh-extended-family-summary-name">' . $extfam_obj->p
 <link rel="stylesheet" href="<?= e($extended_family_css) ?>">
 <style>
 @page {
-    size: landscape;
+    size: landscape !important; /* Global module styles can load after this view. */
     margin: 12mm;
 }
 </style>
