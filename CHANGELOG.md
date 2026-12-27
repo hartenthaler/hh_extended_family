@@ -7,6 +7,10 @@ User-visible translation updates must be mentioned in both the changelog and the
 
 ## After the latest release / Nach dem letzten Release
 
+- Keep the dedicated Print/PDF report's landscape preference when other modules
+  supply ordinary page-size rules, without changing the orientation of other pages
+  (#233, #372). Confirmation in the affected print environment is pending.
+
 - Refine Dutch module terminology; thanks to TheDutchJewel (#370).
 
 - Use the common GOV service identity and link its privacy notice to CompGen's privacy policy.
