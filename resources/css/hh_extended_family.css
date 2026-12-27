@@ -612,11 +612,6 @@
     clear: both;
 }
 
-@page {
-    size: landscape;
-    margin: 12mm;
-}
-
 .hh-blood-relationship,
 .hh-relationship-coefficient {
     border-inline-start: 0.3em solid #226644;
