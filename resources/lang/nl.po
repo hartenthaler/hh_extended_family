@@ -4106,16 +4106,16 @@ msgstr "Sommigen van hen zijn lid van meer dan één deel van de uitgebreide fam
 #: src/Presentation/SummaryTextPresenter.php:101
 #, php-format
 msgid "Ancestor implex: %s."
-msgstr "Voorouder-implex: %s."
+msgstr "Voorouderimplex: %s."
 
 #: src/Presentation/SummaryTextPresenter.php:105
 #, php-format
 msgid "Descendant implex: %s."
-msgstr "Nakomeling-implex: %s."
+msgstr "Nakomelingenimplex: %s."
 
 #: src/Presentation/SummaryTextPresenter.php:110
 msgid "No ancestor or descendant implex was detected in the selected direct-line generations."
-msgstr "Geen voorouder- of nakomeling-implexen aangetroffen in de geselecteerde generaties in directe lijn."
+msgstr "Geen voorouder- of nakomelingenimplexen aangetroffen in de geselecteerde generaties in directe lijn."
 
 #: src/Presentation/SummaryTextPresenter.php:127
 #, php-format
