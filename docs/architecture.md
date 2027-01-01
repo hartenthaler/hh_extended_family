@@ -3,6 +3,10 @@
 This document describes the internal structure of the `hh_extended_family` custom module for **webtrees**.
 It is intended as an orientation for maintenance, refactoring, and future feature work.
 
+The [test guide](testing.md) covers the common runner, suite inventory, quick CI
+and release acceptance checks. Core fixtures, browser fixtures and live-server
+acceptance are deliberately reported separately.
+
 ## 🎯 Purpose
 
 The module adds an **Extended family** tab to the webtrees individual page.

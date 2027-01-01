@@ -221,6 +221,10 @@ The calculation logic is separated from the presentation layer: `ExtendedFamilyT
 
 More details are documented in [docs/architecture.md](docs/architecture.md). The Degree, SOSA, and summary calculation services are described in [docs/calculations.md](docs/calculations.md).
 
+The [test guide](docs/testing.md) documents the automated checks, their limits,
+and the short manual checklist used before releases. Run `php scripts/test.php`
+for the quick checks; the guide explains testing with an isolated webtrees core.
+
 <a name="Screenshots"></a>
 ## 🖼 Screenshots
 

@@ -136,7 +136,8 @@ $expect('P03-hidden-child', $fam, 'unknown');
 $fam = $makeFamily("1 CHIL @IPUBLIC@\n2 RESN confidential");
 $expect('P03-hidden-link', $fam, 'unknown');
 $person('ICHILONLY240', '1 NAME Child /No reciprocal link/');
-$expect('K01-CHIL-only', $makeFamily('1 CHIL @ICHILONLY240@'), 'parents', '', ['birth']);
+// CHIL alone does not establish a reciprocal, confirmed biological parent assignment.
+$expect('K01-CHIL-only', $makeFamily('1 CHIL @ICHILONLY240@'), 'parents', '', ['unspecified']);
 $expect('K08-other-family', $makeFamily(), 'unknown');
 
 // Mixed PEDI types are additive across children, never across families.
@@ -144,7 +145,7 @@ $fam = $makeFamily("1 CHIL @IMIX240A@\n1 CHIL @IMIX240B@");
 $person('IMIX240A', "1 NAME Biological /Child/\n1 FAMC @" . $fam->xref() . '@');
 $person('IMIX240B', "1 NAME Adopted /Child/\n1 FAMC @" . $fam->xref() . "@\n2 PEDI adopted");
 $expect('K06', $fam, 'parents', '', ['birth', 'adopted']);
-$fam = $makeFamily('1 CHIL @ICONFLICT240@');
+$fam = $makeFamily("1 CHIL @ICONFLICT240@\n2 _FREL birth\n2 _MREL birth");
 $person('ICONFLICT240', "1 NAME Conflicting /Child/\n1 FAMC @" . $fam->xref() . "@\n2 PEDI birth\n1 ADOP\n2 FAMC @" . $fam->xref() . "@\n3 ADOP BOTH");
 $expect('K12-contradiction', $fam, 'parents', '', ['unspecified']);
 

@@ -1,0 +1,14 @@
+{
+  "standalone": ["extractable-translations", "pedigree-coefficients"],
+  "core": [
+    "privacy", "calculations", "family-records", "family-part-traversal",
+    "family-part-preferences", "relationship-status", "family-status-links",
+    "disproven-parentage", "sealing-links", "rada-labels", "family-role-loop-labels",
+    "blood-relationships", "relationship-coefficients", "coefficient-synthetic-fixture",
+    "associations", "association-table", "partner-network-branches", "partner-summaries",
+    "generation-timeline", "summary-presentation", "family-events", "dna-support",
+    "gov-places", "privacy-notices", "tooltip-text"
+  ],
+  "loader": ["translations"],
+  "optional": ["gov-provider-contract"]
+}

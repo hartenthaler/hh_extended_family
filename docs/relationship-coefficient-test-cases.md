@@ -149,7 +149,7 @@ laufenden Testserver durchgeführtes Ergebnis.
 Der optionale Generator `tests/fixtures/generate-coefficient-performance.py`
 erzeugt 100.000 synthetische Personen in 30 Generationen mit wiederholtem
 Ahnenimplex. Er gehört nicht zum normalen kleinen Testlauf. Beispiel für eine
-spätere Messung im Rahmen von #194/#216/#339:
+spätere Messung im Rahmen von #216/#339 (siehe [Testkonzept](testing.md)):
 
 ```text
 python tests/fixtures/generate-coefficient-performance.py --people 100000 --generations 30 --output <neue-datei.ged>

@@ -143,7 +143,8 @@ shared parent lookups, 20,000 ancestor paths, 16 paths per ancestor per endpoint
 The dialog lists at most 64 paths. Reaching a bound is reported as an incomplete
 analysis, never as evidence of unrelatedness. This is separate from the existing
 bounded yes/no genealogical-label search. Page-load impact must also be assessed
-on a running installation under #194.
+on a running installation under the performance work in #216/#339; see the
+[test guide](testing.md#performance-keep-a-modest-explicit-protocol).
 
 When a boundary is reached, the dialog names its type and configured value, for
 example the generation depth or number of matches. It explains that the found
@@ -174,7 +175,8 @@ Run `php tests/blood-relationships.php <webtrees-root>` against webtrees 2.2 and
 direct and collateral links, half siblings, shared-descendant false positives,
 adoption/social and disputed links, privacy, cycles, bounds, exception labels,
 administrator visibility, and both box designs. Browser/page-load benchmarking
-against a running installation remains part of #194.
+against a running installation remains follow-up work in #216/#339; the
+[test baseline](testing.md) does not claim measured page-load budgets.
 
 ## Phase 2
 

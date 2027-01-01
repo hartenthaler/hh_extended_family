@@ -259,9 +259,12 @@ $check(count($relatedReport['rows']) === 2 && $relatedReport['level'] === 3 && $
 $check(str_contains(implode(' ', DnaSupportExplanation::paragraphs($relatedReport['assessment'])),
     'a close path is included in every found path'), 'The strong explanation describes close paths');
 $alt = $person('IDALT', "1 NAME Alternative /DNA/\n1 FAMC @FDA@\n1 FACT 180\n2 TYPE DNA Match\n2 _ASSO @IDM3@");
-$m3 = $person('IDM3', "1 NAME Related match /DNA/\n1 FAMC @FDC@\n1 FAMC @FDALT@");
+$m3 = $person('IDM3', "1 NAME Related match /DNA/\n1 FAMC @FDALT@");
 $dnaFamily('FDA', ['IDA'], ['IDEGO', 'IDB', 'IDD', 'IDALT']);
-$dnaFamily('FDALT', ['IDD'], ['IDM3']);
+// Two biological paths through one parental family; two competing FAMC families
+// would instead mean unresolved parentage and correctly provide no DNA support.
+$dnaFamily('FDC', ['IDC'], ['IDM1']);
+$dnaFamily('FDALT', ['IDC', 'IDD'], ['IDM3']);
 $alternativeReport = (new DnaSupport($alt))->forPerson($b);
 $check($alternativeReport['level'] === 2 && count($alternativeReport['rows']) === 1
     && $alternativeReport['rows'][0]['alternatives'] > count($alternativeReport['rows'][0]['paths']),
