@@ -7,6 +7,9 @@ User-visible translation updates must be mentioned in both the changelog and the
 
 ## After the latest release / Nach dem letzten Release
 
+- Separate parent and grandparent labels from sibling-group descriptions so
+  standalone relationship terms are not inserted into sentences (#375).
+
 - Keep the dedicated Print/PDF report's landscape preference when other modules
   supply ordinary page-size rules, without changing the orientation of other pages
   (#233, #372). Confirmation in the affected print environment is pending.
