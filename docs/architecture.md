@@ -35,6 +35,11 @@ The active filter also controls the toolbar actions, so Print/PDF and clippings-
 The module configuration controls order, visibility, labels, SOSA labels, design density, thumbnail size, summary counts, step-parent interpretation, place formatting, tab-loading behavior, and clippings-cart support.
 Most values come from webtrees module preferences and are assembled into a runtime configuration object.
 
+`Settings/FamilyPartPreferences` reconciles saved family-part IDs with the current
+registry before rendering and saving. It preserves current settings and removes
+retired entries; explicit aliases support future renames. See
+[configuration migrations](family-part-preferences.md).
+
 ## 🧱 Main components
 
 ### `ExtendedFamilyTabModule`
