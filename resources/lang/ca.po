@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-21 15:37+0100\n"
+"POT-Creation-Date: 2027-01-01 14:39+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Hermann Hartenthaler <hermann@hartenthaler.de>\n"
 "Language-Team: \n"
@@ -280,9 +280,9 @@ msgstr "Fillastres"
 
 #: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:30
 #: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:37
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:32
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:45
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:93
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:34
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:47
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:96
 #, fuzzy, php-format
 #| msgid "Parents %1$s (%2$s) of stepparent %3$s"
 msgid "%1$s %2$s connected with %3$s"
@@ -294,115 +294,108 @@ msgstr "Pares %1$s (%2$s) del padrastre %3$s"
 msgid "Partners of %s"
 msgstr "C򮹵ge de %s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:36
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:38
 #, fuzzy, php-format
 #| msgid "Parents %1$s (%2$s) of stepparent %3$s"
 msgid "%1$s %2$s connected with %3$s as social parents"
 msgstr "Pares %1$s (%2$s) del padrastre %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:40
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:42
 #, fuzzy, php-format
 #| msgid "Parents %1$s (%2$s) of stepparent %3$s"
 msgid "%1$s %2$s connected with %3$s as stepparents"
 msgstr "Pares %1$s (%2$s) del padrastre %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:47
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:49
 #, fuzzy, php-format
 #| msgid "Parents %1$s (%2$s) of stepparent %3$s"
 msgid "%1$s %2$s, parents of stepfather %3$s"
 msgstr "Pares %1$s (%2$s) del padrastre %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:49
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:51
 #, fuzzy, php-format
 #| msgid "Parents %1$s (%2$s) of stepparent %3$s"
 msgid "%1$s %2$s, parents of stepmother %3$s"
 msgstr "Pares %1$s (%2$s) del padrastre %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:51
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:53
 #, fuzzy, php-format
 #| msgid "Parents %1$s (%2$s) of stepparent %3$s"
 msgid "%1$s %2$s, parents of stepparent %3$s"
 msgstr "Pares %1$s (%2$s) del padrastre %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:57
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:59
 #, fuzzy, php-format
 #| msgid "Parents %1$s (%2$s) of stepparent %3$s"
 msgid "%1$s %2$s connected with %3$s as grandparents"
 msgstr "Pares %1$s (%2$s) del padrastre %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:59
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:61
 #, fuzzy, php-format
 #| msgid "Parents %1$s (%2$s) of stepparent %3$s"
 msgid "%1$s %2$s, grandparents of stepfather %3$s"
 msgstr "Pares %1$s (%2$s) del padrastre %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:61
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:63
 #, fuzzy, php-format
 #| msgid "Parents %1$s (%2$s) of stepparent %3$s"
 msgid "%1$s %2$s, grandparents of stepmother %3$s"
 msgstr "Pares %1$s (%2$s) del padrastre %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:63
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:65
 #, fuzzy, php-format
 #| msgid "Parents %1$s (%2$s) of stepparent %3$s"
 msgid "%1$s %2$s, grandparents of stepparent %3$s"
 msgstr "Pares %1$s (%2$s) del padrastre %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:67
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:91
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:69
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:94
 #, php-format
 msgid "Ex-partner of %s"
 msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:70
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:96
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:72
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:99
 #: src/Factory/Objects/ExtendedFamilySupport.php:1329
 msgid "Full siblings"
 msgstr "Tots els germans"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:70
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:96
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:72
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:99
 #: src/Factory/Objects/ExtendedFamilySupport.php:1330
 msgid "Half siblings"
 msgstr "Cunyats i cunyades"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:73
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:99
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:75
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:102
 msgid "Grandfather"
 msgstr ""
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:74
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:100
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:76
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:103
 msgid "Grandmother"
 msgstr ""
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:75
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:82
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:101
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:108
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:77
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:84
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:104
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:111
 msgid "Grandparent"
 msgstr ""
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:80
 #: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:82
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:90
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:106
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:108
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:84
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:93
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:109
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:111
 #, fuzzy
 #| msgid "Parents"
 msgid "Parent"
 msgstr "Pares i Mares"
-
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:84
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:109
-#, fuzzy, php-format
-#| msgid "Parents %1$s (%2$s) of stepparent %3$s"
-msgid "%1$s of %2$s %3$s, %4$s %5$s"
-msgstr "Pares %1$s (%2$s) del padrastre %3$s"
 
 #: resources/views/partials/family-part-renderers/grouped-headings/nephews-and-nieces.phtml:33
 #, php-format

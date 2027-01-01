@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2026-12-21 10:33+0100\n"
+"POT-Creation-Date: 2027-01-01 14:39+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: TheDutchJewel <thedutchjewel@gmail.com>\n"
 "Language-Team: \n"
@@ -275,9 +275,9 @@ msgstr "Stiefkind"
 
 #: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:30
 #: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:37
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:32
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:45
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:93
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:34
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:47
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:96
 #, php-format
 msgid "%1$s %2$s connected with %3$s"
 msgstr "%1$s %2$s verbonden met %3$s"
@@ -288,99 +288,93 @@ msgstr "%1$s %2$s verbonden met %3$s"
 msgid "Partners of %s"
 msgstr "Partners van %s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:36
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:38
 #, php-format
 msgid "%1$s %2$s connected with %3$s as social parents"
 msgstr "%1$s %2$s verbonden met %3$s als sociale ouders"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:40
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:42
 #, php-format
 msgid "%1$s %2$s connected with %3$s as stepparents"
 msgstr "%1$s %2$s verbonden met %3$s als stiefouders"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:47
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:49
 #, php-format
 msgid "%1$s %2$s, parents of stepfather %3$s"
 msgstr "%1$s %2$s, ouders van de stiefvader %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:49
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:51
 #, php-format
 msgid "%1$s %2$s, parents of stepmother %3$s"
 msgstr "%1$s %2$s, ouders van de stiefmoeder %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:51
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:53
 #, php-format
 msgid "%1$s %2$s, parents of stepparent %3$s"
 msgstr "%1$s %2$s, ouders van de stiefouder %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:57
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:59
 #, php-format
 msgid "%1$s %2$s connected with %3$s as grandparents"
 msgstr "%1$s %2$s verbonden met %3$s als grootouders"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:59
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:61
 #, php-format
 msgid "%1$s %2$s, grandparents of stepfather %3$s"
 msgstr "%1$s %2$s, grootouders van de stiefvader %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:61
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:63
 #, php-format
 msgid "%1$s %2$s, grandparents of stepmother %3$s"
 msgstr "%1$s %2$s, grootouders van de stiefmoeder %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:63
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:65
 #, php-format
 msgid "%1$s %2$s, grandparents of stepparent %3$s"
 msgstr "%1$s %2$s, grootouders van de stiefouder %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:67
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:91
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:69
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:94
 #, php-format
 msgid "Ex-partner of %s"
 msgstr "Ex-partner van %s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:70
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:96
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:72
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:99
 #: src/Factory/Objects/ExtendedFamilySupport.php:1329
 msgid "Full siblings"
 msgstr "Volle broers en zussen"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:70
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:96
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:72
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:99
 #: src/Factory/Objects/ExtendedFamilySupport.php:1330
 msgid "Half siblings"
 msgstr "Halfbroers en halfzussen"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:73
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:99
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:75
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:102
 msgid "Grandfather"
 msgstr "Grootvader"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:74
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:100
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:76
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:103
 msgid "Grandmother"
 msgstr "Grootmoeder"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:75
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:82
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:101
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:108
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:77
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:84
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:104
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:111
 msgid "Grandparent"
 msgstr "Grootouder"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:80
 #: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:82
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:90
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:106
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:108
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:84
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:93
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:109
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:111
 msgid "Parent"
 msgstr "Ouder"
-
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:84
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:109
-#, php-format
-msgid "%1$s of %2$s %3$s, %4$s %5$s"
-msgstr "%1$s van %2$s %3$s, %4$s %5$s"
 
 #: resources/views/partials/family-part-renderers/grouped-headings/nephews-and-nieces.phtml:33
 #, php-format
@@ -4186,11 +4180,11 @@ msgstr "%1$s (%2$s posities)"
 msgid "%s more"
 msgstr "%s meer"
 
-#: src/Privacy/GovNotice.php:24
+#: src/Privacy/GovNotice.php:25
 msgid "When GOV place hierarchies are enabled, the server retrieves public place objects through GOV4Webtrees and its cache to display places for visible events. Personal names, record identifiers and event dates are not sent to GOV. The visitor’s browser does not contact GOV for these lookups."
 msgstr "Wanneer GOV-plaatsenhiërarchieën zijn ingeschakeld, haalt de server openbare plaatsobjecten op via GOV4Webtrees en de cache daarvan om plaatsen bij zichtbare gebeurtenissen weer te geven. Persoonsnamen, record-id's en gebeurtenisdatums worden niet naar GOV verzonden. De browser van de bezoeker maakt voor deze zoekopdrachten geen verbinding met GOV."
 
-#: src/Privacy/GovNotice.php:25
+#: src/Privacy/GovNotice.php:26
 msgid "Public GOV place identifiers, server IP address and technical request metadata"
 msgstr "Openbare GOV-plaats-id's, IP-adres van de server en technische metagegevens van het verzoek"
 

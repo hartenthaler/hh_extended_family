@@ -309,6 +309,22 @@ $entry = (object) ['family' => $family, 'familyStatus' => 'Partnership', 'refere
 $html = $render('partials/family-part-renderers/grouped-headings/family-reference.phtml', ['entry' => $entry, 'group' => (object) ['groupName' => 'Parents of stepparents'], 'propName' => 'grandparents', 'indi' => $public, 'prev_id' => '', 'prev_id1' => '', 'i' => 1]);
 $check(!str_contains($html, 'Restricted') && !str_contains($html, 'name-bearing-slug'), 'Actual family-heading template redacts names and URLs');
 $check(str_contains($html, 'Visible') && str_contains($html, 'Private'), 'Actual family heading retains public spouse and redaction');
+// Core title labels are standalone fragments, never inserted into "siblings of Father".
+foreach (['uncles_and_aunts' => 'Father', 'grandaunts_uncles' => 'Grandfather'] as $part => $role) {
+    foreach ([true, false] as $familyVisible) {
+        $family->visible = $familyVisible;
+        $heading = $render('partials/family-part-renderers/grouped-headings/family-reference.phtml', [
+            'entry' => (object) ['family' => $family, 'familyStatus' => 'Partnership',
+                'referencePersons' => [1 => $public]],
+            'group' => (object) ['groupName' => 'Siblings and half siblings of biological parents'],
+            'propName' => $part, 'indi' => $public, 'prev_id' => '', 'prev_id1' => '', 'i' => 1,
+        ]);
+        $check(str_contains($heading, '<h5>' . $role . ':'), 'Reference role starts its own label');
+        $check(str_contains($heading, ' — Full siblings<br>'), 'Sibling group is a separate heading fragment');
+        $check(!str_contains($heading, 'Restricted'), 'Reworded heading retains privacy protection');
+    }
+}
+$family->visible = true;
 // Children-in-law headings belong to each family connection, never to the
 // visibility-dependent person box. Both tab and print use these same partials.
 $marriage = $records['F343M'] = new PrivacyFamily('F343M', "0 @F343M@ FAM\n1 HUSB @IPUBLIC@\n1 MARR", null, $tree);
