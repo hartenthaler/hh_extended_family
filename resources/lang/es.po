@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2027-01-01 14:39+0100\n"
+"POT-Creation-Date: 2027-01-01 14:48+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Pedro Flores\n"
 "Language-Team: \n"
@@ -542,15 +542,15 @@ msgstr "Imprimir/PDF"
 msgid "No family available"
 msgstr "No hay familia disponible"
 
-#: resources/views/settings.phtml:62 src/ExtendedFamilyTabModule.php:285
+#: resources/views/settings.phtml:62 src/ExtendedFamilyTabModule.php:286
 msgid "small"
 msgstr "pequeño"
 
-#: resources/views/settings.phtml:63 src/ExtendedFamilyTabModule.php:286
+#: resources/views/settings.phtml:63 src/ExtendedFamilyTabModule.php:287
 msgid "medium"
 msgstr "mediano"
 
-#: resources/views/settings.phtml:64 src/ExtendedFamilyTabModule.php:287
+#: resources/views/settings.phtml:64 src/ExtendedFamilyTabModule.php:288
 msgid "large"
 msgstr "grande"
 
@@ -959,7 +959,7 @@ msgstr "¿Mostrar el parentesco con la persona de referencia como texto emergent
 msgid "This shows the relationship of a person to the proband when the mouse pointer is over the name."
 msgstr "Muestra el parentesco de una persona con la persona de referencia al pasar el puntero del ratón sobre el nombre."
 
-#: resources/views/settings.phtml:565 src/ExtendedFamilyTabModule.php:1032
+#: resources/views/settings.phtml:565 src/ExtendedFamilyTabModule.php:994
 msgid "Vesta relationship names are not available. Mouse-over text for relationships to the proband will not be shown."
 msgstr "Los nombres de parentesco de Vesta no están disponibles. No se mostrará el texto emergente con el parentesco respecto a la persona de referencia."
 
@@ -1003,7 +1003,7 @@ msgstr "¿Mostrar un botón \"Copiar al carro de recortes\"?"
 msgid "This allows a user to copy all members of the extended family to the clippings cart."
 msgstr "Permite a los usuarios copiar todos los miembros de la familia extendida al carro de recortes."
 
-#: resources/views/settings.phtml:613 src/ExtendedFamilyTabModule.php:1022
+#: resources/views/settings.phtml:613 src/ExtendedFamilyTabModule.php:984
 msgid "The custom module “huhwt-cce” is not available. The button “Copy to clippings cart” will use the internal Extended Family action."
 msgstr "El módulo personalizado “huhwt-cce” no está disponible. El botón “Copiar al carro de recortes” usará la acción interna de Familia extendida."
 
@@ -1011,8 +1011,8 @@ msgstr "El módulo personalizado “huhwt-cce” no está disponible. El botón 
 msgid "Clippings cart action"
 msgstr "Acción del carro de recortes"
 
-#: resources/views/settings.phtml:635 src/ExtendedFamilyTabModule.php:1042
-#: src/ExtendedFamilyTabModule.php:1379
+#: resources/views/settings.phtml:635 src/ExtendedFamilyTabModule.php:1004
+#: src/ExtendedFamilyTabModule.php:1341
 msgid "Extended family"
 msgstr "Familia extendida"
 
@@ -1055,69 +1055,69 @@ msgctxt "Association role"
 msgid "Godmother confirmation"
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:701
+#: src/ExtendedFamilyTabModule.php:663
 #: src/Presentation/LineageTablePresenter.php:56
 msgid "Relation"
 msgstr "Parentesco"
 
-#: src/ExtendedFamilyTabModule.php:702
+#: src/ExtendedFamilyTabModule.php:664
 #: src/Presentation/LineageTablePresenter.php:60
 msgid "Total profiles"
 msgstr "Total de perfiles"
 
-#: src/ExtendedFamilyTabModule.php:703
+#: src/ExtendedFamilyTabModule.php:665
 #: src/Presentation/LineageTablePresenter.php:64
 msgid "Living / deceased"
 msgstr "Vivos / fallecidos"
 
-#: src/ExtendedFamilyTabModule.php:704
+#: src/ExtendedFamilyTabModule.php:666
 #: src/Presentation/LineageTablePresenter.php:68
 msgid "Biological"
 msgstr "Biológicos"
 
-#: src/ExtendedFamilyTabModule.php:705
+#: src/ExtendedFamilyTabModule.php:667
 #: src/Presentation/LineageTablePresenter.php:72
 msgid "Earliest / latest birth year"
 msgstr "Año de nacimiento más antiguo / más reciente"
 
-#: src/ExtendedFamilyTabModule.php:706
+#: src/ExtendedFamilyTabModule.php:668
 #: src/Presentation/LineageTablePresenter.php:78
 msgid "Average birth year"
 msgstr "Año medio de nacimiento"
 
-#: src/ExtendedFamilyTabModule.php:707
+#: src/ExtendedFamilyTabModule.php:669
 #: src/Presentation/LineageTablePresenter.php:83
 msgid "Average marriage age"
 msgstr "Edad media al casarse"
 
-#: src/ExtendedFamilyTabModule.php:708
+#: src/ExtendedFamilyTabModule.php:670
 #: src/Presentation/LineageTablePresenter.php:88
 msgid "Generation length"
 msgstr "Intervalo generacional"
 
-#: src/ExtendedFamilyTabModule.php:709
+#: src/ExtendedFamilyTabModule.php:671
 #: src/Presentation/LineageTablePresenter.php:93
 msgid "Average lifespan"
 msgstr "Longevidad media"
 
-#: src/ExtendedFamilyTabModule.php:710
+#: src/ExtendedFamilyTabModule.php:672
 #: src/Presentation/LineageTablePresenter.php:98
 msgid "Average children"
 msgstr "Media de hijos"
 
-#: src/ExtendedFamilyTabModule.php:1052
+#: src/ExtendedFamilyTabModule.php:1014
 msgid "A tab showing the extended family of an individual."
 msgstr "Esta pestaña muestra todos los vínculos familiares de una persona."
 
-#: src/ExtendedFamilyTabModule.php:1210 src/ExtendedFamilyTabModule.php:1425
+#: src/ExtendedFamilyTabModule.php:1172 src/ExtendedFamilyTabModule.php:1387
 msgid "The selected individual could not be found."
 msgstr "No se ha encontrado la persona seleccionada."
 
-#: src/ExtendedFamilyTabModule.php:1418
+#: src/ExtendedFamilyTabModule.php:1380
 msgid "The selected tree could not be found."
 msgstr "No se ha encontrado el árbol seleccionado."
 
-#: src/ExtendedFamilyTabModule.php:1452
+#: src/ExtendedFamilyTabModule.php:1414
 #, php-format
 msgid "The extended family has been copied to the clippings cart. New entries: %s"
 msgstr "La familia extendida se ha copiado al carro de recortes. Entradas nuevas: %s"

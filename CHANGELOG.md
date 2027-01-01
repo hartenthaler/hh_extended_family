@@ -7,6 +7,9 @@ User-visible translation updates must be mentioned in both the changelog and the
 
 ## After the latest release / Nach dem letzten Release
 
+- Keep saved family-part settings compatible with module updates: preserve custom
+  ordering, add new parts and remove obsolete parts and their switches (#215).
+
 - Separate parent and grandparent labels from sibling-group descriptions so
   standalone relationship terms are not inserted into sentences (#375).
 

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Extended Family\n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2027-01-01 14:39+0100\n"
+"POT-Creation-Date: 2027-01-01 14:48+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Hermann Hartenthaler <hermann@hartenthaler.de>\n"
 "Language-Team: \n"
@@ -542,15 +542,15 @@ msgstr "Drucken/PDF"
 msgid "No family available"
 msgstr "Es wurde keine Familie gefunden"
 
-#: resources/views/settings.phtml:62 src/ExtendedFamilyTabModule.php:285
+#: resources/views/settings.phtml:62 src/ExtendedFamilyTabModule.php:286
 msgid "small"
 msgstr "klein"
 
-#: resources/views/settings.phtml:63 src/ExtendedFamilyTabModule.php:286
+#: resources/views/settings.phtml:63 src/ExtendedFamilyTabModule.php:287
 msgid "medium"
 msgstr "mittel"
 
-#: resources/views/settings.phtml:64 src/ExtendedFamilyTabModule.php:287
+#: resources/views/settings.phtml:64 src/ExtendedFamilyTabModule.php:288
 msgid "large"
 msgstr "groß"
 
@@ -959,7 +959,7 @@ msgstr "Soll die Beziehung zum Probanden als MouseOver-Text angezeigt werden?"
 msgid "This shows the relationship of a person to the proband when the mouse pointer is over the name."
 msgstr "Dies zeigt die Beziehung einer Person zum Probanden, wenn sich der Mauszeiger über dem Namen befindet."
 
-#: resources/views/settings.phtml:565 src/ExtendedFamilyTabModule.php:1032
+#: resources/views/settings.phtml:565 src/ExtendedFamilyTabModule.php:994
 msgid "Vesta relationship names are not available. Mouse-over text for relationships to the proband will not be shown."
 msgstr "Beziehungsnamen aus Vesta sind nicht verfügbar. Der Text zur Beziehung zum Probanden kann bei Mouse-over nicht angezeigt werden."
 
@@ -1003,7 +1003,7 @@ msgstr "Soll eine Schaltfläche \"In den Sammelbehälter kopieren\" gezeigt werd
 msgid "This allows a user to copy all members of the extended family to the clippings cart."
 msgstr "Das erlaubt einem Nutzer, alle Mitglieder der erweiterten Familie in den Sammelbehälter zu kopieren."
 
-#: resources/views/settings.phtml:613 src/ExtendedFamilyTabModule.php:1022
+#: resources/views/settings.phtml:613 src/ExtendedFamilyTabModule.php:984
 msgid "The custom module “huhwt-cce” is not available. The button “Copy to clippings cart” will use the internal Extended Family action."
 msgstr "Das Erweiterungsmodul „huhwt-cce“ ist nicht verfügbar. Die Schaltfläche „in den Sammelbehälter kopieren“ verwendet die interne Extended-Family-Aktion."
 
@@ -1011,8 +1011,8 @@ msgstr "Das Erweiterungsmodul „huhwt-cce“ ist nicht verfügbar. Die Schaltfl
 msgid "Clippings cart action"
 msgstr "Sammelbehälter-Aktion"
 
-#: resources/views/settings.phtml:635 src/ExtendedFamilyTabModule.php:1042
-#: src/ExtendedFamilyTabModule.php:1379
+#: resources/views/settings.phtml:635 src/ExtendedFamilyTabModule.php:1004
+#: src/ExtendedFamilyTabModule.php:1341
 msgid "Extended family"
 msgstr "Großfamilie"
 
@@ -1055,69 +1055,69 @@ msgctxt "Association role"
 msgid "Godmother confirmation"
 msgstr "Firmpatin"
 
-#: src/ExtendedFamilyTabModule.php:701
+#: src/ExtendedFamilyTabModule.php:663
 #: src/Presentation/LineageTablePresenter.php:56
 msgid "Relation"
 msgstr "Beziehung"
 
-#: src/ExtendedFamilyTabModule.php:702
+#: src/ExtendedFamilyTabModule.php:664
 #: src/Presentation/LineageTablePresenter.php:60
 msgid "Total profiles"
 msgstr "Summe der Profile"
 
-#: src/ExtendedFamilyTabModule.php:703
+#: src/ExtendedFamilyTabModule.php:665
 #: src/Presentation/LineageTablePresenter.php:64
 msgid "Living / deceased"
 msgstr "Lebend / Verstorben"
 
-#: src/ExtendedFamilyTabModule.php:704
+#: src/ExtendedFamilyTabModule.php:666
 #: src/Presentation/LineageTablePresenter.php:68
 msgid "Biological"
 msgstr "Biologisch"
 
-#: src/ExtendedFamilyTabModule.php:705
+#: src/ExtendedFamilyTabModule.php:667
 #: src/Presentation/LineageTablePresenter.php:72
 msgid "Earliest / latest birth year"
 msgstr "Frühestes / Spätestes Geburtsjahr"
 
-#: src/ExtendedFamilyTabModule.php:706
+#: src/ExtendedFamilyTabModule.php:668
 #: src/Presentation/LineageTablePresenter.php:78
 msgid "Average birth year"
 msgstr "Durchschnittliches Geburtsjahr"
 
-#: src/ExtendedFamilyTabModule.php:707
+#: src/ExtendedFamilyTabModule.php:669
 #: src/Presentation/LineageTablePresenter.php:83
 msgid "Average marriage age"
 msgstr "Mittleres Heiratsalter"
 
-#: src/ExtendedFamilyTabModule.php:708
+#: src/ExtendedFamilyTabModule.php:670
 #: src/Presentation/LineageTablePresenter.php:88
 msgid "Generation length"
 msgstr "Generationenlänge"
 
-#: src/ExtendedFamilyTabModule.php:709
+#: src/ExtendedFamilyTabModule.php:671
 #: src/Presentation/LineageTablePresenter.php:93
 msgid "Average lifespan"
 msgstr "Durchschnittliche Lebensspanne"
 
-#: src/ExtendedFamilyTabModule.php:710
+#: src/ExtendedFamilyTabModule.php:672
 #: src/Presentation/LineageTablePresenter.php:98
 msgid "Average children"
 msgstr "Durchschnittliche Kinderzahl"
 
-#: src/ExtendedFamilyTabModule.php:1052
+#: src/ExtendedFamilyTabModule.php:1014
 msgid "A tab showing the extended family of an individual."
 msgstr "Ein Reiter, der die Großfamilie einer Person anzeigt."
 
-#: src/ExtendedFamilyTabModule.php:1210 src/ExtendedFamilyTabModule.php:1425
+#: src/ExtendedFamilyTabModule.php:1172 src/ExtendedFamilyTabModule.php:1387
 msgid "The selected individual could not be found."
 msgstr "Die ausgewählte Person wurde nicht gefunden."
 
-#: src/ExtendedFamilyTabModule.php:1418
+#: src/ExtendedFamilyTabModule.php:1380
 msgid "The selected tree could not be found."
 msgstr "Der ausgewählte Stammbaum wurde nicht gefunden."
 
-#: src/ExtendedFamilyTabModule.php:1452
+#: src/ExtendedFamilyTabModule.php:1414
 #, php-format
 msgid "The extended family has been copied to the clippings cart. New entries: %s"
 msgstr "Die Großfamilie wurde in den Sammelbehälter kopiert. Neue Einträge: %s"

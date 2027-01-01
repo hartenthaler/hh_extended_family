@@ -68,6 +68,7 @@ use Fisharebest\Webtrees\Services\ModuleService;
 use Fisharebest\Webtrees\Services\TreeService;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\MoreI18N;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Support\WebtreesCompatibility;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Settings\FamilyPartPreferences;
 use Psr\Http\Message\ResponseInterface;
 use Psr\Http\Message\ServerRequestInterface;
 
@@ -525,16 +526,14 @@ class ExtendedFamilyTabModule extends AbstractModule
      */
     private function postAdminActionEfp(array $params)
     {
-        $order = implode(",", $params['order']);
+        $parts = ExtendedFamilySupport::listFamilyParts();
+        FamilyPartPreferences::synchronize($this, $parts);
+        $order = implode(',', FamilyPartPreferences::normalizeOrder($parts, $params['order']));
         $this->setPreference('order', $order);
-        foreach (ExtendedFamilySupport::listFamilyParts() as $efp) {
-            $this->setPreference('status-' . $efp, '0');
-            $this->setPreference(self::FAMILY_PART_SELECTABLE_PREFIX . $efp, '0');
-        }
-        foreach ($params as $key => $value) {
-            if (str_starts_with($key, 'status-') || str_starts_with($key, self::FAMILY_PART_SELECTABLE_PREFIX)) {
-                $this->setPreference($key, $value);
-            }
+        foreach ($parts as $part) {
+            $this->setPreference('status-' . $part, $params['status-' . $part] ?? '0');
+            $key = self::FAMILY_PART_SELECTABLE_PREFIX . $part;
+            $this->setPreference($key, $params[$key] ?? '0');
         }
     }
 
@@ -547,17 +546,13 @@ class ExtendedFamilyTabModule extends AbstractModule
     private function getShownFamilyParts(?array $selectedFamilyParts = null): array
     {
         $listFamilyParts = ExtendedFamilySupport::listFamilyParts();
-        $orderDefault = implode(',', $listFamilyParts);
-        $order = explode(',', $this->getPreference('order', $orderDefault));
+        $preferences = FamilyPartPreferences::synchronize($this, $listFamilyParts);
+        $order = explode(',', $preferences['order']);
 
-        if (count($listFamilyParts) > count($order)) {
-            $this->addFamilyParts($listFamilyParts, $order);
-        }
-        
         $shownParts = [];
         foreach ($order as $efp) {
-            $defaultEnabled = $this->getPreference('status-' . $efp, 'on') === 'on';
-            $selectable = $this->getPreference(self::FAMILY_PART_SELECTABLE_PREFIX . $efp, $defaultEnabled ? 'on' : '0') === 'on';
+            $defaultEnabled = ($preferences['status-' . $efp] ?? 'on') === 'on';
+            $selectable = ($preferences[self::FAMILY_PART_SELECTABLE_PREFIX . $efp] ?? ($defaultEnabled ? 'on' : '0')) === 'on';
 
             if ($defaultEnabled) {
                 $selectable = true;
@@ -574,39 +569,6 @@ class ExtendedFamilyTabModule extends AbstractModule
             $shownParts[$efp]   = $efpObj;
         }
         return $shownParts;
-    }
-
-    /**
-     * add parts of extended family, which are newly defined
-     * It is not yet possible to delete family parts, only add new ones. See issue #215.
-     *
-     * @param array<int,string> $listFamilyParts list of extended family parts defined by this module
-     * @param array<int,string> $order list of ordered family parts out of parameters
-     */
-    private function addFamilyParts(array $listFamilyParts, array &$order)
-    {
-
-        foreach ($listFamilyParts as $familyPartPosition => $familyPart) {
-            if (in_array($familyPart, $order, true)) {
-                continue;
-            }
-
-            $inserted = false;
-            for ($previousPartPosition = $familyPartPosition - 1; $previousPartPosition >= 0; $previousPartPosition--) {
-                $previousFamilyPart = $listFamilyParts[$previousPartPosition];
-                $orderPosition      = array_search($previousFamilyPart, $order, true);
-
-                if ($orderPosition !== false) {
-                    array_splice($order, $orderPosition + 1, 0, [$familyPart]);
-                    $inserted = true;
-                    break;
-                }
-            }
-
-            if (!$inserted) {
-                $order[] = $familyPart;
-            }
-        }
     }
 
     /**
