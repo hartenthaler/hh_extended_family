@@ -143,8 +143,8 @@ as a complete coefficient. Repeated boxes share a single request service.
 
 The handover's 10-second index build and 2,000,000 PHP memo pairs are proposals,
 not accepted production defaults: PHP array overhead makes pair counts alone an
-insufficient memory bound. Final budgets require measurements under #194,
-#216 and #339. No large benchmark is needed during this planning/foundation step.
+insufficient memory bound. Final budgets require measurements under #216 and
+#339, following the [test guide](testing.md). No large benchmark is needed during this planning/foundation step.
 The kernel's provisional defaults are 100,000 memo/stack pairs, one second of
 accumulated active calculation time and 16 MiB additional PHP allocations.
 Time spent elsewhere rendering events or places does not consume that budget.
@@ -207,7 +207,7 @@ administrator-option combinations, actual badge/modal rendering, summary F,
 path contributions and a disabled endpoint. Run against webtrees 2.2 and
 2.3.0-dev. The maintainer separately tested the complex GEDCOM and the manual
 synthetic checklist successfully. No large load test was run; further comparisons
-and measurements in steps 5–6 remain follow-up work under #194/#216/#339 rather
+and measurements in steps 5–6 remain follow-up work under #216/#339 rather
 than a claim of completed benchmarks. The additional
 [manual and automated synthetic cases](relationship-coefficient-test-cases.md)
 include a small importable GEDCOM and expected values. In particular, they
