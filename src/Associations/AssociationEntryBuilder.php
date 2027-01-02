@@ -9,7 +9,7 @@ use Fisharebest\Webtrees\Gedcom;
 use Fisharebest\Webtrees\Individual;
 use Fisharebest\Webtrees\Registry;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\AssociatedPersonEntry;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RecordLinks;
 
 /** Resolve parsed associations into entries while retaining origin-record privacy checks. */
 final class AssociationEntryBuilder
@@ -24,7 +24,7 @@ final class AssociationEntryBuilder
     public function entries(Individual|Family $record): array
     {
         $entries = [];
-        foreach ($this->parser->parse(ExtendedFamilySupport::visibleGedcom($record)) as $reference) {
+        foreach ($this->parser->parse(RecordLinks::visibleGedcom($record)) as $reference) {
             $entry = $this->entry($record, $reference);
             if ($entry !== null) {
                 $entries[] = $entry;

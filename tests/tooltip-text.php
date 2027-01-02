@@ -25,7 +25,7 @@ namespace {
     require __DIR__ . '/privacy.php';
 
     use Hartenthaler\Webtrees\Module\ExtendedFamily\Calculation\DegreeLabels;
-    use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+    use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RecordLinks;
     use Hartenthaler\Webtrees\Module\ExtendedFamily\Support\PlainText;
 
     foreach (['ex-echt&shy;genoot', 'ex-echt&#173;genoot', "ex-echt\u{00AD}genoot"] as $input) {
@@ -46,9 +46,9 @@ namespace {
         $xref = 'IT355' . count($records);
         $target = $person($xref, '1 NAME Tooltip /Person/');
         $GLOBALS['tooltipRelationships'][$xref] = '<span>' . $html . '</span>';
-        $relationship = ExtendedFamilySupport::relationshipNameToProband($target, $public);
+        $relationship = RecordLinks::relationshipNameToProband($target, $public);
         $check($relationship === $expected, 'Vesta result is normalized at the source boundary');
-        $check($readTitle(ExtendedFamilySupport::individualLink($target, $relationship), 'a') === $expected,
+        $check($readTitle(RecordLinks::individualLink($target, $relationship), 'a') === $expected,
             'Rendered person-link tooltip contains readable relationship text');
     }
 
@@ -66,7 +66,7 @@ namespace {
         'Production Degree tooltip is readable after attribute parsing');
 
     $unsafe = '<img src=x onerror=alert(1)> " onmouseover="alert(2)';
-    $link = ExtendedFamilySupport::individualLink($target, $unsafe);
+    $link = RecordLinks::individualLink($target, $unsafe);
     $check($readTitle($link, 'a') === $unsafe, 'Final attribute escaping preserves literal punctuation');
     $dom = new \DOMDocument();
     $dom->loadHTML($link, LIBXML_NOERROR | LIBXML_NOWARNING);

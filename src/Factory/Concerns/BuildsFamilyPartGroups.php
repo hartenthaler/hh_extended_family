@@ -8,6 +8,8 @@ namespace Hartenthaler\Webtrees\Module\ExtendedFamily\Factory\Concerns;
 use Fisharebest\Webtrees\Fact;
 use Fisharebest\Webtrees\Individual;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\PersonEvents;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\PersonLabels;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\FamilyPart;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\FamilyPartCounts;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\FamilyPartGroup;
@@ -75,7 +77,7 @@ trait BuildsFamilyPartGroups
         foreach (['BIRT', 'DEAT'] as $tag) {
             $event = $individual->facts([$tag])->first();
             if ($event instanceof Fact) {
-                $summary .= ExtendedFamilySupport::eventSummary($event, $this->placeDisplay);
+                $summary .= PersonEvents::eventSummary($event, $this->placeDisplay);
             }
         }
         return $summary;
@@ -151,7 +153,7 @@ trait BuildsFamilyPartGroups
     /** @return array<int,string> */
     protected function labelsForIndividual(IndividualFamily $indifam, string $groupName): array
     {
-        return ExtendedFamilySupport::generateChildLabels($indifam->getIndividual(), $indifam->getFamily());
+        return PersonLabels::generateChildLabels($indifam->getIndividual(), $indifam->getFamily());
     }
 
     /**

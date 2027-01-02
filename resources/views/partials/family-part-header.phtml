@@ -1,7 +1,7 @@
 <?php
 
 use Fisharebest\Webtrees\I18N;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\FamilyPartLabels;
 
 /**
  * @var object $extfam_obj contains all the information which has to be shown
@@ -10,7 +10,7 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
  */
 ?>
 
-<h2><?= ExtendedFamilySupport::translateFamilyPart($filterObj->efp->$propName->partName) ?></h2>
+<h2><?= FamilyPartLabels::translateFamilyPart($filterObj->efp->$propName->partName) ?></h2>
 <?php if ($extfam_obj->config->showParameters && $propName !== 'godparents_witnesses'): ?>
     <span class="hh_extended_family_parameter">
         <?php if ($extfam_obj->config->familyPartParameters[$propName]['generation'] > 0): ?>
@@ -26,7 +26,7 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
             <?= I18N::translate('relationship coefficient: %s', I18N::percentage(
                 $extfam_obj->config->familyPartParameters[$propName]['relationshipCoefficient'], 1)) ?>
             <?php if (isset($extfam_obj->config->familyPartParameters[$propName]['relationshipCoefficientComment'])): ?>
-                (<?= ExtendedFamilySupport::translateRelationshipCoefficientComment($extfam_obj->config->familyPartParameters[$propName]['relationshipCoefficientComment']) ?>)
+                (<?= FamilyPartLabels::translateRelationshipCoefficientComment($extfam_obj->config->familyPartParameters[$propName]['relationshipCoefficientComment']) ?>)
             <?php endif ?>
         <?php else: ?>
             <?= I18N::translate('no blood relationship') ?>

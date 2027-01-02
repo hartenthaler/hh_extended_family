@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Hartenthaler\Webtrees\Module\ExtendedFamily\Calculation;
 
 use Fisharebest\Webtrees\Individual;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RecordLinks;
 
 /** One authorised ancestor closure shared by every displayed occurrence and filter. */
 final class CoefficientAncestry
@@ -68,7 +68,7 @@ final class CoefficientAncestry
             return true;
         }
         if (count($this->people) >= $this->maxPeople || $person->isPendingAddition()
-            || !$person->canShow() || !ExtendedFamilySupport::canShowIndividualName($person)) {
+            || !$person->canShow() || !RecordLinks::canShowIndividualName($person)) {
             return false;
         }
         $this->people[$xref] = $person;

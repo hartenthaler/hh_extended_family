@@ -114,7 +114,8 @@ The current implementation relies on the naming convention between preference ke
 Objects under `src/Factory/Objects/` hold supporting data and helper behavior.
 Important examples are:
 
-* `ExtendedFamilySupport`: lists configurable family parts and filter options
+* `Settings/FamilyPartRegistry`: defines configurable family parts and their default order
+* `ExtendedFamilySupport`: shared filter, sibling and family-status helpers
 * `ExtendedFamilyConfig`: stores runtime configuration assembled from module and tree preferences
 * `ExtendedFamilyFilterResult`: stores the calculated data for one filter option
 * `ExtendedFamilyPartSet`: stores the summary plus the calculated family parts for one filter option
@@ -267,7 +268,7 @@ Every `GroupEntry` contains the rendered individual plus the context that belong
 This keeps person-level context on the person entry instead of spreading it across parallel arrays.
 The older parallel arrays (`members`, `families`, `familiesStatus`, `referencePersons`, `labels`, and `vitalEventsSummaries`) are no longer populated.
 
-Person-box vital data is rendered centrally by `ExtendedFamilySupport::personVitalEventsSummary()` and
+Person-box vital data is rendered centrally by `Presentation/PersonEvents::personVitalEventsSummary()` and
 `personLifespan()`. A dated `BIRT` event always takes precedence. If the administrator enables the
 birth-date fallback, a dated `CHR` or `BAPM` event is used according to the configured priority and
 is marked with the `hh-extended-family-birth-fallback` CSS class and tooltip.
@@ -441,7 +442,7 @@ first the summary text for the family part, then the grouped member list.
 The family-part summary text is prepared by `src/Presentation/FamilyPartSummaryPresenter.php` and rendered by `resources/views/partials/family-part-summary.phtml`.
 The member-list stage is delegated to `resources/views/partials/family-part-members.phtml`, which selects a renderer partial.
 
-The table below was checked against `ExtendedFamilySupport::getFamilyPartParameters()`
+The table below was checked against `Settings/FamilyPartRegistry::getFamilyPartParameters()`
 and the `family-part-members.phtml` renderer dispatch.
 Normal member renderers and their heading partials iterate over group `entries`.
 
@@ -621,3 +622,9 @@ The summary retains every displayed path tied for the maximum length in
 all their endpoints using privacy-safe display names. Filtered summaries keep
 the plural wording but omit endpoint names. `mostDistantPartner` remains the
 first endpoint for compatibility; the summary no longer relies on it to find ties.
+
+## Final shared-support refactoring (#283)
+
+Record names/links, event summaries, badges, registry data and translated family
+labels have focused owners. See [the support refactoring report](maintainability-support.md)
+for responsibilities, Qlty measurements, validation and the completion boundary.

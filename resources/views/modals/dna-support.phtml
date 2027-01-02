@@ -1,7 +1,7 @@
 <?php
 
 use Fisharebest\Webtrees\I18N;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RecordLinks;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\DnaSupportBadge;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\DnaSearchLimits;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\DnaSupportExplanation;
@@ -10,7 +10,7 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\DnaSupportExplanati
 ?>
 <?= view('modals/header', ['title' => I18N::translate('DNA-supported connection')]) ?>
 <div class="modal-body hh-dna-details">
-    <p><?= ExtendedFamilySupport::individualLink($proband) ?> → <?= ExtendedFamilySupport::individualLink($person) ?></p>
+    <p><?= RecordLinks::individualLink($proband) ?> → <?= RecordLinks::individualLink($person) ?></p>
     <p><strong><?= DnaSupportBadge::levelName($report['level']) ?></strong></p>
     <p><?= I18N::translate('The brightness describes qualitative support, not a probability or proof of identity. Alternative paths and related matches are not independent confirmations.') ?></p>
     <ul>
@@ -46,9 +46,9 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\DnaSupportExplanati
     <?php $remainingPaths = 64 ?>
     <?php foreach ($report['rows'] as $row): ?>
         <h4><?php if (($row['source'] ?? $proband)->xref() === $proband->xref()): ?>
-            <?= I18N::translate('Autosomal match with %s', ExtendedFamilySupport::individualLink($row['match'])) ?>
+            <?= I18N::translate('Autosomal match with %s', RecordLinks::individualLink($row['match'])) ?>
         <?php else: ?>
-            <?= I18N::translate('Autosomal match between %1$s and %2$s', ExtendedFamilySupport::individualLink($row['source']), ExtendedFamilySupport::individualLink($row['match'])) ?>
+            <?= I18N::translate('Autosomal match between %1$s and %2$s', RecordLinks::individualLink($row['source']), RecordLinks::individualLink($row['match'])) ?>
         <?php endif ?></h4>
         <p><?= I18N::translate('%s alternative genealogical paths found; %s include this person.',
             I18N::number($row['alternatives']), I18N::number(count($row['paths']))) ?></p>
@@ -56,10 +56,10 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\DnaSupportExplanati
             <?php foreach (array_slice($row['paths'], 0, $remainingPaths) as $index => $path): ?>
                 <?php --$remainingPaths ?>
                 <li>
-                    <?= implode(' → ', array_map(static fn ($p) => ExtendedFamilySupport::individualLink($p), $path)) ?>
+                    <?= implode(' → ', array_map(static fn ($p) => RecordLinks::individualLink($p), $path)) ?>
                     <p class="small text-muted">
                         <?= I18N::translate('Common ancestor: %s',
-                            ExtendedFamilySupport::individualLink($row['ancestors'][$index])) ?><br>
+                            RecordLinks::individualLink($row['ancestors'][$index])) ?><br>
                         <?php if (($row['source'] ?? $proband)->xref() === $proband->xref()): ?>
                             <?= I18N::translate('Steps from the proband: %1$s; steps from the match person: %2$s.',
                                 I18N::number($row['distances'][$index][0]), I18N::number($row['distances'][$index][1])) ?>

@@ -23,6 +23,7 @@
 namespace Hartenthaler\Webtrees\Module\ExtendedFamily;
 
 use Exception;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Settings\FamilyPartRegistry;
 
 use function array_keys;
 use function in_array;
@@ -57,7 +58,7 @@ class FindBranchConfig
      */
     public function __construct(string $callFamilyPart, array $const)
     {
-        if (in_array($callFamilyPart, ExtendedFamilySupport::listFamilyParts())) {
+        if (in_array($callFamilyPart, FamilyPartRegistry::listFamilyParts())) {
             $this->callFamilyPart = $callFamilyPart;
         } else {
             throw new Exception('extended family part ' . $callFamilyPart . ' does not exist');

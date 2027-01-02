@@ -6,7 +6,7 @@ declare(strict_types=1);
 require __DIR__ . '/calculations.php';
 
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Calculation\BloodRelationships;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Settings\FamilyPartRegistry;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\BloodRelationshipBadge;
 
 $grandfather = $person('IBG', '1 NAME Grandfather /Blood/');
@@ -79,7 +79,7 @@ $records['FBHP'] = new PrivacyFamily('FBHP',
 $check(!(new BloodRelationships($ego))->isEstablished($hiddenParentLink), 'A confidential parent link is not evidence');
 $config = $makeCalculationConfig([]);
 $config->showBloodRelationships = true;
-$config->familyPartParameters = ExtendedFamilySupport::getFamilyPartParameters();
+$config->familyPartParameters = FamilyPartRegistry::getFamilyPartParameters();
 $context = (object) ['config' => $config, 'bloodRelationships' => $relationships];
 $badge = BloodRelationshipBadge::render($cousin, $context, 'cousins');
 $exception = BloodRelationshipBadge::render($cousin, $context, 'partners');

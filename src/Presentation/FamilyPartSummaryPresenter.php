@@ -7,7 +7,7 @@ namespace Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation;
 use Fisharebest\Webtrees\I18N;
 use Fisharebest\Webtrees\Individual;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\FamilyPartCounts;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RecordLinks;
 
 /**
  * Prepares translated family-part summary lines for the view layer.
@@ -214,7 +214,7 @@ class FamilyPartSummaryPresenter
         }
         $endpointName = $paths !== [] ? $paths[0][array_key_last($paths[0])]->getFullName()
             : ($chains->mostDistantPartner instanceof Individual
-                ? ExtendedFamilySupport::individualName($chains->mostDistantPartner)
+                ? RecordLinks::individualName($chains->mostDistantPartner)
                 : $chains->mostDistantPartner->fullName());
         return $filter === 'all'
             ? I18N::translate('The longest branch in the partner network to %2$s consists of %1$d persons (including %3$s).', $chains->longestChainCount, $endpointName, $name)

@@ -16,7 +16,8 @@ use Fisharebest\Webtrees\Services\TreeService;
 use Fisharebest\Webtrees\Services\UserService;
 use Fisharebest\Webtrees\Session;
 use Fisharebest\Webtrees\Tree;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport as Privacy;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\PersonLabels;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RecordLinks;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilyTabModule;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\ProbandName;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Services\ClippingsCartWriter;
@@ -127,51 +128,51 @@ $person = static function (string $xref, string $facts) use ($tree, &$records): 
 $public = $person('IPUBLIC', "1 NAME Visible /Person/\n1 SEX M");
 $hiddenName = $person('INAME', "1 NAME Restricted /Surname/\n2 RESN confidential\n1 SEX F");
 $check($hiddenName->facts(['NAME'])->isEmpty(), 'Core excludes restricted NAME fact');
-$check(Privacy::individualName($hiddenName) === 'Private', 'Restricted individual name is redacted');
-$check(!str_contains(Privacy::individualLink($hiddenName), '<a'), 'Restricted name does not enter an individual URL');
+$check(RecordLinks::individualName($hiddenName) === 'Private', 'Restricted individual name is redacted');
+$check(!str_contains(RecordLinks::individualLink($hiddenName), '<a'), 'Restricted name does not enter an individual URL');
 $family = $records['F1'] = new PrivacyFamily('F1', "0 @F1@ FAM\n1 HUSB @IPUBLIC@\n1 WIFE @INAME@", null, $tree);
-$check(!str_contains(Privacy::familyName($family), 'Restricted'), 'Family name redacts restricted spouse name');
-$check(str_contains(Privacy::familyName($family), 'Visible'), 'Public spouse name remains available');
-$check(!str_contains(Privacy::recordLink($family), 'name-bearing-slug'), 'Family URL cannot reveal restricted names');
-$check(str_contains(Privacy::recordLink($family), '/family/F1'), 'Visible family with a masked spouse name retains a slug-free link');
+$check(!str_contains(RecordLinks::familyName($family), 'Restricted'), 'Family name redacts restricted spouse name');
+$check(str_contains(RecordLinks::familyName($family), 'Visible'), 'Public spouse name remains available');
+$check(!str_contains(RecordLinks::recordLink($family), 'name-bearing-slug'), 'Family URL cannot reveal restricted names');
+$check(str_contains(RecordLinks::recordLink($family), '/family/F1'), 'Visible family with a masked spouse name retains a slug-free link');
 foreach ([true, false] as $short) {
     $niceName = ProbandName::findNiceName($hiddenName, $short);
     $check($niceName->name === 'Private' && $niceName->forFamilyOf === 'Private' && $niceName->plain === 'Private', 'Proband names use same privacy checks');
 }
 $hidden = $person('IPRIVATE', '1 NAME Hidden /Person/');
 $hidden->visible = false;
-$check(Privacy::individualName($hidden) === 'Private', 'Private individual name hidden by default');
+$check(RecordLinks::individualName($hidden) === 'Private', 'Private individual name hidden by default');
 $tree->preferences['SHOW_LIVING_NAMES'] = '2';
-$check(str_contains(Privacy::individualName($hidden), 'Hidden'), 'Core setting allowing names of private people respected');
-$check(!str_contains(Privacy::individualLink($hidden), '<a'), 'Name-only visibility does not grant record link');
+$check(str_contains(RecordLinks::individualName($hidden), 'Hidden'), 'Core setting allowing names of private people respected');
+$check(!str_contains(RecordLinks::individualLink($hidden), '<a'), 'Name-only visibility does not grant record link');
 $check(str_contains(ProbandName::findNiceName($hidden, true)->name, 'Hidden'), 'Permitted name-only display retained in short-name mode');
 $tree->preferences['SHOW_LIVING_NAMES'] = '0';
 $tree->role = 'admin';
-$check(str_contains(Privacy::individualName($hiddenName), 'Restricted'), 'Authorized manager can see restricted name');
-$check(str_contains(Privacy::recordLink($family), '<a'), 'Authorized manager can follow family link');
+$check(str_contains(RecordLinks::individualName($hiddenName), 'Restricted'), 'Authorized manager can see restricted name');
+$check(str_contains(RecordLinks::recordLink($family), '<a'), 'Authorized manager can follow family link');
 $tree->role = 'none';
 
 $labels = $person('ILABELS', "1 NAME Label /Person/\n1 BIRT\n2 AGE STILLBORN\n2 _GODP Confidential witness\n2 RESN confidential\n1 DEAT\n2 AGE INFANT\n2 RESN confidential\n1 ASSO @IPUBLIC@\n2 RELA twin\n2 RESN confidential\n1 FAMC @F1@\n2 STAT disproven\n2 RESN confidential");
-$check(Privacy::generateChildLabels($labels) === [], 'Labels do not use confidential facts');
+$check(PersonLabels::generateChildLabels($labels) === [], 'Labels do not use confidential facts');
 $associatedPart = new Hartenthaler\Webtrees\Module\ExtendedFamily\Associations\AssociationEntryBuilder();
 $check($associatedPart->entries($labels) === [], 'Associations do not use confidential facts');
 $publicAssociation = $person('IASSO', "1 NAME Association /Person/\n1 BIRT\n2 _GODP Public witness\n2 _ASSO @IPUBLIC@\n3 RELA witness\n1 ASSO @IPUBLIC@\n2 RELA twin\n1 DEAT\n2 AGE INFANT\n1 FAMC @F1@\n2 STAT proven");
 $check(count($associatedPart->entries($publicAssociation)) === 2, 'Public free-text and linked witnesses retained');
-$visibleLabels = Privacy::generateChildLabels($publicAssociation);
+$visibleLabels = PersonLabels::generateChildLabels($publicAssociation);
 $check(in_array('Twin', $visibleLabels, true) && in_array('Died as infant', $visibleLabels, true) && in_array('Linkage proven', $visibleLabels, true), 'Visible labels retained');
 $publicAssociation->visible = false;
 $check($associatedPart->entries($publicAssociation) === [], 'Private origin record supplies no association details');
-$check(Privacy::generateChildLabels($publicAssociation) === [], 'Private origin record supplies no labels');
+$check(PersonLabels::generateChildLabels($publicAssociation) === [], 'Private origin record supplies no labels');
 $publicAssociation->visible = true;
 $tree->role = 'admin';
 $check(count($associatedPart->entries($labels)) === 1, 'Authorized manager sees restricted witness');
-$check(in_array('Twin', Privacy::generateChildLabels($labels), true), 'Authorized manager sees restricted labels');
+$check(in_array('Twin', PersonLabels::generateChildLabels($labels), true), 'Authorized manager sees restricted labels');
 $tree->role = 'none';
 $tree->factPrivacy = ['BIRT' => WebtreesCompatibility::hiddenAccessLevel()];
 $check($associatedPart->entries($publicAssociation) === [], 'Default fact privacy applied to associations');
 $tree->factPrivacy = [];
 $tree->individualFactPrivacy = ['IASSO' => ['DEAT' => WebtreesCompatibility::hiddenAccessLevel()]];
-$check(!in_array('Died as infant', Privacy::generateChildLabels($publicAssociation), true), 'Individual fact privacy applied to labels');
+$check(!in_array('Died as infant', PersonLabels::generateChildLabels($publicAssociation), true), 'Individual fact privacy applied to labels');
 $tree->individualFactPrivacy = [];
 
 // #360: PEDI and STAT belong to the displayed child-family link, not the first FAMC.
@@ -182,25 +183,25 @@ $adoptiveLink = "1 FAMC @F360A@\n2 PEDI adopted\n2 STAT challenged";
 $adoptedLabel = Registry::elementFactory()->make('INDI:FAMC:PEDI')->value('adopted', $tree);
 foreach ([[$birthLink, $adoptiveLink], [$adoptiveLink, $birthLink]] as $index => $links) {
     $child = $person('I360' . $index, "1 NAME Two /Families/\n" . implode("\n", $links));
-    $birthLabels = Privacy::generateChildLabels($child, $birthFamily);
-    $adoptiveLabels = Privacy::generateChildLabels($child, $adoptiveFamily);
+    $birthLabels = PersonLabels::generateChildLabels($child, $birthFamily);
+    $adoptiveLabels = PersonLabels::generateChildLabels($child, $adoptiveFamily);
     $check(in_array('Linkage proven', $birthLabels, true) && !in_array($adoptedLabel, $birthLabels, true),
         'Birth-family labels use its own PEDI/STAT regardless of FAMC order');
     $check(in_array($adoptedLabel, $adoptiveLabels, true)
         && in_array('Linkage challenged', $adoptiveLabels, true)
         && !in_array('Linkage proven', $adoptiveLabels, true),
         'Adoptive-family labels use its own PEDI/STAT regardless of FAMC order');
-    $check(Privacy::generateChildLabels($child) === ($index === 0 ? $birthLabels : $adoptiveLabels),
+    $check(PersonLabels::generateChildLabels($child) === ($index === 0 ? $birthLabels : $adoptiveLabels),
         'No family context retains the first-child-family fallback');
-    $check(Privacy::generateChildLabels($child, $family) === [],
+    $check(PersonLabels::generateChildLabels($child, $family) === [],
         'An unrelated displayed family does not borrow labels from another FAMC');
 }
 $restrictedLink = $person('I360R', "1 NAME Restricted /Link/\n" . $birthLink
     . "\n" . $adoptiveLink . "\n2 RESN confidential");
-$check(Privacy::generateChildLabels($restrictedLink, $adoptiveFamily) === [],
+$check(PersonLabels::generateChildLabels($restrictedLink, $adoptiveFamily) === [],
     'A protected FAMC fact supplies no family-specific labels or fallback');
 $adoptiveFamily->visible = false;
-$check(Privacy::generateChildLabels($child, $adoptiveFamily) === [],
+$check(PersonLabels::generateChildLabels($child, $adoptiveFamily) === [],
     'A protected displayed family supplies no pedigree or status labels');
 $adoptiveFamily->visible = true;
 
@@ -332,7 +333,7 @@ $divorce = $records['F343D'] = new PrivacyFamily('F343D', "0 @F343D@ FAM\n1 HUSB
 $unknown = $records['F343U'] = new PrivacyFamily('F343U', "0 @F343U@ FAM\n1 HUSB @IPUBLIC@", null, $tree);
 $restrictedType = $records['F343R'] = new PrivacyFamily('F343R', "0 @F343R@ FAM\n1 HUSB @IPUBLIC@\n1 MARR\n2 RESN confidential", null, $tree);
 $renderHeadings = static function (array $families, Individual $child) use ($public): string {
-    $coreLabels = Privacy::coreRelationshipLabels();
+    $coreLabels = PersonLabels::coreRelationshipLabels();
     $group = (object) ['groupName' => 'Partners of biological children'];
     $prev_id = -1;
     ob_start();

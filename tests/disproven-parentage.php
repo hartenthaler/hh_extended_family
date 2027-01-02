@@ -161,7 +161,7 @@ foreach ($mixedFilter->efp->parents->groups['Biological parents']->entries as $e
         && !in_array('Linkage disproven', $entry->labels, true),
         'Correct parents do not inherit status from another parent family');
 }
-$check(\Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport::generateFamilyLinkageStatusLabel(
+$check(\Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\PersonLabels::generateFamilyLinkageStatusLabel(
     $hidden, $family) === '', 'Protected parentage status supplies no reciprocal parent label');
 $parentBox = $render('partials/person-box.phtml', ['extfam_obj' => $questionable,
     'entry' => $questionableParents[0], 'indi' => $questionableParents[0]->individual,

@@ -1,6 +1,6 @@
 <?php
 
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RecordLinks;
 
 /**
  * Render one person in the extended-family person-box layout.
@@ -25,11 +25,11 @@ $sex = $sex instanceof \BackedEnum ? $sex->value : $sex;
             <div class="wt-chart-box-thumbnail float-start mr-1" style="--hh-thumbnail-width: <?= $extfam_obj->config->sizeThumbnailW ?>px; --hh-thumbnail-height: <?= $extfam_obj->config->sizeThumbnailH ?>px;"><?= $indi->displayImage($extfam_obj->config->sizeThumbnailW, $extfam_obj->config->sizeThumbnailH, 'crop', ['class' => 'wt-chart-box-thumbnail']) ?></div>
         <?php endif ?>
         <span class="hh_extended_family_counter"><?= $i ?></span>
-        <?php $relationshipName = $extfam_obj->config->showRelationshipToProband ? ExtendedFamilySupport::relationshipNameToProband($indi, $extfam_obj->proband->indi) : '' ?>
-        <span class="hh_extended_family_name"><?= ExtendedFamilySupport::individualLink($indi, $relationshipName) ?></span>
+        <?php $relationshipName = $extfam_obj->config->showRelationshipToProband ? RecordLinks::relationshipNameToProband($indi, $extfam_obj->proband->indi) : '' ?>
+        <span class="hh_extended_family_name"><?= RecordLinks::individualLink($indi, $relationshipName) ?></span>
         <?php include __DIR__ . '/person-box-details.phtml'; ?>
     <?php else: ?>
         <span class="hh_extended_family_counter"><?= $i ?></span>
-        <span class="hh_extended_family_name"><?= ExtendedFamilySupport::individualName($indi) ?></span>
+        <span class="hh_extended_family_name"><?= RecordLinks::individualName($indi) ?></span>
     <?php endif ?>
 </div>

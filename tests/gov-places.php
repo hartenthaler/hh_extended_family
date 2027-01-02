@@ -6,7 +6,7 @@ declare(strict_types=1);
 require __DIR__ . '/family-events.php';
 
 use Fisharebest\Webtrees\Fact;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\PersonEvents;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\PlaceDisplayConfig;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Places\GovPlaces;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Places\GovProvider;
@@ -71,7 +71,7 @@ $before = count($provider->calls);
 $reader->read($privateGov);
 $check(count($provider->calls) === $before, 'A restricted GOV identifier is never sent to the provider');
 $config = new PlaceDisplayConfig([PlaceDisplayConfig::SOURCE_GOV_HISTORICAL], 0, 'events-fixture');
-$html = ExtendedFamilySupport::eventDetailsSummary($event, $config);
+$html = PersonEvents::eventDetailsSummary($event, $config);
 $check(str_contains($html, 'module=events-fixture') && !str_contains($html, 'Old town'),
     'Family details request GOV without displaying unselected PLAC');
 $modal = view('events-fixture::modals/family-events', [
@@ -81,11 +81,11 @@ $modal = view('events-fixture::modals/family-events', [
 ]);
 $check(str_contains($modal, 'data-gov-url=') && !str_contains($modal, 'Old town'),
     'The actual family modal obeys the selected GOV-only source');
-$both = ExtendedFamilySupport::eventDetailsSummary($event,
+$both = PersonEvents::eventDetailsSummary($event,
     new PlaceDisplayConfig([PlaceDisplayConfig::SOURCE_PLAC, PlaceDisplayConfig::SOURCE_GOV_CURRENT], 0, 'events-fixture'));
 $check(str_contains($both, 'Old town') && str_contains($both, 'data-gov-url='),
     'Recorded PLAC and GOV can be selected together');
-$localOnly = ExtendedFamilySupport::eventDetailsSummary($event,
+$localOnly = PersonEvents::eventDetailsSummary($event,
     new PlaceDisplayConfig([PlaceDisplayConfig::SOURCE_LOC_CURRENT]));
 $check(!str_contains($localOnly, 'Old town') && !str_contains($localOnly, ' — '),
     'An unavailable selected source does not leak PLAC or leave a dangling separator');

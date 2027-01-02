@@ -45,6 +45,9 @@ declare(strict_types=1);
 namespace Hartenthaler\Webtrees\Module\ExtendedFamily;
 
 use HuHwt\WebtreesMods\ClippingsCartEnhanced\ClippingsCartEnhancedModule;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\FamilyPartLabels;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RecordLinks;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Settings\FamilyPartRegistry;
 use Fisharebest\Webtrees\Auth;
 use Fisharebest\Webtrees\I18N;
 use Fisharebest\Webtrees\Registry;
@@ -240,7 +243,7 @@ class ExtendedFamilyTabModule extends AbstractModule
             $this->useClippingsCart(),
             $shownFamilyParts,
             $this->showParameters(),
-            ExtendedFamilySupport::getFamilyPartParameters(),
+            FamilyPartRegistry::getFamilyPartParameters(),
             $this->stepParentConcept(),
             $this->placeFormat(),
             $this->placeDisplayConfig(),
@@ -424,7 +427,7 @@ class ExtendedFamilyTabModule extends AbstractModule
      */
     private function validatedAdminParameters(ServerRequestInterface $request): array
     {
-        $family_parts         = ExtendedFamilySupport::listFamilyParts();
+        $family_parts         = FamilyPartRegistry::listFamilyParts();
         $place_format_options = array_map('strval', array_keys(PlaceAbbreviation::abbrPlacesOptions()));
         $thumbnail_size_options = array_keys(self::THUMBNAIL_SIZES);
 
@@ -526,7 +529,7 @@ class ExtendedFamilyTabModule extends AbstractModule
      */
     private function postAdminActionEfp(array $params)
     {
-        $parts = ExtendedFamilySupport::listFamilyParts();
+        $parts = FamilyPartRegistry::listFamilyParts();
         FamilyPartPreferences::synchronize($this, $parts);
         $order = implode(',', FamilyPartPreferences::normalizeOrder($parts, $params['order']));
         $this->setPreference('order', $order);
@@ -545,7 +548,7 @@ class ExtendedFamilyTabModule extends AbstractModule
      */
     private function getShownFamilyParts(?array $selectedFamilyParts = null): array
     {
-        $listFamilyParts = ExtendedFamilySupport::listFamilyParts();
+        $listFamilyParts = FamilyPartRegistry::listFamilyParts();
         $preferences = FamilyPartPreferences::synchronize($this, $listFamilyParts);
         $order = explode(',', $preferences['order']);
 
@@ -559,7 +562,7 @@ class ExtendedFamilyTabModule extends AbstractModule
             }
 
             $efpObj = (object)[];
-            $efpObj->name       = ExtendedFamilySupport::translateFamilyPart($efp);
+            $efpObj->name       = FamilyPartLabels::translateFamilyPart($efp);
             $efpObj->generation = ExtendedFamilySupport::formatGeneration($efp);
             $efpObj->selectable = $selectable;
             $efpObj->defaultEnabled = $defaultEnabled;
@@ -938,7 +941,7 @@ class ExtendedFamilyTabModule extends AbstractModule
     private function relationshipNamesAvailable(): bool
     {
         return $this->customModuleAvailable(null, self::VESTA_UTILS_CLASS)
-            && ExtendedFamilySupport::relationshipNamesAvailable();
+            && RecordLinks::relationshipNamesAvailable();
     }
 
     /**
@@ -1267,8 +1270,8 @@ class ExtendedFamilyTabModule extends AbstractModule
         $config->filterOptions = ['all'];
         $family = new ExtendedFamily($proband, $config);
         if (($xref !== $probandXref && !$family->displaysIndividual($xref))
-            || !ExtendedFamilySupport::canShowIndividualName($person)
-            || !ExtendedFamilySupport::canShowIndividualName($proband)) {
+            || !RecordLinks::canShowIndividualName($person)
+            || !RecordLinks::canShowIndividualName($proband)) {
             WebtreesCompatibility::denyAccess();
         }
         return response(view($this->name() . '::modals/relationship-coefficient', [
@@ -1338,7 +1341,7 @@ class ExtendedFamilyTabModule extends AbstractModule
             'filterOption'        => $filterOption,
             'individual'          => $individual,
             'module'              => $this->name(),
-            'title'               => I18N::translate('Extended family') . ': ' . ExtendedFamilySupport::individualName($individual),
+            'title'               => I18N::translate('Extended family') . ': ' . RecordLinks::individualName($individual),
             'tree'                => $tree,
         ]);
     }
@@ -1560,7 +1563,7 @@ class ExtendedFamilyTabModule extends AbstractModule
             return [];
         }
 
-        $knownFamilyParts = ExtendedFamilySupport::listFamilyParts();
+        $knownFamilyParts = FamilyPartRegistry::listFamilyParts();
         $selectedFamilyParts = [];
 
         foreach ($familyParts as $familyPart) {

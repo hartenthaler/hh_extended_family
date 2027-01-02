@@ -130,7 +130,7 @@ if (enum_exists('Fisharebest\\Webtrees\\Enums\\Sex')) {
     }
 }
 I18N::init('de');
-if (Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport::translateFamilyPart('partner_chains')
+if (Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\FamilyPartLabels::translateFamilyPart('partner_chains')
     !== 'Partnernetzwerk') {
     throw new RuntimeException('Partner-network family-part heading still uses the old terminology');
 }
@@ -171,7 +171,7 @@ echo $example . "\n" . $checks . " composed summary checks passed\n";
 
 // Group headings use a separate dispatch path from coefficient descriptions.
 foreach (['Biological parents' => 'Biologische Eltern', 'Biological children' => 'Biologische Kinder'] as $source => $expected) {
-    $actual = Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport::translateGroupName($source);
+    $actual = Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\FamilyPartLabels::translateGroupName($source);
     if ($actual !== $expected) {
         throw new RuntimeException('Unexpected German group heading: ' . $actual);
     }
@@ -182,7 +182,7 @@ echo "2 German group-heading checks passed\n";
 foreach ($languageCodes as $language) {
     I18N::init($language);
     $translated = I18N::translate('Biological grandchildren');
-    $heading = Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport::translateGroupName(
+    $heading = Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\FamilyPartLabels::translateGroupName(
         Hartenthaler\Webtrees\Module\ExtendedFamily\Grandchildren::GROUP_GRANDCHILDREN_BIO
     );
     if ($translated === '' || $translated === 'Biological grandchildren' || $heading !== $translated

@@ -7,7 +7,7 @@ namespace Hartenthaler\Webtrees\Module\ExtendedFamily\Dna;
 use Fisharebest\Webtrees\Auth;
 use Fisharebest\Webtrees\Contracts\UserInterface;
 use Fisharebest\Webtrees\Individual;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RecordLinks;
 
 /** One viewer/proband-scoped analysis, reused across boxes and filters. No stored probabilities. */
 final class DnaSupport
@@ -27,7 +27,7 @@ final class DnaSupport
     public static function permitted(Individual $proband, ?UserInterface $user = null): bool
     {
         return Auth::isMember($proband->tree(), $user) && $proband->canShow()
-            && ExtendedFamilySupport::canShowIndividualName($proband);
+            && RecordLinks::canShowIndividualName($proband);
     }
 
     public function eligible(): bool
@@ -44,7 +44,7 @@ final class DnaSupport
     {
         if ($person->tree()->id() !== $this->proband->tree()->id()
             || $person->xref() === $this->proband->xref() || !$person->canShow()
-            || !ExtendedFamilySupport::canShowIndividualName($person) || !$this->eligible()) {
+            || !RecordLinks::canShowIndividualName($person) || !$this->eligible()) {
             return null;
         }
         if (!$this->loaded) {

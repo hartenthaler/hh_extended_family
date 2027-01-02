@@ -6,7 +6,7 @@ namespace Hartenthaler\Webtrees\Module\ExtendedFamily\Calculation;
 
 use Fisharebest\Webtrees\Individual;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\FamilyRoleLoopRelationLabel;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RecordLinks;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\FamilyRoleLoop;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\FamilyRoleLoopStep;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\FamilyRoleLoopSummary;
@@ -90,14 +90,14 @@ final class FamilyRoleLoopDetector
             $familyXrefs[$edge['familyXref']] = $edge['familyXref'];
             $spouseEdgeCount += $edge['type'] === 'spouse' ? 1 : 0;
             $descentEdgeCount += $edge['type'] === 'descent' ? 1 : 0;
-            $canShow = ExtendedFamilySupport::canLinkIndividual($individual);
+            $canShow = RecordLinks::canLinkIndividual($individual);
 
             $steps[] = new FamilyRoleLoopStep(
                 $individual,
                 FamilyRoleLoopRelationLabel::label($edge, $cycleXrefs[$index]),
                 $edge['type'],
                 $canShow,
-                ExtendedFamilySupport::individualName($individual),
+                RecordLinks::individualName($individual),
                 $canShow ? $individual->url() : ''
             );
         }
@@ -107,9 +107,9 @@ final class FamilyRoleLoopDetector
             $closingIndividual,
             '',
             '',
-            ExtendedFamilySupport::canLinkIndividual($closingIndividual),
-            ExtendedFamilySupport::individualName($closingIndividual),
-            ExtendedFamilySupport::canLinkIndividual($closingIndividual) ? $closingIndividual->url() : ''
+            RecordLinks::canLinkIndividual($closingIndividual),
+            RecordLinks::individualName($closingIndividual),
+            RecordLinks::canLinkIndividual($closingIndividual) ? $closingIndividual->url() : ''
         );
 
         return new FamilyRoleLoop(

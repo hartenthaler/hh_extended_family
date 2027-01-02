@@ -83,7 +83,7 @@ foreach ([false, true] as $showLabels) {
         $config->showBloodRelationships = $showLabels;
         $config->showRelationshipCoefficients = $showCoefficients;
         $config->relationshipCoefficientDisplay = $displayMode;
-        $config->familyPartParameters = \Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport::getFamilyPartParameters();
+        $config->familyPartParameters = \Hartenthaler\Webtrees\Module\ExtendedFamily\Settings\FamilyPartRegistry::getFamilyPartParameters();
         $context = new ExtendedFamily($child, $config);
         $check(($context->relationshipCoefficients !== null) === $showCoefficients
             && ($context->bloodRelationships !== null) === $showLabels,

@@ -6,7 +6,7 @@ namespace Hartenthaler\Webtrees\Module\ExtendedFamily\Calculation;
 
 use function in_array;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilyProband;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RecordLinks;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\LineageImplexSummary;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\LineageRow;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\RepeatedLineagePerson;
@@ -113,8 +113,8 @@ final class LineageImplexCalculator
         }
 
         uasort($repeated, static fn (RepeatedLineagePerson $a, RepeatedLineagePerson $b): int => $b->pathCount <=>
-            $a->pathCount ?: ExtendedFamilySupport::individualName($a->individual) <=>
-            ExtendedFamilySupport::individualName($b->individual));
+            $a->pathCount ?: RecordLinks::individualName($a->individual) <=>
+            RecordLinks::individualName($b->individual));
 
         return $repeated;
     }

@@ -24,6 +24,7 @@
 namespace Hartenthaler\Webtrees\Module\ExtendedFamily;
 
 use Fisharebest\Webtrees\Date;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\PersonEvents;
 use Fisharebest\Webtrees\Family;
 use Fisharebest\Webtrees\Individual;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Relationships\PartnershipChronology;
@@ -96,8 +97,8 @@ abstract class ExtendedFamilyPart
     )
     {
         $this->placeFormat = $placeFormat;
-        $this->placeDisplay = $placeDisplay ?? ExtendedFamilySupport::currentPlaceDisplay();
-        ExtendedFamilySupport::setCurrentPlaceDisplay($this->placeDisplay);
+        $this->placeDisplay = $placeDisplay ?? PersonEvents::currentPlaceDisplay();
+        PersonEvents::setCurrentPlaceDisplay($this->placeDisplay);
         $this->stepParentConcept = $stepParentConcept === self::STEP_PARENT_CONCEPT_RELAXED
             ? self::STEP_PARENT_CONCEPT_RELAXED
             : self::STEP_PARENT_CONCEPT_STRICT;

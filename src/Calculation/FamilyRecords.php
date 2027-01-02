@@ -12,7 +12,7 @@ use Fisharebest\Collection\Collection as ModernCollection;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilyConfig;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilyFilterResult;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilyProband;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Settings\FamilyPartRegistry;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\GroupEntry;
 
 /** Read unique members, families and rendered entries from a filtered result. */
@@ -34,7 +34,7 @@ final class FamilyRecords
     {
         $entries = [];
 
-        foreach (ExtendedFamilySupport::listFamilyParts() as $familyPart) {
+        foreach (FamilyPartRegistry::listFamilyParts() as $familyPart) {
             $part = $extendedFamily->efp->$familyPart ?? null;
             if (!is_object($part)) {
                 continue;

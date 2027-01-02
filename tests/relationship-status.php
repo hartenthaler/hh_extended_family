@@ -7,7 +7,8 @@ declare(strict_types=1);
 require __DIR__ . '/privacy.php';
 
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Relationships\RelationshipStatusResolver;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport as Privacy;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\PersonLabels;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RecordLinks;
 
 $resolver = new RelationshipStatusResolver();
 $serial = 0;
@@ -232,9 +233,9 @@ $uaGroup = $unclesByMarriage->getEfpObject()->groups[$groupName];
 $check(count($uaGroup->entries) === 2, 'Uncle/aunt retains both concrete partner connections');
 $prev_id = '';
 foreach ($uaGroup->entries as $entry) {
-    $html = $render('partials/family-part-renderers/grouped-headings/reference-person.phtml', ['entry' => $entry, 'group' => $uaGroup, 'coreLabels' => Privacy::coreRelationshipLabels(), 'prev_id' => $prev_id]);
+    $html = $render('partials/family-part-renderers/grouped-headings/reference-person.phtml', ['entry' => $entry, 'group' => $uaGroup, 'coreLabels' => PersonLabels::coreRelationshipLabels(), 'prev_id' => $prev_id]);
     $expectedLabel = $entry->family->xref() === 'FUA_DIV' ? 'Marriage — divorced' : 'Non-marital partnership';
-    $check(str_contains($html, $expectedLabel) && str_contains($html, Privacy::recordLink($entry->family)), 'Uncle/aunt heading uses its partner family status and family link');
+    $check(str_contains($html, $expectedLabel) && str_contains($html, RecordLinks::recordLink($entry->family)), 'Uncle/aunt heading uses its partner family status and family link');
     $check(!str_contains($html, 'FUA_ORIGIN'), 'Uncle/aunt heading does not link to family of origin');
     $prev_id = $uncle->xref() . ':' . $entry->family->xref();
 }
@@ -255,8 +256,8 @@ foreach (['efpObject' => (object) ['groups' => []], 'proband' => $spProband, 'pl
 (new ReflectionMethod(Siblings_in_law::class, 'addSiblingsOfPartner'))->invoke($siblingsInLaw, new IndividualFamily($spPartner, $spUnion, $spProband));
 $spGroup = $siblingsInLaw->getEfpObject()->groups[Siblings_in_law::GROUP_SIBLINGSINLAW_SIBOFP];
 $check(count($spGroup->entries) === 1 && $spGroup->entries[0]->family->xref() === 'FSP_UNION', 'Partner sibling entry retains the proband/partner family');
-$html = $render('partials/family-part-renderers/grouped-headings/reference-person.phtml', ['entry' => $spGroup->entries[0], 'group' => $spGroup, 'coreLabels' => Privacy::coreRelationshipLabels(), 'prev_id' => '']);
-$check(str_contains($html, 'Marriage — divorced:&nbsp;' . Privacy::recordLink($spUnion)), 'Partner sibling heading includes status, colon and proband/partner family link');
+$html = $render('partials/family-part-renderers/grouped-headings/reference-person.phtml', ['entry' => $spGroup->entries[0], 'group' => $spGroup, 'coreLabels' => PersonLabels::coreRelationshipLabels(), 'prev_id' => '']);
+$check(str_contains($html, 'Marriage — divorced:&nbsp;' . RecordLinks::recordLink($spUnion)), 'Partner sibling heading includes status, colon and proband/partner family link');
 $check(!str_contains($html, 'FSP_ORIGIN') && !str_contains($html, 'Parent /Origin/'), 'Partner sibling heading does not use the partner family of origin');
 
 echo "Relationship matrix, privacy and chronology checks passed ($checks total checks)\n";

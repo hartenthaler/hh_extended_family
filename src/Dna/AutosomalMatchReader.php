@@ -8,7 +8,7 @@ use Fisharebest\Webtrees\DB;
 use Fisharebest\Webtrees\Fact;
 use Fisharebest\Webtrees\Individual;
 use Fisharebest\Webtrees\Registry;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RecordLinks;
 
 /** Read the documented dna4webtrees/Gramps forms, without changing DNA records. */
 final class AutosomalMatchReader
@@ -94,14 +94,14 @@ final class AutosomalMatchReader
                 break;
             }
             $owner = Registry::individualFactory()->make((string) $xref, $proband->tree());
-            if (!$owner instanceof Individual || !$owner->canShow() || !ExtendedFamilySupport::canShowIndividualName($owner)) {
+            if (!$owner instanceof Individual || !$owner->canShow() || !RecordLinks::canShowIndividualName($owner)) {
                 continue;
             }
             foreach ($owner->facts(['FACT', 'EVEN', 'ASSO', '_ASSO']) as $fact) {
                 $target = $this->matchXref($fact);
                 if ($target === null || $target === $owner->xref()) continue;
                 $other = Registry::individualFactory()->make($target, $proband->tree());
-                if (!$other instanceof Individual || !$other->canShow() || !ExtendedFamilySupport::canShowIndividualName($other)) continue;
+                if (!$other instanceof Individual || !$other->canShow() || !RecordLinks::canShowIndividualName($other)) continue;
                 $ids = [$owner->xref(), $other->xref()];
                 sort($ids);
                 $key = implode(':', $ids);
@@ -118,7 +118,7 @@ final class AutosomalMatchReader
 
     private function readMatches(Individual $owner, Individual $proband, array &$matches): void
     {
-        if (!$owner->canShow() || !ExtendedFamilySupport::canShowIndividualName($owner)) {
+        if (!$owner->canShow() || !RecordLinks::canShowIndividualName($owner)) {
             return;
         }
         foreach ($owner->facts(['FACT', 'EVEN', 'ASSO', '_ASSO']) as $fact) {
@@ -134,7 +134,7 @@ final class AutosomalMatchReader
             }
             $other = $owner === $proband ? Registry::individualFactory()->make($xref, $proband->tree()) : $owner;
             if ($other instanceof Individual && $other->xref() !== $proband->xref()
-                && $other->canShow() && ExtendedFamilySupport::canShowIndividualName($other)) {
+                && $other->canShow() && RecordLinks::canShowIndividualName($other)) {
                 $matches[$other->xref()] = $other;
             }
         }

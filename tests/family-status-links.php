@@ -7,7 +7,8 @@ require __DIR__ . '/privacy.php';
 
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Relationships\RelationshipStatus;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Nephews_and_nieces;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport as Privacy;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\PersonLabels;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RecordLinks;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Uncles_and_aunts_bm;
 
 $partner = $person('ILINKPARTNER', '1 NAME Leopoldine /Fixture/');
@@ -56,9 +57,9 @@ foreach ([$publicFamily, $maskedFamily, $privateFamily] as $familyConnection) {
     foreach ($states as $state) {
         foreach ($views as [$view, $groupName, $reference]) {
             $entry = (object) ['family' => $familyConnection, 'familyStatus' => $state, 'referencePersons' => [1 => $reference, 2 => $partner]];
-            $variables = ['entry' => $entry, 'group' => (object) ['groupName' => $groupName, 'partner' => $public], 'extfam_obj' => (object) ['proband' => (object) ['indi' => $public]], 'coreLabels' => Privacy::coreRelationshipLabels(), 'prev_id' => '', 'prev_id1' => '', 'prev_id2' => '', 'i' => 1, 'indi' => $public, 'individual' => $partner, 'propName' => 'parents'];
+            $variables = ['entry' => $entry, 'group' => (object) ['groupName' => $groupName, 'partner' => $public], 'extfam_obj' => (object) ['proband' => (object) ['indi' => $public]], 'coreLabels' => PersonLabels::coreRelationshipLabels(), 'prev_id' => '', 'prev_id1' => '', 'prev_id2' => '', 'i' => 1, 'indi' => $public, 'individual' => $partner, 'propName' => 'parents'];
             $html = $render('partials/family-part-renderers/grouped-headings/' . $view . '.phtml', $variables);
-            $expected = Privacy::recordLink($familyConnection);
+            $expected = RecordLinks::recordLink($familyConnection);
             $check(str_contains($html, $expected), 'Family reference missing: ' . $view . '/' . $groupName . '/' . $state->kind . '/' . $state->outcome);
             $check(str_contains($html, ':&nbsp;' . $expected) || str_contains($html, ': ' . $expected), 'Colon missing before family reference: ' . $view . '/' . $groupName);
             if ($groupName === 'Partners of siblings' || str_starts_with($groupName, 'Partners of siblings and half siblings of')) {
@@ -74,8 +75,8 @@ foreach ([$publicFamily, $maskedFamily, $privateFamily] as $familyConnection) {
         $group = (object) ['partner' => $public, 'entries' => [], 'partnerFamilies' => [$familyConnection], 'family' => $familyConnection, 'familyStatus' => $state];
         $html = $render('partials/family-part-renderers/parents-in-law.phtml', ['filterObj' => (object) ['efp' => (object) ['parents_in_law' => (object) ['groups' => [$group]]]], 'propName' => 'parents_in_law', 'extfam_obj' => (object) ['config' => (object) ['showRelationshipToProband' => false]]]);
         $check(str_contains($html, 'Parents of <span class="hh_extended_family_name">'), 'Parents-in-law heading identifies whose parents are shown');
-        $check(substr_count($html, Privacy::recordLink($familyConnection)) === 2, 'Parents-in-law connection and parent family retain their references');
-        $check(substr_count($html, ':&nbsp;' . Privacy::recordLink($familyConnection)) === 2, 'Parents-in-law descriptions separate status and family with a colon');
+        $check(substr_count($html, RecordLinks::recordLink($familyConnection)) === 2, 'Parents-in-law connection and parent family retain their references');
+        $check(substr_count($html, ':&nbsp;' . RecordLinks::recordLink($familyConnection)) === 2, 'Parents-in-law descriptions separate status and family with a colon');
         ++$linkChecks;
     }
 }

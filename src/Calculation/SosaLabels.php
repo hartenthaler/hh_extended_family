@@ -9,7 +9,7 @@ use Fisharebest\Webtrees\Individual;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilyConfig;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilyFilterResult;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilyProband;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\PersonLabels;
 
 /** Assign and cache SOSA numbers for the selected biological ancestors. */
 final class SosaLabels
@@ -42,7 +42,7 @@ final class SosaLabels
             $xref = $entry->individual->xref();
 
             if (isset($sosaNumbers[$xref])) {
-                $entry->sosaLabels[] = ExtendedFamilySupport::generateSosaLabel($sosaNumbers[$xref]);
+                $entry->sosaLabels[] = PersonLabels::generateSosaLabel($sosaNumbers[$xref]);
             }
         }
     }

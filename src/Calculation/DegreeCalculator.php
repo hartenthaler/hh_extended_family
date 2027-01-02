@@ -7,7 +7,7 @@ namespace Hartenthaler\Webtrees\Module\ExtendedFamily\Calculation;
 use Fisharebest\Webtrees\Individual;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilyFilterResult;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilyProband;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RecordLinks;
 
 /** Attach Degree data and shells to one filtered family result. */
 final class DegreeCalculator
@@ -36,7 +36,7 @@ final class DegreeCalculator
         $degreeData = [
             $start => [
                 'degrees' => [0],
-                'paths' => [strip_tags(ExtendedFamilySupport::individualName($this->proband->indi))],
+                'paths' => [strip_tags(RecordLinks::individualName($this->proband->indi))],
             ],
         ];
 
@@ -90,8 +90,8 @@ final class DegreeCalculator
                 $julianA = $birthA->isOK() ? $birthA->minimumJulianDay() : PHP_INT_MAX;
                 $julianB = $birthB->isOK() ? $birthB->minimumJulianDay() : PHP_INT_MAX;
 
-                return $julianA <=> $julianB ?: strcasecmp(strip_tags(ExtendedFamilySupport::individualName($a)),
-                    strip_tags(ExtendedFamilySupport::individualName($b)));
+                return $julianA <=> $julianB ?: strcasecmp(strip_tags(RecordLinks::individualName($a)),
+                    strip_tags(RecordLinks::individualName($b)));
             });
             $extendedFamily->efp->summary->degrees[$degree] = ['count' => count($people), 'individuals' =>
                 array_values($people)];

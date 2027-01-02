@@ -7,14 +7,14 @@ namespace Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation;
 use Fisharebest\Webtrees\Family;
 use Fisharebest\Webtrees\I18N;
 use Fisharebest\Webtrees\Individual;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RecordLinks;
 
 /** Add event access to family headings without changing record-link privacy handling. */
 final class FamilyHeadingLink
 {
     public static function render(Family $family, ?object $context = null, string $module = ''): string
     {
-        $link = ExtendedFamilySupport::recordLink($family);
+        $link = RecordLinks::recordLink($family);
         if (!($context->config->showFamilyEvents ?? false) || $module === ''
             || !($context->proband->indi ?? null) instanceof Individual
             || !$family->canShow()) {
