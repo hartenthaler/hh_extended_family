@@ -1,7 +1,7 @@
 <?php
 
 use Fisharebest\Webtrees\I18N;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RecordLinks;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\CoefficientFormatter;
 
 /** @var array $report */
@@ -9,7 +9,7 @@ $result = $report['result'];
 ?>
 <?= view('modals/header', ['title' => I18N::translate('Coefficient of relationship (Wright)')]) ?>
 <div class="modal-body">
-    <p><?= ExtendedFamilySupport::individualLink($proband) ?> → <?= ExtendedFamilySupport::individualLink($person) ?></p>
+    <p><?= RecordLinks::individualLink($proband) ?> → <?= RecordLinks::individualLink($person) ?></p>
     <?php if ($result->status === 'complete'): ?>
         <dl>
             <dt><?= I18N::translate('Coefficient of relationship (Wright)') ?> · r</dt>
@@ -42,7 +42,7 @@ $result = $report['result'];
         <ol>
             <?php foreach ($report['paths'] as $path): ?>
                 <li>
-                    <?= ExtendedFamilySupport::individualLink($path['ancestor']) ?> —
+                    <?= RecordLinks::individualLink($path['ancestor']) ?> —
                     <?php if ($report['inbreedingPaths']): ?>
                         <?= I18N::translate('Steps from the first parent: %1$s; steps from the second parent: %2$s.',
                             I18N::number($path['distances'][0]), I18N::number($path['distances'][1])) ?>
@@ -51,7 +51,7 @@ $result = $report['result'];
                             I18N::number($path['distances'][0]), I18N::number($path['distances'][1])) ?>
                     <?php endif ?>
                     <br><?= implode(' → ', array_map(
-                        static fn ($p) => ExtendedFamilySupport::individualLink($p), $path['people'])) ?>
+                        static fn ($p) => RecordLinks::individualLink($p), $path['people'])) ?>
                     <br><?= I18N::translate('Contribution to kinship: %s',
                         e(CoefficientFormatter::percentage($path['contribution']))) ?>
                 </li>

@@ -7,7 +7,7 @@ declare(strict_types=1);
 require __DIR__ . '/privacy.php';
 
 use Fisharebest\Webtrees\DB;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Settings\FamilyPartRegistry;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilyTabModule;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Settings\FamilyPartPreferences as Preferences;
 
@@ -67,7 +67,7 @@ $read = static function () use ($pdo): array {
     return $pdo->query("SELECT setting_name, setting_value FROM module_setting WHERE module_name = 'family-parts-fixture'")
         ->fetchAll(PDO::FETCH_KEY_PAIR);
 };
-$allParts = ExtendedFamilySupport::listFamilyParts();
+$allParts = FamilyPartRegistry::listFamilyParts();
 $shownMethod = new ReflectionMethod($settings, 'getShownFamilyParts');
 $shown = $shownMethod->invoke($settings);
 $stored = $read();

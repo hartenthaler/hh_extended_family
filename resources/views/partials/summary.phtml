@@ -1,7 +1,7 @@
 <?php
 
 use Fisharebest\Webtrees\I18N;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RecordLinks;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\LineageTablePresenter;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\SummaryTextPresenter;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\SummaryValueFormatter;
@@ -70,7 +70,7 @@ $formatRelation = $formatter->formatRelation(...);
                     <tr>
                         <td><?= I18N::number($degree) ?></td>
                         <td><?= I18N::number($row['count']) ?></td>
-                        <td><?= implode(', ', array_map(static fn ($person): string => ExtendedFamilySupport::recordLink($person), $row['individuals'])) ?></td>
+                        <td><?= implode(', ', array_map(static fn ($person): string => RecordLinks::recordLink($person), $row['individuals'])) ?></td>
                     </tr>
                 <?php endforeach ?>
                 </tbody>

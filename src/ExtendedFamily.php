@@ -24,6 +24,7 @@
 namespace Hartenthaler\Webtrees\Module\ExtendedFamily;
 
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Calculation\CalculationFactory;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\PersonLabels;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Calculation\BiologicalFamilyLinks;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Calculation\BloodRelationships;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Calculation\RelationshipCoefficients;
@@ -119,8 +120,8 @@ class ExtendedFamily
         $this->proband = new ExtendedFamilyProband(
             $proband,
             ProbandName::findNiceName($proband, $this->config->showShortName),
-            ExtendedFamilySupport::generateIndividualLabels($proband),
-            $this->config->showSosaNumbers ? [ExtendedFamilySupport::generateSosaLabel([1])] : []
+            PersonLabels::generateIndividualLabels($proband),
+            $this->config->showSosaNumbers ? [PersonLabels::generateSosaLabel([1])] : []
         );
     }
 

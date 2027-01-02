@@ -6,7 +6,7 @@ namespace Hartenthaler\Webtrees\Module\ExtendedFamily\Relationships;
 
 use Fisharebest\Webtrees\Family;
 use Fisharebest\Webtrees\Individual;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RecordLinks;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Support\WebtreesCompatibility;
 
 /** Request-local evidence only; never choose among different eligible parents in one role. */
@@ -54,7 +54,7 @@ final class BiologicalParentResolver
     private function available(Individual $person): bool
     {
         return !$person->isPendingAddition() && $person->canShow()
-            && ExtendedFamilySupport::canShowIndividualName($person);
+            && RecordLinks::canShowIndividualName($person);
     }
 
     private function readFamily(Individual $child, Family $family, array &$candidates, array &$result): void

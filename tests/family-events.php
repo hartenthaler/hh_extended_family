@@ -125,7 +125,7 @@ foreach (['child-family', 'children-in-law', 'co-siblings-in-law', 'family-refer
             'partner' => $public,
         ],
         'extfam_obj' => $model, 'module' => 'events-fixture',
-        'coreLabels' => Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport::coreRelationshipLabels(),
+        'coreLabels' => Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\PersonLabels::coreRelationshipLabels(),
         'prev_id' => '', 'prev_id1' => '', 'prev_id2' => '', 'i' => 1, 'indi' => $public,
         'individual' => $public, 'propName' => 'parents',
     ]);
@@ -212,8 +212,8 @@ $germanHeading = $render('partials/family-part-renderers/parents-in-law.phtml', 
 $check(str_contains($germanHeading, 'Eltern von <span class="hh_extended_family_name">'),
     'German parents-in-law heading identifies the partner whose parents are shown');
 Fisharebest\Webtrees\I18N::init('en-US');
-$familyLink = Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport::recordLink($familyEvents);
-$familyName = Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport::recordName($familyEvents);
+$familyLink = Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RecordLinks::recordLink($familyEvents);
+$familyName = Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RecordLinks::recordName($familyEvents);
 $check(substr_count($rendered, $familyName) === 1 && substr_count($rendered, $familyLink) === 1,
     'Dialog identifies the family once and retains its privacy-safe family-page link');
 $check(str_contains($rendered, 'class="hh-extended-family-events-family">' . $familyLink),

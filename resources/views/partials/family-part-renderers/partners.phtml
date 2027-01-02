@@ -1,7 +1,7 @@
 <?php
 
 use Fisharebest\Webtrees\I18N;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RecordLinks;
 
 /**
  * @var object $extfam_obj
@@ -17,8 +17,8 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
                     <?php if ($group->partner->xref() == $extfam_obj->proband->indi->xref()): ?>
                         <?= $extfam_obj->proband->niceName->plain ?>
                     <?php else: ?>
-                        <?php $relationshipName = $extfam_obj->config->showRelationshipToProband ? ExtendedFamilySupport::relationshipNameToProband($group->partner, $extfam_obj->proband->indi) : '' ?>
-                        <span class="hh_extended_family_name"><?= ExtendedFamilySupport::individualLink($group->partner, $relationshipName) ?></span>
+                        <?php $relationshipName = $extfam_obj->config->showRelationshipToProband ? RecordLinks::relationshipNameToProband($group->partner, $extfam_obj->proband->indi) : '' ?>
+                        <span class="hh_extended_family_name"><?= RecordLinks::individualLink($group->partner, $relationshipName) ?></span>
                     <?php endif ?>
                     &nbsp;(<?= count($group->entries) ?>)
                 </h4>

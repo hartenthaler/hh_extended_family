@@ -3,7 +3,7 @@
 use Fisharebest\Webtrees\Family;
 use Fisharebest\Webtrees\I18N;
 use Fisharebest\Webtrees\Individual;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\FamilyPartLabels;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Grandchildren;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Nephews_and_nieces;
 
@@ -19,7 +19,7 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Nephews_and_nieces;
 
         <?php foreach ($filterObj->efp->$propName->groups as $group): ?>
             <div class="hh_extended_family_box">
-                <h4><?= ExtendedFamilySupport::translateGroupName($group->groupName); ?>&nbsp;(<?= count($group->entries) ?>)</h4>
+                <h4><?= FamilyPartLabels::translateGroupName($group->groupName); ?>&nbsp;(<?= count($group->entries) ?>)</h4>
                 <?php $prev_id = -1; $prev_id1 = -1; $prev_id2 = -1; ?>
                 <?php  foreach ($group->entries as $key => $entry) : ?>
                     <?php $indi = $entry->individual; ?>

@@ -6,6 +6,8 @@ namespace Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation;
 
 use Fisharebest\Webtrees\I18N;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\FamilyPartLabels;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RecordLinks;
 
 /** Compose the summary narrative independently of its HTML layout. */
 final class SummaryTextPresenter
@@ -61,8 +63,8 @@ final class SummaryTextPresenter
         foreach ($summary->disprovenParentage ?? [] as $link) {
             $sentences[] = I18N::translate(
                 'The recorded parent–child link between %1$s and family %2$s is disproven.',
-                ExtendedFamilySupport::individualLink($link['child']),
-                ExtendedFamilySupport::recordLink($link['family'])
+                RecordLinks::individualLink($link['child']),
+                RecordLinks::recordLink($link['family'])
             );
         }
         return $sentences;
@@ -117,7 +119,7 @@ final class SummaryTextPresenter
     {
         $summarySentences = [];
         if ($statistics->dateRange->show) {
-            $summarySentences[] = ExtendedFamilySupport::translateKnownDateRange($statistics->dateRange->startDate,
+            $summarySentences[] = FamilyPartLabels::translateKnownDateRange($statistics->dateRange->startDate,
                 $statistics->dateRange->startDateType, $statistics->dateRange->endDate,
                 $statistics->dateRange->endDateType);
         }
@@ -196,8 +198,8 @@ final class SummaryTextPresenter
         $emptyFamilyParts = array_map(
             static fn (string $familyPart): string => method_exists(ExtendedFamilySupport::class,
                 'translateFamilyPartSentenceObject')
-                ? ExtendedFamilySupport::translateFamilyPartSentenceObject($familyPart)
-                : ExtendedFamilySupport::translateFamilyPart($familyPart),
+                ? FamilyPartLabels::translateFamilyPartSentenceObject($familyPart)
+                : FamilyPartLabels::translateFamilyPart($familyPart),
             $filterObj->efp->summary->summaryMessageEmptyBlocks
         );
         $summarySentences = [];

@@ -12,7 +12,7 @@ use Fisharebest\Webtrees\User;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Dna\AutosomalMatchReader;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Dna\AncestorPaths;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Dna\DnaSupport;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Settings\FamilyPartRegistry;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\DnaSupportBadge;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\DnaSupportExplanation;
 
@@ -233,7 +233,7 @@ $protectedLink = $person('IDPRIVATEASSO', "1 NAME Hidden link /DNA/\n1 FACT 200\
 $check(!$reader->hasTest($protectedLink), 'A restricted nested match link cannot establish DNA evidence');
 $eventsModule->setPreference('show_family_events', '0');
 $eventsModule->setPreference('show_blood_relationships', '0');
-foreach (ExtendedFamilySupport::listFamilyParts() as $part) {
+foreach (FamilyPartRegistry::listFamilyParts() as $part) {
     $eventsModule->setPreference('status-' . $part, $part === 'parents' ? 'on' : '0');
 }
 $eventsModule->setPreference('show_summary', '1');

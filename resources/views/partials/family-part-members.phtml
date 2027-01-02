@@ -1,7 +1,7 @@
 <?php
 
 use Fisharebest\Webtrees\Individual;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\PersonLabels;
 
 /**
  * @var object     $extfam_obj
@@ -11,7 +11,7 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
  * @var string     $propName
  */
 
-    $coreLabels = ExtendedFamilySupport::coreRelationshipLabels();
+    $coreLabels = PersonLabels::coreRelationshipLabels();
     $familyPartColumnCount = $propName == 'partner_chains' ? 1 : max(1, count($filterObj->efp->$propName->groups));
 ?>
 <?php if ($extfam_obj->config->useCompactDesign): ?>

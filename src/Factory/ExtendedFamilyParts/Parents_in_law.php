@@ -23,6 +23,7 @@
 namespace Hartenthaler\Webtrees\Module\ExtendedFamily;
 
 use Fisharebest\Webtrees\Individual;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\PersonLabels;
 
 /**
  * class Parents_in_law
@@ -146,7 +147,7 @@ class Parents_in_law extends ExtendedFamilyPart
                         $indifam->getFamily(),
                         ExtendedFamilySupport::findFamilyStatus($indifam->getFamily()),
                         $indifam->getReferencePersons(),
-                        ExtendedFamilySupport::generateChildLabels($indifam->getIndividual(), $indifam->getFamily()),
+                        PersonLabels::generateChildLabels($indifam->getIndividual(), $indifam->getFamily()),
                         $this->vitalEventsSummary($indifam->getIndividual())
                     )
                 );
@@ -180,7 +181,7 @@ class Parents_in_law extends ExtendedFamilyPart
                 $indifam->getFamily(),
                 ExtendedFamilySupport::findFamilyStatus($indifam->getFamily()),
                 $indifam->getReferencePersons(),
-                ExtendedFamilySupport::generateChildLabels($indifam->getIndividual(), $indifam->getFamily()),
+                PersonLabels::generateChildLabels($indifam->getIndividual(), $indifam->getFamily()),
                 $this->vitalEventsSummary($indifam->getIndividual())
             )
         );

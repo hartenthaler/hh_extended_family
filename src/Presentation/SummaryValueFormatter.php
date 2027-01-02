@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation;
 
 use Fisharebest\Webtrees\I18N;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RecordLinks;
 
 /** Format summary values and links while keeping translated messages literal. */
 final class SummaryValueFormatter
@@ -63,7 +63,7 @@ final class SummaryValueFormatter
             return '-';
         }
 
-        $names = array_map(static fn ($individual): string => ExtendedFamilySupport::recordLink($individual),
+        $names = array_map(static fn ($individual): string => RecordLinks::recordLink($individual),
             $oldest->individuals);
 
         return I18N::translate('%1$s, %2$s years old', implode(', ', $names), I18N::number($oldest->age));
@@ -93,7 +93,7 @@ final class SummaryValueFormatter
         foreach (array_slice($implexPeople, 0, 3) as $implexPerson) {
             $items[] = I18N::translate(
                 '%1$s (%2$s positions)',
-                ExtendedFamilySupport::recordLink($implexPerson->individual),
+                RecordLinks::recordLink($implexPerson->individual),
                 I18N::number($implexPerson->pathCount)
             );
         }

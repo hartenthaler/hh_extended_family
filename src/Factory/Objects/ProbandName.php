@@ -24,6 +24,7 @@
 namespace Hartenthaler\Webtrees\Module\ExtendedFamily;
 
 use Fisharebest\Webtrees\I18N;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RecordLinks;
 use Fisharebest\Webtrees\Individual;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Support\WebtreesCompatibility;
 
@@ -46,8 +47,8 @@ class ProbandName
      */
     public static function findNiceName(Individual $individual, bool $showShortName): NiceName
     {
-        if (!$individual->canShow() || !ExtendedFamilySupport::canShowIndividualName($individual)) {
-            $name = ExtendedFamilySupport::individualName($individual);
+        if (!$individual->canShow() || !RecordLinks::canShowIndividualName($individual)) {
+            $name = RecordLinks::individualName($individual);
 
             return new NiceName($name, $name, strip_tags($name));
         }
@@ -78,7 +79,7 @@ class ProbandName
         if ($showShortName) {
             return ProbandName::findNiceNameFromRufnameOrNameParts($individual);
         } else {
-            return ExtendedFamilySupport::individualName($individual);
+            return RecordLinks::individualName($individual);
         }
     }
 
@@ -95,7 +96,7 @@ class ProbandName
                 I18N::translate('Him/her')
             );
         } else {
-            return ExtendedFamilySupport::individualName($individual);
+            return RecordLinks::individualName($individual);
         }
     }
 

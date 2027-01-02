@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Hartenthaler\Webtrees\Module\ExtendedFamily\Calculation;
 
 use Fisharebest\Webtrees\Individual;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RecordLinks;
 
 /** Lazy, private to this viewer/request, independent of biological-label and DNA options. */
 final class RelationshipCoefficients
@@ -74,6 +74,6 @@ final class RelationshipCoefficients
     private function available(Individual $person): bool
     {
         return $person->tree()->id() === $this->proband->tree()->id() && !$person->isPendingAddition()
-            && $person->canShow() && ExtendedFamilySupport::canShowIndividualName($person);
+            && $person->canShow() && RecordLinks::canShowIndividualName($person);
     }
 }

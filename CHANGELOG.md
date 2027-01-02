@@ -7,6 +7,10 @@ User-visible translation updates must be mentioned in both the changelog and the
 
 ## After the latest release / Nach dem letzten Release
 
+- Separate shared support code into focused record-link, event, person-label,
+  family-part registry and translation helpers, retaining displayed results and
+  webtrees privacy rules (#283).
+
 - Document the practical test baseline and release checks, add a shared PHP test
   runner and quick CI, and refresh outdated regression fixtures (#194).
 

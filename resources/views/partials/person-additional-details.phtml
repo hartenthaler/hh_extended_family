@@ -1,7 +1,7 @@
 <?php
 
 use Fisharebest\Webtrees\I18N;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\PersonEvents;
 
 /** @var object $extfam_obj */
 /** @var \Fisharebest\Webtrees\Individual $indi */
@@ -9,10 +9,10 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
 
 $placeDisplay = $extfam_obj->config->placeDisplay;
 $occupation = $extfam_obj->config->showLastOccupation
-    ? ExtendedFamilySupport::latestFactSummary($indi, 'OCCU', $placeDisplay, true)
+    ? PersonEvents::latestFactSummary($indi, 'OCCU', $placeDisplay, true)
     : '';
 $residence = $extfam_obj->config->showLastResidence
-    ? ExtendedFamilySupport::latestFactSummary($indi, 'RESI', $placeDisplay, true)
+    ? PersonEvents::latestFactSummary($indi, 'RESI', $placeDisplay, true)
     : '';
 ?>
 <?php if ($occupation !== '' || $residence !== ''): ?>

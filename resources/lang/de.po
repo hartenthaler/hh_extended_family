@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Extended Family\n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2027-01-01 14:48+0100\n"
+"POT-Creation-Date: 2027-01-01 20:25+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Hermann Hartenthaler <hermann@hartenthaler.de>\n"
 "Language-Team: \n"
@@ -83,27 +83,27 @@ msgstr "Schritte von der ersten Testperson: %1$s; Schritte von der zweiten Testp
 msgid "At most 64 paths are listed in this dialog."
 msgstr "In diesem Dialog werden höchstens 64 Pfade aufgeführt."
 
-#: resources/views/modals/family-events.phtml:18
+#: resources/views/modals/family-events.phtml:19
 msgid "Family details"
 msgstr "Familiendetails"
 
-#: resources/views/modals/family-events.phtml:21
+#: resources/views/modals/family-events.phtml:22
 msgid "Family events"
 msgstr "Familienereignisse"
 
-#: resources/views/modals/family-events.phtml:28
-#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:39
+#: resources/views/modals/family-events.phtml:29
+#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:40
 msgid "Event"
 msgstr "Ereignis"
 
-#: resources/views/modals/family-events.phtml:42
-#: src/Factory/Objects/ExtendedFamilySupport.php:1179
+#: resources/views/modals/family-events.phtml:43
+#: src/Internationalization/FamilyPartLabels.php:80
 #: src/Presentation/SummaryValueFormatter.php:44
 msgid "Children"
 msgstr "Kinder"
 
-#: resources/views/modals/family-events.phtml:49
-#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:37
+#: resources/views/modals/family-events.phtml:50
+#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:38
 msgid "Person or name"
 msgstr "Person oder Name"
 
@@ -243,188 +243,188 @@ msgstr "Verwandtschaftskoeffizient: %s"
 msgid "no blood relationship"
 msgstr "keine Blutsverwandtschaft"
 
-#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:38
+#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:39
 msgid "Role"
 msgstr "Rolle"
 
-#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:40
+#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:41
 msgid "Linked with"
 msgstr "Verknüpft mit"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/child-family.phtml:31
-#: resources/views/partials/family-part-renderers/grouped-headings/child-family.phtml:37
+#: resources/views/partials/family-part-renderers/grouped-headings/child-family.phtml:32
+#: resources/views/partials/family-part-renderers/grouped-headings/child-family.phtml:38
 #, php-format
 msgid "connected with %s"
 msgstr "verbunden mit %s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:38
+#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:39
 msgid "Social child"
 msgstr "Soziales Kind"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:40
+#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:41
 msgid "Stepson"
 msgstr "Stiefsohn"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:41
+#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:42
 msgid "Stepdaughter"
 msgstr "Stieftochter"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:42
+#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:43
 msgid "Stepchild"
 msgstr "Stiefkind"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:30
-#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:37
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:34
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:47
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:96
+#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:31
+#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:38
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:35
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:48
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:97
 #, php-format
 msgid "%1$s %2$s connected with %3$s"
 msgstr "%1$s %2$s verbunden mit %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:32
-#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:39
+#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:33
+#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:40
 #, php-format
 msgid "Partners of %s"
 msgstr "Partner von %s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:38
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:39
 #, php-format
 msgid "%1$s %2$s connected with %3$s as social parents"
 msgstr "%1$s %2$s verbunden mit %3$s als soziale Eltern"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:42
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:43
 #, php-format
 msgid "%1$s %2$s connected with %3$s as stepparents"
 msgstr "%1$s %2$s verbunden mit %3$s als Stiefeltern"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:49
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:50
 #, php-format
 msgid "%1$s %2$s, parents of stepfather %3$s"
 msgstr "%1$s %2$s, Eltern des Stiefvaters %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:51
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:52
 #, php-format
 msgid "%1$s %2$s, parents of stepmother %3$s"
 msgstr "%1$s %2$s, Eltern der Stiefmutter %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:53
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:54
 #, php-format
 msgid "%1$s %2$s, parents of stepparent %3$s"
 msgstr "%1$s %2$s, Eltern des Stiefelternteils %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:59
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:60
 #, php-format
 msgid "%1$s %2$s connected with %3$s as grandparents"
 msgstr "%1$s %2$s verbunden mit %3$s als Großeltern"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:61
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:62
 #, php-format
 msgid "%1$s %2$s, grandparents of stepfather %3$s"
 msgstr "%1$s %2$s, Großeltern des Stiefvaters %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:63
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:64
 #, php-format
 msgid "%1$s %2$s, grandparents of stepmother %3$s"
 msgstr "%1$s %2$s, Großeltern der Stiefmutter %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:65
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:66
 #, php-format
 msgid "%1$s %2$s, grandparents of stepparent %3$s"
 msgstr "%1$s %2$s, Großeltern des Stiefelternteils %3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:69
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:94
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:70
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:95
 #, php-format
 msgid "Ex-partner of %s"
 msgstr "Ex-Partner von %s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:72
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:99
-#: src/Factory/Objects/ExtendedFamilySupport.php:1329
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:73
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:100
+#: src/Internationalization/FamilyPartLabels.php:305
 msgid "Full siblings"
 msgstr "Vollgeschwister"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:72
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:99
-#: src/Factory/Objects/ExtendedFamilySupport.php:1330
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:73
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:100
+#: src/Internationalization/FamilyPartLabels.php:306
 msgid "Half siblings"
 msgstr "Halbgeschwister"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:75
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:102
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:76
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:103
 msgid "Grandfather"
 msgstr "Großvater"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:76
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:103
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:77
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:104
 msgid "Grandmother"
 msgstr "Großmutter"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:77
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:84
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:104
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:111
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:78
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:85
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:105
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:112
 msgid "Grandparent"
 msgstr "Großelter"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:82
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:84
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:93
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:109
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:111
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:83
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:85
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:94
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:110
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:112
 msgid "Parent"
 msgstr "Eltern"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/nephews-and-nieces.phtml:33
+#: resources/views/partials/family-part-renderers/grouped-headings/nephews-and-nieces.phtml:34
 #, php-format
 msgid "%1$s %2$s, %3$s with %4$s"
 msgstr "%1$s %2$s, %3$s mit %4$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/nephews-and-nieces.phtml:41
+#: resources/views/partials/family-part-renderers/grouped-headings/nephews-and-nieces.phtml:42
 #, php-format
 msgid "%1$s %2$s of partner %3$s, %4$s with %5$s"
 msgstr "%1$s %2$s von Partner %3$s, %4$s mit %5$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/partners.phtml:21
+#: resources/views/partials/family-part-renderers/grouped-headings/partners.phtml:22
 #, php-format
 msgid "%1$s of %2$s"
 msgstr "%1$s von %2$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:46
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:47
 #, php-format
 msgid "Brother %1$s of partner %2$s"
 msgstr "Bruder %1$s von Partner %2$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:48
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:49
 #, php-format
 msgid "Sister %1$s of partner %2$s"
 msgstr "Schwester %1$s von Partner %2$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:50
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:51
 #, php-format
 msgid "Sibling %1$s of partner %2$s"
 msgstr "Geschwister %1$s von Partner %2$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:55
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:68
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:56
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:69
 #, php-format
 msgid "Sibling of partner %s"
 msgstr "Geschwister von Partner %s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:59
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:71
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:60
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:72
 #, php-format
 msgid "Partner of sibling-in-law %s"
 msgstr "Partner von Schwager/Schwägerin %s"
 
-#: resources/views/partials/family-part-renderers/parents-in-law.phtml:23
+#: resources/views/partials/family-part-renderers/parents-in-law.phtml:24
 #, php-format
 msgid "Parents of %s"
 msgstr "Eltern von %s"
 
 #: resources/views/partials/family-part-renderers/partner-chains.phtml:19
-#: src/Presentation/SummaryTextPresenter.php:85
+#: src/Presentation/SummaryTextPresenter.php:87
 msgid "(additional members of the partner network are not counted)"
 msgstr "(zusätzliche Mitglieder in den Partnernetzwerke werden nicht mitgezählt)"
 
@@ -542,15 +542,15 @@ msgstr "Drucken/PDF"
 msgid "No family available"
 msgstr "Es wurde keine Familie gefunden"
 
-#: resources/views/settings.phtml:62 src/ExtendedFamilyTabModule.php:286
+#: resources/views/settings.phtml:62 src/ExtendedFamilyTabModule.php:289
 msgid "small"
 msgstr "klein"
 
-#: resources/views/settings.phtml:63 src/ExtendedFamilyTabModule.php:287
+#: resources/views/settings.phtml:63 src/ExtendedFamilyTabModule.php:290
 msgid "medium"
 msgstr "mittel"
 
-#: resources/views/settings.phtml:64 src/ExtendedFamilyTabModule.php:288
+#: resources/views/settings.phtml:64 src/ExtendedFamilyTabModule.php:291
 msgid "large"
 msgstr "groß"
 
@@ -959,7 +959,7 @@ msgstr "Soll die Beziehung zum Probanden als MouseOver-Text angezeigt werden?"
 msgid "This shows the relationship of a person to the proband when the mouse pointer is over the name."
 msgstr "Dies zeigt die Beziehung einer Person zum Probanden, wenn sich der Mauszeiger über dem Namen befindet."
 
-#: resources/views/settings.phtml:565 src/ExtendedFamilyTabModule.php:994
+#: resources/views/settings.phtml:565 src/ExtendedFamilyTabModule.php:997
 msgid "Vesta relationship names are not available. Mouse-over text for relationships to the proband will not be shown."
 msgstr "Beziehungsnamen aus Vesta sind nicht verfügbar. Der Text zur Beziehung zum Probanden kann bei Mouse-over nicht angezeigt werden."
 
@@ -1003,7 +1003,7 @@ msgstr "Soll eine Schaltfläche \"In den Sammelbehälter kopieren\" gezeigt werd
 msgid "This allows a user to copy all members of the extended family to the clippings cart."
 msgstr "Das erlaubt einem Nutzer, alle Mitglieder der erweiterten Familie in den Sammelbehälter zu kopieren."
 
-#: resources/views/settings.phtml:613 src/ExtendedFamilyTabModule.php:984
+#: resources/views/settings.phtml:613 src/ExtendedFamilyTabModule.php:987
 msgid "The custom module “huhwt-cce” is not available. The button “Copy to clippings cart” will use the internal Extended Family action."
 msgstr "Das Erweiterungsmodul „huhwt-cce“ ist nicht verfügbar. Die Schaltfläche „in den Sammelbehälter kopieren“ verwendet die interne Extended-Family-Aktion."
 
@@ -1011,8 +1011,8 @@ msgstr "Das Erweiterungsmodul „huhwt-cce“ ist nicht verfügbar. Die Schaltfl
 msgid "Clippings cart action"
 msgstr "Sammelbehälter-Aktion"
 
-#: resources/views/settings.phtml:635 src/ExtendedFamilyTabModule.php:1004
-#: src/ExtendedFamilyTabModule.php:1341
+#: resources/views/settings.phtml:635 src/ExtendedFamilyTabModule.php:1007
+#: src/ExtendedFamilyTabModule.php:1344
 msgid "Extended family"
 msgstr "Großfamilie"
 
@@ -1055,90 +1055,90 @@ msgctxt "Association role"
 msgid "Godmother confirmation"
 msgstr "Firmpatin"
 
-#: src/ExtendedFamilyTabModule.php:663
+#: src/ExtendedFamilyTabModule.php:666
 #: src/Presentation/LineageTablePresenter.php:56
 msgid "Relation"
 msgstr "Beziehung"
 
-#: src/ExtendedFamilyTabModule.php:664
+#: src/ExtendedFamilyTabModule.php:667
 #: src/Presentation/LineageTablePresenter.php:60
 msgid "Total profiles"
 msgstr "Summe der Profile"
 
-#: src/ExtendedFamilyTabModule.php:665
+#: src/ExtendedFamilyTabModule.php:668
 #: src/Presentation/LineageTablePresenter.php:64
 msgid "Living / deceased"
 msgstr "Lebend / Verstorben"
 
-#: src/ExtendedFamilyTabModule.php:666
+#: src/ExtendedFamilyTabModule.php:669
 #: src/Presentation/LineageTablePresenter.php:68
 msgid "Biological"
 msgstr "Biologisch"
 
-#: src/ExtendedFamilyTabModule.php:667
+#: src/ExtendedFamilyTabModule.php:670
 #: src/Presentation/LineageTablePresenter.php:72
 msgid "Earliest / latest birth year"
 msgstr "Frühestes / Spätestes Geburtsjahr"
 
-#: src/ExtendedFamilyTabModule.php:668
+#: src/ExtendedFamilyTabModule.php:671
 #: src/Presentation/LineageTablePresenter.php:78
 msgid "Average birth year"
 msgstr "Durchschnittliches Geburtsjahr"
 
-#: src/ExtendedFamilyTabModule.php:669
+#: src/ExtendedFamilyTabModule.php:672
 #: src/Presentation/LineageTablePresenter.php:83
 msgid "Average marriage age"
 msgstr "Mittleres Heiratsalter"
 
-#: src/ExtendedFamilyTabModule.php:670
+#: src/ExtendedFamilyTabModule.php:673
 #: src/Presentation/LineageTablePresenter.php:88
 msgid "Generation length"
 msgstr "Generationenlänge"
 
-#: src/ExtendedFamilyTabModule.php:671
+#: src/ExtendedFamilyTabModule.php:674
 #: src/Presentation/LineageTablePresenter.php:93
 msgid "Average lifespan"
 msgstr "Durchschnittliche Lebensspanne"
 
-#: src/ExtendedFamilyTabModule.php:672
+#: src/ExtendedFamilyTabModule.php:675
 #: src/Presentation/LineageTablePresenter.php:98
 msgid "Average children"
 msgstr "Durchschnittliche Kinderzahl"
 
-#: src/ExtendedFamilyTabModule.php:1014
+#: src/ExtendedFamilyTabModule.php:1017
 msgid "A tab showing the extended family of an individual."
 msgstr "Ein Reiter, der die Großfamilie einer Person anzeigt."
 
-#: src/ExtendedFamilyTabModule.php:1172 src/ExtendedFamilyTabModule.php:1387
+#: src/ExtendedFamilyTabModule.php:1175 src/ExtendedFamilyTabModule.php:1390
 msgid "The selected individual could not be found."
 msgstr "Die ausgewählte Person wurde nicht gefunden."
 
-#: src/ExtendedFamilyTabModule.php:1380
+#: src/ExtendedFamilyTabModule.php:1383
 msgid "The selected tree could not be found."
 msgstr "Der ausgewählte Stammbaum wurde nicht gefunden."
 
-#: src/ExtendedFamilyTabModule.php:1414
+#: src/ExtendedFamilyTabModule.php:1417
 #, php-format
 msgid "The extended family has been copied to the clippings cart. New entries: %s"
 msgstr "Die Großfamilie wurde in den Sammelbehälter kopiert. Neue Einträge: %s"
 
-#: src/Factory/ExtendedFamilyParts/Partner_chains.php:277
+#: src/Factory/ExtendedFamilyParts/Partner_chains.php:278
 msgid "a dead person"
 msgstr ""
 
-#: src/Factory/ExtendedFamilyParts/Partner_chains.php:278
+#: src/Factory/ExtendedFamilyParts/Partner_chains.php:279
 msgid "a living person"
 msgstr ""
 
-#: src/Factory/ExtendedFamilyParts/Partner_chains.php:279
+#: src/Factory/ExtendedFamilyParts/Partner_chains.php:280
 msgid "not a male person"
 msgstr ""
 
-#: src/Factory/ExtendedFamilyParts/Partner_chains.php:280
+#: src/Factory/ExtendedFamilyParts/Partner_chains.php:281
 msgid "not a female person"
 msgstr ""
 
-#: src/Factory/ExtendedFamilyParts/Partner_chains.php:281
+#: src/Factory/ExtendedFamilyParts/Partner_chains.php:282
 msgid "not a person of diverse or unknown gender"
 msgstr ""
 
@@ -1150,867 +1150,21 @@ msgstr "Levirat"
 msgid "Sororate"
 msgstr "Sororat"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:338
+#: src/Factory/Objects/ExtendedFamilySupport.php:72
 msgid "all generations"
 msgstr "alle Generationen"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:518
-msgid "Sosa"
-msgstr "Sosa"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:621
-#: src/Places/GovPlaces.php:53 src/Places/GovPlaces.php:68
-msgid "GOV hierarchy is not available."
-msgstr "Die GOV-Hierarchie ist nicht verfügbar."
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:680
-#: src/Factory/Objects/ExtendedFamilySupport.php:721
-msgid "Baptismal date shown as birth date"
-msgstr "Taufdatum wird als Geburtsdatum angezeigt"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:715
-#: src/Factory/Objects/ExtendedFamilySupport.php:718
-msgid "…"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:882
-msgid "Linkage challenged"
-msgstr "Verbindung fragwürdig"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:883
-msgid "Linkage disproven"
-msgstr "Verbindung widerlegt"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:884
-msgid "Linkage proven"
-msgstr "Verbindung bewiesen"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:929
-msgid "Twin"
-msgstr "Zwilling"
-
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:930
-msgid "Triplet"
-msgstr "Drilling"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:931
-msgid "Quadruplet"
-msgstr "Vierling"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:932
-msgid "Quintuplet"
-msgstr "Fünfling"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:933
-msgid "Sextuplet"
-msgstr "Sechsling"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:934
-msgid "Septuplet"
-msgstr "Siebenling"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:935
-msgid "Octuplet"
-msgstr "Achtling"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:936
-msgid "Nonuplet"
-msgstr "Neunling"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:937
-msgid "Decuplet"
-msgstr "Zehnling"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:955
-msgid "Stillborn"
-msgstr "Tot geboren"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:958
-msgid "Died as infant"
-msgstr "Als Kleinkind gestorben"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1100
+#: src/Factory/Objects/ExtendedFamilySupport.php:348
 msgid "Half-brother"
 msgstr "Halbbruder"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1101
+#: src/Factory/Objects/ExtendedFamilySupport.php:349
 msgid "Half-sister"
 msgstr "Halbschwester"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1102
+#: src/Factory/Objects/ExtendedFamilySupport.php:350
 msgid "Half-sibling"
 msgstr "Halbgeschwister"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1161
-#: src/Presentation/SummaryValueFormatter.php:43
-msgid "Great-grandparents"
-msgstr "Urgroßeltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1162
-#: src/Presentation/SummaryValueFormatter.php:42
-msgid "Grandparents"
-msgstr "Großeltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1163
-msgid "Grandaunts and Granduncles"
-msgstr "Großonkel und -tanten"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1164
-msgid "Uncles and Aunts"
-msgstr "Onkel und Tanten"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1165
-msgid "Uncles and Aunts by marriage"
-msgstr "Angeheiratete Onkel und Tanten"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1166
-#: src/Presentation/SummaryValueFormatter.php:41
-msgid "Parents"
-msgstr "Eltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1167
-msgid "Ex-partners of parents"
-msgstr "Ex-Partner der Eltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1168
-msgid "Parents-in-law"
-msgstr "Schwiegereltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1169
-msgid "Co-parents-in-law"
-msgstr "Gegenschwiegereltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1170
-msgid "Partners"
-msgstr "Partner"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1171
-msgid "Partner network"
-msgstr "Partnernetzwerk"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1172
-msgid "Godparents and witnesses"
-msgstr "Paten und Trauzeugen"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1173
-msgid "Siblings"
-msgstr "Geschwister"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1174
-msgid "Siblings-in-law"
-msgstr "Schwäger und Schwägerinnen"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1175
-msgid "Co-siblings-in-law"
-msgstr "Schwippschwäger und Schwippschwägerinnen"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1176
-msgid "Cousins"
-msgstr "Cousins und Cousinen"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1177
-msgid "Nephews and Nieces"
-msgstr "Neffen und Nichten"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1178
-msgid "Grandnephews and Grandnieces"
-msgstr "Großneffen und -nichten"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1180
-msgid "Children-in-law"
-msgstr "Schwiegerkinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1181
-#: src/Presentation/SummaryValueFormatter.php:45
-msgid "Grandchildren"
-msgstr "Enkelkinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1182
-#: src/Presentation/SummaryValueFormatter.php:46
-msgid "Great-grandchildren"
-msgstr "Urenkelkinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1183
-msgid "Grandchildren-in-law"
-msgstr "Schwiegerenkelkinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1184
-msgid "Great-grandchildren-in-law"
-msgstr "Schwiegerurenkelkinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1201
-msgctxt "Family part name in sentence"
-msgid "great-grandparents"
-msgstr "Urgroßeltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1202
-msgctxt "Family part name in sentence"
-msgid "grandparents"
-msgstr "Großeltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1203
-msgctxt "Family part name in sentence"
-msgid "grandaunts and granduncles"
-msgstr "Großonkel und -tanten"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1204
-msgctxt "Family part name in sentence"
-msgid "uncles and aunts"
-msgstr "Onkel und Tanten"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1205
-msgctxt "Family part name in sentence"
-msgid "uncles and aunts by marriage"
-msgstr "angeheiratete Onkel und Tanten"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1206
-msgctxt "Family part name in sentence"
-msgid "parents"
-msgstr "Eltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1207
-msgctxt "Family part name in sentence"
-msgid "ex-partners of parents"
-msgstr "Ex-Partner der Eltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1208
-msgctxt "Family part name in sentence"
-msgid "parents-in-law"
-msgstr "Schwiegereltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1209
-msgctxt "Family part name in sentence"
-msgid "co-parents-in-law"
-msgstr "Gegenschwiegereltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1210
-msgctxt "Family part name in sentence"
-msgid "partners"
-msgstr "Partner"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1211
-msgctxt "Family part name in sentence"
-msgid "partner networks"
-msgstr "Partnernetzwerke"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1212
-msgctxt "Family part name in sentence"
-msgid "godparents and witnesses"
-msgstr "Paten und Trauzeugen"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1213
-msgctxt "Family part name in sentence"
-msgid "siblings"
-msgstr "Geschwister"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1214
-msgctxt "Family part name in sentence"
-msgid "siblings-in-law"
-msgstr "Schwäger und Schwägerinnen"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1215
-msgctxt "Family part name in sentence"
-msgid "co-siblings-in-law"
-msgstr "Schwippschwäger und Schwippschwägerinnen"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1216
-msgctxt "Family part name in sentence"
-msgid "cousins"
-msgstr "Cousins und Cousinen"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1217
-msgctxt "Family part name in sentence"
-msgid "nephews and nieces"
-msgstr "Neffen und Nichten"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1218
-msgctxt "Family part name in sentence"
-msgid "grandnephews and grandnieces"
-msgstr "Großneffen und -nichten"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1219
-msgctxt "Family part name in sentence"
-msgid "children"
-msgstr "Kinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1220
-msgctxt "Family part name in sentence"
-msgid "children-in-law"
-msgstr "Schwiegerkinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1221
-msgctxt "Family part name in sentence"
-msgid "grandchildren"
-msgstr "Enkelkinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1222
-msgctxt "Family part name in sentence"
-msgid "great-grandchildren"
-msgstr "Urenkelkinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1223
-msgctxt "Family part name in sentence"
-msgid "grandchildren-in-law"
-msgstr "Schwiegerenkelkinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1224
-msgctxt "Family part name in sentence"
-msgid "great-grandchildren-in-law"
-msgstr "Schwiegerurenkelkinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1238
-msgid "Biological great-grandparents"
-msgstr "Biologische Urgroßeltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1239
-msgid "Biological grandparents"
-msgstr "Biologische Großeltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1240
-msgid "Biological full siblings of biological grandparents"
-msgstr "Biologische vollbürtige Geschwister biologischer Großeltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1241
-msgid "Biological full siblings of biological parents"
-msgstr "Biologische vollbürtige Geschwister biologischer Eltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1242
-#: src/Factory/Objects/ExtendedFamilySupport.php:1306
-msgid "Biological parents"
-msgstr "Biologische Eltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1243
-msgid "Biological full siblings"
-msgstr "Biologische vollbürtige Geschwister"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1244
-msgid "Biological children of biological full siblings of biological parents"
-msgstr "Biologische Kinder biologischer vollbürtiger Geschwister biologischer Eltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1245
-msgid "Biological children of biological full siblings"
-msgstr "Biologische Kinder biologischer vollbürtiger Geschwister"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1246
-msgid "Biological grandchildren of biological full siblings"
-msgstr "Biologische Enkel biologischer vollbürtiger Geschwister"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1247
-#: src/Factory/Objects/ExtendedFamilySupport.php:1337
-msgid "Biological children"
-msgstr "Biologische Kinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1248
-#: src/Factory/Objects/ExtendedFamilySupport.php:1359
-msgid "Biological grandchildren"
-msgstr "Biologische Enkelkinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1249
-#: src/Factory/Objects/ExtendedFamilySupport.php:1370
-msgid "Biological great-grandchildren"
-msgstr "Biologische Urenkelkinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1263
-msgid "Biological grandparents of father"
-msgstr "Biologische Großeltern des Vaters"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1264
-msgid "Biological grandparents of mother"
-msgstr "Biologische Großeltern der Mutter"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1265
-msgid "Biological grandparents of parent"
-msgstr "Biologische Großeltern des Elternteils"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1266
-msgid "Stepparents of biological parent of father"
-msgstr "Stiefeltern des biologischen Elternteils des Vaters"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1267
-msgid "Stepparents of biological parent of mother"
-msgstr "Stiefeltern des biologischen Elternteils der Mutter"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1268
-msgid "Stepparents of biological grandparent"
-msgstr "Stiefeltern des biologischen Großelternteils"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1269
-msgid "Social parents of biological parent of father"
-msgstr "Soziale Eltern des biologischen Elternteils des Vaters"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1270
-msgid "Social parents of biological parent of mother"
-msgstr "Soziale Eltern des biologischen Elternteils der Mutter"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1271
-msgid "Social parents of biological grandparent"
-msgstr "Soziale Eltern des biologischen Großelternteils"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1272
-msgid "Parents of stepparent of father"
-msgstr "Eltern des Stiefelternteils des Vaters"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1273
-msgid "Parents of stepparent of mother"
-msgstr "Eltern des Stiefelternteils der Mutter"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1274
-msgid "Parents of stepparent of parent"
-msgstr "Eltern des Stiefelternteils des Elternteils"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1275
-msgid "Stepparents of stepparent of father"
-msgstr "Stiefeltern des Stiefelternteils des Vaters"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1276
-msgid "Stepparents of stepparent of mother"
-msgstr "Stiefeltern des Stiefelternteils der Mutter"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1277
-msgid "Stepparents of stepparent of parent"
-msgstr "Stiefeltern des Stiefelternteils des Elternteils"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1278
-msgid "Parents of social parent of father"
-msgstr "Eltern des sozialen Elternteils des Vaters"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1279
-msgid "Parents of social parent of mother"
-msgstr "Eltern des sozialen Elternteils der Mutter"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1280
-msgid "Parents of social parent of parent"
-msgstr "Eltern des sozialen Elternteils des Elternteils"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1281
-msgid "Stepparents of social parent of father"
-msgstr "Stiefeltern des sozialen Elternteils des Vaters"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1282
-msgid "Stepparents of social parent of mother"
-msgstr "Stiefeltern des sozialen Elternteils der Mutter"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1283
-msgid "Stepparents of social parent of parent"
-msgstr "Stiefeltern des sozialen Elternteils des Elternteils"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1284
-msgid "Grandparents of stepparent"
-msgstr "Großeltern des Stiefelternteils"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1285
-msgid "Grandparents of social parent"
-msgstr "Großeltern des sozialen Elternteils"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1286
-msgid "Biological parents of father"
-msgstr "Biologische Eltern des Vaters"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1287
-msgid "Biological parents of mother"
-msgstr "Biologische Eltern der Mutter"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1288
-msgid "Biological parents of parent"
-msgstr "Biologische Eltern des Elternteils"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1289
-msgid "Stepparents of father"
-msgstr "Stiefeltern des Vaters"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1290
-msgid "Stepparents of mother"
-msgstr "Stiefeltern der Mutter"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1291
-msgid "Stepparents of parent"
-msgstr "Stiefeltern des Elternteils"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1292
-msgid "Parents of stepparent"
-msgstr "Eltern des Stiefelternteils"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1293
-msgid "Social parents of father"
-msgstr "Soziale Eltern des Vaters"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1294
-msgid "Social parents of mother"
-msgstr "Soziale Eltern der Mutter"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1295
-msgid "Social parents of parent"
-msgstr "Soziale Eltern des Elternteils"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1296
-msgid "Parents of social father"
-msgstr "Eltern des sozialen Vaters"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1297
-msgid "Parents of social mother"
-msgstr "Eltern der sozialen Mutter"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1298
-msgid "Parents of social parent"
-msgstr "Eltern des sozialen Elternteils"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1299
-msgid "Stepparents of social father"
-msgstr "Stiefeltern des sozialen Vaters"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1300
-msgid "Stepparents of social mother"
-msgstr "Stiefeltern der sozialen Mutter"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1301
-msgid "Stepparents of social parent"
-msgstr "Stiefeltern des sozialen Elternteils"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1302
-msgid "Stepparents of stepparent"
-msgstr "Stiefeltern des Stiefelternteils"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1303
-msgid "Siblings and half siblings of biological grandparents"
-msgstr "Geschwister und Halbgeschwister der biologischen Großeltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1304
-msgid "Siblings and half siblings of social grandparents"
-msgstr "Geschwister und Halbgeschwister der sozialen Großeltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1305
-msgid "Siblings and half siblings of stepgrandparents"
-msgstr "Geschwister und Halbgeschwister der Stiefgroßeltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1307
-msgid "Social parents"
-msgstr "Soziale Eltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1308
-msgid "Sealing parents"
-msgstr "Siegeleltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1309
-msgid "Stepparents"
-msgstr "Stiefeltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1310
-msgid "Ex-partners of biological parents"
-msgstr "Ex-Partner der biologischen Eltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1311
-msgid "Ex-partners of stepparents"
-msgstr "Ex-Partner der Stiefeltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1312
-msgid "Ex-partners of social parents"
-msgstr "Ex-Partner der Adoptiv-/Sozialeltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1313
-msgid "Siblings and half siblings of biological parents"
-msgstr "Geschwister und Halbgeschwister der biologischen Eltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1314
-msgid "Siblings and half siblings of social parents"
-msgstr "Geschwister und Halbgeschwister der sozialen Eltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1315
-msgid "Siblings and half siblings of stepparents"
-msgstr "Geschwister und Halbgeschwister der Stiefeltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1316
-msgid "Partners of siblings and half siblings of biological parents"
-msgstr "Partner der Geschwister und Halbgeschwister der biologischen Eltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1317
-msgid "Partners of siblings and half siblings of social parents"
-msgstr "Partner der Geschwister und Halbgeschwister der sozialen Eltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1318
-msgid "Partners of siblings and half siblings of stepparents"
-msgstr "Partner der Geschwister und Halbgeschwister der Stiefeltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1319
-msgid "Children of full siblings of father"
-msgstr "Kinder der vollbürtigen Geschwister des Vaters"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1320
-msgid "Children of full siblings of mother"
-msgstr "Kinder der vollbürtigen Geschwister der Mutter"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1321
-msgid "Children of full siblings of parent"
-msgstr "Kinder der vollbürtigen Geschwister des Elternteils"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1322
-msgid "Children of half siblings of father"
-msgstr "Kinder der Halbgeschwister des Vaters"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1323
-msgid "Children of half siblings of mother"
-msgstr "Kinder der Halbgeschwister der Mutter"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1324
-msgid "Children of half siblings of parent"
-msgstr "Kinder der Halbgeschwister des Elternteils"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1325
-msgid "Children of full siblings of social parents"
-msgstr "Kinder der vollbürtigen Geschwister der sozialen Eltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1326
-msgid "Children of half siblings of social parents"
-msgstr "Kinder der Halbgeschwister der sozialen Eltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1327
-msgid "Children of full siblings of stepparents"
-msgstr "Kinder der vollbürtigen Geschwister der Stiefeltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1328
-msgid "Children of half siblings of stepparents"
-msgstr "Kinder der Halbgeschwister der Stiefeltern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1331
-msgid "Social siblings"
-msgstr "Soziale Geschwister"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1332
-msgid "Stepsiblings"
-msgstr "Stiefgeschwister"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1333
-msgid "Siblings of partners"
-msgstr "Geschwister von Partnern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1334
-msgid "Partners of siblings"
-msgstr "Partner von Geschwistern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1335
-msgid "Siblings of siblings-in-law"
-msgstr "Geschwister von Schwägern und Schwägerinnen"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1336
-msgid "Partners of siblings-in-law"
-msgstr "Partner von Schwägern und Schwägerinnen"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1338
-msgid "Social children"
-msgstr "Soziale Kinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1339
-msgid "Children linked by sealing"
-msgstr "Durch Siegelung zugeordnete Kinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1340
-msgid "Stepchildren"
-msgstr "Stiefkinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1341
-msgid "Partners of biological children"
-msgstr "Partner von biologischen Kindern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1342
-msgid "Partners of social children"
-msgstr "Partner von sozialen Kindern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1343
-msgid "Partners of stepchildren"
-msgstr "Partner von Stiefkindern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1344
-msgid "Parents-in-law of biological children"
-msgstr "Schwiegereltern von biologischen Kindern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1345
-msgid "Parents-in-law of stepchildren"
-msgstr "Schwiegereltern von Stiefkindern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1346
-msgid "Children of siblings"
-msgstr "Kinder der Geschwister"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1347
-msgid "Siblings' stepchildren"
-msgstr "Stiefkinder der Geschwister"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1348
-msgid "Children of siblings of partners"
-msgstr "Kinder der Geschwister von Partnern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1349
-msgid "Children of nephews and nieces"
-msgstr "Kinder von Neffen und Nichten"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1350
-msgid "Social children of nephews and nieces"
-msgstr "Soziale Kinder von Neffen und Nichten"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1351
-msgid "Stepchildren of nephews and nieces"
-msgstr "Stiefkinder von Neffen und Nichten"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1352
-msgid "Children of nephews and nieces from the sibling line"
-msgstr "Kinder von Neffen und Nichten aus der Geschwisterlinie"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1353
-msgid "Social children of nephews and nieces from the sibling line"
-msgstr "Soziale Kinder von Neffen und Nichten aus der Geschwisterlinie"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1354
-msgid "Children of nephews and nieces from the step-sibling line"
-msgstr "Kinder von Neffen und Nichten aus der Stiefgeschwisterlinie"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1355
-msgid "Social children of nephews and nieces from the step-sibling line"
-msgstr "Soziale Kinder von Neffen und Nichten aus der Stiefgeschwisterlinie"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1356
-msgid "Children of nephews and nieces from the partners' sibling line"
-msgstr "Kinder von Neffen und Nichten aus der Geschwisterlinie von Partnern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1357
-msgid "Social children of nephews and nieces from the partners' sibling line"
-msgstr "Soziale Kinder von Neffen und Nichten aus der Geschwisterlinie von Partnern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1358
-msgid "Godparents, witnesses, and other linked persons"
-msgstr "Paten, Trauzeugen und andere verknüpfte Personen"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1360
-msgid "Children of social children"
-msgstr "Kinder von sozialen Kindern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1361
-msgid "Social children of children"
-msgstr "Soziale Kinder der Kinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1362
-msgid "Stepchildren of children"
-msgstr "Stiefkinder der Kinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1363
-msgid "Children of stepchildren"
-msgstr "Kinder von Stiefkindern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1364
-msgid "Stepchildren of stepchildren"
-msgstr "Stiefkinder der Stiefkinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1365
-msgid "Partners of biological grandchildren"
-msgstr "Partner von biologischen Enkelkindern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1366
-msgid "Partners of social children of children"
-msgstr "Partner der sozialen Kinder von Kindern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1367
-msgid "Partners of stepchildren of children"
-msgstr "Partner von Stiefkindern der Kinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1368
-msgid "Partners of children of stepchildren"
-msgstr "Partner von Kindern der Stiefkinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1369
-msgid "Partners of stepchildren of stepchildren"
-msgstr "Partner von Stiefkindern der Stiefkinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1371
-msgid "Children of biological grandchildren"
-msgstr "Kinder von biologischen Enkelkindern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1372
-msgid "Social children of grandchildren"
-msgstr "Soziale Kinder der Enkelkinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1373
-msgid "Children of social grandchildren"
-msgstr "Kinder von sozialen Enkelkindern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1374
-msgid "Children of stepgrandchildren"
-msgstr "Kinder von Stiefenkelkindern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1375
-msgid "Stepchildren of grandchildren"
-msgstr "Stiefkinder der Enkelkinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1376
-msgid "Stepchildren of social grandchildren"
-msgstr "Stiefkinder der sozialen Enkelkinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1377
-msgid "Stepchildren of stepgrandchildren"
-msgstr "Stiefkinder der Stiefenkelkinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1378
-msgid "Partners of biological great-grandchildren"
-msgstr "Partner von biologischen Urenkelkindern"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1379
-msgid "Partners of social children of grandchildren"
-msgstr "Partner von sozialen Kindern der Enkelkinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1380
-msgid "Partners of children of social grandchildren"
-msgstr "Partner von Kindern der sozialen Enkelkinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1381
-msgid "Partners of children of stepgrandchildren"
-msgstr "Partner von Kindern der Stiefenkelkinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1382
-msgid "Partners of stepchildren of grandchildren"
-msgstr "Partner von Stiefkindern der Enkelkinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1383
-msgid "Partners of stepchildren of social grandchildren"
-msgstr "Partner von Stiefkindern der sozialen Enkelkinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1384
-msgid "Partners of stepchildren of stepgrandchildren"
-msgstr "Partner von Stiefkindern der Stiefenkelkinder"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1402
-#, php-format
-msgctxt "Date range: year to today"
-msgid "The known dates range from %1$s to today."
-msgstr "Der bekannte Zeitraum reicht von %1$s bis heute."
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1403
-#, php-format
-msgctxt "Date range: date to today"
-msgid "The known dates range from %1$s to today."
-msgstr "Der bekannte Zeitraum reicht vom %1$s bis heute."
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1404
-#, php-format
-msgctxt "Date range: year to year"
-msgid "The known dates range from %1$s to %2$s."
-msgstr "Der bekannte Zeitraum reicht von %1$s bis %2$s."
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1405
-#, php-format
-msgctxt "Date range: year to date"
-msgid "The known dates range from %1$s to %2$s."
-msgstr "Der bekannte Zeitraum reicht von %1$s bis zum %2$s."
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1406
-#, php-format
-msgctxt "Date range: date to year"
-msgid "The known dates range from %1$s to %2$s."
-msgstr "Der bekannte Zeitraum reicht vom %1$s bis %2$s."
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1407
-#: src/Factory/Objects/ExtendedFamilySupport.php:1408
-#, php-format
-msgctxt "Date range: date to date"
-msgid "The known dates range from %1$s to %2$s."
-msgstr "Der bekannte Zeitraum reicht vom %1$s bis zum %2$s."
 
 #: src/Factory/Objects/PlaceAbbreviation.php:283
 msgid "Full place name"
@@ -2032,41 +1186,816 @@ msgstr "Stadt und 2-Buchstaben-ISO-Ländercode"
 msgid "City and 3 letter ISO country code"
 msgstr "Stadt und 3-Buchstaben-ISO-Ländercode"
 
-#: src/Factory/Objects/ProbandName.php:91
+#: src/Factory/Objects/ProbandName.php:92
 msgid "Him"
 msgstr "ihm"
 
-#: src/Factory/Objects/ProbandName.php:93
+#: src/Factory/Objects/ProbandName.php:94
 msgid "Her"
 msgstr "ihr"
 
-#: src/Factory/Objects/ProbandName.php:95
+#: src/Factory/Objects/ProbandName.php:96
 msgid "Him/her"
 msgstr "ihm/ihr"
 
-#: src/Factory/Objects/ProbandName.php:183
+#: src/Factory/Objects/ProbandName.php:184
 msgid "He"
 msgstr "ihn"
 
-#: src/Factory/Objects/ProbandName.php:185
+#: src/Factory/Objects/ProbandName.php:186
 msgid "She"
 msgstr "sie"
 
-#: src/Factory/Objects/ProbandName.php:187
+#: src/Factory/Objects/ProbandName.php:188
 msgid "He/she"
 msgstr "ihn/sie"
 
-#: src/Factory/Objects/ProbandName.php:204
+#: src/Factory/Objects/ProbandName.php:205
 msgid "Mr."
 msgstr "Herrn"
 
-#: src/Factory/Objects/ProbandName.php:205
+#: src/Factory/Objects/ProbandName.php:206
 msgid "Mrs."
 msgstr "Frau"
+
+#: src/Internationalization/FamilyPartLabels.php:62
+#: src/Presentation/SummaryValueFormatter.php:43
+msgid "Great-grandparents"
+msgstr "Urgroßeltern"
+
+#: src/Internationalization/FamilyPartLabels.php:63
+#: src/Presentation/SummaryValueFormatter.php:42
+msgid "Grandparents"
+msgstr "Großeltern"
+
+#: src/Internationalization/FamilyPartLabels.php:64
+msgid "Grandaunts and Granduncles"
+msgstr "Großonkel und -tanten"
+
+#: src/Internationalization/FamilyPartLabels.php:65
+msgid "Uncles and Aunts"
+msgstr "Onkel und Tanten"
+
+#: src/Internationalization/FamilyPartLabels.php:66
+msgid "Uncles and Aunts by marriage"
+msgstr "Angeheiratete Onkel und Tanten"
+
+#: src/Internationalization/FamilyPartLabels.php:67
+#: src/Presentation/SummaryValueFormatter.php:41
+msgid "Parents"
+msgstr "Eltern"
+
+#: src/Internationalization/FamilyPartLabels.php:68
+msgid "Ex-partners of parents"
+msgstr "Ex-Partner der Eltern"
+
+#: src/Internationalization/FamilyPartLabels.php:69
+msgid "Parents-in-law"
+msgstr "Schwiegereltern"
+
+#: src/Internationalization/FamilyPartLabels.php:70
+msgid "Co-parents-in-law"
+msgstr "Gegenschwiegereltern"
+
+#: src/Internationalization/FamilyPartLabels.php:71
+msgid "Partners"
+msgstr "Partner"
+
+#: src/Internationalization/FamilyPartLabels.php:72
+msgid "Partner network"
+msgstr "Partnernetzwerk"
+
+#: src/Internationalization/FamilyPartLabels.php:73
+msgid "Godparents and witnesses"
+msgstr "Paten und Trauzeugen"
+
+#: src/Internationalization/FamilyPartLabels.php:74
+msgid "Siblings"
+msgstr "Geschwister"
+
+#: src/Internationalization/FamilyPartLabels.php:75
+msgid "Siblings-in-law"
+msgstr "Schwäger und Schwägerinnen"
+
+#: src/Internationalization/FamilyPartLabels.php:76
+msgid "Co-siblings-in-law"
+msgstr "Schwippschwäger und Schwippschwägerinnen"
+
+#: src/Internationalization/FamilyPartLabels.php:77
+msgid "Cousins"
+msgstr "Cousins und Cousinen"
+
+#: src/Internationalization/FamilyPartLabels.php:78
+msgid "Nephews and Nieces"
+msgstr "Neffen und Nichten"
+
+#: src/Internationalization/FamilyPartLabels.php:79
+msgid "Grandnephews and Grandnieces"
+msgstr "Großneffen und -nichten"
+
+#: src/Internationalization/FamilyPartLabels.php:81
+msgid "Children-in-law"
+msgstr "Schwiegerkinder"
+
+#: src/Internationalization/FamilyPartLabels.php:82
+#: src/Presentation/SummaryValueFormatter.php:45
+msgid "Grandchildren"
+msgstr "Enkelkinder"
+
+#: src/Internationalization/FamilyPartLabels.php:83
+#: src/Presentation/SummaryValueFormatter.php:46
+msgid "Great-grandchildren"
+msgstr "Urenkelkinder"
+
+#: src/Internationalization/FamilyPartLabels.php:84
+msgid "Grandchildren-in-law"
+msgstr "Schwiegerenkelkinder"
+
+#: src/Internationalization/FamilyPartLabels.php:85
+msgid "Great-grandchildren-in-law"
+msgstr "Schwiegerurenkelkinder"
+
+#: src/Internationalization/FamilyPartLabels.php:102
+msgctxt "Family part name in sentence"
+msgid "great-grandparents"
+msgstr "Urgroßeltern"
+
+#: src/Internationalization/FamilyPartLabels.php:103
+msgctxt "Family part name in sentence"
+msgid "grandparents"
+msgstr "Großeltern"
+
+#: src/Internationalization/FamilyPartLabels.php:104
+msgctxt "Family part name in sentence"
+msgid "grandaunts and granduncles"
+msgstr "Großonkel und -tanten"
+
+#: src/Internationalization/FamilyPartLabels.php:105
+msgctxt "Family part name in sentence"
+msgid "uncles and aunts"
+msgstr "Onkel und Tanten"
+
+#: src/Internationalization/FamilyPartLabels.php:107
+msgctxt "Family part name in sentence"
+msgid "uncles and aunts by marriage"
+msgstr "angeheiratete Onkel und Tanten"
+
+#: src/Internationalization/FamilyPartLabels.php:108
+msgctxt "Family part name in sentence"
+msgid "parents"
+msgstr "Eltern"
+
+#: src/Internationalization/FamilyPartLabels.php:110
+msgctxt "Family part name in sentence"
+msgid "ex-partners of parents"
+msgstr "Ex-Partner der Eltern"
+
+#: src/Internationalization/FamilyPartLabels.php:111
+msgctxt "Family part name in sentence"
+msgid "parents-in-law"
+msgstr "Schwiegereltern"
+
+#: src/Internationalization/FamilyPartLabels.php:112
+msgctxt "Family part name in sentence"
+msgid "co-parents-in-law"
+msgstr "Gegenschwiegereltern"
+
+#: src/Internationalization/FamilyPartLabels.php:113
+msgctxt "Family part name in sentence"
+msgid "partners"
+msgstr "Partner"
+
+#: src/Internationalization/FamilyPartLabels.php:114
+msgctxt "Family part name in sentence"
+msgid "partner networks"
+msgstr "Partnernetzwerke"
+
+#: src/Internationalization/FamilyPartLabels.php:116
+msgctxt "Family part name in sentence"
+msgid "godparents and witnesses"
+msgstr "Paten und Trauzeugen"
+
+#: src/Internationalization/FamilyPartLabels.php:117
+msgctxt "Family part name in sentence"
+msgid "siblings"
+msgstr "Geschwister"
+
+#: src/Internationalization/FamilyPartLabels.php:118
+msgctxt "Family part name in sentence"
+msgid "siblings-in-law"
+msgstr "Schwäger und Schwägerinnen"
+
+#: src/Internationalization/FamilyPartLabels.php:119
+msgctxt "Family part name in sentence"
+msgid "co-siblings-in-law"
+msgstr "Schwippschwäger und Schwippschwägerinnen"
+
+#: src/Internationalization/FamilyPartLabels.php:120
+msgctxt "Family part name in sentence"
+msgid "cousins"
+msgstr "Cousins und Cousinen"
+
+#: src/Internationalization/FamilyPartLabels.php:121
+msgctxt "Family part name in sentence"
+msgid "nephews and nieces"
+msgstr "Neffen und Nichten"
+
+#: src/Internationalization/FamilyPartLabels.php:123
+msgctxt "Family part name in sentence"
+msgid "grandnephews and grandnieces"
+msgstr "Großneffen und -nichten"
+
+#: src/Internationalization/FamilyPartLabels.php:124
+msgctxt "Family part name in sentence"
+msgid "children"
+msgstr "Kinder"
+
+#: src/Internationalization/FamilyPartLabels.php:125
+msgctxt "Family part name in sentence"
+msgid "children-in-law"
+msgstr "Schwiegerkinder"
+
+#: src/Internationalization/FamilyPartLabels.php:126
+msgctxt "Family part name in sentence"
+msgid "grandchildren"
+msgstr "Enkelkinder"
+
+#: src/Internationalization/FamilyPartLabels.php:127
+msgctxt "Family part name in sentence"
+msgid "great-grandchildren"
+msgstr "Urenkelkinder"
+
+#: src/Internationalization/FamilyPartLabels.php:128
+msgctxt "Family part name in sentence"
+msgid "grandchildren-in-law"
+msgstr "Schwiegerenkelkinder"
+
+#: src/Internationalization/FamilyPartLabels.php:130
+msgctxt "Family part name in sentence"
+msgid "great-grandchildren-in-law"
+msgstr "Schwiegerurenkelkinder"
+
+#: src/Internationalization/FamilyPartLabels.php:144
+msgid "Biological great-grandparents"
+msgstr "Biologische Urgroßeltern"
+
+#: src/Internationalization/FamilyPartLabels.php:145
+msgid "Biological grandparents"
+msgstr "Biologische Großeltern"
+
+#: src/Internationalization/FamilyPartLabels.php:147
+msgid "Biological full siblings of biological grandparents"
+msgstr "Biologische vollbürtige Geschwister biologischer Großeltern"
+
+#: src/Internationalization/FamilyPartLabels.php:149
+msgid "Biological full siblings of biological parents"
+msgstr "Biologische vollbürtige Geschwister biologischer Eltern"
+
+#: src/Internationalization/FamilyPartLabels.php:150
+#: src/Internationalization/FamilyPartLabels.php:268
+msgid "Biological parents"
+msgstr "Biologische Eltern"
+
+#: src/Internationalization/FamilyPartLabels.php:151
+msgid "Biological full siblings"
+msgstr "Biologische vollbürtige Geschwister"
+
+#: src/Internationalization/FamilyPartLabels.php:153
+msgid "Biological children of biological full siblings of biological parents"
+msgstr "Biologische Kinder biologischer vollbürtiger Geschwister biologischer Eltern"
+
+#: src/Internationalization/FamilyPartLabels.php:155
+msgid "Biological children of biological full siblings"
+msgstr "Biologische Kinder biologischer vollbürtiger Geschwister"
+
+#: src/Internationalization/FamilyPartLabels.php:157
+msgid "Biological grandchildren of biological full siblings"
+msgstr "Biologische Enkel biologischer vollbürtiger Geschwister"
+
+#: src/Internationalization/FamilyPartLabels.php:158
+#: src/Internationalization/FamilyPartLabels.php:320
+msgid "Biological children"
+msgstr "Biologische Kinder"
+
+#: src/Internationalization/FamilyPartLabels.php:159
+#: src/Internationalization/FamilyPartLabels.php:359
+msgid "Biological grandchildren"
+msgstr "Biologische Enkelkinder"
+
+#: src/Internationalization/FamilyPartLabels.php:161
+#: src/Internationalization/FamilyPartLabels.php:376
+msgid "Biological great-grandchildren"
+msgstr "Biologische Urenkelkinder"
+
+#: src/Internationalization/FamilyPartLabels.php:187
+msgid "Biological grandparents of father"
+msgstr "Biologische Großeltern des Vaters"
+
+#: src/Internationalization/FamilyPartLabels.php:189
+msgid "Biological grandparents of mother"
+msgstr "Biologische Großeltern der Mutter"
+
+#: src/Internationalization/FamilyPartLabels.php:191
+msgid "Biological grandparents of parent"
+msgstr "Biologische Großeltern des Elternteils"
+
+#: src/Internationalization/FamilyPartLabels.php:193
+msgid "Stepparents of biological parent of father"
+msgstr "Stiefeltern des biologischen Elternteils des Vaters"
+
+#: src/Internationalization/FamilyPartLabels.php:195
+msgid "Stepparents of biological parent of mother"
+msgstr "Stiefeltern des biologischen Elternteils der Mutter"
+
+#: src/Internationalization/FamilyPartLabels.php:197
+msgid "Stepparents of biological grandparent"
+msgstr "Stiefeltern des biologischen Großelternteils"
+
+#: src/Internationalization/FamilyPartLabels.php:199
+msgid "Social parents of biological parent of father"
+msgstr "Soziale Eltern des biologischen Elternteils des Vaters"
+
+#: src/Internationalization/FamilyPartLabels.php:201
+msgid "Social parents of biological parent of mother"
+msgstr "Soziale Eltern des biologischen Elternteils der Mutter"
+
+#: src/Internationalization/FamilyPartLabels.php:203
+msgid "Social parents of biological grandparent"
+msgstr "Soziale Eltern des biologischen Großelternteils"
+
+#: src/Internationalization/FamilyPartLabels.php:205
+msgid "Parents of stepparent of father"
+msgstr "Eltern des Stiefelternteils des Vaters"
+
+#: src/Internationalization/FamilyPartLabels.php:207
+msgid "Parents of stepparent of mother"
+msgstr "Eltern des Stiefelternteils der Mutter"
+
+#: src/Internationalization/FamilyPartLabels.php:209
+msgid "Parents of stepparent of parent"
+msgstr "Eltern des Stiefelternteils des Elternteils"
+
+#: src/Internationalization/FamilyPartLabels.php:211
+msgid "Stepparents of stepparent of father"
+msgstr "Stiefeltern des Stiefelternteils des Vaters"
+
+#: src/Internationalization/FamilyPartLabels.php:213
+msgid "Stepparents of stepparent of mother"
+msgstr "Stiefeltern des Stiefelternteils der Mutter"
+
+#: src/Internationalization/FamilyPartLabels.php:215
+msgid "Stepparents of stepparent of parent"
+msgstr "Stiefeltern des Stiefelternteils des Elternteils"
+
+#: src/Internationalization/FamilyPartLabels.php:217
+msgid "Parents of social parent of father"
+msgstr "Eltern des sozialen Elternteils des Vaters"
+
+#: src/Internationalization/FamilyPartLabels.php:219
+msgid "Parents of social parent of mother"
+msgstr "Eltern des sozialen Elternteils der Mutter"
+
+#: src/Internationalization/FamilyPartLabels.php:221
+msgid "Parents of social parent of parent"
+msgstr "Eltern des sozialen Elternteils des Elternteils"
+
+#: src/Internationalization/FamilyPartLabels.php:223
+msgid "Stepparents of social parent of father"
+msgstr "Stiefeltern des sozialen Elternteils des Vaters"
+
+#: src/Internationalization/FamilyPartLabels.php:225
+msgid "Stepparents of social parent of mother"
+msgstr "Stiefeltern des sozialen Elternteils der Mutter"
+
+#: src/Internationalization/FamilyPartLabels.php:227
+msgid "Stepparents of social parent of parent"
+msgstr "Stiefeltern des sozialen Elternteils des Elternteils"
+
+#: src/Internationalization/FamilyPartLabels.php:228
+msgid "Grandparents of stepparent"
+msgstr "Großeltern des Stiefelternteils"
+
+#: src/Internationalization/FamilyPartLabels.php:230
+msgid "Grandparents of social parent"
+msgstr "Großeltern des sozialen Elternteils"
+
+#: src/Internationalization/FamilyPartLabels.php:238
+msgid "Biological parents of father"
+msgstr "Biologische Eltern des Vaters"
+
+#: src/Internationalization/FamilyPartLabels.php:239
+msgid "Biological parents of mother"
+msgstr "Biologische Eltern der Mutter"
+
+#: src/Internationalization/FamilyPartLabels.php:240
+msgid "Biological parents of parent"
+msgstr "Biologische Eltern des Elternteils"
+
+#: src/Internationalization/FamilyPartLabels.php:241
+msgid "Stepparents of father"
+msgstr "Stiefeltern des Vaters"
+
+#: src/Internationalization/FamilyPartLabels.php:242
+msgid "Stepparents of mother"
+msgstr "Stiefeltern der Mutter"
+
+#: src/Internationalization/FamilyPartLabels.php:243
+msgid "Stepparents of parent"
+msgstr "Stiefeltern des Elternteils"
+
+#: src/Internationalization/FamilyPartLabels.php:244
+msgid "Parents of stepparent"
+msgstr "Eltern des Stiefelternteils"
+
+#: src/Internationalization/FamilyPartLabels.php:245
+msgid "Social parents of father"
+msgstr "Soziale Eltern des Vaters"
+
+#: src/Internationalization/FamilyPartLabels.php:246
+msgid "Social parents of mother"
+msgstr "Soziale Eltern der Mutter"
+
+#: src/Internationalization/FamilyPartLabels.php:247
+msgid "Social parents of parent"
+msgstr "Soziale Eltern des Elternteils"
+
+#: src/Internationalization/FamilyPartLabels.php:248
+msgid "Parents of social father"
+msgstr "Eltern des sozialen Vaters"
+
+#: src/Internationalization/FamilyPartLabels.php:249
+msgid "Parents of social mother"
+msgstr "Eltern der sozialen Mutter"
+
+#: src/Internationalization/FamilyPartLabels.php:250
+msgid "Parents of social parent"
+msgstr "Eltern des sozialen Elternteils"
+
+#: src/Internationalization/FamilyPartLabels.php:251
+msgid "Stepparents of social father"
+msgstr "Stiefeltern des sozialen Vaters"
+
+#: src/Internationalization/FamilyPartLabels.php:252
+msgid "Stepparents of social mother"
+msgstr "Stiefeltern der sozialen Mutter"
+
+#: src/Internationalization/FamilyPartLabels.php:253
+msgid "Stepparents of social parent"
+msgstr "Stiefeltern des sozialen Elternteils"
+
+#: src/Internationalization/FamilyPartLabels.php:254
+msgid "Stepparents of stepparent"
+msgstr "Stiefeltern des Stiefelternteils"
+
+#: src/Internationalization/FamilyPartLabels.php:256
+msgid "Siblings and half siblings of biological grandparents"
+msgstr "Geschwister und Halbgeschwister der biologischen Großeltern"
+
+#: src/Internationalization/FamilyPartLabels.php:258
+msgid "Siblings and half siblings of social grandparents"
+msgstr "Geschwister und Halbgeschwister der sozialen Großeltern"
+
+#: src/Internationalization/FamilyPartLabels.php:260
+msgid "Siblings and half siblings of stepgrandparents"
+msgstr "Geschwister und Halbgeschwister der Stiefgroßeltern"
+
+#: src/Internationalization/FamilyPartLabels.php:269
+msgid "Social parents"
+msgstr "Soziale Eltern"
+
+#: src/Internationalization/FamilyPartLabels.php:270
+msgid "Sealing parents"
+msgstr "Siegeleltern"
+
+#: src/Internationalization/FamilyPartLabels.php:271
+msgid "Stepparents"
+msgstr "Stiefeltern"
+
+#: src/Internationalization/FamilyPartLabels.php:273
+msgid "Ex-partners of biological parents"
+msgstr "Ex-Partner der biologischen Eltern"
+
+#: src/Internationalization/FamilyPartLabels.php:274
+msgid "Ex-partners of stepparents"
+msgstr "Ex-Partner der Stiefeltern"
+
+#: src/Internationalization/FamilyPartLabels.php:275
+msgid "Ex-partners of social parents"
+msgstr "Ex-Partner der Adoptiv-/Sozialeltern"
+
+#: src/Internationalization/FamilyPartLabels.php:277
+msgid "Siblings and half siblings of biological parents"
+msgstr "Geschwister und Halbgeschwister der biologischen Eltern"
+
+#: src/Internationalization/FamilyPartLabels.php:279
+msgid "Siblings and half siblings of social parents"
+msgstr "Geschwister und Halbgeschwister der sozialen Eltern"
+
+#: src/Internationalization/FamilyPartLabels.php:281
+msgid "Siblings and half siblings of stepparents"
+msgstr "Geschwister und Halbgeschwister der Stiefeltern"
+
+#: src/Internationalization/FamilyPartLabels.php:283
+msgid "Partners of siblings and half siblings of biological parents"
+msgstr "Partner der Geschwister und Halbgeschwister der biologischen Eltern"
+
+#: src/Internationalization/FamilyPartLabels.php:285
+msgid "Partners of siblings and half siblings of social parents"
+msgstr "Partner der Geschwister und Halbgeschwister der sozialen Eltern"
+
+#: src/Internationalization/FamilyPartLabels.php:287
+msgid "Partners of siblings and half siblings of stepparents"
+msgstr "Partner der Geschwister und Halbgeschwister der Stiefeltern"
+
+#: src/Internationalization/FamilyPartLabels.php:295
+msgid "Children of full siblings of father"
+msgstr "Kinder der vollbürtigen Geschwister des Vaters"
+
+#: src/Internationalization/FamilyPartLabels.php:296
+msgid "Children of full siblings of mother"
+msgstr "Kinder der vollbürtigen Geschwister der Mutter"
+
+#: src/Internationalization/FamilyPartLabels.php:297
+msgid "Children of full siblings of parent"
+msgstr "Kinder der vollbürtigen Geschwister des Elternteils"
+
+#: src/Internationalization/FamilyPartLabels.php:298
+msgid "Children of half siblings of father"
+msgstr "Kinder der Halbgeschwister des Vaters"
+
+#: src/Internationalization/FamilyPartLabels.php:299
+msgid "Children of half siblings of mother"
+msgstr "Kinder der Halbgeschwister der Mutter"
+
+#: src/Internationalization/FamilyPartLabels.php:300
+msgid "Children of half siblings of parent"
+msgstr "Kinder der Halbgeschwister des Elternteils"
+
+#: src/Internationalization/FamilyPartLabels.php:301
+msgid "Children of full siblings of social parents"
+msgstr "Kinder der vollbürtigen Geschwister der sozialen Eltern"
+
+#: src/Internationalization/FamilyPartLabels.php:302
+msgid "Children of half siblings of social parents"
+msgstr "Kinder der Halbgeschwister der sozialen Eltern"
+
+#: src/Internationalization/FamilyPartLabels.php:303
+msgid "Children of full siblings of stepparents"
+msgstr "Kinder der vollbürtigen Geschwister der Stiefeltern"
+
+#: src/Internationalization/FamilyPartLabels.php:304
+msgid "Children of half siblings of stepparents"
+msgstr "Kinder der Halbgeschwister der Stiefeltern"
+
+#: src/Internationalization/FamilyPartLabels.php:307
+msgid "Social siblings"
+msgstr "Soziale Geschwister"
+
+#: src/Internationalization/FamilyPartLabels.php:308
+msgid "Stepsiblings"
+msgstr "Stiefgeschwister"
+
+#: src/Internationalization/FamilyPartLabels.php:309
+msgid "Siblings of partners"
+msgstr "Geschwister von Partnern"
+
+#: src/Internationalization/FamilyPartLabels.php:310
+msgid "Partners of siblings"
+msgstr "Partner von Geschwistern"
+
+#: src/Internationalization/FamilyPartLabels.php:311
+msgid "Siblings of siblings-in-law"
+msgstr "Geschwister von Schwägern und Schwägerinnen"
+
+#: src/Internationalization/FamilyPartLabels.php:312
+msgid "Partners of siblings-in-law"
+msgstr "Partner von Schwägern und Schwägerinnen"
+
+#: src/Internationalization/FamilyPartLabels.php:321
+msgid "Social children"
+msgstr "Soziale Kinder"
+
+#: src/Internationalization/FamilyPartLabels.php:322
+msgid "Children linked by sealing"
+msgstr "Durch Siegelung zugeordnete Kinder"
+
+#: src/Internationalization/FamilyPartLabels.php:323
+msgid "Stepchildren"
+msgstr "Stiefkinder"
+
+#: src/Internationalization/FamilyPartLabels.php:324
+msgid "Partners of biological children"
+msgstr "Partner von biologischen Kindern"
+
+#: src/Internationalization/FamilyPartLabels.php:325
+msgid "Partners of social children"
+msgstr "Partner von sozialen Kindern"
+
+#: src/Internationalization/FamilyPartLabels.php:326
+msgid "Partners of stepchildren"
+msgstr "Partner von Stiefkindern"
+
+#: src/Internationalization/FamilyPartLabels.php:327
+msgid "Parents-in-law of biological children"
+msgstr "Schwiegereltern von biologischen Kindern"
+
+#: src/Internationalization/FamilyPartLabels.php:328
+msgid "Parents-in-law of stepchildren"
+msgstr "Schwiegereltern von Stiefkindern"
+
+#: src/Internationalization/FamilyPartLabels.php:329
+msgid "Children of siblings"
+msgstr "Kinder der Geschwister"
+
+#: src/Internationalization/FamilyPartLabels.php:330
+msgid "Siblings' stepchildren"
+msgstr "Stiefkinder der Geschwister"
+
+#: src/Internationalization/FamilyPartLabels.php:332
+msgid "Children of siblings of partners"
+msgstr "Kinder der Geschwister von Partnern"
+
+#: src/Internationalization/FamilyPartLabels.php:333
+msgid "Children of nephews and nieces"
+msgstr "Kinder von Neffen und Nichten"
+
+#: src/Internationalization/FamilyPartLabels.php:335
+msgid "Social children of nephews and nieces"
+msgstr "Soziale Kinder von Neffen und Nichten"
+
+#: src/Internationalization/FamilyPartLabels.php:337
+msgid "Stepchildren of nephews and nieces"
+msgstr "Stiefkinder von Neffen und Nichten"
+
+#: src/Internationalization/FamilyPartLabels.php:339
+msgid "Children of nephews and nieces from the sibling line"
+msgstr "Kinder von Neffen und Nichten aus der Geschwisterlinie"
+
+#: src/Internationalization/FamilyPartLabels.php:341
+msgid "Social children of nephews and nieces from the sibling line"
+msgstr "Soziale Kinder von Neffen und Nichten aus der Geschwisterlinie"
+
+#: src/Internationalization/FamilyPartLabels.php:343
+msgid "Children of nephews and nieces from the step-sibling line"
+msgstr "Kinder von Neffen und Nichten aus der Stiefgeschwisterlinie"
+
+#: src/Internationalization/FamilyPartLabels.php:345
+msgid "Social children of nephews and nieces from the step-sibling line"
+msgstr "Soziale Kinder von Neffen und Nichten aus der Stiefgeschwisterlinie"
+
+#: src/Internationalization/FamilyPartLabels.php:347
+msgid "Children of nephews and nieces from the partners' sibling line"
+msgstr "Kinder von Neffen und Nichten aus der Geschwisterlinie von Partnern"
+
+#: src/Internationalization/FamilyPartLabels.php:349
+msgid "Social children of nephews and nieces from the partners' sibling line"
+msgstr "Soziale Kinder von Neffen und Nichten aus der Geschwisterlinie von Partnern"
+
+#: src/Internationalization/FamilyPartLabels.php:351
+msgid "Godparents, witnesses, and other linked persons"
+msgstr "Paten, Trauzeugen und andere verknüpfte Personen"
+
+#: src/Internationalization/FamilyPartLabels.php:360
+msgid "Children of social children"
+msgstr "Kinder von sozialen Kindern"
+
+#: src/Internationalization/FamilyPartLabels.php:361
+msgid "Social children of children"
+msgstr "Soziale Kinder der Kinder"
+
+#: src/Internationalization/FamilyPartLabels.php:362
+msgid "Stepchildren of children"
+msgstr "Stiefkinder der Kinder"
+
+#: src/Internationalization/FamilyPartLabels.php:363
+msgid "Children of stepchildren"
+msgstr "Kinder von Stiefkindern"
+
+#: src/Internationalization/FamilyPartLabels.php:364
+msgid "Stepchildren of stepchildren"
+msgstr "Stiefkinder der Stiefkinder"
+
+#: src/Internationalization/FamilyPartLabels.php:366
+msgid "Partners of biological grandchildren"
+msgstr "Partner von biologischen Enkelkindern"
+
+#: src/Internationalization/FamilyPartLabels.php:368
+msgid "Partners of social children of children"
+msgstr "Partner der sozialen Kinder von Kindern"
+
+#: src/Internationalization/FamilyPartLabels.php:370
+msgid "Partners of stepchildren of children"
+msgstr "Partner von Stiefkindern der Kinder"
+
+#: src/Internationalization/FamilyPartLabels.php:372
+msgid "Partners of children of stepchildren"
+msgstr "Partner von Kindern der Stiefkinder"
+
+#: src/Internationalization/FamilyPartLabels.php:374
+msgid "Partners of stepchildren of stepchildren"
+msgstr "Partner von Stiefkindern der Stiefkinder"
+
+#: src/Internationalization/FamilyPartLabels.php:378
+msgid "Children of biological grandchildren"
+msgstr "Kinder von biologischen Enkelkindern"
+
+#: src/Internationalization/FamilyPartLabels.php:380
+msgid "Social children of grandchildren"
+msgstr "Soziale Kinder der Enkelkinder"
+
+#: src/Internationalization/FamilyPartLabels.php:382
+msgid "Children of social grandchildren"
+msgstr "Kinder von sozialen Enkelkindern"
+
+#: src/Internationalization/FamilyPartLabels.php:384
+msgid "Children of stepgrandchildren"
+msgstr "Kinder von Stiefenkelkindern"
+
+#: src/Internationalization/FamilyPartLabels.php:385
+msgid "Stepchildren of grandchildren"
+msgstr "Stiefkinder der Enkelkinder"
+
+#: src/Internationalization/FamilyPartLabels.php:387
+msgid "Stepchildren of social grandchildren"
+msgstr "Stiefkinder der sozialen Enkelkinder"
+
+#: src/Internationalization/FamilyPartLabels.php:389
+msgid "Stepchildren of stepgrandchildren"
+msgstr "Stiefkinder der Stiefenkelkinder"
+
+#: src/Internationalization/FamilyPartLabels.php:391
+msgid "Partners of biological great-grandchildren"
+msgstr "Partner von biologischen Urenkelkindern"
+
+#: src/Internationalization/FamilyPartLabels.php:393
+msgid "Partners of social children of grandchildren"
+msgstr "Partner von sozialen Kindern der Enkelkinder"
+
+#: src/Internationalization/FamilyPartLabels.php:395
+msgid "Partners of children of social grandchildren"
+msgstr "Partner von Kindern der sozialen Enkelkinder"
+
+#: src/Internationalization/FamilyPartLabels.php:397
+msgid "Partners of children of stepgrandchildren"
+msgstr "Partner von Kindern der Stiefenkelkinder"
+
+#: src/Internationalization/FamilyPartLabels.php:399
+msgid "Partners of stepchildren of grandchildren"
+msgstr "Partner von Stiefkindern der Enkelkinder"
+
+#: src/Internationalization/FamilyPartLabels.php:401
+msgid "Partners of stepchildren of social grandchildren"
+msgstr "Partner von Stiefkindern der sozialen Enkelkinder"
+
+#: src/Internationalization/FamilyPartLabels.php:403
+msgid "Partners of stepchildren of stepgrandchildren"
+msgstr "Partner von Stiefkindern der Stiefenkelkinder"
+
+#: src/Internationalization/FamilyPartLabels.php:428
+#, php-format
+msgctxt "Date range: year to today"
+msgid "The known dates range from %1$s to today."
+msgstr "Der bekannte Zeitraum reicht von %1$s bis heute."
+
+#: src/Internationalization/FamilyPartLabels.php:434
+#, php-format
+msgctxt "Date range: date to today"
+msgid "The known dates range from %1$s to today."
+msgstr "Der bekannte Zeitraum reicht vom %1$s bis heute."
+
+#: src/Internationalization/FamilyPartLabels.php:440
+#, php-format
+msgctxt "Date range: year to year"
+msgid "The known dates range from %1$s to %2$s."
+msgstr "Der bekannte Zeitraum reicht von %1$s bis %2$s."
+
+#: src/Internationalization/FamilyPartLabels.php:447
+#, php-format
+msgctxt "Date range: year to date"
+msgid "The known dates range from %1$s to %2$s."
+msgstr "Der bekannte Zeitraum reicht von %1$s bis zum %2$s."
+
+#: src/Internationalization/FamilyPartLabels.php:454
+#, php-format
+msgctxt "Date range: date to year"
+msgid "The known dates range from %1$s to %2$s."
+msgstr "Der bekannte Zeitraum reicht vom %1$s bis %2$s."
+
+#: src/Internationalization/FamilyPartLabels.php:461
+#: src/Internationalization/FamilyPartLabels.php:468
+#, php-format
+msgctxt "Date range: date to date"
+msgid "The known dates range from %1$s to %2$s."
+msgstr "Der bekannte Zeitraum reicht vom %1$s bis zum %2$s."
 
 #: src/Places/GovPlaces.php:41
 msgid "Historical hierarchy could not be determined."
 msgstr "Die historische Hierarchie konnte nicht ermittelt werden."
+
+#: src/Places/GovPlaces.php:53 src/Places/GovPlaces.php:68
+#: src/Presentation/PersonEvents.php:108
+msgid "GOV hierarchy is not available."
+msgstr "Die GOV-Hierarchie ist nicht verfügbar."
 
 #: src/Places/GovPlaces.php:58
 msgid "With local GOV adjustments"
@@ -4053,6 +3982,75 @@ msgstr "Kind per Rada von"
 msgid "child of"
 msgstr "Kind von"
 
+#: src/Presentation/PersonEvents.php:171 src/Presentation/PersonEvents.php:212
+msgid "Baptismal date shown as birth date"
+msgstr "Taufdatum wird als Geburtsdatum angezeigt"
+
+#: src/Presentation/PersonEvents.php:206 src/Presentation/PersonEvents.php:209
+msgid "…"
+msgstr ""
+
+#: src/Presentation/PersonLabels.php:107
+msgid "Sosa"
+msgstr "Sosa"
+
+#: src/Presentation/PersonLabels.php:156
+msgid "Linkage challenged"
+msgstr "Verbindung fragwürdig"
+
+#: src/Presentation/PersonLabels.php:157
+msgid "Linkage disproven"
+msgstr "Verbindung widerlegt"
+
+#: src/Presentation/PersonLabels.php:158
+msgid "Linkage proven"
+msgstr "Verbindung bewiesen"
+
+#: src/Presentation/PersonLabels.php:203
+msgid "Twin"
+msgstr "Zwilling"
+
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Presentation/PersonLabels.php:204
+msgid "Triplet"
+msgstr "Drilling"
+
+#: src/Presentation/PersonLabels.php:205
+msgid "Quadruplet"
+msgstr "Vierling"
+
+#: src/Presentation/PersonLabels.php:206
+msgid "Quintuplet"
+msgstr "Fünfling"
+
+#: src/Presentation/PersonLabels.php:207
+msgid "Sextuplet"
+msgstr "Sechsling"
+
+#: src/Presentation/PersonLabels.php:208
+msgid "Septuplet"
+msgstr "Siebenling"
+
+#: src/Presentation/PersonLabels.php:209
+msgid "Octuplet"
+msgstr "Achtling"
+
+#: src/Presentation/PersonLabels.php:210
+msgid "Nonuplet"
+msgstr "Neunling"
+
+#: src/Presentation/PersonLabels.php:211
+msgid "Decuplet"
+msgstr "Zehnling"
+
+#: src/Presentation/PersonLabels.php:229
+msgid "Stillborn"
+msgstr "Tot geboren"
+
+#: src/Presentation/PersonLabels.php:232
+msgid "Died as infant"
+msgstr "Als Kleinkind gestorben"
+
 #: src/Presentation/RelationshipCoefficientBadge.php:32
 #, php-format
 msgid "Coefficient: %s"
@@ -4062,101 +4060,101 @@ msgstr "Koeffizient: %s"
 msgid "Coefficient unavailable"
 msgstr "Koeffizient nicht verfügbar"
 
-#: src/Presentation/SummaryTextPresenter.php:29
+#: src/Presentation/SummaryTextPresenter.php:31
 #, php-format
 msgid "One family role loop was detected in the extended family."
 msgid_plural "%s family role loops were detected in the extended family."
 msgstr[0] "In der Großfamilie wurde eine familiäre Rollenschleife erkannt."
 msgstr[1] "In der Großfamilie wurden %s familiäre Rollenschleifen erkannt."
 
-#: src/Presentation/SummaryTextPresenter.php:40
+#: src/Presentation/SummaryTextPresenter.php:42
 #, php-format
 msgid "The selected direct line covers a span of %s."
 msgstr "Die ausgewählten direkten Generationsverbindungen decken eine Spanne von %s ab."
 
-#: src/Presentation/SummaryTextPresenter.php:41
+#: src/Presentation/SummaryTextPresenter.php:43
 #, php-format
 msgid "%s generation"
 msgid_plural "%s generations"
 msgstr[0] "%s Generation"
 msgstr[1] "%s Generationen"
 
-#: src/Presentation/SummaryTextPresenter.php:63
+#: src/Presentation/SummaryTextPresenter.php:65
 #, php-format
 msgid "The recorded parent–child link between %1$s and family %2$s is disproven."
 msgstr "Die erfasste Eltern-Kind-Zuordnung von %1$s zur Familie %2$s ist widerlegt."
 
-#: src/Presentation/SummaryTextPresenter.php:77
+#: src/Presentation/SummaryTextPresenter.php:79
 #, php-format
 msgid "The extended family has only %1$s as a member."
 msgid_plural "The extended family of %1$s has %2$d members (including %3$s)."
 msgstr[0] "Für die Großfamilie ist nur %1$s als Mitglied erfasst."
 msgstr[1] "Für die Großfamilie von %1$s sind %2$d Mitglieder erfasst (%3$s eingeschlossen)."
 
-#: src/Presentation/SummaryTextPresenter.php:91
+#: src/Presentation/SummaryTextPresenter.php:93
 msgid "Some of them are member in more than one part of the extended family."
 msgstr "Einige von ihnen sind in mehr als einem Familienteil vertreten."
 
-#: src/Presentation/SummaryTextPresenter.php:101
+#: src/Presentation/SummaryTextPresenter.php:103
 #, php-format
 msgid "Ancestor implex: %s."
 msgstr "Vorfahrenimplex: %s."
 
-#: src/Presentation/SummaryTextPresenter.php:105
+#: src/Presentation/SummaryTextPresenter.php:107
 #, php-format
 msgid "Descendant implex: %s."
 msgstr "Nachkommenimplex: %s."
 
-#: src/Presentation/SummaryTextPresenter.php:110
+#: src/Presentation/SummaryTextPresenter.php:112
 msgid "No ancestor or descendant implex was detected in the selected direct-line generations."
 msgstr "In den ausgewählten Generationen der direkten Linie wurde kein Vorfahren- oder Nachkommen-Implex festgestellt."
 
-#: src/Presentation/SummaryTextPresenter.php:127
+#: src/Presentation/SummaryTextPresenter.php:129
 #, php-format
 msgid "Living members: %1$s (%2$s); deceased members: %3$s (%4$s)."
 msgstr "Lebende Mitglieder: %1$s (%2$s); verstorbene Mitglieder: %3$s (%4$s)."
 
-#: src/Presentation/SummaryTextPresenter.php:145
+#: src/Presentation/SummaryTextPresenter.php:147
 #, php-format
 msgid "Gender distribution: %1$s male (%2$s), %3$s female (%4$s), %5$s other or unknown (%6$s)."
 msgstr "Geschlechtsverteilung: %1$s männlich (%2$s), %3$s weiblich (%4$s), %5$s divers oder unbekannt (%6$s)."
 
-#: src/Presentation/SummaryTextPresenter.php:154
+#: src/Presentation/SummaryTextPresenter.php:156
 #, php-format
 msgid "Gender distribution: %1$s male (%2$s), %3$s female (%4$s)."
 msgstr "Geschlechtsverteilung: %1$s männlich (%2$s), %3$s weiblich (%4$s)."
 
-#: src/Presentation/SummaryTextPresenter.php:170
+#: src/Presentation/SummaryTextPresenter.php:172
 #, php-format
 msgid "Average generation length: %s years."
 msgstr "Mittlere Generationenlänge: %s Jahre."
 
-#: src/Presentation/SummaryTextPresenter.php:174
+#: src/Presentation/SummaryTextPresenter.php:176
 #, php-format
 msgid "Average lifespan: %s years."
 msgstr "Durchschnittliche Lebensspanne: %s Jahre."
 
-#: src/Presentation/SummaryTextPresenter.php:180
+#: src/Presentation/SummaryTextPresenter.php:182
 #, php-format
 msgid "Oldest person: %s."
 msgstr "Älteste Person: %s."
 
-#: src/Presentation/SummaryTextPresenter.php:184
+#: src/Presentation/SummaryTextPresenter.php:186
 #, php-format
 msgid "Oldest male person: %s."
 msgstr "Älteste männliche Person: %s."
 
-#: src/Presentation/SummaryTextPresenter.php:188
+#: src/Presentation/SummaryTextPresenter.php:190
 #, php-format
 msgid "Oldest female person: %s."
 msgstr "Älteste weibliche Person: %s."
 
-#: src/Presentation/SummaryTextPresenter.php:206
+#: src/Presentation/SummaryTextPresenter.php:208
 #, php-format
 msgid "%s has no %s recorded."
 msgstr "Für %s sind keine %s verzeichnet."
 
-#: src/Presentation/SummaryTextPresenter.php:211
+#: src/Presentation/SummaryTextPresenter.php:213
 #, php-format
 msgid "%s has no %s, and no %s recorded."
 msgstr "Für %s sind keine %s und keine %s verzeichnet."

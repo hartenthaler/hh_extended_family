@@ -2,7 +2,8 @@
 
 use Fisharebest\Webtrees\Family;
 use Fisharebest\Webtrees\I18N;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\PersonEvents;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RecordLinks;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\MoreI18N;
 
 /**
@@ -17,7 +18,7 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\MoreI18N;
 ?>
 <?= view('modals/header', ['title' => I18N::translate('Family details')]) ?>
 <div class="modal-body">
-    <p class="hh-extended-family-events-family"><?= ExtendedFamilySupport::recordLink($family) ?></p>
+    <p class="hh-extended-family-events-family"><?= RecordLinks::recordLink($family) ?></p>
     <h4><?= I18N::translate('Family events') ?></h4>
     <?php if ($events === []): ?>
         <p><?= MoreI18N::xlate('No records to display') ?></p>
@@ -32,7 +33,7 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\MoreI18N;
                 <?php foreach ($events as $event): ?>
                     <tr>
                         <th scope="row"><?= $presenter->eventLabel($event) ?></th>
-                        <td><?= ExtendedFamilySupport::eventDetailsSummary($event, $placeDisplay) ?></td>
+                        <td><?= PersonEvents::eventDetailsSummary($event, $placeDisplay) ?></td>
                     </tr>
                 <?php endforeach ?>
                 </tbody>
@@ -53,7 +54,7 @@ use Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\MoreI18N;
                 <?php foreach ($children as $child): ?>
                     <?php $childDate = $presenter->childDate($child, $useBaptismFallback, $baptismPriority) ?>
                     <tr>
-                        <td><?= ExtendedFamilySupport::individualLink($child) ?></td>
+                        <td><?= RecordLinks::individualLink($child) ?></td>
                         <td>
                             <?php if ($childDate['label'] !== ''): ?>
                                 <?= $childDate['label'] ?>:

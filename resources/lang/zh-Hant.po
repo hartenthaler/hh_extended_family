@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2027-01-01 14:48+0100\n"
+"POT-Creation-Date: 2027-01-01 20:25+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Hermann Hartenthaler <hermann@hartenthaler.de>\n"
 "Language-Team: \n"
@@ -83,28 +83,28 @@ msgstr ""
 msgid "At most 64 paths are listed in this dialog."
 msgstr ""
 
-#: resources/views/modals/family-events.phtml:18
+#: resources/views/modals/family-events.phtml:19
 msgid "Family details"
 msgstr ""
 
-#: resources/views/modals/family-events.phtml:21
+#: resources/views/modals/family-events.phtml:22
 msgid "Family events"
 msgstr ""
 
-#: resources/views/modals/family-events.phtml:28
-#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:39
+#: resources/views/modals/family-events.phtml:29
+#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:40
 msgid "Event"
 msgstr ""
 
 # Migrated from ExtendedFamilyTranslations.php.old
-#: resources/views/modals/family-events.phtml:42
-#: src/Factory/Objects/ExtendedFamilySupport.php:1179
+#: resources/views/modals/family-events.phtml:43
+#: src/Internationalization/FamilyPartLabels.php:80
 #: src/Presentation/SummaryValueFormatter.php:44
 msgid "Children"
 msgstr "子女"
 
-#: resources/views/modals/family-events.phtml:49
-#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:37
+#: resources/views/modals/family-events.phtml:50
+#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:38
 msgid "Person or name"
 msgstr ""
 
@@ -245,199 +245,199 @@ msgstr "血緣相關系數：%。1f"
 msgid "no blood relationship"
 msgstr "沒有血緣關系"
 
-#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:38
+#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:39
 msgid "Role"
 msgstr ""
 
-#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:40
+#: resources/views/partials/family-part-renderers/godparents-witnesses.phtml:41
 msgid "Linked with"
 msgstr ""
 
-#: resources/views/partials/family-part-renderers/grouped-headings/child-family.phtml:31
-#: resources/views/partials/family-part-renderers/grouped-headings/child-family.phtml:37
+#: resources/views/partials/family-part-renderers/grouped-headings/child-family.phtml:32
+#: resources/views/partials/family-part-renderers/grouped-headings/child-family.phtml:38
 #, php-format
 msgid "connected with %s"
 msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:38
+#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:39
 #, fuzzy
 #| msgid "Biological children"
 msgid "Social child"
 msgstr "親生子女"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:40
+#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:41
 msgid "Stepson"
 msgstr "繼子"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:41
+#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:42
 msgid "Stepdaughter"
 msgstr "繼女"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:42
+#: resources/views/partials/family-part-renderers/grouped-headings/children-in-law.phtml:43
 msgid "Stepchild"
 msgstr "繼子"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:30
-#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:37
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:34
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:47
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:96
+#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:31
+#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:38
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:35
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:48
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:97
 #, fuzzy, php-format
 msgid "%1$s %2$s connected with %3$s"
 msgstr "父親母親%1$s（%2$s）生育了%3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:32
-#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:39
+#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:33
+#: resources/views/partials/family-part-renderers/grouped-headings/co-siblings-in-law.phtml:40
 #, php-format
 msgid "Partners of %s"
 msgstr "%s 的配偶"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:38
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:39
 #, fuzzy, php-format
 msgid "%1$s %2$s connected with %3$s as social parents"
 msgstr "父親母親%1$s（%2$s）生育了%3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:42
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:43
 #, fuzzy, php-format
 msgid "%1$s %2$s connected with %3$s as stepparents"
 msgstr "父親母親%1$s（%2$s）生育了%3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:49
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:50
 #, fuzzy, php-format
 msgid "%1$s %2$s, parents of stepfather %3$s"
 msgstr "父親母親%1$s（%2$s）生育了%3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:51
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:52
 #, fuzzy, php-format
 msgid "%1$s %2$s, parents of stepmother %3$s"
 msgstr "父親母親%1$s（%2$s）生育了%3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:53
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:54
 #, fuzzy, php-format
 msgid "%1$s %2$s, parents of stepparent %3$s"
 msgstr "父親母親%1$s（%2$s）生育了%3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:59
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:60
 #, fuzzy, php-format
 msgid "%1$s %2$s connected with %3$s as grandparents"
 msgstr "父親母親%1$s（%2$s）生育了%3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:61
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:62
 #, fuzzy, php-format
 msgid "%1$s %2$s, grandparents of stepfather %3$s"
 msgstr "父親母親%1$s（%2$s）生育了%3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:63
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:64
 #, fuzzy, php-format
 msgid "%1$s %2$s, grandparents of stepmother %3$s"
 msgstr "父親母親%1$s（%2$s）生育了%3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:65
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:66
 #, fuzzy, php-format
 msgid "%1$s %2$s, grandparents of stepparent %3$s"
 msgstr "父親母親%1$s（%2$s）生育了%3$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:69
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:94
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:70
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:95
 #, php-format
 msgid "Ex-partner of %s"
 msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:72
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:99
-#: src/Factory/Objects/ExtendedFamilySupport.php:1329
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:73
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:100
+#: src/Internationalization/FamilyPartLabels.php:305
 msgid "Full siblings"
 msgstr "兄弟姐妹"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:72
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:99
-#: src/Factory/Objects/ExtendedFamilySupport.php:1330
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:73
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:100
+#: src/Internationalization/FamilyPartLabels.php:306
 msgid "Half siblings"
 msgstr "同父異母的兄弟姐妹"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:75
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:102
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:76
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:103
 msgid "Grandfather"
 msgstr ""
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:76
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:103
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:77
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:104
 msgid "Grandmother"
 msgstr ""
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:77
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:84
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:104
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:111
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:78
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:85
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:105
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:112
 msgid "Grandparent"
 msgstr ""
 
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:82
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:84
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:93
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:109
-#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:111
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:83
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:85
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:94
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:110
+#: resources/views/partials/family-part-renderers/grouped-headings/family-reference.phtml:112
 #, fuzzy
 #| msgid "Parents"
 msgid "Parent"
 msgstr "父親母親"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/nephews-and-nieces.phtml:33
+#: resources/views/partials/family-part-renderers/grouped-headings/nephews-and-nieces.phtml:34
 #, php-format
 msgid "%1$s %2$s, %3$s with %4$s"
 msgstr ""
 
-#: resources/views/partials/family-part-renderers/grouped-headings/nephews-and-nieces.phtml:41
+#: resources/views/partials/family-part-renderers/grouped-headings/nephews-and-nieces.phtml:42
 #, php-format
 msgid "%1$s %2$s of partner %3$s, %4$s with %5$s"
 msgstr ""
 
-#: resources/views/partials/family-part-renderers/grouped-headings/partners.phtml:21
+#: resources/views/partials/family-part-renderers/grouped-headings/partners.phtml:22
 #, fuzzy, php-format
 #| msgid "Parents %1$s of %2$s"
 msgid "%1$s of %2$s"
 msgstr "%2$s的父母%1$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:46
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:47
 #, php-format
 msgid "Brother %1$s of partner %2$s"
 msgstr "配偶%2$s的兄弟%1$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:48
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:49
 #, php-format
 msgid "Sister %1$s of partner %2$s"
 msgstr "配偶%2$s的姐妹%1$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:50
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:51
 #, php-format
 msgid "Sibling %1$s of partner %2$s"
 msgstr "配偶%2$s的兄弟%1$s"
 
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:55
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:68
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:56
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:69
 #, php-format
 msgid "Sibling of partner %s"
 msgstr ""
 
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:59
-#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:71
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:60
+#: resources/views/partials/family-part-renderers/grouped-headings/reference-person.phtml:72
 #, php-format
 msgid "Partner of sibling-in-law %s"
 msgstr ""
 
-#: resources/views/partials/family-part-renderers/parents-in-law.phtml:23
+#: resources/views/partials/family-part-renderers/parents-in-law.phtml:24
 #, php-format
 msgid "Parents of %s"
 msgstr ""
 
 #: resources/views/partials/family-part-renderers/partner-chains.phtml:19
-#: src/Presentation/SummaryTextPresenter.php:85
+#: src/Presentation/SummaryTextPresenter.php:87
 msgid "(additional members of the partner network are not counted)"
 msgstr ""
 
@@ -558,15 +558,15 @@ msgstr ""
 msgid "No family available"
 msgstr "沒有家人"
 
-#: resources/views/settings.phtml:62 src/ExtendedFamilyTabModule.php:286
+#: resources/views/settings.phtml:62 src/ExtendedFamilyTabModule.php:289
 msgid "small"
 msgstr ""
 
-#: resources/views/settings.phtml:63 src/ExtendedFamilyTabModule.php:287
+#: resources/views/settings.phtml:63 src/ExtendedFamilyTabModule.php:290
 msgid "medium"
 msgstr ""
 
-#: resources/views/settings.phtml:64 src/ExtendedFamilyTabModule.php:288
+#: resources/views/settings.phtml:64 src/ExtendedFamilyTabModule.php:291
 msgid "large"
 msgstr ""
 
@@ -997,7 +997,7 @@ msgstr ""
 msgid "This shows the relationship of a person to the proband when the mouse pointer is over the name."
 msgstr ""
 
-#: resources/views/settings.phtml:565 src/ExtendedFamilyTabModule.php:994
+#: resources/views/settings.phtml:565 src/ExtendedFamilyTabModule.php:997
 msgid "Vesta relationship names are not available. Mouse-over text for relationships to the proband will not be shown."
 msgstr ""
 
@@ -1049,7 +1049,7 @@ msgstr ""
 msgid "This allows a user to copy all members of the extended family to the clippings cart."
 msgstr "這允許用戶將擴展族的所有成員復製到剪報購物車。"
 
-#: resources/views/settings.phtml:613 src/ExtendedFamilyTabModule.php:984
+#: resources/views/settings.phtml:613 src/ExtendedFamilyTabModule.php:987
 msgid "The custom module “huhwt-cce” is not available. The button “Copy to clippings cart” will use the internal Extended Family action."
 msgstr ""
 
@@ -1059,8 +1059,8 @@ msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: resources/views/settings.phtml:635 src/ExtendedFamilyTabModule.php:1004
-#: src/ExtendedFamilyTabModule.php:1341
+#: resources/views/settings.phtml:635 src/ExtendedFamilyTabModule.php:1007
+#: src/ExtendedFamilyTabModule.php:1344
 msgid "Extended family"
 msgstr "大家庭"
 
@@ -1105,60 +1105,60 @@ msgctxt "Association role"
 msgid "Godmother confirmation"
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:663
+#: src/ExtendedFamilyTabModule.php:666
 #: src/Presentation/LineageTablePresenter.php:56
 msgid "Relation"
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:664
+#: src/ExtendedFamilyTabModule.php:667
 #: src/Presentation/LineageTablePresenter.php:60
 msgid "Total profiles"
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:665
+#: src/ExtendedFamilyTabModule.php:668
 #: src/Presentation/LineageTablePresenter.php:64
 msgid "Living / deceased"
 msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/ExtendedFamilyTabModule.php:666
+#: src/ExtendedFamilyTabModule.php:669
 #: src/Presentation/LineageTablePresenter.php:68
 #, fuzzy
 #| msgid "Biological parents"
 msgid "Biological"
 msgstr "親生父母"
 
-#: src/ExtendedFamilyTabModule.php:667
+#: src/ExtendedFamilyTabModule.php:670
 #: src/Presentation/LineageTablePresenter.php:72
 msgid "Earliest / latest birth year"
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:668
+#: src/ExtendedFamilyTabModule.php:671
 #: src/Presentation/LineageTablePresenter.php:78
 msgid "Average birth year"
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:669
+#: src/ExtendedFamilyTabModule.php:672
 #: src/Presentation/LineageTablePresenter.php:83
 msgid "Average marriage age"
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:670
+#: src/ExtendedFamilyTabModule.php:673
 #: src/Presentation/LineageTablePresenter.php:88
 #, fuzzy
 #| msgid "generation %s"
 msgid "Generation length"
 msgstr "世代長度"
 
-#: src/ExtendedFamilyTabModule.php:671
+#: src/ExtendedFamilyTabModule.php:674
 #: src/Presentation/LineageTablePresenter.php:93
 msgid "Average lifespan"
 msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/ExtendedFamilyTabModule.php:672
+#: src/ExtendedFamilyTabModule.php:675
 #: src/Presentation/LineageTablePresenter.php:98
 #, fuzzy
 #| msgid "Grandchildren"
@@ -1167,42 +1167,42 @@ msgstr "孫輩"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/ExtendedFamilyTabModule.php:1014
+#: src/ExtendedFamilyTabModule.php:1017
 #, fuzzy
 #| msgid "A tab showing the extended family of an individual。"
 msgid "A tab showing the extended family of an individual."
 msgstr "顯示本人大家庭的選項卡。"
 
-#: src/ExtendedFamilyTabModule.php:1172 src/ExtendedFamilyTabModule.php:1387
+#: src/ExtendedFamilyTabModule.php:1175 src/ExtendedFamilyTabModule.php:1390
 msgid "The selected individual could not be found."
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:1380
+#: src/ExtendedFamilyTabModule.php:1383
 msgid "The selected tree could not be found."
 msgstr ""
 
-#: src/ExtendedFamilyTabModule.php:1414
+#: src/ExtendedFamilyTabModule.php:1417
 #, php-format
 msgid "The extended family has been copied to the clippings cart. New entries: %s"
 msgstr ""
 
-#: src/Factory/ExtendedFamilyParts/Partner_chains.php:277
+#: src/Factory/ExtendedFamilyParts/Partner_chains.php:278
 msgid "a dead person"
 msgstr ""
 
-#: src/Factory/ExtendedFamilyParts/Partner_chains.php:278
+#: src/Factory/ExtendedFamilyParts/Partner_chains.php:279
 msgid "a living person"
 msgstr ""
 
-#: src/Factory/ExtendedFamilyParts/Partner_chains.php:279
+#: src/Factory/ExtendedFamilyParts/Partner_chains.php:280
 msgid "not a male person"
 msgstr ""
 
-#: src/Factory/ExtendedFamilyParts/Partner_chains.php:280
+#: src/Factory/ExtendedFamilyParts/Partner_chains.php:281
 msgid "not a female person"
 msgstr ""
 
-#: src/Factory/ExtendedFamilyParts/Partner_chains.php:281
+#: src/Factory/ExtendedFamilyParts/Partner_chains.php:282
 msgid "not a person of diverse or unknown gender"
 msgstr ""
 
@@ -1214,1281 +1214,25 @@ msgstr ""
 msgid "Sororate"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:338
+#: src/Factory/Objects/ExtendedFamilySupport.php:72
 msgid "all generations"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:518
-msgid "Sosa"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:621
-#: src/Places/GovPlaces.php:53 src/Places/GovPlaces.php:68
-msgid "GOV hierarchy is not available."
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:680
-#: src/Factory/Objects/ExtendedFamilySupport.php:721
-msgid "Baptismal date shown as birth date"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:715
-#: src/Factory/Objects/ExtendedFamilySupport.php:718
-msgid "…"
-msgstr ""
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:882
-msgid "Linkage challenged"
-msgstr "聯系受到挑戰"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:883
-msgid "Linkage disproven"
-msgstr "連鎖反證"
-
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:884
-msgid "Linkage proven"
-msgstr "鏈接已被證明"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:929
-msgid "Twin"
-msgstr "雙胞胎"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:930
-msgid "Triplet"
-msgstr "三胞胎"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:931
-msgid "Quadruplet"
-msgstr "四胞胎"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:932
-msgid "Quintuplet"
-msgstr "五胞胎"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:933
-msgid "Sextuplet"
-msgstr "六胞胎"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:934
-msgid "Septuplet"
-msgstr "七胞胎"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:935
-msgid "Octuplet"
-msgstr "八胞胎"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:936
-msgid "Nonuplet"
-msgstr "九胞胎"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:937
-msgid "Decuplet"
-msgstr "十胞胎"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:955
-msgid "Stillborn"
-msgstr "死胎"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:958
-msgid "Died as infant"
-msgstr "在嬰兒時期就去世了"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1100
+#: src/Factory/Objects/ExtendedFamilySupport.php:348
 msgid "Half-brother"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:1101
+#: src/Factory/Objects/ExtendedFamilySupport.php:349
 msgid "Half-sister"
 msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1102
+#: src/Factory/Objects/ExtendedFamilySupport.php:350
 #, fuzzy
 #| msgid "Half siblings"
 msgid "Half-sibling"
 msgstr "同父異母的兄弟姐妹"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1161
-#: src/Presentation/SummaryValueFormatter.php:43
-#, fuzzy
-#| msgid "Grandparents"
-msgid "Great-grandparents"
-msgstr "祖父輩"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1162
-#: src/Presentation/SummaryValueFormatter.php:42
-msgid "Grandparents"
-msgstr "祖父輩"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1163
-msgid "Grandaunts and Granduncles"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1164
-msgid "Uncles and Aunts"
-msgstr "叔父舅父姑媽和姨媽"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1165
-msgid "Uncles and Aunts by marriage"
-msgstr "姑父、姨父、嬸嬸或舅娘"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1166
-#: src/Presentation/SummaryValueFormatter.php:41
-msgid "Parents"
-msgstr "父親母親"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1167
-msgid "Ex-partners of parents"
-msgstr ""
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1168
-msgid "Parents-in-law"
-msgstr "嶽父母（公婆）"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1169
-msgid "Co-parents-in-law"
-msgstr "兒女親家"
-
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1170
-msgid "Partners"
-msgstr "配偶"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1171
-msgid "Partner network"
-msgstr "伴侶網絡"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1172
-msgid "Godparents and witnesses"
-msgstr ""
-
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1173
-msgid "Siblings"
-msgstr "兄弟姐妹"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1174
-msgid "Siblings-in-law"
-msgstr "姐(妹)夫\\叔子\\嫂子\\弟媳\\舅子\\姨子"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1175
-msgid "Co-siblings-in-law"
-msgstr "姻親：舅母子\\妯娌\\連襟\\姊夫"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1176
-msgid "Cousins"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1177
-msgid "Nephews and Nieces"
-msgstr "侄子和侄女"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1178
-msgid "Grandnephews and Grandnieces"
-msgstr ""
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1180
-msgid "Children-in-law"
-msgstr "兒媳和女婿"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1181
-#: src/Presentation/SummaryValueFormatter.php:45
-msgid "Grandchildren"
-msgstr "孫輩"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1182
-#: src/Presentation/SummaryValueFormatter.php:46
-msgid "Great-grandchildren"
-msgstr ""
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1183
-msgid "Grandchildren-in-law"
-msgstr "孫媳婦和孫女婿"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1184
-msgid "Great-grandchildren-in-law"
-msgstr ""
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1201
-#, fuzzy
-#| msgid "Grandparents"
-msgctxt "Family part name in sentence"
-msgid "great-grandparents"
-msgstr "祖父輩"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1202
-#, fuzzy
-#| msgid "Grandparents"
-msgctxt "Family part name in sentence"
-msgid "grandparents"
-msgstr "祖父輩"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1203
-msgctxt "Family part name in sentence"
-msgid "grandaunts and granduncles"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1204
-#, fuzzy
-#| msgid "Uncles and Aunts"
-msgctxt "Family part name in sentence"
-msgid "uncles and aunts"
-msgstr "叔父舅父姑媽和姨媽"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1205
-#, fuzzy
-#| msgid "Uncles and Aunts by marriage"
-msgctxt "Family part name in sentence"
-msgid "uncles and aunts by marriage"
-msgstr "姑父、姨父、嬸嬸或舅娘"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1206
-#, fuzzy
-#| msgid "Parents"
-msgctxt "Family part name in sentence"
-msgid "parents"
-msgstr "父親母親"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1207
-msgctxt "Family part name in sentence"
-msgid "ex-partners of parents"
-msgstr ""
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1208
-#, fuzzy
-#| msgid "Parents-in-law"
-msgctxt "Family part name in sentence"
-msgid "parents-in-law"
-msgstr "嶽父母（公婆）"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1209
-#, fuzzy
-#| msgid "Co-parents-in-law"
-msgctxt "Family part name in sentence"
-msgid "co-parents-in-law"
-msgstr "兒女親家"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1210
-#, fuzzy
-#| msgid "partners"
-msgctxt "Family part name in sentence"
-msgid "partners"
-msgstr "partners"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1211
-msgctxt "Family part name in sentence"
-msgid "partner networks"
-msgstr "伴侶網絡"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1212
-msgctxt "Family part name in sentence"
-msgid "godparents and witnesses"
-msgstr ""
-
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1213
-#, fuzzy
-#| msgid "Siblings"
-msgctxt "Family part name in sentence"
-msgid "siblings"
-msgstr "兄弟姐妹"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1214
-#, fuzzy
-#| msgid "Siblings-in-law"
-msgctxt "Family part name in sentence"
-msgid "siblings-in-law"
-msgstr "姐(妹)夫\\叔子\\嫂子\\弟媳\\舅子\\姨子"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1215
-#, fuzzy
-#| msgid "Co-siblings-in-law"
-msgctxt "Family part name in sentence"
-msgid "co-siblings-in-law"
-msgstr "姻親：舅母子\\妯娌\\連襟\\姊夫"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1216
-msgctxt "Family part name in sentence"
-msgid "cousins"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1217
-#, fuzzy
-#| msgid "Nephews and Nieces"
-msgctxt "Family part name in sentence"
-msgid "nephews and nieces"
-msgstr "侄子和侄女"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1218
-msgctxt "Family part name in sentence"
-msgid "grandnephews and grandnieces"
-msgstr ""
-
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1219
-#, fuzzy
-#| msgid "Children"
-msgctxt "Family part name in sentence"
-msgid "children"
-msgstr "子女"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1220
-#, fuzzy
-#| msgid "Children-in-law"
-msgctxt "Family part name in sentence"
-msgid "children-in-law"
-msgstr "兒媳和女婿"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1221
-#, fuzzy
-#| msgid "Grandchildren"
-msgctxt "Family part name in sentence"
-msgid "grandchildren"
-msgstr "孫輩"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1222
-#, fuzzy
-#| msgid "Grandchildren"
-msgctxt "Family part name in sentence"
-msgid "great-grandchildren"
-msgstr "孫輩"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1223
-#, fuzzy
-#| msgid "Grandchildren-in-law"
-msgctxt "Family part name in sentence"
-msgid "grandchildren-in-law"
-msgstr "孫媳婦和孫女婿"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1224
-#, fuzzy
-#| msgid "Grandchildren-in-law"
-msgctxt "Family part name in sentence"
-msgid "great-grandchildren-in-law"
-msgstr "孫媳婦和孫女婿"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1238
-msgid "Biological great-grandparents"
-msgstr "親生曾祖父母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1239
-msgid "Biological grandparents"
-msgstr "親生祖父母"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1240
-msgid "Biological full siblings of biological grandparents"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1241
-msgid "Biological full siblings of biological parents"
-msgstr ""
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1242
-#: src/Factory/Objects/ExtendedFamilySupport.php:1306
-msgid "Biological parents"
-msgstr "親生父母"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1243
-msgid "Biological full siblings"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1244
-msgid "Biological children of biological full siblings of biological parents"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1245
-msgid "Biological children of biological full siblings"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1246
-msgid "Biological grandchildren of biological full siblings"
-msgstr ""
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1247
-#: src/Factory/Objects/ExtendedFamilySupport.php:1337
-msgid "Biological children"
-msgstr "親生子女"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1248
-#: src/Factory/Objects/ExtendedFamilySupport.php:1359
-msgid "Biological grandchildren"
-msgstr "親生孫輩"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1249
-#: src/Factory/Objects/ExtendedFamilySupport.php:1370
-msgid "Biological great-grandchildren"
-msgstr ""
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1263
-msgid "Biological grandparents of father"
-msgstr "父親的親生祖父母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1264
-msgid "Biological grandparents of mother"
-msgstr "母親的親生祖父母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1265
-#, fuzzy
-#| msgid "Biological parents of parent"
-msgid "Biological grandparents of parent"
-msgstr "親生父母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1266
-#, fuzzy
-#| msgid "Biological parents of father"
-msgid "Stepparents of biological parent of father"
-msgstr "父親的親生父母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1267
-#, fuzzy
-#| msgid "Biological parents of mother"
-msgid "Stepparents of biological parent of mother"
-msgstr "母親的親生父母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1268
-#, fuzzy
-#| msgid "Partners of biological grandchildren"
-msgid "Stepparents of biological grandparent"
-msgstr "親生孫輩的配偶"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1269
-#, fuzzy
-#| msgid "Biological parents of father"
-msgid "Social parents of biological parent of father"
-msgstr "父親的親生父母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1270
-#, fuzzy
-#| msgid "Biological parents of mother"
-msgid "Social parents of biological parent of mother"
-msgstr "母親的親生父母"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1271
-#, fuzzy
-#| msgid "Children of biological grandchildren"
-msgid "Social parents of biological grandparent"
-msgstr "Children of biological grandchildren"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1272
-#, fuzzy
-#| msgid "Parents of stepparent"
-msgid "Parents of stepparent of father"
-msgstr "繼父或繼母的父母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1273
-#, fuzzy
-#| msgid "Parents of stepparent"
-msgid "Parents of stepparent of mother"
-msgstr "繼父或繼母的父母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1274
-#, fuzzy
-#| msgid "Parents of stepparent"
-msgid "Parents of stepparent of parent"
-msgstr "繼父或繼母的父母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1275
-#, fuzzy
-#| msgid "Stepparents of father"
-msgid "Stepparents of stepparent of father"
-msgstr "繼父"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1276
-#, fuzzy
-#| msgid "Stepparents of mother"
-msgid "Stepparents of stepparent of mother"
-msgstr "繼母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1277
-#, fuzzy
-#| msgid "Stepparents of parent"
-msgid "Stepparents of stepparent of parent"
-msgstr "父母的繼父母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1278
-#, fuzzy
-#| msgid "Biological parents of father"
-msgid "Parents of social parent of father"
-msgstr "父親的親生父母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1279
-#, fuzzy
-#| msgid "Biological parents of mother"
-msgid "Parents of social parent of mother"
-msgstr "母親的親生父母"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1280
-#, fuzzy
-#| msgid "Partners of social children of children"
-msgid "Parents of social parent of parent"
-msgstr "Partners of social children of children"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1281
-#, fuzzy
-#| msgid "Stepparents of father"
-msgid "Stepparents of social parent of father"
-msgstr "繼父"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1282
-#, fuzzy
-#| msgid "Stepparents of mother"
-msgid "Stepparents of social parent of mother"
-msgstr "繼母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1283
-#, fuzzy
-#| msgid "Stepparents of parent"
-msgid "Stepparents of social parent of parent"
-msgstr "父母的繼父母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1284
-#, fuzzy
-#| msgid "Parents of stepparent"
-msgid "Grandparents of stepparent"
-msgstr "繼父或繼母的父母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1285
-#, fuzzy
-#| msgid "Stepparents of parent"
-msgid "Grandparents of social parent"
-msgstr "父母的繼父母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1286
-msgid "Biological parents of father"
-msgstr "父親的親生父母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1287
-msgid "Biological parents of mother"
-msgstr "母親的親生父母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1288
-msgid "Biological parents of parent"
-msgstr "親生父母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1289
-msgid "Stepparents of father"
-msgstr "繼父"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1290
-msgid "Stepparents of mother"
-msgstr "繼母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1291
-msgid "Stepparents of parent"
-msgstr "父母的繼父母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1292
-msgid "Parents of stepparent"
-msgstr "繼父或繼母的父母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1293
-#, fuzzy
-#| msgid "Biological parents of father"
-msgid "Social parents of father"
-msgstr "父親的親生父母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1294
-#, fuzzy
-#| msgid "Biological parents of mother"
-msgid "Social parents of mother"
-msgstr "母親的親生父母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1295
-#, fuzzy
-#| msgid "Biological parents of parent"
-msgid "Social parents of parent"
-msgstr "親生父母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1296
-#, fuzzy
-#| msgid "Stepparents of father"
-msgid "Parents of social father"
-msgstr "繼父"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1297
-#, fuzzy
-#| msgid "Stepparents of mother"
-msgid "Parents of social mother"
-msgstr "繼母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1298
-#, fuzzy
-#| msgid "Parents of stepparent"
-msgid "Parents of social parent"
-msgstr "繼父或繼母的父母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1299
-#, fuzzy
-#| msgid "Stepparents of father"
-msgid "Stepparents of social father"
-msgstr "繼父"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1300
-#, fuzzy
-#| msgid "Stepparents of mother"
-msgid "Stepparents of social mother"
-msgstr "繼母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1301
-#, fuzzy
-#| msgid "Stepparents of parent"
-msgid "Stepparents of social parent"
-msgstr "父母的繼父母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1302
-#, fuzzy
-#| msgid "Stepparents of parent"
-msgid "Stepparents of stepparent"
-msgstr "父母的繼父母"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1303
-msgid "Siblings and half siblings of biological grandparents"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1304
-msgid "Siblings and half siblings of social grandparents"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1305
-msgid "Siblings and half siblings of stepgrandparents"
-msgstr ""
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1307
-#, fuzzy
-#| msgid "Biological parents"
-msgid "Social parents"
-msgstr "親生父母"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1308
-msgid "Sealing parents"
-msgstr "透過印證儀式連結的父母"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1309
-msgid "Stepparents"
-msgstr "繼父母"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1310
-msgid "Ex-partners of biological parents"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1311
-msgid "Ex-partners of stepparents"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1312
-msgid "Ex-partners of social parents"
-msgstr ""
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1313
-#, fuzzy
-#| msgid "Full siblings of biological parents"
-msgid "Siblings and half siblings of biological parents"
-msgstr "親生父母的兄弟姐妹"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1314
-#, fuzzy
-#| msgid "Children of half siblings of parent"
-msgid "Siblings and half siblings of social parents"
-msgstr "同父異母兄弟姐妹的子女"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1315
-#, fuzzy
-#| msgid "Children of half siblings of parent"
-msgid "Siblings and half siblings of stepparents"
-msgstr "同父異母兄弟姐妹的子女"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1316
-#, fuzzy
-#| msgid "Children of full siblings of biological parents"
-msgid "Partners of siblings and half siblings of biological parents"
-msgstr "親生父母的親兄弟姐妹的子女"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1317
-#, fuzzy
-#| msgid "Children of full siblings of biological parents"
-msgid "Partners of siblings and half siblings of social parents"
-msgstr "親生父母的親兄弟姐妹的子女"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1318
-#, fuzzy
-#| msgid "Children of half siblings of parent"
-msgid "Partners of siblings and half siblings of stepparents"
-msgstr "同父異母兄弟姐妹的子女"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1319
-msgid "Children of full siblings of father"
-msgstr "父親的兄弟姐妹的子女"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1320
-msgid "Children of full siblings of mother"
-msgstr "母親兄弟姐妹的子女"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1321
-msgid "Children of full siblings of parent"
-msgstr "父母的兄弟姐妹的子女"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1322
-msgid "Children of half siblings of father"
-msgstr "同父異母兄弟姐妹的子女"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1323
-msgid "Children of half siblings of mother"
-msgstr "母親同父異母兄弟姐妹的子女"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1324
-msgid "Children of half siblings of parent"
-msgstr "同父異母兄弟姐妹的子女"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1325
-#, fuzzy
-#| msgid "Children of full siblings of biological parents"
-msgid "Children of full siblings of social parents"
-msgstr "親生父母的親兄弟姐妹的子女"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1326
-#, fuzzy
-#| msgid "Children of half siblings of parent"
-msgid "Children of half siblings of social parents"
-msgstr "同父異母兄弟姐妹的子女"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1327
-#, fuzzy
-#| msgid "Children of full siblings of parent"
-msgid "Children of full siblings of stepparents"
-msgstr "父母的兄弟姐妹的子女"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1328
-#, fuzzy
-#| msgid "Children of half siblings of parent"
-msgid "Children of half siblings of stepparents"
-msgstr "同父異母兄弟姐妹的子女"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1331
-#, fuzzy
-#| msgid "Half siblings"
-msgid "Social siblings"
-msgstr "同父異母的兄弟姐妹"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1332
-msgid "Stepsiblings"
-msgstr "繼兄弟姐妹"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1333
-msgid "Siblings of partners"
-msgstr "配偶的兄弟姐妹"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1334
-msgid "Partners of siblings"
-msgstr "兄弟姐妹的配偶"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1335
-msgid "Siblings of siblings-in-law"
-msgstr "姐妹夫\\姨子的兄弟姐妹"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1336
-msgid "Partners of siblings-in-law"
-msgstr "姊夫\\叔子\\姨子的配偶"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1338
-#, fuzzy
-#| msgid "Biological children"
-msgid "Social children"
-msgstr "親生子女"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1339
-msgid "Children linked by sealing"
-msgstr "透過印證儀式連結的子女"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1340
-msgid "Stepchildren"
-msgstr "繼子女"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1341
-msgid "Partners of biological children"
-msgstr "親生子女的配偶"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1342
-#, fuzzy
-#| msgid "Partners of biological children"
-msgid "Partners of social children"
-msgstr "親生子女的配偶"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1343
-msgid "Partners of stepchildren"
-msgstr "繼子女的配偶"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1344
-msgid "Parents-in-law of biological children"
-msgstr "親生子女的嶽父母\\公婆"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1345
-msgid "Parents-in-law of stepchildren"
-msgstr "繼子女的嶽父母\\公婆"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1346
-msgid "Children of siblings"
-msgstr "兄弟姐妹的子女"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1347
-msgid "Siblings' stepchildren"
-msgstr "兄弟姐妹的繼子女"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1348
-msgid "Children of siblings of partners"
-msgstr "配偶兄弟姐妹的子女"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1349
-msgid "Children of nephews and nieces"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1350
-msgid "Social children of nephews and nieces"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1351
-msgid "Stepchildren of nephews and nieces"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1352
-msgid "Children of nephews and nieces from the sibling line"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1353
-msgid "Social children of nephews and nieces from the sibling line"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1354
-msgid "Children of nephews and nieces from the step-sibling line"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1355
-msgid "Social children of nephews and nieces from the step-sibling line"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1356
-msgid "Children of nephews and nieces from the partners' sibling line"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1357
-msgid "Social children of nephews and nieces from the partners' sibling line"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1358
-msgid "Godparents, witnesses, and other linked persons"
-msgstr ""
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1360
-#, fuzzy
-#| msgid "Children of social grandchildren"
-msgid "Children of social children"
-msgstr "Children of social grandchildren"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1361
-#, fuzzy
-#| msgid "Stepchildren of children"
-msgid "Social children of children"
-msgstr "孩子的繼子女"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1362
-msgid "Stepchildren of children"
-msgstr "孩子的繼子女"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1363
-msgid "Children of stepchildren"
-msgstr "繼子女的子女"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1364
-msgid "Stepchildren of stepchildren"
-msgstr "繼子女的繼子女"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1365
-msgid "Partners of biological grandchildren"
-msgstr "親生孫輩的配偶"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1366
-msgid "Partners of social children of children"
-msgstr "Partners of social children of children"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1367
-#, fuzzy
-#| msgid "Partners of social children of children"
-msgid "Partners of stepchildren of children"
-msgstr "Partners of social children of children"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1368
-#, fuzzy
-#| msgid "Partners of social children of children"
-msgid "Partners of children of stepchildren"
-msgstr "Partners of social children of children"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1369
-#, fuzzy
-#| msgid "Partners of social children of children"
-msgid "Partners of stepchildren of stepchildren"
-msgstr "Partners of social children of children"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1371
-msgid "Children of biological grandchildren"
-msgstr "Children of biological grandchildren"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1372
-#, fuzzy
-#| msgid "Stepchildren of children"
-msgid "Social children of grandchildren"
-msgstr "孩子的繼子女"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1373
-msgid "Children of social grandchildren"
-msgstr "Children of social grandchildren"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1374
-msgid "Children of stepgrandchildren"
-msgstr "Children of stepgrandchildren"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1375
-#, fuzzy
-#| msgid "Stepchildren of children"
-msgid "Stepchildren of grandchildren"
-msgstr "孩子的繼子女"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1376
-#, fuzzy
-#| msgid "Children of social grandchildren"
-msgid "Stepchildren of social grandchildren"
-msgstr "Children of social grandchildren"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1377
-#, fuzzy
-#| msgid "Stepchildren of stepchildren"
-msgid "Stepchildren of stepgrandchildren"
-msgstr "繼子女的繼子女"
-
-# #-#-#-#-#  catalog.po  #-#-#-#-#
-# Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:1378
-#, fuzzy
-#| msgid "Partners of biological grandchildren"
-msgid "Partners of biological great-grandchildren"
-msgstr "親生孫輩的配偶"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1379
-#, fuzzy
-#| msgid "Partners of social children of children"
-msgid "Partners of social children of grandchildren"
-msgstr "Partners of social children of children"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1380
-#, fuzzy
-#| msgid "Partners of social children of children"
-msgid "Partners of children of social grandchildren"
-msgstr "Partners of social children of children"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1381
-#, fuzzy
-#| msgid "Partners of social children of children"
-msgid "Partners of children of stepgrandchildren"
-msgstr "Partners of social children of children"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1382
-#, fuzzy
-#| msgid "Partners of social children of children"
-msgid "Partners of stepchildren of grandchildren"
-msgstr "Partners of social children of children"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1383
-#, fuzzy
-#| msgid "Partners of social children of children"
-msgid "Partners of stepchildren of social grandchildren"
-msgstr "Partners of social children of children"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1384
-#, fuzzy
-#| msgid "Partners of social children of children"
-msgid "Partners of stepchildren of stepgrandchildren"
-msgstr "Partners of social children of children"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1402
-#, fuzzy, php-format
-#| msgctxt "Date range: year to today"
-#| msgid "The known dates range from %1$s to today。"
-msgctxt "Date range: year to today"
-msgid "The known dates range from %1$s to today."
-msgstr "The known dates range from %1$s to today。"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1403
-#, fuzzy, php-format
-#| msgctxt "Date range: date to today"
-#| msgid "The known dates range from %1$s to today。"
-msgctxt "Date range: date to today"
-msgid "The known dates range from %1$s to today."
-msgstr "The known dates range from %1$s to today。"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1404
-#, fuzzy, php-format
-#| msgctxt "Date range: year to year"
-#| msgid "The known dates range from %1$s to %2$s。"
-msgctxt "Date range: year to year"
-msgid "The known dates range from %1$s to %2$s."
-msgstr "The known dates range from %1$s to %2$s。"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1405
-#, fuzzy, php-format
-#| msgctxt "Date range: year to date"
-#| msgid "The known dates range from %1$s to %2$s。"
-msgctxt "Date range: year to date"
-msgid "The known dates range from %1$s to %2$s."
-msgstr "The known dates range from %1$s to %2$s。"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1406
-#, fuzzy, php-format
-#| msgctxt "Date range: date to year"
-#| msgid "The known dates range from %1$s to %2$s。"
-msgctxt "Date range: date to year"
-msgid "The known dates range from %1$s to %2$s."
-msgstr "The known dates range from %1$s to %2$s。"
-
-#: src/Factory/Objects/ExtendedFamilySupport.php:1407
-#: src/Factory/Objects/ExtendedFamilySupport.php:1408
-#, fuzzy, php-format
-#| msgctxt "Date range: date to date"
-#| msgid "The known dates range from %1$s to %2$s。"
-msgctxt "Date range: date to date"
-msgid "The known dates range from %1$s to %2$s."
-msgstr "The known dates range from %1$s to %2$s。"
 
 #: src/Factory/Objects/PlaceAbbreviation.php:283
 msgid "Full place name"
@@ -2510,42 +1254,1205 @@ msgstr ""
 msgid "City and 3 letter ISO country code"
 msgstr ""
 
-#: src/Factory/Objects/ProbandName.php:91
+#: src/Factory/Objects/ProbandName.php:92
 msgid "Him"
 msgstr ""
 
-#: src/Factory/Objects/ProbandName.php:93
+#: src/Factory/Objects/ProbandName.php:94
 #, fuzzy
 #| msgid "He"
 msgid "Her"
 msgstr "他"
 
-#: src/Factory/Objects/ProbandName.php:95
+#: src/Factory/Objects/ProbandName.php:96
 msgid "Him/her"
 msgstr ""
 
-#: src/Factory/Objects/ProbandName.php:183
+#: src/Factory/Objects/ProbandName.php:184
 msgid "He"
 msgstr "他"
 
-#: src/Factory/Objects/ProbandName.php:185
+#: src/Factory/Objects/ProbandName.php:186
 msgid "She"
 msgstr "她"
 
-#: src/Factory/Objects/ProbandName.php:187
+#: src/Factory/Objects/ProbandName.php:188
 msgid "He/she"
 msgstr "他/她"
 
-#: src/Factory/Objects/ProbandName.php:204
+#: src/Factory/Objects/ProbandName.php:205
 msgid "Mr."
 msgstr ""
 
-#: src/Factory/Objects/ProbandName.php:205
+#: src/Factory/Objects/ProbandName.php:206
 msgid "Mrs."
 msgstr ""
 
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:62
+#: src/Presentation/SummaryValueFormatter.php:43
+#, fuzzy
+#| msgid "Grandparents"
+msgid "Great-grandparents"
+msgstr "祖父輩"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:63
+#: src/Presentation/SummaryValueFormatter.php:42
+msgid "Grandparents"
+msgstr "祖父輩"
+
+#: src/Internationalization/FamilyPartLabels.php:64
+msgid "Grandaunts and Granduncles"
+msgstr ""
+
+#: src/Internationalization/FamilyPartLabels.php:65
+msgid "Uncles and Aunts"
+msgstr "叔父舅父姑媽和姨媽"
+
+#: src/Internationalization/FamilyPartLabels.php:66
+msgid "Uncles and Aunts by marriage"
+msgstr "姑父、姨父、嬸嬸或舅娘"
+
+#: src/Internationalization/FamilyPartLabels.php:67
+#: src/Presentation/SummaryValueFormatter.php:41
+msgid "Parents"
+msgstr "父親母親"
+
+#: src/Internationalization/FamilyPartLabels.php:68
+msgid "Ex-partners of parents"
+msgstr ""
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:69
+msgid "Parents-in-law"
+msgstr "嶽父母（公婆）"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:70
+msgid "Co-parents-in-law"
+msgstr "兒女親家"
+
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:71
+msgid "Partners"
+msgstr "配偶"
+
+#: src/Internationalization/FamilyPartLabels.php:72
+msgid "Partner network"
+msgstr "伴侶網絡"
+
+#: src/Internationalization/FamilyPartLabels.php:73
+msgid "Godparents and witnesses"
+msgstr ""
+
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:74
+msgid "Siblings"
+msgstr "兄弟姐妹"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:75
+msgid "Siblings-in-law"
+msgstr "姐(妹)夫\\叔子\\嫂子\\弟媳\\舅子\\姨子"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:76
+msgid "Co-siblings-in-law"
+msgstr "姻親：舅母子\\妯娌\\連襟\\姊夫"
+
+#: src/Internationalization/FamilyPartLabels.php:77
+msgid "Cousins"
+msgstr ""
+
+#: src/Internationalization/FamilyPartLabels.php:78
+msgid "Nephews and Nieces"
+msgstr "侄子和侄女"
+
+#: src/Internationalization/FamilyPartLabels.php:79
+msgid "Grandnephews and Grandnieces"
+msgstr ""
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:81
+msgid "Children-in-law"
+msgstr "兒媳和女婿"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:82
+#: src/Presentation/SummaryValueFormatter.php:45
+msgid "Grandchildren"
+msgstr "孫輩"
+
+#: src/Internationalization/FamilyPartLabels.php:83
+#: src/Presentation/SummaryValueFormatter.php:46
+msgid "Great-grandchildren"
+msgstr ""
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:84
+msgid "Grandchildren-in-law"
+msgstr "孫媳婦和孫女婿"
+
+#: src/Internationalization/FamilyPartLabels.php:85
+msgid "Great-grandchildren-in-law"
+msgstr ""
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:102
+#, fuzzy
+#| msgid "Grandparents"
+msgctxt "Family part name in sentence"
+msgid "great-grandparents"
+msgstr "祖父輩"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:103
+#, fuzzy
+#| msgid "Grandparents"
+msgctxt "Family part name in sentence"
+msgid "grandparents"
+msgstr "祖父輩"
+
+#: src/Internationalization/FamilyPartLabels.php:104
+msgctxt "Family part name in sentence"
+msgid "grandaunts and granduncles"
+msgstr ""
+
+#: src/Internationalization/FamilyPartLabels.php:105
+#, fuzzy
+#| msgid "Uncles and Aunts"
+msgctxt "Family part name in sentence"
+msgid "uncles and aunts"
+msgstr "叔父舅父姑媽和姨媽"
+
+#: src/Internationalization/FamilyPartLabels.php:107
+#, fuzzy
+#| msgid "Uncles and Aunts by marriage"
+msgctxt "Family part name in sentence"
+msgid "uncles and aunts by marriage"
+msgstr "姑父、姨父、嬸嬸或舅娘"
+
+#: src/Internationalization/FamilyPartLabels.php:108
+#, fuzzy
+#| msgid "Parents"
+msgctxt "Family part name in sentence"
+msgid "parents"
+msgstr "父親母親"
+
+#: src/Internationalization/FamilyPartLabels.php:110
+msgctxt "Family part name in sentence"
+msgid "ex-partners of parents"
+msgstr ""
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:111
+#, fuzzy
+#| msgid "Parents-in-law"
+msgctxt "Family part name in sentence"
+msgid "parents-in-law"
+msgstr "嶽父母（公婆）"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:112
+#, fuzzy
+#| msgid "Co-parents-in-law"
+msgctxt "Family part name in sentence"
+msgid "co-parents-in-law"
+msgstr "兒女親家"
+
+#: src/Internationalization/FamilyPartLabels.php:113
+#, fuzzy
+#| msgid "partners"
+msgctxt "Family part name in sentence"
+msgid "partners"
+msgstr "partners"
+
+#: src/Internationalization/FamilyPartLabels.php:114
+msgctxt "Family part name in sentence"
+msgid "partner networks"
+msgstr "伴侶網絡"
+
+#: src/Internationalization/FamilyPartLabels.php:116
+msgctxt "Family part name in sentence"
+msgid "godparents and witnesses"
+msgstr ""
+
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:117
+#, fuzzy
+#| msgid "Siblings"
+msgctxt "Family part name in sentence"
+msgid "siblings"
+msgstr "兄弟姐妹"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:118
+#, fuzzy
+#| msgid "Siblings-in-law"
+msgctxt "Family part name in sentence"
+msgid "siblings-in-law"
+msgstr "姐(妹)夫\\叔子\\嫂子\\弟媳\\舅子\\姨子"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:119
+#, fuzzy
+#| msgid "Co-siblings-in-law"
+msgctxt "Family part name in sentence"
+msgid "co-siblings-in-law"
+msgstr "姻親：舅母子\\妯娌\\連襟\\姊夫"
+
+#: src/Internationalization/FamilyPartLabels.php:120
+msgctxt "Family part name in sentence"
+msgid "cousins"
+msgstr ""
+
+#: src/Internationalization/FamilyPartLabels.php:121
+#, fuzzy
+#| msgid "Nephews and Nieces"
+msgctxt "Family part name in sentence"
+msgid "nephews and nieces"
+msgstr "侄子和侄女"
+
+#: src/Internationalization/FamilyPartLabels.php:123
+msgctxt "Family part name in sentence"
+msgid "grandnephews and grandnieces"
+msgstr ""
+
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:124
+#, fuzzy
+#| msgid "Children"
+msgctxt "Family part name in sentence"
+msgid "children"
+msgstr "子女"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:125
+#, fuzzy
+#| msgid "Children-in-law"
+msgctxt "Family part name in sentence"
+msgid "children-in-law"
+msgstr "兒媳和女婿"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:126
+#, fuzzy
+#| msgid "Grandchildren"
+msgctxt "Family part name in sentence"
+msgid "grandchildren"
+msgstr "孫輩"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:127
+#, fuzzy
+#| msgid "Grandchildren"
+msgctxt "Family part name in sentence"
+msgid "great-grandchildren"
+msgstr "孫輩"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:128
+#, fuzzy
+#| msgid "Grandchildren-in-law"
+msgctxt "Family part name in sentence"
+msgid "grandchildren-in-law"
+msgstr "孫媳婦和孫女婿"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:130
+#, fuzzy
+#| msgid "Grandchildren-in-law"
+msgctxt "Family part name in sentence"
+msgid "great-grandchildren-in-law"
+msgstr "孫媳婦和孫女婿"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:144
+msgid "Biological great-grandparents"
+msgstr "親生曾祖父母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:145
+msgid "Biological grandparents"
+msgstr "親生祖父母"
+
+#: src/Internationalization/FamilyPartLabels.php:147
+msgid "Biological full siblings of biological grandparents"
+msgstr ""
+
+#: src/Internationalization/FamilyPartLabels.php:149
+msgid "Biological full siblings of biological parents"
+msgstr ""
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:150
+#: src/Internationalization/FamilyPartLabels.php:268
+msgid "Biological parents"
+msgstr "親生父母"
+
+#: src/Internationalization/FamilyPartLabels.php:151
+msgid "Biological full siblings"
+msgstr ""
+
+#: src/Internationalization/FamilyPartLabels.php:153
+msgid "Biological children of biological full siblings of biological parents"
+msgstr ""
+
+#: src/Internationalization/FamilyPartLabels.php:155
+msgid "Biological children of biological full siblings"
+msgstr ""
+
+#: src/Internationalization/FamilyPartLabels.php:157
+msgid "Biological grandchildren of biological full siblings"
+msgstr ""
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:158
+#: src/Internationalization/FamilyPartLabels.php:320
+msgid "Biological children"
+msgstr "親生子女"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:159
+#: src/Internationalization/FamilyPartLabels.php:359
+msgid "Biological grandchildren"
+msgstr "親生孫輩"
+
+#: src/Internationalization/FamilyPartLabels.php:161
+#: src/Internationalization/FamilyPartLabels.php:376
+msgid "Biological great-grandchildren"
+msgstr ""
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:187
+msgid "Biological grandparents of father"
+msgstr "父親的親生祖父母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:189
+msgid "Biological grandparents of mother"
+msgstr "母親的親生祖父母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:191
+#, fuzzy
+#| msgid "Biological parents of parent"
+msgid "Biological grandparents of parent"
+msgstr "親生父母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:193
+#, fuzzy
+#| msgid "Biological parents of father"
+msgid "Stepparents of biological parent of father"
+msgstr "父親的親生父母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:195
+#, fuzzy
+#| msgid "Biological parents of mother"
+msgid "Stepparents of biological parent of mother"
+msgstr "母親的親生父母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:197
+#, fuzzy
+#| msgid "Partners of biological grandchildren"
+msgid "Stepparents of biological grandparent"
+msgstr "親生孫輩的配偶"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:199
+#, fuzzy
+#| msgid "Biological parents of father"
+msgid "Social parents of biological parent of father"
+msgstr "父親的親生父母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:201
+#, fuzzy
+#| msgid "Biological parents of mother"
+msgid "Social parents of biological parent of mother"
+msgstr "母親的親生父母"
+
+#: src/Internationalization/FamilyPartLabels.php:203
+#, fuzzy
+#| msgid "Children of biological grandchildren"
+msgid "Social parents of biological grandparent"
+msgstr "Children of biological grandchildren"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:205
+#, fuzzy
+#| msgid "Parents of stepparent"
+msgid "Parents of stepparent of father"
+msgstr "繼父或繼母的父母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:207
+#, fuzzy
+#| msgid "Parents of stepparent"
+msgid "Parents of stepparent of mother"
+msgstr "繼父或繼母的父母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:209
+#, fuzzy
+#| msgid "Parents of stepparent"
+msgid "Parents of stepparent of parent"
+msgstr "繼父或繼母的父母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:211
+#, fuzzy
+#| msgid "Stepparents of father"
+msgid "Stepparents of stepparent of father"
+msgstr "繼父"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:213
+#, fuzzy
+#| msgid "Stepparents of mother"
+msgid "Stepparents of stepparent of mother"
+msgstr "繼母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:215
+#, fuzzy
+#| msgid "Stepparents of parent"
+msgid "Stepparents of stepparent of parent"
+msgstr "父母的繼父母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:217
+#, fuzzy
+#| msgid "Biological parents of father"
+msgid "Parents of social parent of father"
+msgstr "父親的親生父母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:219
+#, fuzzy
+#| msgid "Biological parents of mother"
+msgid "Parents of social parent of mother"
+msgstr "母親的親生父母"
+
+#: src/Internationalization/FamilyPartLabels.php:221
+#, fuzzy
+#| msgid "Partners of social children of children"
+msgid "Parents of social parent of parent"
+msgstr "Partners of social children of children"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:223
+#, fuzzy
+#| msgid "Stepparents of father"
+msgid "Stepparents of social parent of father"
+msgstr "繼父"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:225
+#, fuzzy
+#| msgid "Stepparents of mother"
+msgid "Stepparents of social parent of mother"
+msgstr "繼母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:227
+#, fuzzy
+#| msgid "Stepparents of parent"
+msgid "Stepparents of social parent of parent"
+msgstr "父母的繼父母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:228
+#, fuzzy
+#| msgid "Parents of stepparent"
+msgid "Grandparents of stepparent"
+msgstr "繼父或繼母的父母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:230
+#, fuzzy
+#| msgid "Stepparents of parent"
+msgid "Grandparents of social parent"
+msgstr "父母的繼父母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:238
+msgid "Biological parents of father"
+msgstr "父親的親生父母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:239
+msgid "Biological parents of mother"
+msgstr "母親的親生父母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:240
+msgid "Biological parents of parent"
+msgstr "親生父母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:241
+msgid "Stepparents of father"
+msgstr "繼父"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:242
+msgid "Stepparents of mother"
+msgstr "繼母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:243
+msgid "Stepparents of parent"
+msgstr "父母的繼父母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:244
+msgid "Parents of stepparent"
+msgstr "繼父或繼母的父母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:245
+#, fuzzy
+#| msgid "Biological parents of father"
+msgid "Social parents of father"
+msgstr "父親的親生父母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:246
+#, fuzzy
+#| msgid "Biological parents of mother"
+msgid "Social parents of mother"
+msgstr "母親的親生父母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:247
+#, fuzzy
+#| msgid "Biological parents of parent"
+msgid "Social parents of parent"
+msgstr "親生父母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:248
+#, fuzzy
+#| msgid "Stepparents of father"
+msgid "Parents of social father"
+msgstr "繼父"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:249
+#, fuzzy
+#| msgid "Stepparents of mother"
+msgid "Parents of social mother"
+msgstr "繼母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:250
+#, fuzzy
+#| msgid "Parents of stepparent"
+msgid "Parents of social parent"
+msgstr "繼父或繼母的父母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:251
+#, fuzzy
+#| msgid "Stepparents of father"
+msgid "Stepparents of social father"
+msgstr "繼父"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:252
+#, fuzzy
+#| msgid "Stepparents of mother"
+msgid "Stepparents of social mother"
+msgstr "繼母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:253
+#, fuzzy
+#| msgid "Stepparents of parent"
+msgid "Stepparents of social parent"
+msgstr "父母的繼父母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:254
+#, fuzzy
+#| msgid "Stepparents of parent"
+msgid "Stepparents of stepparent"
+msgstr "父母的繼父母"
+
+#: src/Internationalization/FamilyPartLabels.php:256
+msgid "Siblings and half siblings of biological grandparents"
+msgstr ""
+
+#: src/Internationalization/FamilyPartLabels.php:258
+msgid "Siblings and half siblings of social grandparents"
+msgstr ""
+
+#: src/Internationalization/FamilyPartLabels.php:260
+msgid "Siblings and half siblings of stepgrandparents"
+msgstr ""
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:269
+#, fuzzy
+#| msgid "Biological parents"
+msgid "Social parents"
+msgstr "親生父母"
+
+#: src/Internationalization/FamilyPartLabels.php:270
+msgid "Sealing parents"
+msgstr "透過印證儀式連結的父母"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:271
+msgid "Stepparents"
+msgstr "繼父母"
+
+#: src/Internationalization/FamilyPartLabels.php:273
+msgid "Ex-partners of biological parents"
+msgstr ""
+
+#: src/Internationalization/FamilyPartLabels.php:274
+msgid "Ex-partners of stepparents"
+msgstr ""
+
+#: src/Internationalization/FamilyPartLabels.php:275
+msgid "Ex-partners of social parents"
+msgstr ""
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:277
+#, fuzzy
+#| msgid "Full siblings of biological parents"
+msgid "Siblings and half siblings of biological parents"
+msgstr "親生父母的兄弟姐妹"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:279
+#, fuzzy
+#| msgid "Children of half siblings of parent"
+msgid "Siblings and half siblings of social parents"
+msgstr "同父異母兄弟姐妹的子女"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:281
+#, fuzzy
+#| msgid "Children of half siblings of parent"
+msgid "Siblings and half siblings of stepparents"
+msgstr "同父異母兄弟姐妹的子女"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:283
+#, fuzzy
+#| msgid "Children of full siblings of biological parents"
+msgid "Partners of siblings and half siblings of biological parents"
+msgstr "親生父母的親兄弟姐妹的子女"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:285
+#, fuzzy
+#| msgid "Children of full siblings of biological parents"
+msgid "Partners of siblings and half siblings of social parents"
+msgstr "親生父母的親兄弟姐妹的子女"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:287
+#, fuzzy
+#| msgid "Children of half siblings of parent"
+msgid "Partners of siblings and half siblings of stepparents"
+msgstr "同父異母兄弟姐妹的子女"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:295
+msgid "Children of full siblings of father"
+msgstr "父親的兄弟姐妹的子女"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:296
+msgid "Children of full siblings of mother"
+msgstr "母親兄弟姐妹的子女"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:297
+msgid "Children of full siblings of parent"
+msgstr "父母的兄弟姐妹的子女"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:298
+msgid "Children of half siblings of father"
+msgstr "同父異母兄弟姐妹的子女"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:299
+msgid "Children of half siblings of mother"
+msgstr "母親同父異母兄弟姐妹的子女"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:300
+msgid "Children of half siblings of parent"
+msgstr "同父異母兄弟姐妹的子女"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:301
+#, fuzzy
+#| msgid "Children of full siblings of biological parents"
+msgid "Children of full siblings of social parents"
+msgstr "親生父母的親兄弟姐妹的子女"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:302
+#, fuzzy
+#| msgid "Children of half siblings of parent"
+msgid "Children of half siblings of social parents"
+msgstr "同父異母兄弟姐妹的子女"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:303
+#, fuzzy
+#| msgid "Children of full siblings of parent"
+msgid "Children of full siblings of stepparents"
+msgstr "父母的兄弟姐妹的子女"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:304
+#, fuzzy
+#| msgid "Children of half siblings of parent"
+msgid "Children of half siblings of stepparents"
+msgstr "同父異母兄弟姐妹的子女"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:307
+#, fuzzy
+#| msgid "Half siblings"
+msgid "Social siblings"
+msgstr "同父異母的兄弟姐妹"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:308
+msgid "Stepsiblings"
+msgstr "繼兄弟姐妹"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:309
+msgid "Siblings of partners"
+msgstr "配偶的兄弟姐妹"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:310
+msgid "Partners of siblings"
+msgstr "兄弟姐妹的配偶"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:311
+msgid "Siblings of siblings-in-law"
+msgstr "姐妹夫\\姨子的兄弟姐妹"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:312
+msgid "Partners of siblings-in-law"
+msgstr "姊夫\\叔子\\姨子的配偶"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:321
+#, fuzzy
+#| msgid "Biological children"
+msgid "Social children"
+msgstr "親生子女"
+
+#: src/Internationalization/FamilyPartLabels.php:322
+msgid "Children linked by sealing"
+msgstr "透過印證儀式連結的子女"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:323
+msgid "Stepchildren"
+msgstr "繼子女"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:324
+msgid "Partners of biological children"
+msgstr "親生子女的配偶"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:325
+#, fuzzy
+#| msgid "Partners of biological children"
+msgid "Partners of social children"
+msgstr "親生子女的配偶"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:326
+msgid "Partners of stepchildren"
+msgstr "繼子女的配偶"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:327
+msgid "Parents-in-law of biological children"
+msgstr "親生子女的嶽父母\\公婆"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:328
+msgid "Parents-in-law of stepchildren"
+msgstr "繼子女的嶽父母\\公婆"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:329
+msgid "Children of siblings"
+msgstr "兄弟姐妹的子女"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:330
+msgid "Siblings' stepchildren"
+msgstr "兄弟姐妹的繼子女"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:332
+msgid "Children of siblings of partners"
+msgstr "配偶兄弟姐妹的子女"
+
+#: src/Internationalization/FamilyPartLabels.php:333
+msgid "Children of nephews and nieces"
+msgstr ""
+
+#: src/Internationalization/FamilyPartLabels.php:335
+msgid "Social children of nephews and nieces"
+msgstr ""
+
+#: src/Internationalization/FamilyPartLabels.php:337
+msgid "Stepchildren of nephews and nieces"
+msgstr ""
+
+#: src/Internationalization/FamilyPartLabels.php:339
+msgid "Children of nephews and nieces from the sibling line"
+msgstr ""
+
+#: src/Internationalization/FamilyPartLabels.php:341
+msgid "Social children of nephews and nieces from the sibling line"
+msgstr ""
+
+#: src/Internationalization/FamilyPartLabels.php:343
+msgid "Children of nephews and nieces from the step-sibling line"
+msgstr ""
+
+#: src/Internationalization/FamilyPartLabels.php:345
+msgid "Social children of nephews and nieces from the step-sibling line"
+msgstr ""
+
+#: src/Internationalization/FamilyPartLabels.php:347
+msgid "Children of nephews and nieces from the partners' sibling line"
+msgstr ""
+
+#: src/Internationalization/FamilyPartLabels.php:349
+msgid "Social children of nephews and nieces from the partners' sibling line"
+msgstr ""
+
+#: src/Internationalization/FamilyPartLabels.php:351
+msgid "Godparents, witnesses, and other linked persons"
+msgstr ""
+
+#: src/Internationalization/FamilyPartLabels.php:360
+#, fuzzy
+#| msgid "Children of social grandchildren"
+msgid "Children of social children"
+msgstr "Children of social grandchildren"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:361
+#, fuzzy
+#| msgid "Stepchildren of children"
+msgid "Social children of children"
+msgstr "孩子的繼子女"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:362
+msgid "Stepchildren of children"
+msgstr "孩子的繼子女"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:363
+msgid "Children of stepchildren"
+msgstr "繼子女的子女"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:364
+msgid "Stepchildren of stepchildren"
+msgstr "繼子女的繼子女"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:366
+msgid "Partners of biological grandchildren"
+msgstr "親生孫輩的配偶"
+
+#: src/Internationalization/FamilyPartLabels.php:368
+msgid "Partners of social children of children"
+msgstr "Partners of social children of children"
+
+#: src/Internationalization/FamilyPartLabels.php:370
+#, fuzzy
+#| msgid "Partners of social children of children"
+msgid "Partners of stepchildren of children"
+msgstr "Partners of social children of children"
+
+#: src/Internationalization/FamilyPartLabels.php:372
+#, fuzzy
+#| msgid "Partners of social children of children"
+msgid "Partners of children of stepchildren"
+msgstr "Partners of social children of children"
+
+#: src/Internationalization/FamilyPartLabels.php:374
+#, fuzzy
+#| msgid "Partners of social children of children"
+msgid "Partners of stepchildren of stepchildren"
+msgstr "Partners of social children of children"
+
+#: src/Internationalization/FamilyPartLabels.php:378
+msgid "Children of biological grandchildren"
+msgstr "Children of biological grandchildren"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:380
+#, fuzzy
+#| msgid "Stepchildren of children"
+msgid "Social children of grandchildren"
+msgstr "孩子的繼子女"
+
+#: src/Internationalization/FamilyPartLabels.php:382
+msgid "Children of social grandchildren"
+msgstr "Children of social grandchildren"
+
+#: src/Internationalization/FamilyPartLabels.php:384
+msgid "Children of stepgrandchildren"
+msgstr "Children of stepgrandchildren"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:385
+#, fuzzy
+#| msgid "Stepchildren of children"
+msgid "Stepchildren of grandchildren"
+msgstr "孩子的繼子女"
+
+#: src/Internationalization/FamilyPartLabels.php:387
+#, fuzzy
+#| msgid "Children of social grandchildren"
+msgid "Stepchildren of social grandchildren"
+msgstr "Children of social grandchildren"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:389
+#, fuzzy
+#| msgid "Stepchildren of stepchildren"
+msgid "Stepchildren of stepgrandchildren"
+msgstr "繼子女的繼子女"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Internationalization/FamilyPartLabels.php:391
+#, fuzzy
+#| msgid "Partners of biological grandchildren"
+msgid "Partners of biological great-grandchildren"
+msgstr "親生孫輩的配偶"
+
+#: src/Internationalization/FamilyPartLabels.php:393
+#, fuzzy
+#| msgid "Partners of social children of children"
+msgid "Partners of social children of grandchildren"
+msgstr "Partners of social children of children"
+
+#: src/Internationalization/FamilyPartLabels.php:395
+#, fuzzy
+#| msgid "Partners of social children of children"
+msgid "Partners of children of social grandchildren"
+msgstr "Partners of social children of children"
+
+#: src/Internationalization/FamilyPartLabels.php:397
+#, fuzzy
+#| msgid "Partners of social children of children"
+msgid "Partners of children of stepgrandchildren"
+msgstr "Partners of social children of children"
+
+#: src/Internationalization/FamilyPartLabels.php:399
+#, fuzzy
+#| msgid "Partners of social children of children"
+msgid "Partners of stepchildren of grandchildren"
+msgstr "Partners of social children of children"
+
+#: src/Internationalization/FamilyPartLabels.php:401
+#, fuzzy
+#| msgid "Partners of social children of children"
+msgid "Partners of stepchildren of social grandchildren"
+msgstr "Partners of social children of children"
+
+#: src/Internationalization/FamilyPartLabels.php:403
+#, fuzzy
+#| msgid "Partners of social children of children"
+msgid "Partners of stepchildren of stepgrandchildren"
+msgstr "Partners of social children of children"
+
+#: src/Internationalization/FamilyPartLabels.php:428
+#, fuzzy, php-format
+#| msgctxt "Date range: year to today"
+#| msgid "The known dates range from %1$s to today。"
+msgctxt "Date range: year to today"
+msgid "The known dates range from %1$s to today."
+msgstr "The known dates range from %1$s to today。"
+
+#: src/Internationalization/FamilyPartLabels.php:434
+#, fuzzy, php-format
+#| msgctxt "Date range: date to today"
+#| msgid "The known dates range from %1$s to today。"
+msgctxt "Date range: date to today"
+msgid "The known dates range from %1$s to today."
+msgstr "The known dates range from %1$s to today。"
+
+#: src/Internationalization/FamilyPartLabels.php:440
+#, fuzzy, php-format
+#| msgctxt "Date range: year to year"
+#| msgid "The known dates range from %1$s to %2$s。"
+msgctxt "Date range: year to year"
+msgid "The known dates range from %1$s to %2$s."
+msgstr "The known dates range from %1$s to %2$s。"
+
+#: src/Internationalization/FamilyPartLabels.php:447
+#, fuzzy, php-format
+#| msgctxt "Date range: year to date"
+#| msgid "The known dates range from %1$s to %2$s。"
+msgctxt "Date range: year to date"
+msgid "The known dates range from %1$s to %2$s."
+msgstr "The known dates range from %1$s to %2$s。"
+
+#: src/Internationalization/FamilyPartLabels.php:454
+#, fuzzy, php-format
+#| msgctxt "Date range: date to year"
+#| msgid "The known dates range from %1$s to %2$s。"
+msgctxt "Date range: date to year"
+msgid "The known dates range from %1$s to %2$s."
+msgstr "The known dates range from %1$s to %2$s。"
+
+#: src/Internationalization/FamilyPartLabels.php:461
+#: src/Internationalization/FamilyPartLabels.php:468
+#, fuzzy, php-format
+#| msgctxt "Date range: date to date"
+#| msgid "The known dates range from %1$s to %2$s。"
+msgctxt "Date range: date to date"
+msgid "The known dates range from %1$s to %2$s."
+msgstr "The known dates range from %1$s to %2$s。"
+
 #: src/Places/GovPlaces.php:41
 msgid "Historical hierarchy could not be determined."
+msgstr ""
+
+#: src/Places/GovPlaces.php:53 src/Places/GovPlaces.php:68
+#: src/Presentation/PersonEvents.php:108
+msgid "GOV hierarchy is not available."
 msgstr ""
 
 #: src/Places/GovPlaces.php:58
@@ -4398,6 +4305,97 @@ msgstr "透過 Rada 為其子女"
 msgid "child of"
 msgstr ""
 
+#: src/Presentation/PersonEvents.php:171 src/Presentation/PersonEvents.php:212
+msgid "Baptismal date shown as birth date"
+msgstr ""
+
+#: src/Presentation/PersonEvents.php:206 src/Presentation/PersonEvents.php:209
+msgid "…"
+msgstr ""
+
+#: src/Presentation/PersonLabels.php:107
+msgid "Sosa"
+msgstr ""
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Presentation/PersonLabels.php:156
+msgid "Linkage challenged"
+msgstr "聯系受到挑戰"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Presentation/PersonLabels.php:157
+msgid "Linkage disproven"
+msgstr "連鎖反證"
+
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Presentation/PersonLabels.php:158
+msgid "Linkage proven"
+msgstr "鏈接已被證明"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Presentation/PersonLabels.php:203
+msgid "Twin"
+msgstr "雙胞胎"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Presentation/PersonLabels.php:204
+msgid "Triplet"
+msgstr "三胞胎"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Presentation/PersonLabels.php:205
+msgid "Quadruplet"
+msgstr "四胞胎"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Presentation/PersonLabels.php:206
+msgid "Quintuplet"
+msgstr "五胞胎"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Presentation/PersonLabels.php:207
+msgid "Sextuplet"
+msgstr "六胞胎"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Presentation/PersonLabels.php:208
+msgid "Septuplet"
+msgstr "七胞胎"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Presentation/PersonLabels.php:209
+msgid "Octuplet"
+msgstr "八胞胎"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Presentation/PersonLabels.php:210
+msgid "Nonuplet"
+msgstr "九胞胎"
+
+# #-#-#-#-#  catalog.po  #-#-#-#-#
+# Migrated from ExtendedFamilyTranslations.php.old
+#: src/Presentation/PersonLabels.php:211
+msgid "Decuplet"
+msgstr "十胞胎"
+
+#: src/Presentation/PersonLabels.php:229
+msgid "Stillborn"
+msgstr "死胎"
+
+#: src/Presentation/PersonLabels.php:232
+msgid "Died as infant"
+msgstr "在嬰兒時期就去世了"
+
 #: src/Presentation/RelationshipCoefficientBadge.php:32
 #, php-format
 msgid "Coefficient: %s"
@@ -4407,30 +4405,30 @@ msgstr ""
 msgid "Coefficient unavailable"
 msgstr ""
 
-#: src/Presentation/SummaryTextPresenter.php:29
+#: src/Presentation/SummaryTextPresenter.php:31
 #, php-format
 msgid "One family role loop was detected in the extended family."
 msgid_plural "%s family role loops were detected in the extended family."
 msgstr[0] ""
 
-#: src/Presentation/SummaryTextPresenter.php:40
+#: src/Presentation/SummaryTextPresenter.php:42
 #, php-format
 msgid "The selected direct line covers a span of %s."
 msgstr ""
 
-#: src/Presentation/SummaryTextPresenter.php:41
+#: src/Presentation/SummaryTextPresenter.php:43
 #, fuzzy, php-format
 #| msgid "same generation"
 msgid "%s generation"
 msgid_plural "%s generations"
 msgstr[0] "同輩人"
 
-#: src/Presentation/SummaryTextPresenter.php:63
+#: src/Presentation/SummaryTextPresenter.php:65
 #, php-format
 msgid "The recorded parent–child link between %1$s and family %2$s is disproven."
 msgstr "記錄的 %1$s 與家庭 %2$s 之間的親子關係已被否定。"
 
-#: src/Presentation/SummaryTextPresenter.php:77
+#: src/Presentation/SummaryTextPresenter.php:79
 #, fuzzy, php-format
 #| msgid "The extended family has only %1$s as a member。"
 #| msgid_plural "The extended family of %1$s has %2$d members (including %1$s)。"
@@ -4438,59 +4436,59 @@ msgid "The extended family has only %1$s as a member."
 msgid_plural "The extended family of %1$s has %2$d members (including %3$s)."
 msgstr[0] "%1$s的大家庭有%2$d位成員（包括%1$s）。"
 
-#: src/Presentation/SummaryTextPresenter.php:91
+#: src/Presentation/SummaryTextPresenter.php:93
 #, fuzzy
 #| msgid "Some of them are member in more than one part of the extended family。"
 msgid "Some of them are member in more than one part of the extended family."
 msgstr "他們中的一些人是大家庭中不止一個部分的成員。"
 
-#: src/Presentation/SummaryTextPresenter.php:101
+#: src/Presentation/SummaryTextPresenter.php:103
 #, php-format
 msgid "Ancestor implex: %s."
 msgstr ""
 
-#: src/Presentation/SummaryTextPresenter.php:105
+#: src/Presentation/SummaryTextPresenter.php:107
 #, php-format
 msgid "Descendant implex: %s."
 msgstr ""
 
-#: src/Presentation/SummaryTextPresenter.php:110
+#: src/Presentation/SummaryTextPresenter.php:112
 msgid "No ancestor or descendant implex was detected in the selected direct-line generations."
 msgstr ""
 
-#: src/Presentation/SummaryTextPresenter.php:127
+#: src/Presentation/SummaryTextPresenter.php:129
 #, php-format
 msgid "Living members: %1$s (%2$s); deceased members: %3$s (%4$s)."
 msgstr ""
 
-#: src/Presentation/SummaryTextPresenter.php:145
+#: src/Presentation/SummaryTextPresenter.php:147
 #, php-format
 msgid "Gender distribution: %1$s male (%2$s), %3$s female (%4$s), %5$s other or unknown (%6$s)."
 msgstr ""
 
-#: src/Presentation/SummaryTextPresenter.php:154
+#: src/Presentation/SummaryTextPresenter.php:156
 #, php-format
 msgid "Gender distribution: %1$s male (%2$s), %3$s female (%4$s)."
 msgstr ""
 
-#: src/Presentation/SummaryTextPresenter.php:170
+#: src/Presentation/SummaryTextPresenter.php:172
 #, php-format
 msgid "Average generation length: %s years."
 msgstr ""
 
-#: src/Presentation/SummaryTextPresenter.php:174
+#: src/Presentation/SummaryTextPresenter.php:176
 #, php-format
 msgid "Average lifespan: %s years."
 msgstr ""
 
-#: src/Presentation/SummaryTextPresenter.php:180
+#: src/Presentation/SummaryTextPresenter.php:182
 #, php-format
 msgid "Oldest person: %s."
 msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Presentation/SummaryTextPresenter.php:184
+#: src/Presentation/SummaryTextPresenter.php:186
 #, fuzzy, php-format
 #| msgid "not a male person"
 msgid "Oldest male person: %s."
@@ -4498,18 +4496,18 @@ msgstr "不是男性"
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Presentation/SummaryTextPresenter.php:188
+#: src/Presentation/SummaryTextPresenter.php:190
 #, fuzzy, php-format
 #| msgid "not a female person"
 msgid "Oldest female person: %s."
 msgstr "不是女性"
 
-#: src/Presentation/SummaryTextPresenter.php:206
+#: src/Presentation/SummaryTextPresenter.php:208
 #, fuzzy, php-format
 msgid "%s has no %s recorded."
 msgstr "%s沒有%s記錄。"
 
-#: src/Presentation/SummaryTextPresenter.php:211
+#: src/Presentation/SummaryTextPresenter.php:213
 #, php-format
 msgid "%s has no %s, and no %s recorded."
 msgstr "%s沒有%s，也沒有%s記錄。"

@@ -23,6 +23,7 @@
 namespace Hartenthaler\Webtrees\Module\ExtendedFamily;
 
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Relationships\RadaLabels;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\PersonLabels;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Internationalization\MoreI18N;
 
 /**
@@ -78,7 +79,7 @@ class Parents extends ExtendedFamilyPart
         $labels = parent::labelsForIndividual($indifam, $groupName);
         if ($indifam->getFamily() !== null && in_array($groupName,
             [self::GROUP_PARENTS_BIO, self::GROUP_PARENTS_SOCIAL, self::GROUP_PARENTS_SEALING], true)) {
-            $status = ExtendedFamilySupport::generateFamilyLinkageStatusLabel(
+            $status = PersonLabels::generateFamilyLinkageStatusLabel(
                 $this->getProband(), $indifam->getFamily());
             if ($status !== '') {
                 $labels[] = $status;

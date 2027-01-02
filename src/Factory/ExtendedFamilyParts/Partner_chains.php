@@ -27,6 +27,7 @@
 namespace Hartenthaler\Webtrees\Module\ExtendedFamily;
 
 use Fisharebest\Webtrees\I18N;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RecordLinks;
 use Fisharebest\Webtrees\Individual;
 use Fisharebest\Webtrees\Registry;
 use Hartenthaler\Webtrees\Module\ExtendedFamily\Support\WebtreesCompatibility;
@@ -289,8 +290,8 @@ class Partner_chains extends ExtendedFamilyPart
 
         return new PartnerChainPerson(
             strval($step),
-            ExtendedFamilySupport::canLinkIndividual($individual),
-            ExtendedFamilySupport::individualName($individual),
+            RecordLinks::canLinkIndividual($individual),
+            RecordLinks::individualName($individual),
             $individual->url(),
             $individual->xref()
         );

@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Hartenthaler\Webtrees\Module\ExtendedFamily\Calculation;
 
 use Fisharebest\Webtrees\Individual;
-use Hartenthaler\Webtrees\Module\ExtendedFamily\ExtendedFamilySupport;
+use Hartenthaler\Webtrees\Module\ExtendedFamily\Presentation\RecordLinks;
 
 /** Find a documented common ancestor; never interpret an absent proof as unrelated. */
 final class BloodRelationships
@@ -26,8 +26,8 @@ final class BloodRelationships
     {
         if ($person->tree()->id() !== $this->proband->tree()->id() || $person->xref() === $this->proband->xref()
             || !$person->canShow() || !$this->proband->canShow()
-            || !ExtendedFamilySupport::canShowIndividualName($person)
-            || !ExtendedFamilySupport::canShowIndividualName($this->proband)) {
+            || !RecordLinks::canShowIndividualName($person)
+            || !RecordLinks::canShowIndividualName($this->proband)) {
             return false;
         }
         return $this->results[$person->xref()] ??= $this->findCommonAncestor($person);
