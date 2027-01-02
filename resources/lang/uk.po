@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2027-01-01 20:25+0100\n"
+"POT-Creation-Date: 2027-01-02 01:24+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Hermann Hartenthaler <hermann@hartenthaler.de>\n"
 "Language-Team: \n"
@@ -1209,17 +1209,17 @@ msgstr ""
 msgid "all generations"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:348
+#: src/Factory/Objects/ExtendedFamilySupport.php:354
 msgid "Half-brother"
 msgstr ""
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:349
+#: src/Factory/Objects/ExtendedFamilySupport.php:355
 msgid "Half-sister"
 msgstr ""
 
 # #-#-#-#-#  catalog.po  #-#-#-#-#
 # Migrated from ExtendedFamilyTranslations.php.old
-#: src/Factory/Objects/ExtendedFamilySupport.php:350
+#: src/Factory/Objects/ExtendedFamilySupport.php:356
 #, fuzzy
 #| msgid "Half siblings"
 msgid "Half-sibling"

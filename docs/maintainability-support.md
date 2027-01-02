@@ -42,7 +42,41 @@ The baseline reported a per-file php-codesniffer issue cap; lint totals must not
 be interpreted as a complete inventory. No rule, threshold or exclusion was
 changed for this refactoring.
 
-The measured after results are recorded below when analysis completes.
+The after-analysis is commit `78e7b79284c3aa5a1161969a35c92e6fdb8a588b`,
+[build 01a2d3c5](https://qlty.sh/gh/hartenthaler/projects/hh_extended_family/builds/01a2d3c5-89eb-7031-82d2-7503ac810e4d),
+passed in 1m 40s using the same Qlty CLI 0.683.0. GitHub reports **No blocking
+issues**. Both measurements use downloaded artifacts, not estimates.
+
+| Support file metric | Before | After |
+| --- | --- | --- |
+| Physical lines | 1,411 | 406 |
+| Qlty code lines | 931 | 212 |
+| Functions | 61 | 20 |
+| Complexity | 118 | 46 |
+| Structural/duplication findings across support and extracted files | 2 | 0 |
+
+| Extracted file | Qlty code lines | Functions | Complexity | Structural/duplication findings |
+| --- | --- | --- | --- | --- |
+| RecordLinks.php | 153 | 12 | 28 | 0 |
+| PersonEvents.php | 242 | 13 | 37 | 0 |
+| PersonLabels.php | 131 | 11 | 11 | 0 |
+| FamilyPartRegistry.php | 127 | 3 | 0 | 0 |
+| FamilyPartLabels.php | 402 | 11 | 0 | 0 |
+
+The largest file complexity among all six components is now 46 rather than 118.
+Combined complexity is **122 rather than 118**: explicit formatting guards and
+ordered label dispatch introduce small decision steps; this is not a reduction
+in total measured decisions. Combined code lines rise from 931 to 1,267 with
+clearer boundaries, imports and formatting within 120 characters. No forwarding
+class, dynamic translation table or extraction workaround hides the moved code.
+The outcome is smaller responsibilities and simpler local control flow, not a
+claimed performance improvement.
+
+The PR build reports changed-file results; its project-wide issue count must not
+be compared with the full baseline's global count. The previously visible file
+grade was F. No unmeasured after-letter-grade or updated main project total is
+claimed here. Later documentation/catalog-reference-only commits do not change
+the measured production code.
 
 ## Focused validation and limits
 

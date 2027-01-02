@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Extended Family\n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2027-01-01 20:25+0100\n"
+"POT-Creation-Date: 2027-01-02 01:24+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Josef Prause <josef.prause@gmail.com>\n"
 "Language-Team: Josef Prause (josef.prause@gmail.com)\n"
@@ -1155,15 +1155,15 @@ msgstr "Sororát"
 msgid "all generations"
 msgstr "všechny generace"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:348
+#: src/Factory/Objects/ExtendedFamilySupport.php:354
 msgid "Half-brother"
 msgstr "Nevlastní bratr"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:349
+#: src/Factory/Objects/ExtendedFamilySupport.php:355
 msgid "Half-sister"
 msgstr "Nevlastní sestra"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:350
+#: src/Factory/Objects/ExtendedFamilySupport.php:356
 msgid "Half-sibling"
 msgstr "Nevlastní sourozenec"
 

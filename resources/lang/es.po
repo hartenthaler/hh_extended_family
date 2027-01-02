@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: hermann@hartenthaler.de\n"
-"POT-Creation-Date: 2027-01-01 20:25+0100\n"
+"POT-Creation-Date: 2027-01-02 01:24+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Pedro Flores\n"
 "Language-Team: \n"
@@ -1154,15 +1154,15 @@ msgstr "Sororato"
 msgid "all generations"
 msgstr "todas las generaciones"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:348
+#: src/Factory/Objects/ExtendedFamilySupport.php:354
 msgid "Half-brother"
 msgstr "Medio hermano"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:349
+#: src/Factory/Objects/ExtendedFamilySupport.php:355
 msgid "Half-sister"
 msgstr "Media hermana"
 
-#: src/Factory/Objects/ExtendedFamilySupport.php:350
+#: src/Factory/Objects/ExtendedFamilySupport.php:356
 msgid "Half-sibling"
 msgstr "Medio/a hermano/a"
 

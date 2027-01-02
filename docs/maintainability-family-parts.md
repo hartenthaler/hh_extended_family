@@ -95,8 +95,10 @@ This round is complete: code merged, successful maintainer server test recorded,
 GOV changes committed/pushed in Extended Family, Contextual Family Tree and Legal
 Notice, and the final main analysis verified. Subsequent changes to this report
 are documentation only and do not alter the measured production code.
-[Issue #283](https://github.com/hartenthaler/hh_extended_family/issues/283) remains
-open for the other priorities, starting with `ExtendedFamilySupport.php`.
+At that point [issue #283](https://github.com/hartenthaler/hh_extended_family/issues/283)
+remained open for the support class. The later [final support-code round](maintainability-support.md)
+records its restructuring, fresh comparison and the agreed completion boundary;
+remaining controller/view work is deferred rather than blocking closure indefinitely.
 
 The baseline reported that php-codesniffer exceeded its per-file issue limit of
 500 in `ExtendedFamilySupport.php` and dropped that file's php-codesniffer results.
